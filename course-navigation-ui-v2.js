@@ -85,10 +85,10 @@
     var badge = document.createElement('button');
     badge.type = 'button';
     badge.className = 'v8430-provisional';
-    var supportReceived = sourceState(course).received;
-    badge.textContent = supportReceived && course?.sourceReviewScope === 'oral'
+    var state = sourceState(course);
+    badge.textContent = state.reviewScope === 'oral'
       ? 'Oral à vérifier'
-      : supportReceived ? 'Ressources de révision en relecture' : 'Provisoire';
+      : state.received ? 'Ressources de révision en relecture' : 'Provisoire';
     badge.title = statusWhy(course);
     badge.setAttribute('aria-label', badge.textContent + ' : ' + badge.title);
     badge.setAttribute('aria-haspopup', 'dialog');
@@ -168,7 +168,7 @@
       document.body.appendChild(dialog);
     }
     dialog.querySelector('#v8431ProvisionalTitle').textContent = sourceState(course).received
-      ? (course?.sourceReviewScope === 'oral' ? 'Pourquoi l’oral reste-t-il à vérifier ?' : 'Pourquoi ces ressources sont-elles en relecture ?')
+      ? (sourceState(course).reviewScope === 'oral' ? 'Pourquoi l’oral reste-t-il à vérifier ?' : 'Pourquoi ces ressources sont-elles en relecture ?')
       : 'Pourquoi ce cours est provisoire ?';
     dialog.querySelector('.v8431-dialog-course').textContent = cleanTitle(course.label);
     dialog.querySelector('#v8431ProvisionalReason').textContent = statusWhy(course);
