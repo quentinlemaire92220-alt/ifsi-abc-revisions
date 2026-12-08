@@ -21,12 +21,14 @@ const docKey74=(type,url)=>`${type}|${url}`;
 // validation pédagogique implicite : les lots historiques restent intacts.
 const receivedSourceUpdates74=Object.freeze({
   vih_b13_20261027:'Support officiel reçu. Le rapprochement des révisions reste à vérifier, notamment le cas final et les points signalés sur la prévention.',
-  responsabilite_exercice_professionnel:'Le support officiel a été reçu. La relecture porte sur les ressources de révision et sur la distinction entre le cours et le TD.'
+  responsabilite_exercice_professionnel:'Le support officiel a été reçu. La relecture porte sur les ressources de révision et sur la distinction entre le cours et le TD.',
+  entretien_infirmier:'Support officiel vérifié (28 diapositives). La fiche, les 50 QCM corrigés et les 50 flashcards sont approuvés et disponibles. La vérification de l’oral original reste à compléter.'
 });
 function sourceState74(course){
   const receipt=receivedSourceUpdates74[course?.id];
   const received=!!course&&(course.officialSupport===true||course.nativeSupportAvailable===true||!!receipt);
   return {received,reviewPending:received&&(!!receipt||course.provisional===true),
+    reviewScope:course?.id==='entretien_infirmier'?'oral':undefined,
     note:receipt||String(course?.sourceNote||'')};
 }
 const replacedDocumentUrls74=new Set([
@@ -36,7 +38,12 @@ const replacedDocumentUrls74=new Set([
   'https://drive.google.com/file/d/10Gg_4oTzVn7qM6Cm2J9R69albTl-3ZPm/view'
 ]);
 const replacedDocument74=doc=>replacedDocumentUrls74.has(String(doc?.url||'').split(/[?#]/)[0]);
-const studentDocumentLabel74=(label,course)=>sourceState74(course).received?String(label||'').replace(/\bprovisoire\b/gi,'Relecture en cours'):String(label||'');
+function studentDocumentLabel74(label,course){
+  const text=String(label||'');
+  if(sourceState74(course).reviewScope==='oral')
+    return text.replace(/ · relecture graphique requise$/i,'');
+  return sourceState74(course).received?text.replace(/\bprovisoire\b/gi,'Relecture en cours'):text;
+}
 
 function addStyles74(){
   if($74('v74css'))return;

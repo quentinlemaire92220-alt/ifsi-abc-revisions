@@ -25,6 +25,11 @@ runInNewContext(nav.slice(nav.indexOf('  function sourceState(course)'),nav.inde
 assert.equal(context.tag(course('vih_b13_20261027')).textContent,'Ressources de révision en relecture');
 assert.equal(context.tag(course('theorie_gestion_symptomes_td')).textContent,'Ressources de révision en relecture');
 assert.equal(context.tag(course('fievre_retour_voyage_paludisme')).textContent,'Provisoire');
+const entretien=course('entretien_infirmier');
+assert.equal(context.tag(entretien).textContent,'Oral à vérifier');
+assert.match(context.why(entretien),/Support officiel vérifié.*approuvés et disponibles/);
+assert.ok(entretien.additionalDocuments.every(doc=>!/relecture graphique/i.test(api.label(doc.label,entretien))));
+assert.equal(entretien.audioStatus,'awaiting_review');
 assert.doesNotMatch(context.why(course('vih_b13_20261027')),/non reçu|attendu/i);
 const unavailableCode=source.match(/const unavailableSheet74=doc=>([^;]+);/)[1];
 const unavailable=runInNewContext('(doc)=>('+unavailableCode+')',{S:sheets});
