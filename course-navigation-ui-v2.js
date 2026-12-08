@@ -85,9 +85,12 @@
     var badge = document.createElement('button');
     badge.type = 'button';
     badge.className = 'v8430-provisional';
-    badge.textContent = sourceState(course).received ? 'Ressources de révision en relecture' : 'Provisoire';
+    var supportReceived = sourceState(course).received;
+    badge.textContent = supportReceived && course?.sourceReviewScope === 'oral'
+      ? 'Oral à vérifier'
+      : supportReceived ? 'Ressources de révision en relecture' : 'Provisoire';
     badge.title = statusWhy(course);
-    badge.setAttribute('aria-label', (sourceState(course).received ? 'Relecture des ressources de révision : ' : 'Cours provisoire : ') + statusWhy(course));
+    badge.setAttribute('aria-label', badge.textContent + ' : ' + badge.title);
     badge.setAttribute('aria-haspopup', 'dialog');
     badge.addEventListener('click', function (event) {
       event.stopPropagation();

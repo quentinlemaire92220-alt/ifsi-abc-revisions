@@ -36,7 +36,12 @@ const replacedDocumentUrls74=new Set([
   'https://drive.google.com/file/d/10Gg_4oTzVn7qM6Cm2J9R69albTl-3ZPm/view'
 ]);
 const replacedDocument74=doc=>replacedDocumentUrls74.has(String(doc?.url||'').split(/[?#]/)[0]);
-const studentDocumentLabel74=(label,course)=>sourceState74(course).received?String(label||'').replace(/\bprovisoire\b/gi,'Relecture en cours'):String(label||'');
+function studentDocumentLabel74(label,course){
+  const text=String(label||'');
+  if(course?.sourceReviewScope==='oral')
+    return text.replace(/ · relecture graphique requise$/i,'');
+  return sourceState74(course).received?text.replace(/\bprovisoire\b/gi,'Relecture en cours'):text;
+}
 
 function addStyles74(){
   if($74('v74css'))return;
