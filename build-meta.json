@@ -1,6 +1,6 @@
 {
-  "version": "8.30.204",
-  "build": "8504",
-  "releasedAt": "2026-11-23",
-  "summary": "Le domaine B regroupe les cours et les fiches sous B1, B2 et B3. Les pathologies infectieuses figurent en B3. Le statut du support officiel est distingué de la relecture des révisions."
+  "version": "8.30.206",
+  "build": "8506",
+  "releasedAt": "2026-12-08",
+  "summary": "Le statut d’Entretien infirmier distingue le support officiel vérifié, les PDF approuvés et l’oral à vérifier."
 }
