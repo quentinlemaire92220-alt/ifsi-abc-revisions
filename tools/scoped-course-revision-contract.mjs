@@ -76,7 +76,9 @@ export function beforeAdditiveQcmPdf(file,value,manifest){
   if(r.profile!=='additive_qcm_pdf_v1')continue;
   validateAdditiveQcmPdf(r,manifest,revisionBundle(r));
   if(file==='docs/course-deliveries.json'){
-   value={...value,scopedCourseRevisions:value.scopedCourseRevisions.filter(x=>x.id!==r.id)};
+   if(value.scopedCourseRevisions){
+    value={...value,scopedCourseRevisions:value.scopedCourseRevisions.filter(x=>x.id!==r.id)};
+   }
   }else{
    const added=new Set(r.questionIds);
    value=value.filter(q=>!added.has(q.id));
