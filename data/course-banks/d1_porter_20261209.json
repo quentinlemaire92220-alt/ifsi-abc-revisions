@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "D1_PORTER_20261209_001",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 49,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "easy",
+    "question": "Pendant un entretien, une personne dit avoir annulé son rendez-vous. L’infirmier répond « Vous auriez dû faire passer ce rendez-vous en priorité. » Quelle attitude domine ?",
+    "choices": [
+      "Interprétation",
+      "Soutien / réassurance",
+      "Compréhension",
+      "Jugement / évaluation",
+      "Enquête"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "« Vous auriez dû » indique ce que la personne aurait bien fait de faire et évalue son choix. La phrase ne cherche ni sa raison ni son ressenti.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_002",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 50,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "easy",
+    "question": "Une patiente explique qu’elle n’ose plus poser de questions pendant la visite. La soignante répond « Vous craignez sans doute de faire perdre du temps à l’équipe. » Quelle attitude domine ?",
+    "choices": [
+      "Soutien / réassurance",
+      "Interprétation",
+      "Enquête",
+      "Compréhension",
+      "Jugement / évaluation"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "La crainte de faire perdre du temps est proposée par la soignante. « Sans doute » signale une hypothèse et ne suffit pas à en faire une reformulation fidèle.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_003",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 51,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "easy",
+    "question": "Une personne dit redouter sa première séance de rééducation. Le soignant répond « Ça ira, vous vous inquiétez pour rien. » Quelle est l’intention dominante de cette réponse ?",
+    "choices": [
+      "Reformuler la peur exprimée",
+      "Recueillir des précisions",
+      "Prescrire une solution concrète",
+      "Expliquer l’origine de la peur",
+      "Apaiser par une réassurance"
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "« Ça ira » cherche à calmer la personne. « Pour rien » risque en même temps de réduire la légitimité de son inquiétude.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_004",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 52,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "easy",
+    "question": "Une personne dit que les échanges avec l’équipe lui paraissent difficiles. L’infirmière répond « Dans quelle situation vous a-t-il été le plus difficile de vous faire entendre ? » Quelle attitude domine ?",
+    "choices": [
+      "Enquête / investigation",
+      "Solution / conseil",
+      "Interprétation",
+      "Compréhension par reformulation",
+      "Soutien / réassurance"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "La question invite à préciser la situation. Même ouverte et respectueuse, elle vise d’abord à obtenir une information.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_005",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 53,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "easy",
+    "question": "Une patiente dit qu’elle perd le fil quand plusieurs intervenants donnent des explications. Le soignant répond « Vous pourriez noter vos questions et les reprendre avec un même interlocuteur. » Quelle attitude domine ?",
+    "choices": [
+      "Compréhension",
+      "Jugement / évaluation",
+      "Solution / conseil",
+      "Enquête / investigation",
+      "Interprétation"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Le soignant propose une action concrète. « Vous pourriez » laisse une marge de choix, mais la formulation reste une proposition de solution.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_006",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 54,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "easy",
+    "question": "Un patient dit « J’ai du mal à demander de l’aide, j’ai l’impression de déranger. » Quelle réponse manifeste le plus directement la compréhension ?",
+    "choices": [
+      "« Quand avez-vous commencé à hésiter ? »",
+      "« Vous avez sûrement toujours été très indépendant. »",
+      "« Vous devriez commencer par appeler plus souvent. »",
+      "« Nous sommes là, ne vous inquiétez pas. »",
+      "« Si je vous suis, demander de l’aide vous donne l’impression de déranger. »"
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "La dernière phrase reprend les éléments exprimés et laisse au patient la possibilité de les préciser. Les autres réponses questionnent, supposent, conseillent ou rassurent.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_007",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 55,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne explique qu’elle souhaite réfléchir avant une décision. Le soignant répond « C’est une très sage décision. » Quelle composante faut-il reconnaître ?",
+    "choices": [
+      "Une enquête sur les raisons du choix",
+      "Une évaluation favorable",
+      "Une hypothèse sur l’origine de l’hésitation",
+      "Une reformulation du vécu",
+      "Une solution précise à appliquer"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "« Très sage » porte une appréciation positive. Le jugement au sens de Porter inclut aussi l’approbation.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_008",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 56,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne demande des repères pour organiser un appel à l’équipe. Le soignant lui propose deux créneaux et lui demande lequel lui convient. Quelle attitude caractérise la proposition des créneaux ?",
+    "choices": [
+      "Soutien / réassurance",
+      "Interprétation",
+      "Solution / conseil",
+      "Jugement / évaluation",
+      "Compréhension"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Le soignant offre des options concrètes. La décision laissée à la personne rend la démarche collaborative, tout en conservant sa dimension de solution.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_009",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 57,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Après une explication, le soignant demande « Sur quel point aimeriez-vous que je revienne ? » Dans la grille de Porter, quelle fonction cette question remplit-elle principalement ?",
+    "choices": [
+      "Enquête, en identifiant le besoin de précision",
+      "Interprétation, en affirmant pourquoi le message a été mal compris",
+      "Jugement, en évaluant les capacités de la personne",
+      "Compréhension, en reformulant un vécu déjà exprimé",
+      "Réassurance, en promettant que la suite sera facile"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "La question recueille un retour pour adapter la suite. Elle ne pose aucune explication sur ce qui a été compris et ne reprend pas un ressenti déjà exprimé.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_010",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 58,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne annonce « J’en ai assez qu’on décide pour moi. » Le soignant répond « Vous voulez pouvoir participer aux décisions qui vous concernent, c’est bien cela ? » Quel indice désigne l’attitude dominante ?",
+    "choices": [
+      "Le soignant fait approuver une décision déjà prise.",
+      "Le soignant avance une cause supposée dans le passé.",
+      "Le soignant donne une consigne à suivre.",
+      "Le soignant reprend le sens exprimé et invite la personne à le confirmer.",
+      "Le soignant recueille des faits nouveaux sur les personnes impliquées."
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "La question finale vérifie la fidélité de la reformulation. Elle ne transforme pas l’ensemble de la réponse en enquête sur de nouveaux faits.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_011",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 59,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne dit « Depuis le changement de chambre, je dors mal. » Quelles réponses ajoutent une interprétation ?",
+    "choices": [
+      "« Vous dormez moins bien depuis votre installation ici. »",
+      "« Vous avez peut-être l’impression de perdre vos repères. »",
+      "« Combien de fois vous réveillez-vous ? »",
+      "« Le changement a sans doute ravivé une inquiétude que vous aviez déjà. »",
+      "« On pourrait chercher avec vous un aménagement pour ce soir. »"
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "B et D ajoutent une explication ou un vécu non exprimé. A reformule le lien temporel, C interroge et E propose une action.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_012",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 60,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Un patient dit appréhender une réunion avec l’équipe. Quelles formulations relèvent surtout du soutien ou de la réassurance ?",
+    "choices": [
+      "« Je resterai à vos côtés si vous souhaitez être accompagné. »",
+      "« Vous appréhendez cette réunion, ai-je bien compris ? »",
+      "« Ne vous tracassez pas, ça va forcément bien se passer. »",
+      "« À quel moment avez-vous commencé à l’appréhender ? »",
+      "« Vous pourriez préparer deux questions à poser. »"
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "explanation": "A offre une présence et C cherche à calmer par une assurance. C est plus risquée, car elle garantit une issue inconnue. B reformule, D enquête et E conseille.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_013",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 61,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une patiente dit hésiter entre deux façons de demander de l’aide. Quelles réponses expriment une évaluation, favorable ou défavorable ?",
+    "choices": [
+      "« Qu’est-ce qui vous retient de choisir ? »",
+      "« Vous hésitez sur la manière de demander. »",
+      "« Votre deuxième idée est beaucoup plus raisonnable. »",
+      "« On pourrait écrire une courte liste de contacts. »",
+      "« Ce n’est pas sérieux de vouloir tout gérer seule. »"
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "explanation": "C approuve une option en la comparant à l’autre. E désapprouve la conduite. A demande une précision, B reformule et D suggère une action.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_014",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 62,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne dit qu’elle a du mal à suivre les échanges le matin. Quelles réponses cherchent surtout à préciser les circonstances ?",
+    "choices": [
+      "« À quel moment de la matinée est-ce le plus difficile ? »",
+      "« Vous décrochez sûrement parce que vous êtes préoccupé. »",
+      "« Vous avez du mal à suivre les échanges à ce moment-là. »",
+      "« Essayons d’organiser le point plus tard. »",
+      "« Qu’est-ce qui vous aide ou vous gêne dans ces échanges ? »"
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "explanation": "A et E recueillent des éléments nouveaux. B attribue une cause, C reprend le constat et D propose un changement.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_015",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 63,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une patiente dit « Quand on parle trop vite, j’aimerais qu’on ralentisse, mais je n’ose pas le demander. » Quelles réponses reprennent son vécu sans lui attribuer une raison supplémentaire ?",
+    "choices": [
+      "« Vous avez sans doute peur de paraître inattentive. »",
+      "« Quand le rythme est rapide, vous hésitez à demander qu’on ralentisse. »",
+      "« Si je comprends bien, vous avez besoin qu’on ralentisse, mais c’est difficile pour vous de le dire. »",
+      "« Depuis quand cela vous arrive-t-il ? »",
+      "« Je vais préparer une liste de phrases à utiliser. »"
+    ],
+    "answers": [
+      1,
+      2
+    ],
+    "explanation": "B reprend directement les mots. C reformule prudemment le besoin de ralentir et la difficulté à le dire. A ajoute une peur non exprimée, D enquête et E propose une solution.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_016",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 64,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Un patient dit qu’il oublie des questions au moment de rencontrer l’équipe. Quelles formulations proposent une solution ?",
+    "choices": [
+      "« Vous pourriez les noter au fur et à mesure. »",
+      "« Vous ne devriez pas vous mettre dans cet état. »",
+      "« Qu’est-ce qui vous aide d’habitude à vous en souvenir ? »",
+      "« Si vous préférez, nous pouvons préparer ensemble ce que vous voulez demander. »",
+      "« Vous dites avoir les idées plus claires après l’entretien. »"
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "explanation": "A et D proposent une méthode concrète et laissent un choix. B évalue son état, C explore ses ressources et E attribue au patient un élément qu’il n’a pas exprimé.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_017",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 65,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Une personne répond « Peut-être » et baisse les yeux quand on lui propose un nouvel entretien. Quelles réponses peuvent aider à vérifier le sens de ces indices ?",
+    "choices": [
+      "« Vous refusez donc de me revoir. »",
+      "« Vous avez peur d’être obligé de revenir. »",
+      "« Votre regard confirme votre désaccord. »",
+      "« Qu’est-ce que votre “peut-être” veut dire pour vous ? »",
+      "« Je vous ai entendu dire “peut-être”. Aimeriez-vous me dire ce qui vous fait hésiter ? »"
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "explanation": "D et E invitent la personne à préciser sa réponse. A et C tirent une conclusion à partir d’indices ambigus. B leur attribue une cause non vérifiée.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_018",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 66,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Quelles différences permettent de distinguer reformulation et interprétation ?",
+    "choices": [
+      "Une phrase qui commence par « peut-être » est toujours une reformulation.",
+      "La reformulation reste ancrée dans le vécu ou les mots exprimés.",
+      "Une interprétation cesse de l’être si elle est prononcée sur un ton chaleureux.",
+      "Toute question qui suit une reformulation constitue une interprétation.",
+      "L’interprétation propose un sens ou une cause au-delà de ce que la personne a explicitement dit."
+    ],
+    "answers": [
+      1,
+      4
+    ],
+    "explanation": "B et E décrivent la différence. Les mots de prudence et le ton peuvent améliorer la manière de vérifier une hypothèse, sans en changer la nature.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_019",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 67,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Un patient hésite à utiliser un support écrit. Quelles formulations comportent un jugement explicite, même si d’autres attitudes s’y mêlent ?",
+    "choices": [
+      "« Vous avez raison de refuser ce document. »",
+      "« Ce document vous semble peu pratique, c’est bien cela ? »",
+      "« Vous faites bien de vouloir vérifier avant de répondre. »",
+      "« Vous ne prenez pas la question assez au sérieux. »",
+      "« Préférez-vous que je vous explique les points à l’oral ? »"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "A et C approuvent, D désapprouve. B vérifie une compréhension et E propose une modalité différente sans apprécier la conduite du patient.",
+    "announcedCorrectCount": 3,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_020",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 68,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Dans un entretien, quelles affirmations aident à analyser les effets d’une réponse du soignant ?",
+    "choices": [
+      "Une réassurance bien intentionnée apaise forcément l’inquiétude.",
+      "Une question ouverte peut servir à recueillir une précision.",
+      "Une solution proposée avec l’accord de la personne reste une solution.",
+      "Une appréciation positive relève toujours exclusivement de la compréhension.",
+      "La réponse de la personne aide à vérifier si la formulation a ouvert ou fermé l’échange."
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "B et C distinguent la forme de la fonction. E invite à vérifier l’effet réel. A prête un effet certain à la réassurance et D confond appréciation et compréhension.",
+    "announcedCorrectCount": 3,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_021",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 69,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne confie « Je me sens mis de côté quand l’équipe parle surtout avec mon proche. » Quelle réponse ouvre le mieux l’échange ?",
+    "choices": [
+      "« Ils veulent simplement vous épargner des inquiétudes. »",
+      "« Vous devriez demander à être seul la prochaine fois. »",
+      "« Ne vous inquiétez pas, votre proche veut vous aider. »",
+      "« Vous aimeriez qu’on s’adresse d’abord à vous. Est-ce bien ce que vous me dites ? »",
+      "« Vous avez raison de leur en vouloir. »"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "D reprend le vécu et donne la priorité à la parole de la personne. Les autres réponses attribuent des intentions, proposent une solution immédiate, rassurent ou jugent.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_022",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 70,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une patiente arrête de parler à l’arrivée d’un autre visiteur. Quelle intervention respecte le mieux son choix ?",
+    "choices": [
+      "« Souhaitez-vous qu’on reprenne à un moment ou dans un endroit où vous serez plus à l’aise ? »",
+      "« Vous êtes gênée par ce visiteur, c’est évident. »",
+      "« Continuons doucement, il ne nous entendra pas. »",
+      "« Dites-moi d’abord pourquoi vous vous êtes arrêtée. »",
+      "« On reprendra demain, ce sera mieux pour vous. »"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "A propose un cadre plus propice en demandant l’avis de la patiente. B suppose son ressenti, C promet une confidentialité incertaine, D presse la personne et E décide pour elle.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_023",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 71,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne dit « J’ai compris la première partie, mais je ne sais plus ce qu’on a convenu ensuite. » Quelle réponse facilite la vérification de la compréhension ?",
+    "choices": [
+      "« Ce n’est pas grave, ça vous reviendra. »",
+      "« Vous devrez relire la note après mon départ. »",
+      "« Reprenons la suite point par point, puis dites-moi avec vos mots ce que vous retenez. »",
+      "« Vous avez sûrement écouté seulement le début. »",
+      "« Pourtant, j’ai expliqué les deux parties de la même façon. »"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "C fractionne l’explication et recueille un retour concret. La demande sert à ajuster le message, plutôt qu’à mettre la personne à l’épreuve.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_024",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 72,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une collègue transmet « Mme R. est opposante. » Quelle reformulation permet de transmettre un fait observable ?",
+    "choices": [
+      "« Mme R. n’est manifestement pas prête à coopérer. »",
+      "« Quand je lui ai proposé l’entretien à 9 h, elle a répondu qu’elle souhaitait qu’on revienne plus tard. »",
+      "« Mme R. refuse probablement parce qu’elle en veut à l’équipe. »",
+      "« Mme R. devient difficile dès qu’on aborde le sujet. »",
+      "« Elle finira sûrement par accepter. »"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "B précise ce qui a été proposé, le contexte et la réponse donnée. Les autres énoncés ajoutent une appréciation, une intention supposée ou une prédiction.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_025",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 73,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne demande « Comment dire à l’équipe ce que je ne comprends pas ? » Quelle réponse relève d’un conseil ajusté à sa demande ?",
+    "choices": [
+      "« Si vous posez cette question, c’est sans doute que vous manquez de confiance. »",
+      "« Ne vous inquiétez pas, l’équipe saura ce qu’il faut faire. »",
+      "« Vous auriez dû le dire tout de suite. »",
+      "« Vous aimeriez être mieux compris. »",
+      "« Si vous le souhaitez, on peut préparer une phrase pour signaler le point qui reste flou. »"
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "E propose une action faisable en réponse à la demande et sollicite l’accord. D reformule une préoccupation, mais ne propose pas l’aide concrète demandée.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_026",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 74,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Le couloir est bruyant et une personne fait répéter plusieurs fois les mêmes mots. Quelles actions sont adaptées pour poursuivre l’échange ?",
+    "choices": [
+      "Proposer un endroit plus calme avec son accord.",
+      "Augmenter le volume et continuer sans vérifier ce qui a été entendu.",
+      "Reprendre les informations par étapes et demander un retour sur ce qu’elle a compris.",
+      "Attribuer les répétitions à un manque d’attention.",
+      "Considérer un signe de tête comme une confirmation suffisante."
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "explanation": "A agit sur le bruit. C adapte le rythme et vérifie la réception réelle. B et E laissent la compréhension incertaine et D attribue une cause sans la vérifier.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_027",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 75,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Une personne dit que le dernier entretien l’a contrariée. Quelles réponses aident à accueillir le vécu et à comprendre ce qui s’est passé ?",
+    "choices": [
+      "« Vous le prenez trop personnellement. »",
+      "« Cet entretien vous a contrarié. Est-ce que j’ai bien compris ? »",
+      "« Ne vous inquiétez pas, le prochain sera mieux. »",
+      "« Quel passage vous a le plus contrarié ? »",
+      "« Vous devriez changer d’interlocuteur. »"
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "B relève de la compréhension, D d’une enquête ouverte. Les deux peuvent se suivre. A juge, C rassure sans explorer et E propose une solution avant de comprendre le problème.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_028",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 76,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Un patient dit « J’aimerais recevoir les explications, mais j’ai du mal à les suivre en français. » Quelles actions respectent son autonomie et aident à vérifier la compréhension ?",
+    "choices": [
+      "Lui demander directement quel moyen de communication lui conviendrait.",
+      "Confier tout l’échange au proche présent sans consulter le patient.",
+      "Recourir, si nécessaire, à un interprète pour les informations importantes.",
+      "Répéter la même phrase plus fort sans changer de moyen.",
+      "Vérifier après l’explication ce qu’il a compris, avec un moyen adapté."
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "A associe le patient au choix. C aide à fiabiliser la transmission et E permet de vérifier la réception. B écarte le patient et D ne traite pas la difficulté linguistique.",
+    "announcedCorrectCount": 3,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_029",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 77,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Une personne dit « Dès qu’on me donne trop de conseils, je me ferme. » Quelles étapes permettent de construire une réponse adaptée ?",
+    "choices": [
+      "Donner tout de suite un conseil pour lui montrer qu’il existe des options.",
+      "Reformuler le lien qu’elle fait entre la quantité de conseils et son retrait.",
+      "Lui demander de quel type d’aide elle aurait besoin maintenant.",
+      "Demander son accord avant de proposer une piste, si elle souhaite en entendre une.",
+      "Décider qu’elle ne veut jamais aucune proposition."
+    ],
+    "answers": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "B accueille ce qui est dit, C vérifie le besoin et D ajuste le conseil au contexte. A reproduit la difficulté décrite et E généralise une préférence à toutes les situations.",
+    "announcedCorrectCount": 3,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_030",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 78,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Une patiente dit « Quand j’ai vu le compte rendu, j’ai pensé que la suite allait être compliquée. » Quelles réponses permettent d’avancer en évitant les conclusions prématurées ?",
+    "choices": [
+      "« Vous avez imaginé une suite difficile en lisant ce document, c’est bien cela ? »",
+      "« Vous réagissez ainsi parce que vous vous méfiez de l’équipe. »",
+      "« Il n’y a aucun risque que la suite soit compliquée. »",
+      "« Qu’est-ce qui vous a fait penser cela en lisant le document ? »",
+      "« Est-ce que vous souhaitez qu’on reprenne ensemble le passage qui vous préoccupe ? »"
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "A reprend le vécu exprimé, D invite à préciser et E propose une aide avec accord. B impose une interprétation et C donne une assurance que l’échange ne permet pas de garantir.",
+    "announcedCorrectCount": 3,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_031",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 79,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une patiente dit « Depuis le changement d’équipe, je dois raconter la même chose à chaque rencontre. Ça m’épuise. » Quelle première réponse rend le mieux compte de ce qu’elle exprime ?",
+    "choices": [
+      "« Vous vous méfiez des nouveaux intervenants. »",
+      "« Rassurez-vous, l’équipe transmet toujours l’essentiel. »",
+      "« Répéter votre histoire à chaque rencontre vous épuise, c’est bien cela ? »",
+      "« Depuis quel jour le changement a-t-il eu lieu ? »",
+      "« Vous pourriez écrire votre histoire une fois pour toutes. »"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "C reprend la fatigue et son contexte tels que la patiente les décrit. A attribue une intention, B rassure, D cherche une date et E propose une solution.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_032",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 80,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne dit « J’ai peur de parler pendant la réunion. Est-ce que quelqu’un pourrait rester près de moi ? » Quelle réponse apporte le soutien demandé sans garantir l’issue ?",
+    "choices": [
+      "« Il est inutile de vous faire du souci. »",
+      "« Je peux rester près de vous si vous le souhaitez. »",
+      "« Notez d’abord tout ce que vous voulez dire. »",
+      "« Vous redoutez sûrement le regard de l’équipe. »",
+      "« Il serait courageux de parler quand même. »"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "B propose la présence que la personne a demandée. A minimise la peur, C suggère une stratégie, D interprète et E évalue son comportement.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_033",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 81,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne a dit qu’elle n’avait pas entendu la fin d’une explication. Quel énoncé constitue une interprétation, même si sa formulation est prudente ?",
+    "choices": [
+      "« Vous me dites avoir manqué la fin. »",
+      "« À partir de quel passage souhaitez-vous que je reprenne ? »",
+      "« On peut reprendre les deux derniers points ensemble. »",
+      "« Prenons le temps qu’il vous faut. »",
+      "« Vous êtes peut-être tellement préoccupée que vous avez décroché. »"
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "E ajoute une cause psychologique que la personne n’a pas exprimée. A reformule, B précise, C propose une action et D offre du soutien.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_034",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 82,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne hésite à allumer sa caméra lors d’un entretien à distance. Quelle phrase illustre le plus clairement un jugement favorable ?",
+    "choices": [
+      "« Vous faites bien de garder la caméra éteinte. »",
+      "« Qu’est-ce qui vous retient de l’allumer ? »",
+      "« Vous préféreriez poursuivre sans caméra, si je vous comprends bien. »",
+      "« On pourrait passer à un appel audio si vous le souhaitez. »",
+      "« Je resterai disponible, quel que soit votre choix. »"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "A approuve la conduite. B enquête, C tente une reformulation, D suggère une modalité et E exprime une disponibilité.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_035",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 83,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Pendant un entretien de préparation, un patient dit « J’ai écrit trois questions. » Quelle relance relève le plus directement d’une enquête ouverte ?",
+    "choices": [
+      "« C’est une très bonne initiative. »",
+      "« Vous craignez peut-être d’oublier un point important. »",
+      "« Vous pourriez les classer dans l’ordre où vous souhaitez les poser. »",
+      "« Par laquelle aimeriez-vous commencer, et pour quelle raison ? »",
+      "« Vous avez préparé trois questions pour cet échange. »"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "D demande une préférence et sa raison. A évalue, B propose une interprétation, C conseille et E reformule un fait déjà donné.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_036",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 84,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Un patient jette un coup d’œil à l’horloge pendant une explication. Quelle réponse permet de vérifier ce que signifie ce geste ?",
+    "choices": [
+      "« Je vous ai vu regarder l’heure. Est-ce que vous avez besoin qu’on adapte le moment de l’échange ? »",
+      "« Vous êtes pressé de partir. »",
+      "« Vous avez hâte que j’en finisse. »",
+      "« Ne vous inquiétez pas, il ne reste presque rien. »",
+      "« Je vois que cette discussion vous ennuie. »"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "A part du geste observable et invite le patient à dire s’il a besoin d’un ajustement. B, C et E attribuent une intention. D veut rassurer sans vérifier la signification du geste.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_037",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 85,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une patiente dit que la succession de questions la fatigue. Quelles réponses permettent d’ajuster l’enquête ?",
+    "choices": [
+      "Poser une nouvelle série de questions pour finir rapidement.",
+      "Assurer que les questions restantes seront faciles.",
+      "Reformuler la fatigue exprimée et lui demander si elle préfère faire une pause.",
+      "Interpréter sa fatigue comme un manque d’intérêt.",
+      "Demander quel point elle souhaite encore aborder aujourd’hui."
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "explanation": "C reconnaît son vécu et vérifie si le cadre doit changer. E lui permet de choisir la priorité. A poursuit le même rythme, B rassure sans ajuster et D propose une cause sans preuve.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_038",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 86,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Une personne dit « Je n’ai pas envie d’en parler devant le groupe. » Quelles réponses lui permettent d’aller plus loin à son rythme ?",
+    "choices": [
+      "« Vous préférez garder ce sujet pour un moment plus confidentiel, est-ce bien cela ? »",
+      "« Quel cadre vous permettrait d’en parler si vous en avez envie ? »",
+      "« Vous devriez vous entraîner à parler devant eux. »",
+      "« Vous avez bien raison de vous méfier du groupe. »",
+      "« Vous avez dû être humilié dans un autre groupe. »"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "explanation": "A vérifie le sens de ce qu’elle a dit. B explore ses préférences sans l’obliger à parler. C conseille trop tôt, D approuve en ajoutant une méfiance, et E invente une cause.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_039",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 87,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Un patient dit « J’ai peur qu’on me réponde que mes questions ne sont pas importantes. » Quelles formulations combinent des attitudes différentes tout en lui laissant le choix ?",
+    "choices": [
+      "« Vos questions sont forcément toutes pertinentes, il n’y a aucune raison d’avoir peur. »",
+      "« Vous craignez que vos questions soient minimisées. Si vous voulez, nous pouvons en préparer une ensemble. »",
+      "« Vous avez vécu un rejet auparavant, c’est pour cela que vous avez peur. »",
+      "« Qu’est-ce qui vous aiderait à poser vos questions ? Je peux rester près de vous si vous le souhaitez. »",
+      "« Vous redoutez qu’on vous prenne peu au sérieux. Quelle question souhaitez-vous aborder d’abord ? »"
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "B combine compréhension et solution proposée. D associe enquête et soutien. E associe reformulation et enquête. A rassure en minimisant et C transforme une hypothèse en certitude.",
+    "announcedCorrectCount": 3,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_040",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 88,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Après une proposition d’aide, une personne répond « Je vais y réfléchir. » Quelles suites permettent de poursuivre l’échange sans supposer qu’elle accepte la proposition ?",
+    "choices": [
+      "Vérifier si la proposition correspond à ce qu’elle voulait explorer.",
+      "Considérer qu’elle a accepté puisqu’elle ne dit pas non.",
+      "Lui demander ce qu’elle souhaite encore éclaircir.",
+      "Lui laisser le temps et convenir d’une suite avec elle si elle le souhaite.",
+      "Conclure que la proposition lui déplaît nécessairement."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "A et C recueillent un retour réel. D respecte son rythme sans interpréter une réponse ouverte. B confond réflexion et accord, E conclut à un refus sans vérification.",
+    "announcedCorrectCount": 3,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_041",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 89,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne confie « Je me sens perdue avec toutes ces informations. » Quelle réponse est centrée d’abord sur ce qu’elle vit ?",
+    "choices": [
+      "« Je vais vous imprimer une synthèse. »",
+      "« Vous avez reçu beaucoup d’informations d’un coup et vous avez du mal à vous y retrouver. »",
+      "« Ça ira mieux après une bonne nuit. »",
+      "« Quel document vous a posé le plus de problèmes ? »",
+      "« Vous vous êtes probablement mise trop de pression. »"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "B reformule la surcharge exprimée. A propose une solution, C rassure, D enquête et E ajoute une cause.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_042",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 90,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne demande « Comment puis-je préparer mon prochain entretien ? » Quelle phrase propose une solution en lui laissant la main ?",
+    "choices": [
+      "« Vous avez raison de vouloir bien vous préparer. »",
+      "« Qu’attendez-vous de cette rencontre ? »",
+      "« Vous aimeriez savoir comment vous préparer. »",
+      "« Si cela vous convient, on peut lister les points que vous voulez aborder et choisir par lequel commencer. »",
+      "« Ne vous inquiétez pas, on vous guidera. »"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "D propose une méthode concrète et laisse la personne décider du contenu. A approuve, B enquête, C reformule et E rassure.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_043",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 91,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne affirme « Je ne sais pas comment annoncer cette difficulté à mes proches. » Quel indice, dans la réponse « Vous pourriez choisir une personne de confiance pour en parler d’abord », signale une attitude de conseil ?",
+    "choices": [
+      "Le soignant nomme explicitement une émotion déjà exprimée.",
+      "Le soignant demande depuis quand la difficulté existe.",
+      "Le soignant approuve le choix déjà fait.",
+      "Le soignant explique pourquoi la personne hésite.",
+      "Le soignant suggère une démarche concrète."
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Une piste d’action caractérise le conseil. La formulation conditionnelle respecte une marge de choix, sans transformer la proposition en reformulation.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_044",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 92,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "medium",
+    "question": "Une personne dit « J’avais prévu de venir, puis je me suis ravisée. » Quelle réponse reste fidèle à ses mots ?",
+    "choices": [
+      "« Vous avez eu peur de ce qui se dirait. »",
+      "« Vous avez bien fait de ne pas vous forcer. »",
+      "« Vous aviez envisagé de venir et vous avez finalement changé d’avis. »",
+      "« Il ne faut pas culpabiliser. »",
+      "« Qu’est-ce qui vous a fait changer d’avis ? »"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "C reprend les faits exprimés. A interprète, B approuve, D rassure à partir d’une culpabilité non exprimée et E pose une question pertinente mais introduit une enquête.",
+    "announcedCorrectCount": 1,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_045",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 93,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Une patiente dit « Je n’ai pas compris ces deux consignes en même temps. » Quelles démarches vérifient la compréhension tout en restant respectueuses ?",
+    "choices": [
+      "Présenter une consigne à la fois et vérifier ce qu’elle en retient.",
+      "L’inviter à décrire avec ses mots comment elle appliquerait les consignes.",
+      "Ne vérifier à nouveau que si elle affirme n’avoir rien compris.",
+      "Interpréter la difficulté comme un refus de s’impliquer.",
+      "Considérer sa signature comme une preuve de compréhension suffisante."
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "explanation": "A adapte la quantité d’information. B permet de vérifier ce qui a été reçu. C limite inutilement la vérification, D interprète et E confond un acte formel avec la compréhension.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_046",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 94,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Un patient dit que des échanges à voix haute dans le couloir lui déplaisent. Quelles répliques évitent de supposer ce qu’il ressent tout en permettant d’agir ?",
+    "choices": [
+      "« Vous avez honte qu’on parle de vous. »",
+      "« Ça ne dérange personne ici, rassurez-vous. »",
+      "« Ces échanges dans le couloir vous déplaisent. Souhaitez-vous qu’on poursuive dans un lieu plus calme ? »",
+      "« Qu’est-ce qui vous gêne le plus dans cette façon d’échanger ? »",
+      "« Vous avez raison, les gens se comportent mal. »"
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "explanation": "C reformule et propose un ajustement, D explore le motif. A suppose une émotion, B minimise le ressenti et E attribue une faute à d’autres personnes.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_047",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 95,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Une patiente dit « Au moment de poser mes questions, je ne trouve plus mes mots. » Quelles réponses introduisent une hypothèse à vérifier ?",
+    "choices": [
+      "« Au moment de poser vos questions, les mots vous manquent. »",
+      "« Peut-être que le fait de parler à plusieurs personnes vous impressionne. »",
+      "« Quand remarquez-vous que cela vous arrive ? »",
+      "« On peut prévoir un temps supplémentaire pour l’échange. »",
+      "« Je me demande si vous craignez de mobiliser l’équipe trop longtemps. Est-ce que cela vous parle ? »"
+    ],
+    "answers": [
+      1,
+      4
+    ],
+    "explanation": "B et E introduisent des causes possibles qui viennent du soignant. E les propose prudemment et sollicite une vérification. A reformule, C enquête et D propose une solution.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_048",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 96,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Une personne dit « Je ne sais plus ce qu’on a décidé ensemble. » Quelles réponses combinent une reprise fidèle avec une suite adaptée ?",
+    "choices": [
+      "« Vous ne retrouvez plus ce qui a été convenu. Si vous le souhaitez, on peut reprendre la décision étape par étape. »",
+      "« Si vous l’avez oublié, c’est que vous étiez trop stressé. »",
+      "« Ce n’est pas grave, on vous redira tout plus tard. »",
+      "« Vous devriez mieux noter ce qu’on vous dit. »",
+      "« Vous avez perdu le fil de la décision. Quel point aimeriez-vous clarifier en premier ? »"
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "explanation": "A reformule puis propose un moyen de reprendre la décision. E reformule puis ouvre une enquête ciblée. B interprète, C rassure et reporte, D prescrit un comportement sans accueillir la difficulté.",
+    "announcedCorrectCount": 2,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_049",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 97,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "Un patient dit « J’ai l’impression que je n’ai jamais la possibilité de finir mes phrases. » Quelles interventions contribuent à lui rendre de la place dans l’échange ?",
+    "choices": [
+      "Reprendre son ressenti et vérifier qu’il se reconnaît dans la reformulation.",
+      "Justifier immédiatement les interruptions par le rythme du service.",
+      "Laisser un temps de silence pour qu’il puisse poursuivre.",
+      "Lui donner aussitôt une méthode pour parler plus brièvement.",
+      "Lui demander ce dont il aurait besoin pour pouvoir aller au bout de son propos."
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "A vérifie la compréhension, C laisse une possibilité de reprise et E explore la demande. B répond sur le fonctionnement du service et D impose un changement avant d’écouter le besoin.",
+    "announcedCorrectCount": 3,
+    "flashcards": []
+  },
+  {
+    "id": "D1_PORTER_20261209_050",
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "ue": "S1 D1",
+    "course": "Relation soignant-soigné et écoute active",
+    "number": 98,
+    "theme": "Six attitudes de Porter",
+    "difficulty": "hard",
+    "question": "À la fin d’un entretien, une personne dit « Merci, j’ai moins peur, mais je ne sais toujours pas quoi dire à ma famille. » Quelles propositions correspondent à un enchaînement adapté ?",
+    "choices": [
+      "Clore l’échange, puisque la peur a diminué.",
+      "Reformuler à la fois le soulagement et la difficulté qui persiste.",
+      "Demander ce qu’elle souhaite transmettre à ses proches.",
+      "Proposer, si elle est d’accord, de réfléchir ensemble à une première phrase.",
+      "Affirmer qu’elle a peur du jugement de sa famille."
+    ],
+    "answers": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "B reconnaît les deux aspects du message. C explore l’objectif avant que D propose une aide concrète. A ignore la demande persistante et E attribue une cause non exprimée.",
+    "announcedCorrectCount": 3,
+    "flashcards": []
+  }
+]

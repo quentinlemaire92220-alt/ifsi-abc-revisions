@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {validateBank} from './qcm-bank-contract.mjs';
+import {autonomyViolations} from '../tests/qcm-autonomy-contract.mjs';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const hash=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 const canonical=v=>Array.isArray(v)?v.map(canonical):v&&typeof v==='object'?Object.fromEntries(Object.keys(v).sort().filter(k=>v[k]!==undefined).map(k=>[k,canonical(v[k])])):v;
@@ -23,11 +24,60 @@ export function revisionBundle(revision){
  const course=read('course-registry-v741.json').courses.find(c=>c.id===r.courseId);
  return consolidationBeforeBundle(read('docs/course-deliveries.json'),revision,{revision:r,course,sheets:[1,2,3].flatMap(n=>read(`sheets-${n}.json`)).filter(s=>s.courseId===r.courseId),vocals:read('vocals.json').filter(v=>v.courseId===r.courseId),vocabulary:read('vocabulaire-v1.json').entries.filter(v=>v.courseIds?.includes(r.courseId)),bank:read(r.bankPath)});
 }
+function validateAdditiveQcmPdf(r,manifest,actual){
+ const old=read(r.baselinePath),course=actual.course;
+ assert.match(r.baselinePath,/^docs\/course-revisions\/[a-z0-9_]+_baseline\.json$/);
+ assert.equal(hash(r.baselinePath),r.baselineSha256);
+ assert.equal(old.courseId,r.courseId);
+ assert.deepEqual(manifest.courses.find(d=>d.courseId===r.courseId),old.delivery);
+ for(const key of ['sheets','vocals','vocabulary'])assert.deepEqual(actual[key],old[key]);
+ assert.deepEqual(r.audioArtifacts,[]);
+ assert.deepEqual(r.addedVocabularyEntryIds,[]);
+ assert.match(r.bankPath,/^data\/course-banks\/[a-z0-9_]+\.json$/);
+ assert.equal(hash(r.bankPath),r.bankSha256);
+ assert.deepEqual(actual.bank.map(q=>q.id),r.questionIds);
+ assert.ok(actual.bank.length>0&&actual.bank.every(q=>q.courseId===r.courseId&&q.flashcards?.length===0));
+ const combined=[...old.rows['questions-5.json'],...actual.bank];
+ assert.equal(new Set(combined.map(q=>q.id)).size,combined.length);
+ const runtime=read('questions-5.json').filter(q=>q.courseId===r.courseId);
+ assert.deepEqual(runtime,combined);
+ for(const q of actual.bank){
+  assert.ok(q.theme?.trim()&&q.question?.trim()&&q.explanation?.trim().length>20);
+  assert.ok(['easy','medium','hard'].includes(q.difficulty));
+  assert.equal(q.choices.length,5);assert.ok(q.choices.every(c=>c.trim()));
+  assert.ok(q.answers.length>=1&&q.answers.length<=3&&q.answers.every(a=>Number.isInteger(a)&&a>=0&&a<5));
+  assert.equal(new Set(q.answers).size,q.answers.length);
+  assert.equal(q.announcedCorrectCount,q.answers.length);
+  assert.deepEqual(autonomyViolations(q),[]);
+ }
+ assert.equal(r.publicArtifacts.length,1);
+ const [pdf]=r.publicArtifacts;
+ assert.equal(pdf.role,'qcm');
+ assert.match(pdf.path,/^assets\/[a-z0-9_-]+\/[A-Za-z0-9_]+\.pdf$/);
+ assert.equal(hash(pdf.path),pdf.sha256);
+ assert.equal(fs.statSync(pdf.path).size,pdf.bytes);
+ assert.deepEqual(course,{...old.course,additionalDocuments:[...(old.course.additionalDocuments||[]),
+  {label:r.documentLabel,type:'qcm',url:origin+pdf.path,questionCount:actual.bank.length}]});
+ assert.equal(r.templateConformance.contract,'ifsi_pdf_template_v3');
+ const review=r.templateConformance.artifacts.qcm;
+ assert.equal(review.artifactSha256,pdf.sha256);
+ assert.equal(review.pageCount,pdf.pageCount);
+ assert.deepEqual(review.pagesChecked,Array.from({length:pdf.pageCount},(_,i)=>i+1));
+ assert.equal(review.authorization,'explicit_go_publication');
+ assert.equal(r.publicationApproval.status,'approved');
+ assert.equal(r.publicationApproval.authorization,'explicit_go_publication');
+ assert.equal(r.publicationApproval.scope,'scoped_course_revision');
+ assert.equal(r.publicationApproval.bundleSha256,revisionDigest(actual));
+}
 export function validateScopedRevisions(manifest=read('docs/course-deliveries.json')){
  validateConsolidations(manifest);
  const ids=new Set(),courses=new Set();
  for(const r of manifest.scopedCourseRevisions||[]){
   assert.equal(r.contract,'scoped_course_revision_v1');assert.equal(r.status,'approved');
+  if(r.profile==='additive_qcm_pdf_v1'){
+   assert.ok(!ids.has(r.id)&&!courses.has(r.courseId));ids.add(r.id);courses.add(r.courseId);
+   validateAdditiveQcmPdf(r,manifest,revisionBundle(r));continue;
+  }
   if(r.profile==='additive_written_qcm_v1'){
    assert.ok(!ids.has(r.id)&&!courses.has(r.courseId));ids.add(r.id);courses.add(r.courseId);
    validateAdditiveWrittenQcm(r,manifest,revisionBundle(r));continue;

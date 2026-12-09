@@ -1,0 +1,2320 @@
+{
+  "courseId": "d1_relation_soignant_soigne_ecoute_active",
+  "course": {
+    "id": "d1_relation_soignant_soigne_ecoute_active",
+    "label": "Relation soignant-soigné et écoute active",
+    "aliases": [
+      "Relation soignant soigné",
+      "Écoute active",
+      "Relation d'aide D1.1",
+      "UE D1.1 Relation soignant-soigné"
+    ],
+    "domain": "D",
+    "ue": "D1",
+    "teachingUnit": "D1.1",
+    "semester": "S1",
+    "part": "01",
+    "officialSupport": true,
+    "sourceStatus": "active",
+    "provisional": false,
+    "sourceNote": "Support officiel de 60 diapositives rapproché des deux transcriptions disponibles et du lot de révision. Les séquences vidéo montrées en classe ne sont pas reproduites ni certifiées.",
+    "qcmPdfUrl": "https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf",
+    "qcmPdfQuestionCount": 48,
+    "flashcardTarget": 48,
+    "authoredFlashcards": true,
+    "audioStatus": "available",
+    "audioCount": 1,
+    "additionalDocuments": [
+      {
+        "label": "Fiche de révision — PROVISOIRE",
+        "url": "https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_Revision.pdf",
+        "type": "revision"
+      },
+      {
+        "label": "Flashcards — 40 cartes — PROVISOIRE",
+        "url": "https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_40.pdf",
+        "type": "flashcards",
+        "cardCount": 40
+      },
+      {
+        "label": "Fiche de révision — 21 pages",
+        "url": "https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf",
+        "type": "revision"
+      },
+      {
+        "label": "Flashcards — 48 cartes",
+        "url": "https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf",
+        "type": "flashcards",
+        "cardCount": 48
+      }
+    ],
+    "audioFolderUrl": "https://drive.google.com/drive/folders/1uG63bqPjgtSCUztKvuHoqIN2GIHyHNxj"
+  },
+  "delivery": {
+    "courseId": "d1_relation_soignant_soigne_ecoute_active",
+    "part": "01",
+    "validated": true,
+    "status": "partial",
+    "deliveryMode": "first_release",
+    "packFormat": "written_v1",
+    "publicationHost": "github_pages",
+    "provisional": false,
+    "pedagogicalValidated": true,
+    "provisionalReassessmentRequired": false,
+    "publicAssetSha256": "01d9a028869139f924a3d7ee9b68d16a29b785bdaf23c109fa9ef70a8ff89411",
+    "qcmPublicAssetSha256": "dbe72d0bc1dba58cdd4adb943c95d079cc624250827dad05f074730bc637102c",
+    "flashcardPublicAssetSha256": "014c8f7e2fe4093c60af4f35c6c052b4da12c21cc5680e3b4a1d6f04e87ed5b5",
+    "driveFolderId": "1ySajJqAnw1bmyXl393VxP1-eJ0sHo8Ul",
+    "sheetResourceId": "d1_relation_ecoute_written_p01",
+    "sheetResourceIds": [
+      "d1_relation_ecoute_written_p01"
+    ],
+    "schematics": "none",
+    "generatedImageCount": 0,
+    "infographicResourceIds": [],
+    "qcmDriveId": "1Viu8x1lY1tF0GXLNxgCcsHs_Dg9Rmxjx",
+    "flashcardDriveId": "1KXvWKMUSWu0KBRsV30HmTCQapmaYKohR",
+    "qcmBank": "data/course-banks/d1_relation_soignant_soigne_ecoute_active.json",
+    "qcmCount": 48,
+    "flashcardCount": 48,
+    "vocabularyCount": 34,
+    "vocals": [
+      "d1_relation_soignant_soigne_ecoute_active_p01_vocal_01"
+    ],
+    "scriptsPreparedCount": 1,
+    "requestedVocals": true,
+    "sourceAudit": {
+      "officialChecked": true,
+      "officialSupportMissing": false,
+      "oralStatus": "complete",
+      "oralCoverageExhaustive": true,
+      "recordingTailTruncated": false,
+      "scopedReleaseAccepted": true,
+      "scopedReviewBasis": "Rapprochement des notions essentielles du support officiel de 60 diapositives avec les deux transcriptions disponibles ; vidéos projetées non réexaminées. Aucun contrôle de l’enregistrement audio source n’est revendiqué.",
+      "speakerStudentSeparated": true,
+      "teachingNotesPrivateTrace": true,
+      "notesWithoutTimestamps": true,
+      "externalSourcesCount": 0,
+      "externalAuthorization": "not_requested",
+      "officialSupportPreservedPrivately": true,
+      "missingSources": [
+        "classroom_videos"
+      ]
+    },
+    "writtenCoverage": {
+      "expectedEssential": 8,
+      "coveredEssential": 8,
+      "prioritySourceReference": "Matrice privée des huit axes essentiels : communication, besoin et intention, Porter, Rogers, entretien, non-verbal et toucher, émotions, accompagnement et relais.",
+      "explicitVsInferredPrioritiesSeparated": true,
+      "explanationsNotOvercompressed": true,
+      "disciplinaryReview": "approved",
+      "disciplinaryReviewScope": "Notions essentielles confrontées au support officiel et aux transcriptions ; aucune prétention de validation des vidéos de séance."
+    },
+    "writtenPdfAudit": {
+      "status": "PASS",
+      "pdfSha256": "01d9a028869139f924a3d7ee9b68d16a29b785bdaf23c109fa9ef70a8ff89411",
+      "pageSize": "A4",
+      "pageCount": 21,
+      "allPagesRendered": true,
+      "topAndBottomPurpleBandsEveryPage": true,
+      "noOverlaidHeaders": true,
+      "textSelectable": true,
+      "noImages": true,
+      "noClippedText": true,
+      "oneQcmPitfallSection": true,
+      "summaryBeforeLexicon": true,
+      "lexiconLast": true,
+      "navigationChecked": true
+    },
+    "writtenModelReference": "communication_written_v5.3_2026-10-24",
+    "lexicon": {
+      "termCount": 34,
+      "textSelectable": true,
+      "checked": true
+    },
+    "artifactSha256s": {
+      "1CUZj_axgR1PQjO4jPS84Op9yDGEmPGUD": "01d9a028869139f924a3d7ee9b68d16a29b785bdaf23c109fa9ef70a8ff89411",
+      "1Viu8x1lY1tF0GXLNxgCcsHs_Dg9Rmxjx": "dbe72d0bc1dba58cdd4adb943c95d079cc624250827dad05f074730bc637102c",
+      "1KXvWKMUSWu0KBRsV30HmTCQapmaYKohR": "014c8f7e2fe4093c60af4f35c6c052b4da12c21cc5680e3b4a1d6f04e87ed5b5",
+      "1fS_P-90FE74vjVa6CGhyysm46VYEATs_": "e49d8996c509b727949f190bf1540edac612c1710ef6d1bdd4077169dfbbc260"
+    },
+    "publishedVerification": {
+      "status": "MATCH",
+      "source": "authenticated_drive_download",
+      "pdfSha256": "01d9a028869139f924a3d7ee9b68d16a29b785bdaf23c109fa9ef70a8ff89411",
+      "pageCount": 21,
+      "verifiedAt": "2026-10-26T15:36:10+01:00"
+    },
+    "visualOwnerReview": {
+      "status": "owner_accepted",
+      "reference": "communication_written_v5.3_2026-10-24",
+      "method": "pdf_all_pages_checked",
+      "pagesChecked": 21,
+      "reviewedAt": "2026-10-26T15:36:10+01:00",
+      "reviewerDecision": "explicit_graphic_acceptance",
+      "criteria": {
+        "NO_GENERATED_IMAGES": "PASS",
+        "PURPLE_BANDS_EVERY_PAGE": "PASS",
+        "TEXT_SELECTABLE": "PASS",
+        "NO_TECHNICAL_NOTES": "PASS"
+      },
+      "reviewedPdfSha256s": {
+        "d1_relation_ecoute_written_p01": "01d9a028869139f924a3d7ee9b68d16a29b785bdaf23c109fa9ef70a8ff89411"
+      }
+    },
+    "blockers": [
+      {
+        "resource": "videos",
+        "reason": "teacher_videos_unavailable",
+        "detail": "Les vidéos projetées servent de situations illustratives ; elles ne sont ni reproduites ni annoncées comme contrôlées."
+      }
+    ],
+    "publicationApproval": {
+      "status": "approved",
+      "authorization": "explicit_go_publication",
+      "scope": "course_package",
+      "approvedAt": "2026-10-26T15:36:10+01:00",
+      "bundleSha256": "204c04714d8d67a5c8a69e1152e95a4db62dc1d62f6b60908ce2daca98c4d5af",
+      "mergeDeploymentCondition": "all_tnr_green",
+      "provisionalOnly": false
+    },
+    "publicArtifacts": {
+      "sheet": {
+        "path": "assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf",
+        "sha256": "01d9a028869139f924a3d7ee9b68d16a29b785bdaf23c109fa9ef70a8ff89411",
+        "pageCount": 21,
+        "artifactId": "1CUZj_axgR1PQjO4jPS84Op9yDGEmPGUD"
+      },
+      "qcm": {
+        "path": "assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf",
+        "sha256": "dbe72d0bc1dba58cdd4adb943c95d079cc624250827dad05f074730bc637102c",
+        "pageCount": 20,
+        "artifactId": "1Viu8x1lY1tF0GXLNxgCcsHs_Dg9Rmxjx"
+      },
+      "flashcards": {
+        "path": "assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf",
+        "sha256": "014c8f7e2fe4093c60af4f35c6c052b4da12c21cc5680e3b4a1d6f04e87ed5b5",
+        "pageCount": 16,
+        "artifactId": "1KXvWKMUSWu0KBRsV30HmTCQapmaYKohR"
+      }
+    },
+    "sourceBasis": {
+      "kind": "official_support",
+      "nativeSupportAvailable": true,
+      "reconciled": true,
+      "transcriptCount": 2,
+      "officialSlideCount": 60
+    },
+    "folders": {
+      "01": "1afiCEYvTdo0MqshEPXzXKxUKnio8v5-b",
+      "02": "1r6HLdiPQ_vsZMv5ajhoRDTIUU0Yg8mIu",
+      "03": "1_YlUI_6UQt24aX3gn7KKOKBDjySsINQn",
+      "04": "1TK0tKiyV-rmDL9Er10kOW3YbYsX0goDy",
+      "05": "1uG63bqPjgtSCUztKvuHoqIN2GIHyHNxj",
+      "06": "15KixhpwmFIU3vbLqAVMXLvTwf-XitORD",
+      "07": "1MHnyURqsVfy95ozT0SAY_M6vuxl006u7"
+    },
+    "partDeliveries": [
+      {
+        "partId": "p01",
+        "validated": true,
+        "status": "partial",
+        "qcmQuestionIds": [
+          "D1_RELATION_ECOUTE_041",
+          "D1_RELATION_ECOUTE_042",
+          "D1_RELATION_ECOUTE_043",
+          "D1_RELATION_ECOUTE_044",
+          "D1_RELATION_ECOUTE_045",
+          "D1_RELATION_ECOUTE_046",
+          "D1_RELATION_ECOUTE_047",
+          "D1_RELATION_ECOUTE_048"
+        ],
+        "sheetResourceIds": [],
+        "infographicResourceIds": [],
+        "vocalIds": []
+      }
+    ],
+    "reconciliation": {
+      "type": "provisional_to_official_v1",
+      "previousBundleSha256": "c03e83da4b7ba3ff95001d55c6f8c3dbad6bfd46649f3b468214899ff0d416df",
+      "previousArtifacts": {
+        "sheet": {
+          "path": "assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_Revision.pdf",
+          "sha256": "468f7ad7ebdfa26e8b53cf02b848054c0551aefd36bb8aca7ac6411a81e0a6fb",
+          "pageCount": 16,
+          "artifactId": "1CUZj_axgR1PQjO4jPS84Op9yDGEmPGUD"
+        },
+        "qcm": {
+          "path": "assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_40_Corriges.pdf",
+          "sha256": "43d1ae24ab8a3ad3abd10fbb31883ac4bd22bf73c882310fccd48093cba8faf7",
+          "pageCount": 20,
+          "artifactId": "1Viu8x1lY1tF0GXLNxgCcsHs_Dg9Rmxjx"
+        },
+        "flashcards": {
+          "path": "assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_40.pdf",
+          "sha256": "d3a153611fffd268fe888c70dda89c5c45dbb8e3dabb792b993f8bc0911a43b7",
+          "pageCount": 9,
+          "artifactId": "1KXvWKMUSWu0KBRsV30HmTCQapmaYKohR"
+        }
+      }
+    }
+  },
+  "rows": {
+    "questions-5.json": [
+      {
+        "id": "D1_RELATION_ECOUTE_001",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 1,
+        "theme": "Communication adaptée",
+        "difficulty": "easy",
+        "question": "Quels éléments rendent la communication soignante adaptée ?",
+        "choices": [
+          "La cohérence entre paroles et attitudes",
+          "La prise en compte du niveau de compréhension",
+          "L’absence totale de silence",
+          "L’adaptation à l’état psychologique",
+          "L’emploi systématique d’un langage technique"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Une communication adaptée articule cohérence verbal/non verbal, compréhension et état psychologique de la personne, plutôt que des formules automatiques.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quels sont trois repères d’une communication soignante adaptée ?",
+            "answers": [
+              "Cohérence des paroles et des attitudes, prise en compte de la compréhension et adaptation à l’état psychologique."
+            ],
+            "explanation": "Une communication adaptée articule cohérence verbal/non verbal, compréhension et état psychologique de la personne, plutôt que des formules automatiques."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_002",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 2,
+        "theme": "Communication adaptée",
+        "difficulty": "easy",
+        "question": "La congruence dans la relation de soin signifie :",
+        "choices": [
+          "Imposer son opinion personnelle",
+          "Accorder ce que l’on pense, dit et fait",
+          "Multiplier les gestes techniques",
+          "Éviter le regard du patient",
+          "Présenter une attitude cohérente"
+        ],
+        "answers": [
+          1,
+          4
+        ],
+        "explanation": "La congruence est décrite comme un alignement entre pensée, expression et comportement ; elle favorise une posture authentique.",
+        "announcedCorrectCount": 2,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Comment reconnaître une posture congruente ?",
+            "answers": [
+              "Les paroles, l’attitude et les actes du soignant ne se contredisent pas."
+            ],
+            "explanation": "La congruence est décrite comme un alignement entre pensée, expression et comportement ; elle favorise une posture authentique."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_003",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 3,
+        "theme": "Communication adaptée",
+        "difficulty": "medium",
+        "question": "Un patient paraît bouleversé après une annonce difficile. Quelle adaptation relationnelle envisager ?",
+        "choices": [
+          "Parler plus vite pour terminer",
+          "Tenir compte de sa disponibilité émotionnelle",
+          "Vérifier ce qu’il est prêt à entendre",
+          "Supposer une compréhension immédiate",
+          "Adapter le rythme des informations"
+        ],
+        "answers": [
+          1,
+          2,
+          4
+        ],
+        "explanation": "La capacité à accueillir une information peut être temporairement limitée ; le rythme et la compréhension doivent être pris en compte.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Pourquoi adapter son rythme après une annonce difficile ?",
+            "answers": [
+              "L’état émotionnel peut limiter la disponibilité et la compréhension du patient."
+            ],
+            "explanation": "La capacité à accueillir une information peut être temporairement limitée ; le rythme et la compréhension doivent être pris en compte."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_004",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 4,
+        "theme": "Communication adaptée",
+        "difficulty": "medium",
+        "question": "Une infirmière dit « je vous écoute » tout en regardant constamment son écran. Quelle difficulté cette scène illustre-t-elle ?",
+        "choices": [
+          "Une parfaite congruence",
+          "Une possible incohérence verbal/non verbal",
+          "La preuve que la personne ne veut pas parler",
+          "L’importance de rendre l’attitude compatible avec les paroles",
+          "L’obligation de supprimer les transmissions"
+        ],
+        "answers": [
+          1,
+          3
+        ],
+        "explanation": "Dire que l’on écoute sans manifester une réelle disponibilité peut affaiblir la cohérence du message ; l’écran n’est pas en lui-même interdit.",
+        "announcedCorrectCount": 2,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quel risque présente une discordance entre paroles et attitudes ?",
+            "answers": [
+              "La personne peut ne pas se sentir entendue malgré des mots rassurants."
+            ],
+            "explanation": "Dire que l’on écoute sans manifester une réelle disponibilité peut affaiblir la cohérence du message ; l’écran n’est pas en lui-même interdit."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_005",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 5,
+        "theme": "Communication adaptée",
+        "difficulty": "hard",
+        "question": "Pour mieux communiquer avec une personne allongée, le soignant peut :",
+        "choices": [
+          "Adapter sa position pour faciliter le contact",
+          "Garder systématiquement une position dominante",
+          "Veiller à son regard et à sa disponibilité",
+          "Parler de dos pour préserver la distance",
+          "Vérifier les conditions de confort de l’échange"
+        ],
+        "answers": [
+          0,
+          2,
+          4
+        ],
+        "explanation": "La posture physique, l’orientation du corps et le regard participent à la qualité relationnelle ; ils sont adaptés à la situation.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Pourquoi la posture physique fait-elle partie de la communication ?",
+            "answers": [
+              "Elle influe sur la possibilité de contact, d’attention et de participation de la personne."
+            ],
+            "explanation": "La posture physique, l’orientation du corps et le regard participent à la qualité relationnelle ; ils sont adaptés à la situation."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_006",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 6,
+        "theme": "Besoin relationnel et soin relationnel",
+        "difficulty": "easy",
+        "question": "Un besoin relationnel peut apparaître lorsque la personne souhaite :",
+        "choices": [
+          "Partager ce qu’elle traverse",
+          "Être écoutée dans son inquiétude",
+          "Ne recevoir aucune information",
+          "Comprendre ce qu’elle vit",
+          "Être immédiatement dirigée vers une solution choisie pour elle"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Le besoin relationnel concerne l’entrée ou le maintien en relation pour exprimer, comprendre ou traverser une expérience vécue.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Comment définir le besoin relationnel ?",
+            "answers": [
+              "Besoin d’entrer ou de rester en relation avec un autre pour exprimer, partager, comprendre ou traverser ce que l’on vit."
+            ],
+            "explanation": "Le besoin relationnel concerne l’entrée ou le maintien en relation pour exprimer, comprendre ou traverser une expérience vécue."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_007",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 7,
+        "theme": "Besoin relationnel et soin relationnel",
+        "difficulty": "easy",
+        "question": "Quel indice peut alerter sur un besoin relationnel pendant un soin ?",
+        "choices": [
+          "La seule existence d’une prescription",
+          "Une inquiétude exprimée spontanément",
+          "La durée d’une hospitalisation, à elle seule",
+          "L’absence de dialogue obligatoire",
+          "Le silence interprété avec certitude comme un refus"
+        ],
+        "answers": [
+          1
+        ],
+        "explanation": "Un propos sur l’inquiétude ou la difficulté vécue peut signaler une demande relationnelle, qu’il faut ensuite explorer avec prudence.",
+        "announcedCorrectCount": 1,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quel indice simple peut signaler un besoin relationnel ?",
+            "answers": [
+              "L’expression d’une inquiétude ou d’une difficulté, sans préjuger de sa cause."
+            ],
+            "explanation": "Un propos sur l’inquiétude ou la difficulté vécue peut signaler une demande relationnelle, qu’il faut ensuite explorer avec prudence."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_008",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 8,
+        "theme": "Besoin relationnel et soin relationnel",
+        "difficulty": "medium",
+        "question": "Une patiente opérée confie « je ne sais pas comment vivre comme cela ». Quelle première posture est pertinente ?",
+        "choices": [
+          "Reconnaître qu’elle exprime une inquiétude",
+          "Lui dire ce qu’elle doit ressentir",
+          "L’inviter à préciser ce qui l’inquiète",
+          "Conclure immédiatement qu’elle craint le regard de son conjoint",
+          "Se rendre disponible dans la mesure du possible"
+        ],
+        "answers": [
+          0,
+          2,
+          4
+        ],
+        "explanation": "L’énoncé ne permet pas de connaître la cause de l’inquiétude. L’écoute, la reformulation et l’ouverture sont prioritaires.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Comment accueillir une inquiétude sans projeter son interprétation ?",
+            "answers": [
+              "Reconnaître les mots employés et demander ce qui inquiète plus particulièrement la personne."
+            ],
+            "explanation": "L’énoncé ne permet pas de connaître la cause de l’inquiétude. L’écoute, la reformulation et l’ouverture sont prioritaires."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_009",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 9,
+        "theme": "Besoin relationnel et soin relationnel",
+        "difficulty": "medium",
+        "question": "Quelle relation entre soin technique et soin relationnel est pertinente ?",
+        "choices": [
+          "Ils s’excluent mutuellement",
+          "Le soin technique peut devenir un moment d’écoute",
+          "Le soin relationnel suppose toujours un acte invasif",
+          "L’accompagnement relationnel peut être nécessaire pendant un geste",
+          "L’écoute n’a aucune place dans un pansement"
+        ],
+        "answers": [
+          1,
+          3
+        ],
+        "explanation": "La dimension relationnelle s’inscrit fréquemment dans un geste technique : écouter une inquiétude ne dépend pas d’un acte spécifique.",
+        "announcedCorrectCount": 2,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Peut-on associer technique et relationnel ?",
+            "answers": [
+              "Oui : un soin technique peut ouvrir un temps pour écouter, comprendre et accompagner."
+            ],
+            "explanation": "La dimension relationnelle s’inscrit fréquemment dans un geste technique : écouter une inquiétude ne dépend pas d’un acte spécifique."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_010",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 10,
+        "theme": "Besoin relationnel et soin relationnel",
+        "difficulty": "medium",
+        "question": "Le soignant ne dispose pas du temps nécessaire immédiatement. Que peut-il envisager ?",
+        "choices": [
+          "Ignorer la parole pour respecter la tournée",
+          "Reconnaître la demande",
+          "Prévoir un retour ou un relais adapté",
+          "Faire croire qu’il reviendra sans pouvoir le faire",
+          "Partager l’information utile avec l’équipe selon le cadre du soin"
+        ],
+        "answers": [
+          1,
+          2,
+          4
+        ],
+        "explanation": "Accueillir une demande d’écoute, organiser un retour et solliciter un relais sont préférables à l’abandon de l’échange.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Comment gérer un besoin d’écoute lorsque le temps manque ?",
+            "answers": [
+              "Reconnaître la demande, convenir d’un retour réaliste et passer le relais si nécessaire."
+            ],
+            "explanation": "Accueillir une demande d’écoute, organiser un retour et solliciter un relais sont préférables à l’abandon de l’échange."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_011",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 11,
+        "theme": "Six attitudes de Porter",
+        "difficulty": "easy",
+        "question": "Quelle réponse illustre une attitude d’évaluation ou de jugement ?",
+        "choices": [
+          "« Vous devez être forte et positive »",
+          "« Qu’est-ce qui vous inquiète ? »",
+          "« Je vous entends dire que c’est difficile »",
+          "« Pourriez-vous préciser ce mot ? »",
+          "« Vous avez raison de le vivre à votre façon »"
+        ],
+        "answers": [
+          0
+        ],
+        "explanation": "Porter un jugement sur ce que la personne devrait être ou ressentir risque de la culpabiliser et de fermer la conversation.",
+        "announcedCorrectCount": 1,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Que caractérise l’attitude d’évaluation ?",
+            "answers": [
+              "Porter une appréciation ou un jugement sur la personne et sa manière de réagir."
+            ],
+            "explanation": "Porter un jugement sur ce que la personne devrait être ou ressentir risque de la culpabiliser et de fermer la conversation."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_012",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 12,
+        "theme": "Six attitudes de Porter",
+        "difficulty": "medium",
+        "question": "Quelle proposition relève surtout de l’interprétation ?",
+        "choices": [
+          "« Vous dites être inquiète »",
+          "« Vous avez sûrement peur de ne plus plaire à votre conjoint »",
+          "« Que signifie vivre autrement pour vous ? »",
+          "« Voulez-vous en parler ? »",
+          "« Votre inquiétude mérite d’être entendue »"
+        ],
+        "answers": [
+          1
+        ],
+        "explanation": "Attribuer une cause précise sans l’avoir entendue revient à penser à la place de la personne et à projeter son propre raisonnement.",
+        "announcedCorrectCount": 1,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quel est le piège de l’interprétation ?",
+            "answers": [
+              "Proposer comme certain un sens ou un motif que la personne n’a pas elle-même exprimé."
+            ],
+            "explanation": "Attribuer une cause précise sans l’avoir entendue revient à penser à la place de la personne et à projeter son propre raisonnement."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_013",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 13,
+        "theme": "Six attitudes de Porter",
+        "difficulty": "medium",
+        "question": "« Ne vous inquiétez pas, tout va bien se passer » illustre surtout :",
+        "choices": [
+          "Une vraie garantie sur l’avenir",
+          "Un soutien qui peut minimiser le vécu",
+          "Une question exploratoire",
+          "Une possible fausse réassurance",
+          "Une reformulation fidèle"
+        ],
+        "answers": [
+          1,
+          3
+        ],
+        "explanation": "L’intention de rassurer peut être positive, mais une promesse non fondée peut faire sentir que l’inquiétude n’est pas entendue.",
+        "announcedCorrectCount": 2,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Pourquoi « tout va bien se passer » peut-il être maladroit ?",
+            "answers": [
+              "Cette formule rassure sans savoir et peut minimiser l’inquiétude exprimée."
+            ],
+            "explanation": "L’intention de rassurer peut être positive, mais une promesse non fondée peut faire sentir que l’inquiétude n’est pas entendue."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_014",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 14,
+        "theme": "Six attitudes de Porter",
+        "difficulty": "medium",
+        "question": "Quelle phrase correspond à une investigation orientée par les hypothèses du soignant ?",
+        "choices": [
+          "« Qu’est-ce qui vous inquiète le plus ? »",
+          "« Est-ce votre travail, vos enfants ou votre conjoint qui vous inquiète ? »",
+          "« Je reprends vos mots »",
+          "« Je reste disponible »",
+          "« Comment vivez-vous cela ? »"
+        ],
+        "answers": [
+          1
+        ],
+        "explanation": "Une liste de causes possibles proposées par le soignant restreint la parole et peut transformer l’entretien en enquête guidée.",
+        "announcedCorrectCount": 1,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Comment reconnaître une attitude d’investigation-enquête ?",
+            "answers": [
+              "Le soignant propose plusieurs hypothèses ou questions orientées plutôt que de laisser l’autre formuler son vécu."
+            ],
+            "explanation": "Une liste de causes possibles proposées par le soignant restreint la parole et peut transformer l’entretien en enquête guidée."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_015",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 15,
+        "theme": "Six attitudes de Porter",
+        "difficulty": "easy",
+        "question": "Quelle formulation relève directement du conseil ou de la solution ?",
+        "choices": [
+          "« Que souhaiteriez-vous faire ? »",
+          "« Vous devriez consulter un psychologue »",
+          "« Que voulez-vous dire par là ? »",
+          "« Je vous laisse le temps »",
+          "« Cela vous inquiète, si je comprends bien »"
+        ],
+        "answers": [
+          1
+        ],
+        "explanation": "Le conseil impose une option formulée par le professionnel ; le travail en équipe peut être proposé sans prescrire à la place de l’autre.",
+        "announcedCorrectCount": 1,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quel est le risque d’un conseil trop précoce ?",
+            "answers": [
+              "Substituer la solution du soignant à l’expression des besoins et des choix du patient."
+            ],
+            "explanation": "Le conseil impose une option formulée par le professionnel ; le travail en équipe peut être proposé sans prescrire à la place de l’autre."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_016",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 16,
+        "theme": "Six attitudes de Porter",
+        "difficulty": "easy",
+        "question": "Quelle réponse manifeste d’abord une attitude de compréhension ?",
+        "choices": [
+          "« Vous n’avez pas de raison de vous inquiéter »",
+          "« Je sais exactement ce que vous ressentez »",
+          "« Vous vous demandez comment vivre ce changement »",
+          "« Vous devriez tourner la page »",
+          "« Cela arrive à tout le monde »"
+        ],
+        "answers": [
+          2
+        ],
+        "explanation": "La reformulation reprend les mots et le sens apparent du propos sans attribuer une cause non exprimée.",
+        "announcedCorrectCount": 1,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Comment exprimer une attitude de compréhension ?",
+            "answers": [
+              "Reprendre et reformuler le vécu exprimé, puis ouvrir un espace pour que la personne précise."
+            ],
+            "explanation": "La reformulation reprend les mots et le sens apparent du propos sans attribuer une cause non exprimée."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_017",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 17,
+        "theme": "Six attitudes de Porter",
+        "difficulty": "medium",
+        "question": "Quels effets peut produire un jugement prononcé au début d’un entretien ?",
+        "choices": [
+          "Une impression de ne pas être comprise",
+          "Une culpabilisation éventuelle",
+          "Une certitude de soulagement",
+          "Une fermeture possible de l’échange",
+          "Un consentement garanti"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Le moment et la formulation des réponses influencent leur effet : un jugement trop précoce peut provoquer culpabilité et fermeture du dialogue.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Pourquoi le moment d’une réponse importe-t-il ?",
+            "answers": [
+              "La même phrase peut produire un effet différent selon le vécu, l’instant et l’état de la relation."
+            ],
+            "explanation": "Le moment et la formulation des réponses influencent leur effet : un jugement trop précoce peut provoquer culpabilité et fermeture du dialogue."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_018",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 18,
+        "theme": "Six attitudes de Porter",
+        "difficulty": "medium",
+        "question": "Quelles attitudes risquent de réduire l’espace de parole ?",
+        "choices": [
+          "Proposer immédiatement des solutions",
+          "Poser exclusivement des questions orientées",
+          "Reformuler pour vérifier sa compréhension",
+          "Conclure sur une interprétation non vérifiée",
+          "Respecter un silence"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Solution rapide, enquête orientée et interprétation peuvent déplacer l’attention du vécu du patient vers les idées du soignant.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quelles attitudes de Porter sont particulièrement directives ?",
+            "answers": [
+              "Le conseil, l’enquête orientée et l’interprétation prématurée."
+            ],
+            "explanation": "Solution rapide, enquête orientée et interprétation peuvent déplacer l’attention du vécu du patient vers les idées du soignant."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_019",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 19,
+        "theme": "Six attitudes de Porter",
+        "difficulty": "hard",
+        "question": "Au sujet des six attitudes de Porter, quelle affirmation est juste ?",
+        "choices": [
+          "Toute attitude est toujours interdite, quel que soit le contexte",
+          "Le contexte et le moment influencent l’effet d’une réponse",
+          "La compréhension vise à laisser parler la personne",
+          "Un conseil précoce est nécessairement la meilleure réponse",
+          "Les attitudes permettent d’analyser l’effet possible de nos paroles"
+        ],
+        "answers": [
+          1,
+          2,
+          4
+        ],
+        "explanation": "La grille d’analyse aide à reconnaître une posture et ses effets probables. Une réponse n’est pas évaluée hors de son contexte relationnel.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "À quoi sert la grille des six attitudes ?",
+            "answers": [
+              "À analyser le type de réponse et ses effets possibles sur la parole et la relation."
+            ],
+            "explanation": "La grille d’analyse aide à reconnaître une posture et ses effets probables. Une réponse n’est pas évaluée hors de son contexte relationnel."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_020",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 20,
+        "theme": "Six attitudes de Porter",
+        "difficulty": "hard",
+        "question": "Le soignant dit « Vous devriez appeler vos proches ». Pourquoi ne pas présenter cela immédiatement comme la seule solution ?",
+        "choices": [
+          "La personne pourrait avoir d’autres ressources",
+          "Les liens familiaux sont toujours négatifs",
+          "Le soignant ne connaît pas encore ses priorités",
+          "Aucun relais n’est jamais possible",
+          "La proposition peut être explorée avec son accord"
+        ],
+        "answers": [
+          0,
+          2,
+          4
+        ],
+        "explanation": "Les ressources doivent être recherchées avec la personne ; l’entourage et les autres professionnels peuvent être mobilisés selon ses besoins.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Comment proposer une ressource sans imposer ?",
+            "answers": [
+              "Explorer les attentes de la personne et présenter une possibilité, sans choisir pour elle."
+            ],
+            "explanation": "Les ressources doivent être recherchées avec la personne ; l’entourage et les autres professionnels peuvent être mobilisés selon ses besoins."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_021",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 21,
+        "theme": "Écoute active et Carl Rogers",
+        "difficulty": "easy",
+        "question": "Quels trois repères structurent l’écoute active dans l’approche de Carl Rogers ?",
+        "choices": [
+          "Empathie",
+          "Considération positive inconditionnelle",
+          "Jugement rapide",
+          "Congruence",
+          "Interprétation systématique"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "L’empathie, la considération positive inconditionnelle et la congruence favorisent une posture d’écoute ouverte et authentique.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quels trois repères sont associés à Carl Rogers ?",
+            "answers": [
+              "Empathie, considération positive inconditionnelle et congruence."
+            ],
+            "explanation": "L’empathie, la considération positive inconditionnelle et la congruence favorisent une posture d’écoute ouverte et authentique."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_022",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 22,
+        "theme": "Écoute active et Carl Rogers",
+        "difficulty": "medium",
+        "question": "Dans le soin relationnel, l’empathie consiste à :",
+        "choices": [
+          "Chercher à comprendre le vécu de l’autre",
+          "Éprouver nécessairement exactement les mêmes émotions",
+          "Mettre provisoirement de côté ses propres résonances",
+          "Affirmer connaître le vécu sans questionner",
+          "Garder la personne au centre de l’échange"
+        ],
+        "answers": [
+          0,
+          2,
+          4
+        ],
+        "explanation": "L’empathie cherche à comprendre sans confondre l’expérience du patient avec la sienne ni se laisser envahir par une projection.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Qu’est-ce que l’empathie ?",
+            "answers": [
+              "Une posture de compréhension du monde de l’autre, en restant conscient de ses propres émotions."
+            ],
+            "explanation": "L’empathie cherche à comprendre sans confondre l’expérience du patient avec la sienne ni se laisser envahir par une projection."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_023",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 23,
+        "theme": "Écoute active et Carl Rogers",
+        "difficulty": "easy",
+        "question": "La considération positive inconditionnelle suppose de :",
+        "choices": [
+          "Croire en l’existence de ressources chez la personne",
+          "Exiger qu’elle suive toute proposition",
+          "Ne pas la réduire à ses difficultés",
+          "Respecter son rythme et ses choix",
+          "La juger uniquement sur ses réactions"
+        ],
+        "answers": [
+          0,
+          2,
+          3
+        ],
+        "explanation": "Cette posture reconnaît les capacités, valeurs et ressources de la personne et vise à l’accompagner sans décider à sa place.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quelle idée exprime la considération positive inconditionnelle ?",
+            "answers": [
+              "Reconnaître la valeur de la personne et ses ressources, sans faire dépendre le respect de son adhésion."
+            ],
+            "explanation": "Cette posture reconnaît les capacités, valeurs et ressources de la personne et vise à l’accompagner sans décider à sa place."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_024",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 24,
+        "theme": "Écoute active et Carl Rogers",
+        "difficulty": "medium",
+        "question": "Une écoute active comprend :",
+        "choices": [
+          "Une disponibilité physique",
+          "Une disponibilité intellectuelle",
+          "Des interruptions systématiques",
+          "Une posture ouverte et attentive",
+          "Un interrogatoire sans pauses"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "L’écoute active ne se réduit pas à entendre : elle exige une présence corporelle et mentale, des relances adaptées et une attention au discours.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Pourquoi dit-on que l’écoute est « active » ?",
+            "answers": [
+              "Parce que l’on se rend disponible, questionne avec tact, reformule et facilite la parole."
+            ],
+            "explanation": "L’écoute active ne se réduit pas à entendre : elle exige une présence corporelle et mentale, des relances adaptées et une attention au discours."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_025",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 25,
+        "theme": "Écoute active et Carl Rogers",
+        "difficulty": "hard",
+        "question": "L’empathie et la sympathie sont-elles interchangeables dans une relation de soin ?",
+        "choices": [
+          "Oui, elles signifient toutes deux devenir ami",
+          "Non, la sympathie peut engager une proximité affective différente",
+          "L’empathie implique une compréhension sans se confondre avec l’autre",
+          "La distance professionnelle interdit toute émotion",
+          "Une relation d’aide peut rester chaleureuse sans devenir amicale"
+        ],
+        "answers": [
+          1,
+          2,
+          4
+        ],
+        "explanation": "Une posture de compréhension professionnelle ne se confond pas avec une relation amicale, qui peut brouiller la distance relationnelle.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quelle distinction retenir entre empathie et sympathie ?",
+            "answers": [
+              "L’empathie vise la compréhension professionnelle ; la sympathie évoque une proximité affective ou amicale."
+            ],
+            "explanation": "Une posture de compréhension professionnelle ne se confond pas avec une relation amicale, qui peut brouiller la distance relationnelle."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_026",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 26,
+        "theme": "Techniques d’entretien",
+        "difficulty": "easy",
+        "question": "Quelle question favorise une exploration ouverte ?",
+        "choices": [
+          "« C’est à cause de vos enfants, n’est-ce pas ? »",
+          "« Qu’est-ce qui vous inquiète plus particulièrement ? »",
+          "« Vous allez appeler votre conjoint ? »",
+          "« Est-ce uniquement le travail ? »",
+          "« Vous n’avez pas peur, quand même ? »"
+        ],
+        "answers": [
+          1
+        ],
+        "explanation": "Une question ouverte permet à la personne de choisir ce qu’elle souhaite aborder sans être enfermée dans les hypothèses du soignant.",
+        "announcedCorrectCount": 1,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Donne un exemple de question ouverte.",
+            "answers": [
+              "« Qu’est-ce qui vous inquiète plus particulièrement ? »"
+            ],
+            "explanation": "Une question ouverte permet à la personne de choisir ce qu’elle souhaite aborder sans être enfermée dans les hypothèses du soignant."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_027",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 27,
+        "theme": "Techniques d’entretien",
+        "difficulty": "medium",
+        "question": "Quand une question fermée est-elle particulièrement utile ?",
+        "choices": [
+          "Quand une information courte oui/non est nécessaire",
+          "Pour explorer seule toute une expérience complexe",
+          "Pour interdire les nuances",
+          "Pour remplacer toute reformulation",
+          "Lorsque le contexte appelle une réponse précise"
+        ],
+        "answers": [
+          0,
+          4
+        ],
+        "explanation": "Les questions fermées sont adaptées à une demande de réponse précise ; elles ne remplacent pas l’exploration ouverte du vécu.",
+        "announcedCorrectCount": 2,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quelle est la place d’une question fermée ?",
+            "answers": [
+              "Obtenir une information précise lorsque c’est approprié, sans remplacer la parole libre."
+            ],
+            "explanation": "Les questions fermées sont adaptées à une demande de réponse précise ; elles ne remplacent pas l’exploration ouverte du vécu."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_028",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 28,
+        "theme": "Techniques d’entretien",
+        "difficulty": "easy",
+        "question": "La reformulation sert notamment à :",
+        "choices": [
+          "Vérifier le sens compris",
+          "Reprendre les mots significatifs de la personne",
+          "Ajouter une interprétation sans l’annoncer",
+          "Faciliter la poursuite de son discours",
+          "Décider de la bonne réponse à sa place"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "La reformulation permet de vérifier une compréhension, soutenir le récit et laisser la personne corriger ce qui a été mal entendu.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "À quoi sert la reformulation ?",
+            "answers": [
+              "À vérifier, clarifier et accompagner le discours, sans imposer son propre sens."
+            ],
+            "explanation": "La reformulation permet de vérifier une compréhension, soutenir le récit et laisser la personne corriger ce qui a été mal entendu."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_029",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 29,
+        "theme": "Techniques d’entretien",
+        "difficulty": "medium",
+        "question": "Une patiente dit « je ne serai plus comme avant ». Quelle clarification est pertinente ?",
+        "choices": [
+          "« Je sais ce que cela veut dire »",
+          "« Qu’est-ce que vous entendez par “comme avant” ? »",
+          "« Vous parlez forcément de votre apparence »",
+          "« Vous devez tourner la page »",
+          "« Vous ne devriez pas penser cela »"
+        ],
+        "answers": [
+          1
+        ],
+        "explanation": "La clarification reprend un mot ou une expression ambiguë pour demander à la personne ce qu’elle entend réellement.",
+        "announcedCorrectCount": 1,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Comment clarifier sans interpréter ?",
+            "answers": [
+              "Faire préciser un mot ou une expression employée par la personne."
+            ],
+            "explanation": "La clarification reprend un mot ou une expression ambiguë pour demander à la personne ce qu’elle entend réellement."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_030",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 30,
+        "theme": "Techniques d’entretien",
+        "difficulty": "hard",
+        "question": "À propos du silence dans un entretien de soin :",
+        "choices": [
+          "Il peut laisser le temps de réfléchir",
+          "Il faut toujours le combler immédiatement",
+          "Il peut permettre de poursuivre un récit",
+          "Il signifie nécessairement un refus de parler",
+          "Il doit être accueilli selon la situation"
+        ],
+        "answers": [
+          0,
+          2,
+          4
+        ],
+        "explanation": "Le silence peut aider la personne à se recentrer et à retrouver ses mots ; son sens ne doit pas être supposé automatiquement.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "À quoi peut servir un silence ?",
+            "answers": [
+              "À donner le temps de réfléchir, de ressentir et de reprendre sa parole."
+            ],
+            "explanation": "Le silence peut aider la personne à se recentrer et à retrouver ses mots ; son sens ne doit pas être supposé automatiquement."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_031",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 31,
+        "theme": "Posture et communication non verbale",
+        "difficulty": "medium",
+        "question": "Quels éléments paraverbaux sont cités dans l’écoute ?",
+        "choices": [
+          "Le rythme de la parole",
+          "L’intensité de la voix",
+          "L’adresse de domicile",
+          "Le timbre",
+          "La durée du séjour"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Le paraverbal comprend la voix, le timbre, la puissance, le rythme et le débit.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Que comprend le paraverbal ?",
+            "answers": [
+              "Les caractéristiques de la voix : timbre, intensité, rythme, débit et pauses."
+            ],
+            "explanation": "Le paraverbal comprend la voix, le timbre, la puissance, le rythme et le débit."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_032",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 32,
+        "theme": "Posture et communication non verbale",
+        "difficulty": "easy",
+        "question": "Quels éléments non verbaux peuvent soutenir une présence attentive ?",
+        "choices": [
+          "Le regard adapté",
+          "Une orientation corporelle disponible",
+          "Un toucher systématique sans accord",
+          "Une distance ajustée",
+          "Un maintien imposé du regard jusqu’à la réponse"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Le regard, la posture, la proxémie et les mimiques participent à la communication ; un toucher éventuel doit être adapté et autorisé.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quels repères non verbaux observer ?",
+            "answers": [
+              "Regard, posture, distance, mimiques et toucher adapté si cela convient à la personne."
+            ],
+            "explanation": "Le regard, la posture, la proxémie et les mimiques participent à la communication ; un toucher éventuel doit être adapté et autorisé."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_033",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 33,
+        "theme": "Posture et communication non verbale",
+        "difficulty": "medium",
+        "question": "Comment différencier toucher empathique et toucher gnosique ?",
+        "choices": [
+          "Le toucher empathique cherche un soutien relationnel",
+          "Le toucher gnosique sert à recueillir un signe clinique",
+          "Ils sont exactement identiques",
+          "Le toucher empathique se pratique sans consentement",
+          "Le contexte et l’accord de la personne restent importants"
+        ],
+        "answers": [
+          0,
+          1,
+          4
+        ],
+        "explanation": "Le toucher empathique soutient la relation ; le toucher gnosique recherche des signes cliniques. Leur usage reste adapté à la personne.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Toucher empathique ou gnosique : quelle différence ?",
+            "answers": [
+              "Empathique : soutien relationnel. Gnosique : recueil d’informations cliniques."
+            ],
+            "explanation": "Le toucher empathique soutient la relation ; le toucher gnosique recherche des signes cliniques. Leur usage reste adapté à la personne."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_034",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 34,
+        "theme": "Posture et communication non verbale",
+        "difficulty": "medium",
+        "question": "Une personne évite le regard. Quelle attitude est la plus juste ?",
+        "choices": [
+          "En déduire sans doute qu’elle ment",
+          "Observer avec prudence et sans juger",
+          "Forcer un contact visuel prolongé",
+          "Adapter sa posture à ses réactions",
+          "Confondre ce signe isolé avec une émotion certaine"
+        ],
+        "answers": [
+          1,
+          3
+        ],
+        "explanation": "Le sens d’un comportement non verbal dépend du contexte ; il ne permet pas à lui seul d’attribuer une émotion ou une intention.",
+        "announcedCorrectCount": 2,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Que faire devant un signe non verbal ambigu ?",
+            "answers": [
+              "L’observer et l’explorer avec tact plutôt que d’en déduire une signification certaine."
+            ],
+            "explanation": "Le sens d’un comportement non verbal dépend du contexte ; il ne permet pas à lui seul d’attribuer une émotion ou une intention."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_035",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 35,
+        "theme": "Émotions, distance et équipe",
+        "difficulty": "medium",
+        "question": "Quelles réactions peuvent survenir chez un soignant face à la souffrance ?",
+        "choices": [
+          "Tristesse ou malaise",
+          "Sentiment d’impuissance",
+          "Absence obligatoire de toute émotion",
+          "Peur de dire quelque chose de maladroit",
+          "Connaissance automatique de la solution"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Des émotions peuvent naître chez le soignant ; elles doivent être reconnues et régulées, sans être imposées au patient.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Pourquoi reconnaître ses émotions de soignant ?",
+            "answers": [
+              "Pour éviter qu’elles dirigent l’entretien et rester disponible à la personne."
+            ],
+            "explanation": "Des émotions peuvent naître chez le soignant ; elles doivent être reconnues et régulées, sans être imposées au patient."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_036",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 36,
+        "theme": "Émotions, distance et équipe",
+        "difficulty": "hard",
+        "question": "Quand un récit réactive une expérience personnelle du soignant, quels réajustements sont possibles ?",
+        "choices": [
+          "Identifier ce que cela réveille en soi",
+          "Laisser sa propre histoire guider la réponse",
+          "Recentrer l’attention sur le patient",
+          "Solliciter un relais si l’émotion devient trop difficile à réguler",
+          "Faire du patient son confident"
+        ],
+        "answers": [
+          0,
+          2,
+          3
+        ],
+        "explanation": "La distance relationnelle consiste à reconnaître et canaliser ses propres émotions ; le relais professionnel peut être utile quand la disponibilité n’est plus suffisante.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Comment préserver la distance relationnelle ?",
+            "answers": [
+              "Prendre conscience de ses émotions, les réguler et solliciter un relais si nécessaire."
+            ],
+            "explanation": "La distance relationnelle consiste à reconnaître et canaliser ses propres émotions ; le relais professionnel peut être utile quand la disponibilité n’est plus suffisante."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_037",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 37,
+        "theme": "Émotions, distance et équipe",
+        "difficulty": "medium",
+        "question": "Après avoir écouté une personne en difficulté, quelle démarche d’équipe peut être utile ?",
+        "choices": [
+          "Transmettre une information pertinente dans le cadre du soin",
+          "Proposer, avec la personne, une ressource adaptée",
+          "Partager librement son histoire à l’extérieur du service",
+          "Travailler avec les professionnels concernés",
+          "Se décharger de toute relation future"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Transmissions, ressources associatives et travail interdisciplinaire complètent l’écoute ; orienter ne signifie pas abandonner la relation.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quelle place pour l’équipe dans la relation d’aide ?",
+            "answers": [
+              "Proposer des ressources adaptées et transmettre les éléments nécessaires, sans abandonner l’écoute."
+            ],
+            "explanation": "Transmissions, ressources associatives et travail interdisciplinaire complètent l’écoute ; orienter ne signifie pas abandonner la relation."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_038",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 38,
+        "theme": "Analyse de situation",
+        "difficulty": "hard",
+        "question": "Une patiente à J5 d’une mastectomie dit « tout cela m’inquiète ». Quels premiers gestes relationnels sont cohérents ?",
+        "choices": [
+          "Se placer dans une posture calme et disponible",
+          "Lui imposer immédiatement une explication psychologique",
+          "Accueillir ses mots et lui laisser le choix de préciser",
+          "Promettre un avenir sans difficulté",
+          "Adapter temporairement le déroulement du soin pour l’écouter"
+        ],
+        "answers": [
+          0,
+          2,
+          4
+        ],
+        "explanation": "La situation travaillée conduit à reconnaître l’émotion, ouvrir l’échange et adapter sa disponibilité avant de proposer une solution.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quelle réponse initiale privilégier devant une inquiétude après une mastectomie ?",
+            "answers": [
+              "Reconnaître l’inquiétude, se rendre disponible et inviter la personne à préciser ce qui la préoccupe."
+            ],
+            "explanation": "La situation travaillée conduit à reconnaître l’émotion, ouvrir l’échange et adapter sa disponibilité avant de proposer une solution."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_039",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 39,
+        "theme": "Analyse de situation",
+        "difficulty": "hard",
+        "question": "Après « comment vais-je vivre ainsi ? », quelle séquence permet de respecter la parole ?",
+        "choices": [
+          "Observer et accueillir sans jugement",
+          "Reformuler les mots employés",
+          "Attribuer immédiatement une cause",
+          "Explorer par une question ouverte",
+          "Choisir seul une orientation définitive"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "L’observation, la reformulation et la question ouverte précèdent les hypothèses ; la personne reste la mieux placée pour définir son vécu.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quel mémo d’entretien appliquer ?",
+            "answers": [
+              "Accueillir → reformuler → explorer → accompagner selon les attentes exprimées."
+            ],
+            "explanation": "L’observation, la reformulation et la question ouverte précèdent les hypothèses ; la personne reste la mieux placée pour définir son vécu."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_040",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 40,
+        "theme": "Analyse de situation",
+        "difficulty": "medium",
+        "question": "Quel objectif décrit le mieux une écoute relationnelle de qualité ?",
+        "choices": [
+          "Obtenir la solution voulue par le soignant",
+          "Laisser la personne exprimer et clarifier son vécu",
+          "Faciliter une relation de confiance",
+          "Reconnaître ses ressources et sa capacité de décision",
+          "Supprimer tous les temps de silence"
+        ],
+        "answers": [
+          1,
+          2,
+          3
+        ],
+        "explanation": "L’écoute relationnelle vise la compréhension, la confiance et la mobilisation des ressources propres au patient, non l’adhésion forcée à une réponse du soignant.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quel est le but principal de l’écoute active ?",
+            "answers": [
+              "Faciliter l’expression du vécu, la compréhension mutuelle et une relation de confiance."
+            ],
+            "explanation": "L’écoute relationnelle vise la compréhension, la confiance et la mobilisation des ressources propres au patient, non l’adhésion forcée à une réponse du soignant."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_041",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 41,
+        "theme": "Communication adaptée",
+        "difficulty": "easy",
+        "question": "Dans le QCM d’introduction, quels éléments caractérisent une communication adaptée ?",
+        "choices": [
+          "L’adéquation entre verbal et non-verbal",
+          "L’ignorance des demandes du patient",
+          "L’adaptation aux aptitudes psychologiques",
+          "Une posture debout obligatoirement adaptée",
+          "La supériorité systématique du verbal"
+        ],
+        "answers": [
+          0,
+          2
+        ],
+        "explanation": "Le support officiel met en avant la congruence et l’adaptation au niveau psychologique ; la prise en compte des demandes reste nécessaire.",
+        "announcedCorrectCount": 2,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quels éléments caractérisent une communication adaptée ?",
+            "answers": [
+              "Congruence verbal/non-verbal et adaptation aux aptitudes psychologiques."
+            ],
+            "explanation": "La communication adaptée repose sur la congruence et l’adaptation au niveau psychologique ; la prise en compte des demandes reste nécessaire."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_042",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 42,
+        "theme": "Posture et communication non verbale",
+        "difficulty": "medium",
+        "question": "Dans les composantes de la communication, quelles classifications sont correctes ?",
+        "choices": [
+          "Les gestes relèvent du non-verbal",
+          "L’intonation de la voix est paraverbale",
+          "Les mots employés constituent le verbal",
+          "La proxémie ne concerne jamais la communication",
+          "Les mimiques appartiennent au verbal"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ],
+        "explanation": "Le cours distingue mots, caractéristiques de la voix et manifestations corporelles.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quels sont les trois canaux de la communication ?",
+            "answers": [
+              "Verbal : mots ; paraverbal : voix ; non verbal : gestes, posture, regard."
+            ],
+            "explanation": "Le cours distingue mots, caractéristiques de la voix et manifestations corporelles."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_043",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 43,
+        "theme": "Techniques d’entretien",
+        "difficulty": "medium",
+        "question": "Quelle reformulation de type reflet / miroir respecte le mieux le message ?",
+        "choices": [
+          "« Vous voulez dire que vous vous inquiétez pour votre avenir. » si la personne a exprimé ce thème",
+          "« Votre vraie peur est forcément votre couple. »",
+          "« Ce que je comprends de vos paroles, c’est… »",
+          "« Il faut être positive. »",
+          "« Je sais exactement ce que vous ressentez. »"
+        ],
+        "answers": [
+          0,
+          2
+        ],
+        "explanation": "Le reflet restitue le sens exprimé pour vérification, sans ajouter une explication inventée.",
+        "announcedCorrectCount": 2,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quelle est la fonction de la reformulation reflet ?",
+            "answers": [
+              "Paraphraser fidèlement ce qui a été dit et permettre au patient de confirmer ou corriger."
+            ],
+            "explanation": "Le reflet restitue le sens exprimé pour vérification, sans ajouter une explication inventée."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_044",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 44,
+        "theme": "Techniques d’entretien",
+        "difficulty": "medium",
+        "question": "Après un long récit, quelle intention décrit la reformulation résumée ?",
+        "choices": [
+          "Reprendre les idées principales évoquées",
+          "Présenter une solution décidée d’avance",
+          "Vérifier que l’on a compris les points essentiels",
+          "Éviter toute possibilité de correction",
+          "Relancer le patient par une série d’hypothèses"
+        ],
+        "answers": [
+          0,
+          2
+        ],
+        "explanation": "La reformulation résumée synthétise les éléments essentiels afin de favoriser leur confirmation, leur nuance ou leur correction.",
+        "announcedCorrectCount": 2,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "À quoi sert une reformulation résumée ?",
+            "answers": [
+              "À condenser les éléments importants exprimés pour vérifier le sens du discours."
+            ],
+            "explanation": "La reformulation résumée synthétise les éléments essentiels afin de favoriser leur confirmation, leur nuance ou leur correction."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_045",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 45,
+        "theme": "Techniques d’entretien",
+        "difficulty": "hard",
+        "question": "Parmi les formulations suivantes, lesquelles illustrent un recadrage prudent ?",
+        "choices": [
+          "« Malgré vos inquiétudes, vous avez déjà identifié des ressources qui vous aident. » si c’est vrai",
+          "« Vous devez cesser de penser au négatif. »",
+          "« Vous avez déjà surmonté plusieurs étapes difficiles, comment avez-vous fait ? »",
+          "« Ce n’est rien par rapport à d’autres patients. »",
+          "« Votre inquiétude n’a plus de raison d’être. »"
+        ],
+        "answers": [
+          0,
+          2
+        ],
+        "explanation": "Le recadrage peut valoriser une ressource authentique sans nier la souffrance ni culpabiliser la personne.",
+        "announcedCorrectCount": 2,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Que vise une reformulation de recadrage ?",
+            "answers": [
+              "À mettre en lumière une ressource ou perspective utile sans invalider le vécu du patient."
+            ],
+            "explanation": "Le recadrage peut valoriser une ressource authentique sans nier la souffrance ni culpabiliser la personne."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_046",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 46,
+        "theme": "Techniques d’entretien",
+        "difficulty": "medium",
+        "question": "Quelle intervention relève de la clarification ?",
+        "choices": [
+          "« Quand vous dites vivre comme cela, qu’entendez-vous précisément ? »",
+          "« Vous avez peur de perdre votre féminité, c’est évident. »",
+          "« Pour vous, que signifie le terme difficile ? »",
+          "« Vous devriez voir le médecin immédiatement. »",
+          "« Tout ira bien. »"
+        ],
+        "answers": [
+          0,
+          2
+        ],
+        "explanation": "La clarification demande de préciser un mot ambigu au lieu de fixer une interprétation.",
+        "announcedCorrectCount": 2,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Quand utilise-t-on la reformulation clarification ?",
+            "answers": [
+              "Quand il faut préciser le sens d’un terme ou d’une phrase ambiguë."
+            ],
+            "explanation": "La clarification demande de préciser un mot ambigu au lieu de fixer une interprétation."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_047",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 47,
+        "theme": "Besoin relationnel et soin relationnel",
+        "difficulty": "hard",
+        "question": "Quelles propositions distinguent la relation de civilité du soin relationnel ?",
+        "choices": [
+          "La civilité peut être un échange de courtoisie sans intention de soin",
+          "Le soin relationnel vise à répondre à un besoin relationnel repéré",
+          "Tout échange sur la météo constitue obligatoirement un entretien relationnel",
+          "L’intention professionnelle compte dans le soin relationnel",
+          "La seule présence de mots définit un soin relationnel"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Le cours met en évidence l’intention professionnelle et le repérage d’un besoin, au-delà de la simple conversation.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Une conversation avec un patient est-elle toujours un soin relationnel ?",
+            "answers": [
+              "Non : le soin relationnel répond à un besoin repéré avec une intention professionnelle."
+            ],
+            "explanation": "Le cours met en évidence l’intention professionnelle et le repérage d’un besoin, au-delà de la simple conversation."
+          }
+        ]
+      },
+      {
+        "id": "D1_RELATION_ECOUTE_048",
+        "courseId": "d1_relation_soignant_soigne_ecoute_active",
+        "ue": "S1 D1",
+        "course": "Relation soignant-soigné et écoute active",
+        "number": 48,
+        "theme": "Émotions, distance et équipe",
+        "difficulty": "medium",
+        "question": "Face à une situation qui réactive son propre vécu, le soignant peut :",
+        "choices": [
+          "Reconnaître son émotion sans la projeter sur le patient",
+          "Canaliser ses réactions pour rester disponible",
+          "Passer le relais si sa disponibilité est réellement compromise",
+          "Faire partager immédiatement toute son histoire personnelle",
+          "Interpréter automatiquement les besoins du patient d’après ses souvenirs"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ],
+        "explanation": "Le support insiste sur la reconnaissance des émotions et la juste présence : parfois le relais est nécessaire pour préserver la qualité du soin.",
+        "announcedCorrectCount": 3,
+        "flashcards": [
+          {
+            "kind": "Notion précise",
+            "front": "Que faire quand une situation du patient réactive le vécu personnel du soignant ?",
+            "answers": [
+              "Reconnaître et canaliser ses émotions, puis solliciter un relais si l’écoute est compromise."
+            ],
+            "explanation": "Le support insiste sur la reconnaissance des émotions et la juste présence : parfois le relais est nécessaire pour préserver la qualité du soin."
+          }
+        ]
+      }
+    ]
+  },
+  "sheets": [
+    {
+      "title": "D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf",
+      "label": "Relation soignant-soigné et écoute active",
+      "displayTitle": "Relation soignant-soigné et écoute active — fiche de révision",
+      "courseId": "d1_relation_soignant_soigne_ecoute_active",
+      "resourceId": "d1_relation_ecoute_written_p01",
+      "ue": "S1 D1",
+      "part": "01",
+      "partId": "p01",
+      "provisional": false,
+      "officialSupport": true,
+      "sourceBasis": "Support officiel (60 diapositives) et deux transcriptions de séance rapprochés.",
+      "sourceStatus": "active",
+      "sheetFormat": "written_revision",
+      "primaryRevision": true,
+      "pageCount": 21,
+      "driveId": "1CUZj_axgR1PQjO4jPS84Op9yDGEmPGUD",
+      "url": "https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf"
+    }
+  ],
+  "vocals": [
+    {
+      "id": "d1_relation_soignant_soigne_ecoute_active_p01_vocal_01",
+      "courseId": "d1_relation_soignant_soigne_ecoute_active",
+      "course": "Relation soignant-soigné et écoute active",
+      "number": 1,
+      "title": "Provisoire — Empathie, écoute active et situation clinique",
+      "driveId": "1fS_P-90FE74vjVa6CGhyysm46VYEATs_",
+      "mime": "audio/mpeg",
+      "durationSeconds": 383.424,
+      "partId": "p01",
+      "partNumber": 1,
+      "release": "8.30.136",
+      "provisional": true,
+      "provisionalReason": "transcriptions orales ; support écrit et vidéos pédagogiques indisponibles",
+      "syntheticSpeech": true
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "d1-relation-01",
+      "term": "Besoin relationnel",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Besoin d’entrer ou de rester en relation pour partager et comprendre ce que l’on vit.",
+      "distinction": "Exprime une recherche de lien ou d'écoute, et non un acte technique à réaliser.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-02",
+      "term": "Soin relationnel",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Accompagnement qui permet à la personne d’exprimer son vécu et d’être entendue.",
+      "distinction": "Accompagnement par la parole et l'attitude, qui peut compléter un soin technique.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-03",
+      "term": "Écoute active",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Posture disponible et attentive qui mobilise l’écoute, la reformulation et le questionnement adapté.",
+      "distinction": "Ne se réduit pas à entendre : elle associe présence, relance et reformulation.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-04",
+      "term": "Congruence",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Accord entre pensées, paroles, attitudes et actes.",
+      "distinction": "Cohérence de la posture du soignant ; distincte de la seule reformulation verbale.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-05",
+      "term": "Empathie (relation de soin)",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Compréhension du monde de l’autre sans confusion avec sa propre histoire émotionnelle.",
+      "distinction": "Comprendre le vécu d'autrui sans le confondre avec sa propre émotion ni devenir son ami.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-06",
+      "term": "Considération positive inconditionnelle",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Reconnaissance de la valeur et des ressources de la personne sans jugement conditionnel.",
+      "distinction": "Respecter les capacités et les choix sans exiger l'adhésion à une solution proposée.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-07",
+      "term": "Attitudes de Porter",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Six types de réponses : évaluation, interprétation, soutien, investigation, solution, compréhension.",
+      "distinction": "Grille de six réponses possibles à analyser selon la situation, et non interdictions absolues.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-08",
+      "term": "Évaluation / jugement",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Appréciation sur la façon dont la personne devrait réagir.",
+      "distinction": "Attribue une appréciation au vécu ; à distinguer de la compréhension sans jugement.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-09",
+      "term": "Interprétation",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Attribution d’un motif ou d’un sens non formulé par la personne.",
+      "distinction": "Attribue un motif non exprimé ; à distinguer de la reformulation qui vérifie le sens.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-10",
+      "term": "Soutien / réassurance",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Tentative de réconfort pouvant parfois minimiser l’inquiétude.",
+      "distinction": "Peut réconforter mais ne doit pas promettre une issue inconnue.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-11",
+      "term": "Investigation / enquête",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Exploration dirigée par les hypothèses du soignant.",
+      "distinction": "Questions dirigées par des hypothèses, à distinguer de la question ouverte.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-12",
+      "term": "Conseil / solution",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Proposition de conduite à tenir formulée par le soignant.",
+      "distinction": "Solution formulée par le professionnel, différente de l'accompagnement des choix du patient.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-13",
+      "term": "Compréhension",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Réponse qui reconnaît et reformule le vécu exprimé.",
+      "distinction": "Reprend le vécu exprimé, sans imposer une explication construite par le soignant.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-14",
+      "term": "Question ouverte",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Question laissant la personne développer librement son point de vue.",
+      "distinction": "Favorise un développement libre, contrairement à la réponse limitée d'une question fermée.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-15",
+      "term": "Question fermée",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Question qui appelle une réponse limitée et précise.",
+      "distinction": "Recherche une information courte, sans remplacer l'expression spontanée du vécu.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-16",
+      "term": "Reformulation",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Reprise du message pour vérifier et clarifier sa compréhension.",
+      "distinction": "Vérifie les propos entendus, sans ajouter une interprétation personnelle.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-17",
+      "term": "Clarification",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Demande de précision sur un mot ou une idée ambiguë.",
+      "distinction": "Fait préciser un terme incertain, plutôt que d'en attribuer d'emblée le sens.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-18",
+      "term": "Paraverbal",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Intensité, rythme, débit et timbre de la voix, pauses.",
+      "distinction": "Concerne la voix et le débit, et non les mimiques ou la posture corporelle.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-19",
+      "term": "Non verbal",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Regard, posture, distance, mimiques et autres signes corporels.",
+      "distinction": "Comprend gestes et posture, à distinguer du contenu des mots prononcés.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-20",
+      "term": "Proxémie",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Ajustement de la distance corporelle entre les personnes.",
+      "distinction": "Désigne la distance entre personnes, parmi les composantes non verbales de la relation.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-21",
+      "term": "Toucher empathique",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Toucher exprimant une présence ou un soutien dans une relation adaptée.",
+      "distinction": "Vise une présence de soutien, à distinguer du toucher à finalité clinique.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-22",
+      "term": "Toucher gnosique",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Toucher visant la recherche d’informations ou de signes cliniques.",
+      "distinction": "Recherche des signes cliniques, à distinguer du toucher de soutien relationnel.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-23",
+      "term": "Distance relationnelle",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Position professionnelle qui associe proximité humaine et régulation de ses propres émotions.",
+      "distinction": "Maintient une proximité professionnelle sans froideur ni familiarité imposée.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-24",
+      "term": "Altérité",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Reconnaissance de l’autre comme une personne ayant ses propres valeurs et représentations.",
+      "distinction": "Reconnaît le vécu propre de l'autre sans projeter ses propres croyances ou émotions.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-25",
+      "term": "Mastectomie",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Ablation chirurgicale d’un sein ; élément du cas clinique étudié.",
+      "distinction": "Geste chirurgical évoqué dans le cas clinique, distinct du ressenti personnel de la patiente.",
+      "etymologie": "L'origine du terme n'est pas étudiée dans les deux transcriptions orales reçues.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "transcription_orale"
+    },
+    {
+      "id": "d1-relation-26",
+      "term": "Intention professionnelle",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "But identifié par le soignant pour répondre à un besoin relationnel repéré.",
+      "distinction": "Le soin relationnel répond à un besoin repéré ; toute conversation ne constitue pas ce soin.",
+      "etymologie": "L’origine du terme n’est pas développée dans les sources de cette séance.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "d1-relation-27",
+      "term": "Relation de civilité (écoute active)",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Échange de courtoisie qui ne correspond pas nécessairement à un soin relationnel.",
+      "distinction": "La courtoisie ne suffit pas à caractériser une intention de soin relationnel.",
+      "etymologie": "L’origine du terme n’est pas développée dans les sources de cette séance.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "d1-relation-28",
+      "term": "Reformulation reflet / miroir",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Restitution fidèle du propos pour vérifier la compréhension.",
+      "distinction": "Restitue le propos sans y ajouter une interprétation.",
+      "etymologie": "L’origine du terme n’est pas développée dans les sources de cette séance.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "d1-relation-29",
+      "term": "Reformulation résumée",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Synthèse des éléments essentiels exprimés par la personne.",
+      "distinction": "Condense le discours ; ne remplace pas une demande de clarification.",
+      "etymologie": "L’origine du terme n’est pas développée dans les sources de cette séance.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "d1-relation-30",
+      "term": "Reformulation recadrage",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Mise en perspective ou valorisation authentique d’une ressource sans nier l’émotion.",
+      "distinction": "Valorise une ressource réelle sans nier le vécu ni culpabiliser.",
+      "etymologie": "L’origine du terme n’est pas développée dans les sources de cette séance.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "d1-relation-31",
+      "term": "Reformulation clarification",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Demande de précision du sens d’une expression ambiguë afin de ne pas interpréter.",
+      "distinction": "Précise le sens des mots au lieu de fixer une interprétation.",
+      "etymologie": "L’origine du terme n’est pas développée dans les sources de cette séance.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "d1-relation-32",
+      "term": "Symétrie dans l’échange",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Ajustement de la posture et du niveau relationnel, notamment vis-à-vis d’une personne allongée.",
+      "distinction": "Adapter la posture, notamment auprès d’une personne allongée.",
+      "etymologie": "L’origine du terme n’est pas développée dans les sources de cette séance.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "d1-relation-33",
+      "term": "Juste présence",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Disponibilité relationnelle adaptée avec maintien des limites et des ressources du soignant.",
+      "distinction": "Associe disponibilité et limites professionnelles, sans froideur ni familiarité.",
+      "etymologie": "L’origine du terme n’est pas développée dans les sources de cette séance.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "d1-relation-34",
+      "term": "Verbal",
+      "theme": "Relation soignant-soigné et écoute active",
+      "definition": "Contenu linguistique : mots et formulation.",
+      "distinction": "Distinguer les mots du paraverbal (voix) et du non-verbal (posture, gestes).",
+      "etymologie": "L’origine du terme n’est pas développée dans les sources de cette séance.",
+      "courseIds": [
+        "d1_relation_soignant_soigne_ecoute_active"
+      ],
+      "sourceType": "reference_pedagogique"
+    }
+  ]
+}
