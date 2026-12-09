@@ -174,6 +174,26 @@ def batch(base,root=ROOT):
         if sha(pdf)!=supplement.get('pdfSha256') or sha(pdf)!=artifact.get('sha256') or result['pageCount']!=supplement.get('pageCount'):
             result['errors'].append('ARTIFACT_BYTES_OR_PAGES')
         errors.extend(delivery['courseId']+':revision_sheet:'+error for error in result['errors'])
+    prior_scoped = {r['id']: r for r in old.get('scopedCourseRevisions', [])}
+    for revision in now.get('scopedCourseRevisions', []):
+        if revision.get('profile') != 'additive_qcm_pdf_v1' or revision == prior_scoped.get(revision.get('id')):
+            continue
+        artifacts = revision.get('publicArtifacts', [])
+        prefix = revision['courseId'] + ':additive_qcm:'
+        if len(artifacts) != 1 or artifacts[0].get('role') != 'qcm':
+            errors.append(prefix + 'ARTIFACT_MISSING')
+            continue
+        artifact = artifacts[0]
+        pdf = root / artifact['path']
+        if not pdf.is_file():
+            errors.append(prefix + 'PDF_MISSING')
+            continue
+        review = revision.get('templateConformance', {}).get('artifacts', {}).get('qcm')
+        result = validate(pdf, 'qcm', spec, review)
+        checked += 1
+        if result['artifactSha256'] != artifact.get('sha256') or result['pageCount'] != artifact.get('pageCount'):
+            result['errors'].append('ARTIFACT_BYTES_OR_PAGES')
+        errors.extend(prefix + error for error in result['errors'])
     return {'checked':checked,'errors':errors,'status':'FAIL' if errors else 'PASS','historicalUnchangedPreserved':True}
 
 def main():

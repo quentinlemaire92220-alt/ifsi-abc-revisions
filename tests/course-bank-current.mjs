@@ -17,7 +17,7 @@ for(const name of files){
  const rows=JSON.parse(fs.readFileSync(folder+'/'+name,'utf8'));
  // This independently validated profile adds QCM only and preserves every old
  // flashcard. Requiring a new card per question would exceed the approved scope.
- const additive=manifest.scopedCourseRevisions?.find(r=>r.profile==='additive_written_qcm_v1'&&r.bankPath===folder+'/'+name);
+ const additive=manifest.scopedCourseRevisions?.find(r=>['additive_written_qcm_v1','additive_qcm_pdf_v1'].includes(r.profile)&&r.bankPath===folder+'/'+name);
  if(additive){assert.deepEqual(rows.map(q=>q.id),additive.questionIds);n+=rows.length;continue;}
  // Only authored standalone banks use this contract. Legacy bank formats retain their gates.
  if(!Array.isArray(rows)||!rows[0]?.flashcards)continue;
