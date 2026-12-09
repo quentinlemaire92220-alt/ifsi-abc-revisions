@@ -4,8 +4,10 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {validateAdditiveWrittenQcm} from './additive-written-qcm-contract.mjs';
+import {beforeAdditiveQcmPdf} from './scoped-course-revision-contract.mjs';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 export function beforeAdditiveCourses(file,value,manifest){
+ value=beforeAdditiveQcmPdf(file,value,manifest);
  for(const r of (manifest.scopedCourseRevisions||[]).filter(r=>r.profile==='additive_written_qcm_v1')){
   const {publicationApproval,...revision}=r;
   validateAdditiveWrittenQcm(r,manifest,{revision,course:read('course-registry-v741.json').courses.find(c=>c.id===r.courseId),sheets:[1,2,3].flatMap(n=>read(`sheets-${n}.json`)).filter(s=>s.courseId===r.courseId),vocals:read('vocals.json').filter(v=>v.courseId===r.courseId),vocabulary:read('vocabulaire-v1.json').entries.filter(v=>v.courseIds?.includes(r.courseId)),bank:read(r.bankPath)});

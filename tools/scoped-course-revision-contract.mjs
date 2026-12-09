@@ -69,6 +69,21 @@ function validateAdditiveQcmPdf(r,manifest,actual){
  assert.equal(r.publicationApproval.scope,'scoped_course_revision');
  assert.equal(r.publicationApproval.bundleSha256,revisionDigest(actual));
 }
+// A historical checksum can exclude only a separately validated QCM addition.
+export function beforeAdditiveQcmPdf(file,value,manifest){
+ if(!['docs/course-deliveries.json','questions-5.json'].includes(file))return value;
+ for(const r of manifest.scopedCourseRevisions||[]){
+  if(r.profile!=='additive_qcm_pdf_v1')continue;
+  validateAdditiveQcmPdf(r,manifest,revisionBundle(r));
+  if(file==='docs/course-deliveries.json'){
+   value={...value,scopedCourseRevisions:value.scopedCourseRevisions.filter(x=>x.id!==r.id)};
+  }else{
+   const added=new Set(r.questionIds);
+   value=value.filter(q=>!added.has(q.id));
+  }
+ }
+ return value;
+}
 export function validateScopedRevisions(manifest=read('docs/course-deliveries.json')){
  validateConsolidations(manifest);
  const ids=new Set(),courses=new Set();
