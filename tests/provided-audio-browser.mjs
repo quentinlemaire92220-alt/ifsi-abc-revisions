@@ -8,9 +8,19 @@ import assert from 'node:assert/strict';
 const root=process.cwd(),series=JSON.parse(fs.readFileSync('audio-series-v1.json','utf8')).series.find(s=>s.reviewContract==='provided_audio_series_v1');
 if(!series){console.log('No provided series to test');process.exit(0)}
 const ranges=[];
+const audioSite='/ifsi-abc-audio-2/';
+const offloadedFolders=new Set(fs.readFileSync('_config.yml','utf8').match(/^  - assets\/audio\/[\w-]+$/gm).map(line=>line.split('/')[2]));
 const server=http.createServer((req,res)=>{
  let name=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(name==='/')name='/index.html';
- const p=path.resolve(root,'.'+name);if(!p.startsWith(root+path.sep)||!fs.existsSync(p)||!fs.statSync(p).isFile())return res.writeHead(404).end();
+ const hosted=name.startsWith(audioSite);
+ const sourcePath=hosted?'/'+name.slice(audioSite.length):name;
+ const offloaded=sourcePath.startsWith('/assets/audio/')&&offloadedFolders.has(sourcePath.split('/')[3]);
+ if(hosted!==offloaded)return res.writeHead(404).end();
+ const p=path.resolve(root,'.'+sourcePath);if(!p.startsWith(root+path.sep)||!fs.existsSync(p)||!fs.statSync(p).isFile())return res.writeHead(404).end();
+ if(name==='/vocals-v73.js'){
+  const js=fs.readFileSync(p,'utf8').replace('https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/',audioSite);
+  return res.writeHead(200,{'Content-Type':'text/javascript','Cache-Control':'no-store'}).end(js);
+ }
  const size=fs.statSync(p).size,mime={'.html':'text/html','.js':'text/javascript','.json':'application/json','.mp3':'audio/mpeg','.css':'text/css','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.webmanifest':'application/manifest+json'}[path.extname(p)]||'application/octet-stream';
  const range=req.headers.range?.match(/^bytes=(\d+)-(\d*)$/);
  if(range){const start=Number(range[1]),end=Math.min(size-1,range[2]?Number(range[2]):size-1);ranges.push(name);res.writeHead(206,{'Content-Type':mime,'Content-Range':`bytes ${start}-${end}/${size}`,'Accept-Ranges':'bytes','Content-Length':end-start+1});return fs.createReadStream(p,{start,end}).pipe(res)}
@@ -64,12 +74,18 @@ try{
  await until(()=>window.IFSI_QCM_LOAD?.status==='ready'&&window.IFSI_V741.resourcesForCourse('psychologie_sociale').questions.length>=64,'Banque QCM enrichie indisponible');
  if(window.IFSI_V741.resourcesForCourse('psychologie_sociale').questions.length!==64)throw Error('Course questions lost');
  const links=[...document.querySelectorAll('.v74-approved-downloads a')].map(a=>a.getAttribute('href'));if(links.length!==2||!links.every(p=>p.endsWith('.zip')))throw Error('Student downloads missing');
- const other=all.find(v=>v.courseId!=='psychologie_sociale'&&v.localAudio&&v.mime==='audio/mpeg');if(!other)throw Error('Other theme media missing');
+ const other=all.find(v=>v.id==='calculs_doses_mathematiques_p01_vocal_01');if(!other)throw Error('Migrated track missing');
+ const migratedSource=${JSON.stringify(audioSite)}+other.localAudio.slice(2);
+ const [oldSource,hostedPartial]=await Promise.all([fetch(other.localAudio,{cache:'no-store'}),fetch(migratedSource,{headers:{Range:'bytes=0-1023'},cache:'no-store'})]);
+ if(oldSource.status!==404||hostedPartial.status!==206||(await hostedPartial.arrayBuffer()).byteLength!==1024)throw Error('Unexpected HTTP status for the Pages split: '+oldSource.status+' / '+hostedPartial.status);
+ const porter=window.IFSI_V741.resourcesForCourse('d1_relation_soignant_soigne_ecoute_active').questions.filter(q=>q.id.startsWith('D1_PORTER_20261209_'));
+ if(porter.length!==50)throw Error('The application must expose all 50 Porter questions');
  for(const v of [rows[0],other,rows[17]]){const b=document.querySelector('[data-playlist-add="'+v.id+'"]');if(!b)throw Error('Playlist button missing');b.click();}
  document.getElementById('vocalPlaylistPlay').click();const audio=document.getElementById('vocalAudio');
  await until(()=>!audio.paused&&audio.currentTime>.25,'First track does not play');if(!audio.currentSrc.includes('Psychologie_sociale_Vocal_01.mp3'))throw Error('Wrong direct source');
  await until(()=>audio.readyState>=2&&Number.isFinite(audio.duration),'Duration unavailable');audio.currentTime=audio.duration-.4;await audio.play();
  await until(()=>api.getCurrentId()===other.id&&audio.currentTime>.15&&!audio.paused,'Real ended event did not advance to other theme');
+ if(new URL(audio.currentSrc).pathname!==migratedSource)throw Error('The player did not use the second audio site');
  document.getElementById('vocalPlaylistNext').click();await until(()=>api.getCurrentId()===rows[17].id&&audio.readyState>=2,'Next failed');
  audio.currentTime=12;await sleep(400);document.getElementById('vocalPlaylistPrev').click();await until(()=>api.getCurrentId()===other.id&&audio.readyState>=2,'Previous failed');
  document.getElementById('vocalPlaylistNext').click();await until(()=>api.getCurrentId()===rows[17].id&&audio.currentTime>=11,'Position not restored');
