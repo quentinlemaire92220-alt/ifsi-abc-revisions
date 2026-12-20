@@ -19,7 +19,13 @@ const driveStream=id=>`https://drive.usercontent.google.com/download?export=down
 const drivePreview=id=>`https://drive.google.com/file/d/${encodeURIComponent(id)}/preview`;
 const driveView=id=>`https://drive.google.com/file/d/${encodeURIComponent(id)}/view?usp=drivesdk`;
 const originalAudioSource=x=>localAudioSource(x)||driveStream(x.driveId);
-const localAudioSource=x=>/^\.\/assets\/audio\/[\w/-]+\.mp3$/.test(x.localAudio||'')?x.localAudio:null;
+const AUDIO_PAGES='https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/';
+const hostedAudioFolders=new Set(['determinants-sante-20261105','offre-soins-20261106','prevention-infectieux-20261102','v8410']);
+function localAudioSource(vocal){
+  const file=vocal.localAudio||'';
+  if(!/^\.\/assets\/audio\/[\w/-]+\.mp3$/.test(file))return null;
+  return hostedAudioFolders.has(file.split('/')[3])?AUDIO_PAGES+file.slice(2):file;
+}
 
 function loadState(){
   try{

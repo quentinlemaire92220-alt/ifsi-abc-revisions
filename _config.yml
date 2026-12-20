@@ -1,0 +1,6 @@
+# Les quatre dossiers sont servis par le site audio séparé.
+exclude:
+  - assets/audio/determinants-sante-20261105
+  - assets/audio/offre-soins-20261106
+  - assets/audio/prevention-infectieux-20261102
+  - assets/audio/v8410
