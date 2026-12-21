@@ -494,7 +494,10 @@ jobs:
 
       - name: Vérifier la playlist audio et son enchaînement
         if: ${{ !cancelled() }}
-        run: node tests/audio-playlist.mjs
+        run: |
+          node tests/audio-playlist.mjs
+          node tests/reliability-sw.mjs
+          node tests/progress-storage.mjs
 
       - name: Vérifier le lecteur vocal natif V8.30.50
         if: ${{ !cancelled() }}

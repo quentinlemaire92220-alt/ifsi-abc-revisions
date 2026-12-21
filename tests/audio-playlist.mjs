@@ -39,3 +39,23 @@ copiesAvailable=false;mirrored.test.playVocal(ids[0]);assert.ok(mirrored.nodes.g
 mirrored.api.getVocals()[0].localAudio='./assets/audio/retained.mp3';mirrored.test.playVocal(ids[0]);assert.equal(mirrored.nodes.get('vocalAudio').src,'./assets/audio/retained.mp3','Une ressource locale existante reste prioritaire');
 let resolveReady;const delayedReady=new Promise(resolve=>{resolveReady=resolve});const delayed=boot({}, {ready:delayedReady,sourceFor:()=>null,durationFor:()=>null});delayed.test.clearCatalogue();const loading=delayed.test.loadVocals();await Promise.resolve();await Promise.resolve();assert.equal(delayed.api.getVocals().length,0,'Ne pas exposer les vocaux avant la préparation des copies');resolveReady(true);await loading;assert.equal(delayed.api.getVocals().length,entries.length);
 console.log('PASS playlist : matières mixtes, dédoublonnage, ordre, suppression, persistance, reprise, navigation, fin de liste, lecture individuelle et stockage invalide.');
+
+// Le stockage peut être saturé ou interdit par le navigateur.
+const full=boot();
+full.storage.set=()=>{throw Error('QuotaExceededError')};
+full.test.addPlaylist(ids[0]);full.test.addPlaylist(ids[1]);
+full.test.playPlaylist(ids[0]);full.api.toggleFavorite(ids[0]);
+assert.ok(full.api.getState().favorites.includes(ids[0]));
+assert.match(full.nodes.get('vocalStorageWarning').textContent,/session/);
+full.test.restorePosition();
+full.nodes.get('vocalAudio').currentTime=37;
+full.listeners.pagehide[0]();
+assert.equal(full.api.getState().positions[ids[0]],37);
+full.test.handleVocalEnded();
+assert.equal(full.api.getCurrentId(),ids[1]);
+const protectedState=boot({ifsiabc_vocals_v1:JSON.stringify({favorites:[ids[0]],positions:[]}),ifsiabc_audio_playlist_v1:JSON.stringify({ids})});
+protectedState.test.clearCatalogue();
+protectedState.test.validState();
+assert.deepEqual(Array.from(protectedState.api.getPlaylist().ids),ids);
+assert.ok(protectedState.api.getState().favorites.includes(ids[0]));
+assert.ok(!Array.isArray(protectedState.api.getState().positions));

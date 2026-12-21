@@ -58,7 +58,13 @@ export function scanQuality({questions,deck,registry,snapshot,sheets,infographic
  vocals.forEach(x=>register('vocal',x));
  for(const c of registry.courses){
   if(c.showInCourses===false)continue;
-  if(!c.officialSupportUrl&&!(c.officialSupportItems||[]).length)
+  const additional=(c.additionalDocuments||[]).some(doc=>{
+   const label=[doc.label,doc.category,doc.visibility,doc.status].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+   if(doc.type!=='official_support'||/\b(?:scripts?\s+voc(?:al|aux)|transcription|confidentiel|confidential|interne|internal|prive|private|owner.only)\b/.test(label))return false;
+   return /^https:\/\/drive\.google\.com\/(?:file\/d\/|drive\/folders\/)[A-Za-z0-9_-]+(?:\/view)?(?:\?.*)?$/.test(doc.url)||
+    (/^https:\/\/quentinlemaire92220-alt\.github\.io\/ifsi-abc-revisions\/assets\/[A-Za-z0-9_./-]+\.(?:pdf|zip|html)$/.test(doc.url)&&!doc.url.split('/').includes('..'));
+  });
+  if(!c.officialSupportUrl&&!(c.officialSupportItems||[]).some(x=>x?.url)&&!additional)
    add('warning','official_link_not_catalogued',c.id,'Lien officiel non référencé ; fichier Drive non vérifié',c.id);
   if(!sheets.some(x=>x.courseId===c.id))
    add('warning','sheet_not_catalogued',c.id,'Fiche non directement cataloguée ; vérifier les cours parents',c.id);

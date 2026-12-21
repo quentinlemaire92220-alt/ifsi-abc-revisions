@@ -1,5 +1,6 @@
 (()=>{
 'use strict';
+const progressStorage=window.IFSI_PROGRESS_STORAGE||globalThis.localStorage;
 const MODE_KEY='ifsiabc_v7_mode';
 const RESUME_KEY='ifsiabc_resume_v1';
 const FAV_KEY='ifsiabc_favorites_v1';
@@ -8,11 +9,11 @@ let examAnswers={};
 let examStartedAt=0;
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const getMode=()=>localStorage.getItem(MODE_KEY)==='exam'?'exam':'train';
-const setMode=m=>{localStorage.setItem(MODE_KEY,m);syncModeUI()};
-const favs=()=>{try{return new Set(JSON.parse(localStorage.getItem(FAV_KEY)||'[]'))}catch{return new Set()}};
-const resume=()=>{try{return JSON.parse(localStorage.getItem(RESUME_KEY)||'null')}catch{return null}};
-const writeResume=v=>{if(v)localStorage.setItem(RESUME_KEY,JSON.stringify(v));else localStorage.removeItem(RESUME_KEY)};
+const getMode=()=>progressStorage.getItem(MODE_KEY)==='exam'?'exam':'train';
+const setMode=m=>{progressStorage.setItem(MODE_KEY,m);syncModeUI()};
+const favs=()=>{try{return new Set(JSON.parse(progressStorage.getItem(FAV_KEY)||'[]'))}catch{return new Set()}};
+const resume=()=>{try{return JSON.parse(progressStorage.getItem(RESUME_KEY)||'null')}catch{return null}};
+const writeResume=v=>{if(v)progressStorage.setItem(RESUME_KEY,JSON.stringify(v));else progressStorage.removeItem(RESUME_KEY)};
 
 function addStyles(){
   if(document.getElementById('v7css'))return;

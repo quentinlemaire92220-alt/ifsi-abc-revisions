@@ -28,4 +28,8 @@ const md=toMarkdown(warn,compare);
 assert.match(md,/Avertissements/);
 assert.match(md,/nouvelles/);
 assert.match(md,/Aucun scan Google Drive/);
-console.log('✅ P2 : erreurs bloquantes, alertes non bloquantes, comparaisons et confidentialité vérifiées');
+console.log('✅ P2 : erreurs bloquantes, alertes non bloquantes, comparaisons et confidentialité vérifiées');for(const [visibility,expected] of [['public',false],['private',true],['privé',true]]){
+ const c={...course,officialSupportUrl:null,additionalDocuments:[{type:'official_support',url:course.officialSupportUrl,visibility}]};
+ const result=scanQuality({...inputs,registry:{courses:[c]}});
+ assert.equal(result.issues.some(x=>x.type==='official_link_not_catalogued'),expected);
+}

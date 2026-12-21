@@ -1,5 +1,6 @@
 (()=>{
 'use strict';
+const progressStorage=window.IFSI_PROGRESS_STORAGE||globalThis.localStorage;
 const VERSION='8.11';
 const DOC_FAV_KEY='ifsiabc_v74_resource_favorites_v1';
 const Q_FAV_KEY='ifsiabc_favorites_v1';
@@ -8,8 +9,8 @@ let selectedCourse='',displayedCourseData=null,displayedCourseMeta=null,displaye
 const $74=id=>document.getElementById(id);
 const esc74=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm74=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-const readJSON74=(k,d)=>{try{return JSON.parse(localStorage.getItem(k)||JSON.stringify(d))}catch{return d}};
-const writeJSON74=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+const readJSON74=(k,d)=>{try{return JSON.parse(progressStorage.getItem(k)||JSON.stringify(d))}catch{return d}};
+const writeJSON74=(k,v)=>progressStorage.setItem(k,JSON.stringify(v));
 const qCourse=q=>q?.course||q?.theme||'';
 const vocals74=()=>window.IFSI_V73?.getVocals?.()||[];
 const vocalState74=()=>window.IFSI_V73?.getState?.()||readJSON74(VOCAL_KEY,{listened:[],favorites:[],lastId:null});
@@ -148,7 +149,7 @@ function renderSearch74(){
   const results=[];
   for(const c of allCourses74())if(norm74([c,...(registryCourse74(c)?.aliases||[])].join(' ')).includes(term))results.push({kind:'Cours',title:c,sub:'Toutes les ressources',course:c});
   for(const q of (Array.isArray(Q)?Q:[]))if(norm74(`${q.question} ${q.explanation||''} ${qCourse(q)} ${q.theme||''}`).includes(term))results.push({kind:'QCM',title:q.question,sub:`${qCourse(q)}${q.number?' • Q'+q.number:''}`,qid:q.id});
-  for(const x of (Array.isArray(S)?S:[]))if(!unavailableSheet74(x)&&!replacedDocument74(x)&&norm74(`${x.displayTitle||''} ${x.label||''} ${x.title||''} ${window.IFSI_COURSE_CLASSIFICATION?.sheetCode(x)||x.ue||''}`).includes(term))results.push({kind:'Fiche',title:(x.officialSupport===false?'📝 ':'')+studentDocumentLabel74(searchDocLabel74(x,'sheet'),registryCourse74(x.courseId)),sub:window.IFSI_COURSE_CLASSIFICATION?.sheetCode(x)||x.ue||'',url:x.url});
+  for(const x of (Array.isArray(S)?S:[]))if(!x.accessRestricted&&!unavailableSheet74(x)&&!replacedDocument74(x)&&norm74(`${x.displayTitle||''} ${x.label||''} ${x.title||''} ${window.IFSI_COURSE_CLASSIFICATION?.sheetCode(x)||x.ue||''}`).includes(term))results.push({kind:'Fiche',title:(x.officialSupport===false?'📝 ':'')+studentDocumentLabel74(searchDocLabel74(x,'sheet'),registryCourse74(x.courseId)),sub:window.IFSI_COURSE_CLASSIFICATION?.sheetCode(x)||x.ue||'',url:x.url});
   for(const x of (Array.isArray(I)?I:[]))if(norm74(`${x.displayTitle||''} ${x.title||''}`).includes(term))results.push({kind:'Infographie',title:searchDocLabel74(x,'info'),sub:'Visuel Drive',url:x.url});
   for(const x of vocals74())if(norm74(`${x.title} ${x.course}`).includes(term))results.push({kind:'Vocal',title:x.title,sub:`${x.course} • Vocal ${String(x.number).padStart(2,'0')}`,vid:x.id});
   const priority={Cours:0,QCM:1,Vocal:2,Fiche:3,Infographie:4};results.sort((a,b)=>priority[a.kind]-priority[b.kind]);const all=results.slice(0,30);if(!all.length){box.innerHTML='<div class="small">Aucun résultat.</div>';return}
@@ -251,10 +252,14 @@ window.showCourses74=showCourses74;
 
 function sheetFormatLabel74(x,type){if(type!=='sheet')return 'Infographie';if(x.sheetFormat==='hybrid_infographic')return 'Fiche hybride infographiée'+(x.provisional?(sourceState74(registryCourse74(x.courseId)).received?' · Relecture en cours':' · Provisoire'):'');if(x.sheetFormat==='complete_infographic')return 'Fiche complète infographiée';if(x.sheetFormat==='classic')return 'Fiche de révision classique';return 'Fiche de révision'}
 function resourceCard74(x,type){
-  const label=studentDocumentLabel74(searchDocLabel74(x,type),registryCourse74(x.courseId)),key=docKey74(type,x.url),fav=docFavs74().has(key),course=registryCourse74(x.courseId),sourceIcon=type==='sheet'&&x.officialSupport===false&&!sourceState74(course).received?'<span class="badge" style="background:#f3effb;color:#5f43a3;border:1px solid #d8cbf2" title="Support officiel non disponible — fiche réalisée à partir de captures, notes ou transcription du cours." aria-label="Support officiel non disponible">📝 Notes / captures</span>':'';return `<div class="v74-resource"><div class="row"><div><b>${esc74(label)}</b></div>${sourceIcon}</div><div class="small">${esc74(course?.label||x.ue||'')} • ${sheetFormatLabel74(x,type)}</div><div class="actions"><a class="btn primary" href="${esc74(x.url)}" target="_blank" rel="noopener">Ouvrir ↗</a><button class="v74-star ${fav?'on':''}" type="button" data-docfav="${esc74(key)}">${fav?'★':'☆'}</button></div></div>`;
+  const label=studentDocumentLabel74(searchDocLabel74(x,type),registryCourse74(x.courseId)),key=docKey74(type,x.favoriteUrl||x.url),fav=docFavs74().has(key),course=registryCourse74(x.courseId),sourceIcon=type==='sheet'&&x.officialSupport===false&&!sourceState74(course).received?'<span class="badge" style="background:#f3effb;color:#5f43a3;border:1px solid #d8cbf2" title="Support officiel non disponible — fiche réalisée à partir de captures, notes ou transcription du cours." aria-label="Support officiel non disponible">📝 Notes / captures</span>':'';return `<div class="v74-resource"><div class="row"><div><b>${esc74(label)}</b></div>${sourceIcon}</div><div class="small">${esc74(course?.label||x.ue||'')} • ${sheetFormatLabel74(x,type)}</div><div class="actions">${x.accessRestricted?'<span class="small">Fiche indisponible pour le moment.</span>':`<a class="btn primary" href="${esc74(x.url)}" target="_blank" rel="noopener">Ouvrir ↗</a>`}<button class="v74-star ${fav?'on':''}" type="button" data-docfav="${esc74(key)}">${fav?'★':'☆'}</button></div></div>`;
 }
 // Barrière d'affichage pour documents internes ; ne sécurise PAS leurs droits Drive ni le JSON public.
 const unavailableSheet74=doc=>doc?.sourceStatus==='archived'||/\/(?:1jmXbi76eucP42lg4pJLU6MpApjIf1M8e|1we0v8BkXplPY9H0fLfUPukRP1p_U4yMB)\/view(?:[?#]|$)/.test(String(doc?.url||'')) || (doc?.courseId==='psychologie_sante' && doc?.resourceId==='psychologie_sante_fiche_p01' && Array.isArray(S) && S.some(x=>x.courseId==='psychologie_sante' && x.resourceId==='psychologie_sante_fiche_unique_20261027' && x.primaryRevision===true));
+const studentSourceUrl74=u=>typeof u==='string'&&(/^https:\/\/drive\.google\.com\/(?:file\/d\/|drive\/folders\/)[A-Za-z0-9_-]+(?:\/view)?(?:\?.*)?$/.test(u)||(/^https:\/\/quentinlemaire92220-alt\.github\.io\/ifsi-abc-revisions\/assets\/[A-Za-z0-9_./-]+\.(?:pdf|zip|html)$/.test(u)&&!u.split('/').includes('..')))?u:'';
+function extraOfficial74(course){
+  return (course.additionalDocuments||[]).filter(doc=>doc.type==='official_support'&&studentVisibleDocument74(doc)&&studentSourceUrl74(doc.url));
+}
 const studentVisibleDocument74=doc=>{
   const type=String([doc?.label,doc?.category,doc?.visibility,doc?.status].join(' '))
     .normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -281,7 +286,7 @@ function renderCourse74(){
   displayedQuestionCount=courseQuestionCount74(d.qs.length);
   displayedCourseMeta=courseMeta;
   // Documents et archives déjà référencés sur Drive ou sur le site de l'application.
-  const driveUrl=u=>typeof u==='string'&&(/^https:\/\/drive\.google\.com\/(?:file\/d\/|drive\/folders\/)[A-Za-z0-9_-]+(?:\/view)?(?:\?.*)?$/.test(u)||(/^https:\/\/quentinlemaire92220-alt\.github\.io\/ifsi-abc-revisions\/assets\/[A-Za-z0-9_./-]+\.(?:pdf|zip|html)$/.test(u)&&!u.split('/').includes('..')))?u:'';
+  const driveUrl=studentSourceUrl74;
   // Dédupliquer seulement la présentation : les supports et leur registre approuvé restent intacts.
   const uniqueSupportParts74=(primaryUrl,parts)=>{
     const driveIdentity=u=>{
@@ -299,7 +304,7 @@ function renderCourse74(){
   const officialUrl=driveUrl(courseMeta.officialSupportUrl);
   const receivedOfficial=sourceState74(courseMeta);
   const captureUrl=receivedOfficial.received?'':driveUrl(courseMeta.captureSupportUrl);
-  const officialDocuments=(courseMeta.additionalDocuments||[]).filter(x=>x.type==='official_support'&&studentVisibleDocument74(x)&&driveUrl(x.url));
+  const officialDocuments=extraOfficial74(courseMeta);
   const officialParts=uniqueSupportParts74(officialUrl,[...(Array.isArray(courseMeta.officialSupportItems)?courseMeta.officialSupportItems.filter(x=>driveUrl(x.url)):[]),...officialDocuments.map(x=>({url:x.url,title:x.label}))]);
   const captureParts=uniqueSupportParts74(captureUrl,!receivedOfficial.received&&Array.isArray(courseMeta.captureSupportItems)?courseMeta.captureSupportItems.filter(x=>driveUrl(x.url)):[]);
   const supportSource=officialUrl||officialParts.length?'official':captureUrl||captureParts.length?'capture':'missing';
@@ -309,7 +314,7 @@ function renderCourse74(){
     (url?'<a class="btn outline v74-official-link" href="'+esc74(url)+'" target="_blank" rel="noopener noreferrer">'+(kind==='official'?(courseMeta.officialSupportCoverage==='partial'?'📘 Support officiel partiel ↗':'📘 Ouvrir le support officiel ↗'):'📸 Ouvrir les captures provisoires ↗')+'</a>':'')+
     parts.map(x=>'<a class="btn outline v74-official-part" href="'+esc74(x.url)+'" target="_blank" rel="noopener noreferrer">📄 '+esc74(x.title||'Partie du cours')+' ↗</a>').join('')+'</div>';
   const courseSourceHtml='<div data-reviewed-source="'+reviewedPrivateOfficial+'" class="card v74-resource-block v74-original-support"><div class="row"><b>📚 Support du cours (documents sources)</b></div><div class="small v74-source-status">'+supportStatus+'</div>'+
-    (supportSource==='official'?resourceLinks(officialUrl,officialParts,'official'):reviewedPrivateOfficial?'<div class="small">Le support officiel est disponible. Les documents originaux non partagés ne sont pas diffusés dans l’application.</div>':supportSource==='capture'?resourceLinks(captureUrl,captureParts,'capture'):courseMeta.sourceBasis==='course_captures'?'<div class="small">Les documents de révision ci-dessous intègrent les captures retrouvées. Le PDF natif officiel reste à rapprocher.</div>':'<div class="small">Aucun PDF officiel ni capture de cours n’est encore référencé sur Drive.</div>')+
+    (supportSource==='official'?resourceLinks(officialUrl,officialParts,'official'):reviewedPrivateOfficial?'<div class="small">Le support officiel a été reçu. Son original n’est pas partagé dans l’application.</div>':supportSource==='capture'?resourceLinks(captureUrl,captureParts,'capture'):courseMeta.sourceBasis==='course_captures'?'<div class="small">Les documents de révision ci-dessous intègrent les captures retrouvées. Le PDF natif officiel reste à rapprocher.</div>':'<div class="small">Aucun PDF officiel ni capture de cours n’est encore référencé sur Drive.</div>')+
     (receivedOfficial.reviewPending&&receivedOfficial.note?'<div class="small v74-source-review-note">'+esc74(receivedOfficial.note)+'</div>':'')+
     (supportSource==='official'&&(captureUrl||captureParts.length)?'<details class="v74-source-archive"><summary>📸 Anciennes captures provisoires</summary>'+resourceLinks(captureUrl,captureParts,'capture')+'</details>':'')+
     '</div>';
@@ -377,7 +382,7 @@ window.openCourse74=openCourse74;
 function toggleDocFavorite74(key){const f=docFavs74();f.has(key)?f.delete(key):f.add(key);writeJSON74(DOC_FAV_KEY,[...f]);renderDashboard74();renderFavorites74();enhanceResourceCards74()}
 function removeQFavorite74(id){const f=qFavs74();f.delete(id);writeJSON74(Q_FAV_KEY,[...f]);try{fill()}catch{}renderDashboard74();renderFavorites74()}
 function renderFavorites74(){
-  const box=$74('v74FavoritesBody');if(!box)return;const qf=qFavs74(),vf=new Set(vocalState74().favorites||[]),df=docFavs74();const qs=(Array.isArray(Q)?Q:[]).filter(q=>qf.has(q.id)),vs=vocals74().filter(v=>vf.has(v.id)),sheets=(Array.isArray(S)?S:[]).filter(x=>!unavailableSheet74(x)&&df.has(docKey74('sheet',x.url))&&!replacedDocument74(x)),infos=(Array.isArray(I)?I:[]).filter(x=>df.has(docKey74('info',x.url)));const total=qs.length+vs.length+sheets.length+infos.length;if($74('v74FavTotal'))$74('v74FavTotal').textContent=total;
+  const box=$74('v74FavoritesBody');if(!box)return;const qf=qFavs74(),vf=new Set(vocalState74().favorites||[]),df=docFavs74();const qs=(Array.isArray(Q)?Q:[]).filter(q=>qf.has(q.id)),vs=vocals74().filter(v=>vf.has(v.id)),sheets=(Array.isArray(S)?S:[]).filter(x=>!unavailableSheet74(x)&&df.has(docKey74('sheet',x.favoriteUrl||x.url))&&!replacedDocument74(x)),infos=(Array.isArray(I)?I:[]).filter(x=>df.has(docKey74('info',x.url)));const total=qs.length+vs.length+sheets.length+infos.length;if($74('v74FavTotal'))$74('v74FavTotal').textContent=total;
   const qhtml=qs.map(q=>`<div class="v74-resource"><b>${esc74(q.question)}</b><div class="small">${esc74(qCourse(q))}${q.number?' • Q'+q.number:''}</div><div class="actions"><button class="btn primary" type="button" data-favqopen="${esc74(q.id)}">▶ Réviser</button><button class="v74-star on" type="button" data-favqremove="${esc74(q.id)}">★</button></div></div>`).join('');
   const vhtml=vs.map(v=>`<div class="v74-resource"><b>${esc74(v.title)}</b><div class="small">${esc74(v.course)} • Vocal ${String(v.number).padStart(2,'0')}</div><div class="actions"><button class="btn primary" type="button" data-favvopen="${esc74(v.id)}">▶ Écouter</button><button class="v74-star on" type="button" data-favvremove="${esc74(v.id)}">★</button></div></div>`).join('');
   box.innerHTML=`<div class="card v74-fav-section"><div class="row"><b>QCM</b><span class="badge">${qs.length}</span></div><div class="v74-fav-list" style="margin-top:8px">${qhtml||'<div class="v74-fav-empty">Aucun QCM favori.</div>'}</div></div><div class="card v74-fav-section"><div class="row"><b>🎧 Vocaux</b><span class="badge">${vs.length}</span></div><div class="v74-fav-list" style="margin-top:8px">${vhtml||'<div class="v74-fav-empty">Aucun vocal favori.</div>'}</div></div><div class="card v74-fav-section"><div class="row"><b>📄 Fiches</b><span class="badge">${sheets.length}</span></div><div class="v74-resource-list">${sheets.length?sheets.map(x=>resourceCard74(x,'sheet')).join(''):'<div class="v74-fav-empty">Aucune fiche favorite.</div>'}</div></div><div class="card v74-fav-section"><div class="row"><b>◫ Infographies</b><span class="badge">${infos.length}</span></div><div class="v74-resource-list">${infos.length?infos.map(x=>resourceCard74(x,'info')).join(''):'<div class="v74-fav-empty">Aucune infographie favorite.</div>'}</div></div>`;
@@ -387,7 +392,7 @@ function showFavorites74(){window.show('favorites74');renderFavorites74()}
 window.showFavorites74=showFavorites74;
 
 function enhanceResourceCards74(){
-  const defs=[['sheetList','sheet',()=>Array.isArray(S)?S:[]],['infoList','info',()=>Array.isArray(I)?I:[]]];for(const [listId,type,get] of defs){const list=$74(listId);if(!list)continue;for(const card of list.querySelectorAll('.sheet')){if(card.querySelector('.v74-docfav'))continue;const a=card.querySelector('a[href]');if(!a)continue;const item=get().find(x=>x.url===a.href||x.url===a.getAttribute('href'));if(!item)continue;const key=docKey74(type,item.url),b=document.createElement('button');b.type='button';b.className='btn outline full v74-docfav';const on=docFavs74().has(key);b.textContent=on?'★ Retirer des favoris':'☆ Ajouter aux favoris';b.onclick=()=>{toggleDocFavorite74(key);b.textContent=docFavs74().has(key)?'★ Retirer des favoris':'☆ Ajouter aux favoris'};card.appendChild(b)}}
+  const defs=[['sheetList','sheet',()=>Array.isArray(S)?S:[]],['infoList','info',()=>Array.isArray(I)?I:[]]];for(const [listId,type,get] of defs){const list=$74(listId);if(!list)continue;for(const card of list.querySelectorAll('.sheet')){if(card.querySelector('.v74-docfav'))continue;const a=card.querySelector('a[href]');if(!a)continue;const item=get().find(x=>x.url===a.href||x.url===a.getAttribute('href'));if(!item)continue;const key=docKey74(type,item.favoriteUrl||item.url),b=document.createElement('button');b.type='button';b.className='btn outline full v74-docfav';const on=docFavs74().has(key);b.textContent=on?'★ Retirer des favoris':'☆ Ajouter aux favoris';b.onclick=()=>{toggleDocFavorite74(key);b.textContent=docFavs74().has(key)?'★ Retirer des favoris':'☆ Ajouter aux favoris'};card.appendChild(b)}}
 }
 let resourceRenderPatched74=false;
 function patchResourceRender74(){
@@ -415,5 +420,5 @@ window.addEventListener('ifsi:qcm-load',()=>{
   if(displayedQuestionCount!==courseQuestionCount74(0))renderCourse74();
 });
 window.addEventListener('storage',()=>{renderDashboard74();renderCourses74();renderFavorites74();if(selectedCourse)renderCourse74();enhanceResourceCards74()});
-window.IFSI_V74={version:VERSION,sourceState:sourceState74,showCourses:showCourses74,openCourse:openCourse74,showFavorites:showFavorites74,resourceFavorites:()=>[...docFavs74()],courses:allCourses74,refreshCourses:renderCourses74,refreshCourse:renderCourse74};
+window.IFSI_V74={version:VERSION,extraOfficial:extraOfficial74,sourceState:sourceState74,showCourses:showCourses74,openCourse:openCourse74,showFavorites:showFavorites74,resourceFavorites:()=>[...docFavs74()],courses:allCourses74,refreshCourses:renderCourses74,refreshCourse:renderCourse74};
 })();

@@ -8,7 +8,14 @@ let VS=loadState();
 const PLAYLIST_STORAGE='ifsiabc_audio_playlist_v1';
 let playlist=loadPlaylist(),playlistActive=false,playlistOpen=false;
 function loadPlaylist(){try{const p=JSON.parse(localStorage.getItem(PLAYLIST_STORAGE)||'{}');return {ids:[...new Set((Array.isArray(p.ids)?p.ids:[]).filter(id=>typeof id==='string'))],autoplay:p.autoplay!==false};}catch{return {ids:[],autoplay:true}}}
-function savePlaylist(){try{localStorage.setItem(PLAYLIST_STORAGE,JSON.stringify(playlist));}catch{playlistMessage('La playlist ne peut pas être enregistrée sur cet appareil.');}}
+const unsavedAudio=new Set();
+function persistAudio(key,value){
+  try{localStorage.setItem(key,JSON.stringify(value));unsavedAudio.delete(key)}
+  catch{unsavedAudio.add(key)}
+  const warning=document.getElementById('vocalStorageWarning');
+  if(warning)warning.textContent=unsavedAudio.size?'Stockage indisponible. Certaines modifications restent limitées à cette session.':'';
+}
+function savePlaylist(){persistAudio(PLAYLIST_STORAGE,playlist)}
 function playlistMessage(message){const node=document.getElementById('vocalPlaylistMessage');if(node)node.textContent=message;}
 
 const $v=id=>document.getElementById(id);
@@ -30,17 +37,18 @@ function localAudioSource(vocal){
 function loadState(){
   try{
     const x=JSON.parse(localStorage.getItem(STORAGE)||'{}');
-    return {listened:[...new Set(Array.isArray(x.listened)?x.listened:[])],favorites:[...new Set(Array.isArray(x.favorites)?x.favorites:[])],lastId:typeof x.lastId==='string'?x.lastId:null,lastAt:typeof x.lastAt==='string'?x.lastAt:null,positions:x.positions&&typeof x.positions==='object'?x.positions:{}};
+    return {listened:[...new Set(Array.isArray(x.listened)?x.listened:[])],favorites:[...new Set(Array.isArray(x.favorites)?x.favorites:[])],lastId:typeof x.lastId==='string'?x.lastId:null,lastAt:typeof x.lastAt==='string'?x.lastAt:null,positions:x.positions&&typeof x.positions==='object'&&!Array.isArray(x.positions)?x.positions:{}};
   }catch{return {listened:[],favorites:[],lastId:null,lastAt:null,positions:{}}}
 }
-function saveState(){localStorage.setItem(STORAGE,JSON.stringify(VS))}
+function saveState(){persistAudio(STORAGE,VS)}
 function has(kind,id){return VS[kind]?.includes(id)}
 function toggleArray(kind,id){const s=new Set(VS[kind]||[]);s.has(id)?s.delete(id):s.add(id);VS[kind]=[...s];saveState();renderVocals();renderResume();renderPlayerActions()}
 function toggleListened(id){toggleArray('listened',id)}
 function toggleFavorite(id){toggleArray('favorites',id)}
 function rememberLast(id){VS.lastId=id;VS.lastAt=new Date().toISOString();saveState();renderResume()}
 let lastSavedSecond=-1,positionReady=false;
-function rememberPosition(){const a=$v('vocalAudio');if(!positionReady||!currentId||!a||!Number.isFinite(a.currentTime))return;const sec=Math.max(0,Math.floor(a.currentTime));if(sec===lastSavedSecond)return;if(!a.paused&&sec%5!==0)return;lastSavedSecond=sec;VS.positions=VS.positions||{};VS.positions[currentId]=sec;saveState()}
+function rememberPosition(){savePlaybackPosition(false)}
+function savePlaybackPosition(force){const a=$v('vocalAudio');if(!positionReady||!currentId||!a||!Number.isFinite(a.currentTime))return;const sec=Math.max(0,Math.floor(a.currentTime));if(sec===lastSavedSecond)return;if(force!==true&&!a.paused&&sec%5!==0)return;lastSavedSecond=sec;VS.positions=VS.positions||{};VS.positions[currentId]=sec;saveState()}
 function restorePosition(){positionReady=true;const a=$v('vocalAudio');if(!currentId||!a)return;const sec=Number(VS.positions?.[currentId]||0);if(Number.isFinite(sec)&&sec>0&&(!Number.isFinite(a.duration)||sec<a.duration-3)){try{a.currentTime=sec}catch{}}}
 function handleVocalEnded(){clearFinishedPosition();if(playlistActive&&playlist.autoplay)stepPlaylist(1,true)}
 function clearFinishedPosition(){positionReady=false;if(!currentId)return;VS.positions=VS.positions||{};VS.positions[currentId]=0;lastSavedSecond=0;saveState()}
@@ -92,7 +100,7 @@ function installPlaylistUI(){
   const catalog=document.createElement('div');catalog.className='v73-catalog';catalog.append($v('vocalResume'),$v('vocalList'));sec.appendChild(catalog);
   const shade=document.createElement('div');shade.className='v73-playlist-shade';shade.onclick=closePlaylist;sec.appendChild(shade);
   const aside=document.createElement('aside');aside.id='vocalPlaylist';aside.className='v73-playlist';aside.setAttribute('aria-label','Ma playlist audio');
-  aside.innerHTML=`<div class="card v73-playlist-box"><div class="row"><h3 id="vocalPlaylistTitle">🎧 Ma playlist</h3><button id="vocalPlaylistClose" class="btn outline" type="button">Fermer la playlist</button></div><p id="vocalPlaylistCount" class="small"></p><button id="vocalPlaylistPlay" class="btn primary full" type="button">▶ Tout écouter</button><ol id="vocalPlaylistQueue" class="v73-queue"></ol><label class="v73-auto"><input id="vocalPlaylistAuto" type="checkbox">Enchaîner automatiquement les vocaux</label><p class="small">Playlist enregistrée sur cet appareil.</p><div id="vocalPlaylistMessage" class="small v73-playlist-message" role="status" aria-live="polite"></div></div>`;
+  aside.innerHTML=`<div class="card v73-playlist-box"><div class="row"><h3 id="vocalPlaylistTitle">🎧 Ma playlist</h3><button id="vocalPlaylistClose" class="btn outline" type="button">Fermer la playlist</button></div><p id="vocalPlaylistCount" class="small"></p><button id="vocalPlaylistPlay" class="btn primary full" type="button">▶ Tout écouter</button><ol id="vocalPlaylistQueue" class="v73-queue"></ol><label class="v73-auto"><input id="vocalPlaylistAuto" type="checkbox">Enchaîner automatiquement les vocaux</label><p class="small">La playlist utilise le stockage de cet appareil.</p><div id="vocalPlaylistMessage" class="small v73-playlist-message" role="status" aria-live="polite"></div></div>`;
   sec.appendChild(aside);aside.appendChild($v('vocalPlayer'));
   const controls=document.createElement('div');controls.className='v73-playlist-controls';controls.innerHTML='<button id="vocalPlaylistPrev" class="btn outline" type="button">⏮ Précédent</button><button id="vocalPlaylistNext" class="btn outline" type="button">Suivant ⏭</button><div id="vocalPlaylistNow" class="small" aria-live="polite"></div>';
   $v('vocalAudio').insertAdjacentElement('afterend',controls);
@@ -138,6 +146,7 @@ function injectUI(){
       <div class="card v73-head">
         <div class="row"><div><h2 style="margin:0">🎧 Vocaux</h2><div class="small"><span id="vocalCount">0</span> affichés • <span id="vocalListenedCount">0</span>/<span id="vocalTotalCount">0</span> écoutés • <span id="vocalFavoriteCount">0</span> favoris</div></div><span class="badge">Audio</span></div>
         <div class="warn">🌐 Internet nécessaire pour écouter. ❤️ Favoris, ✅ écoutés et dernier vocal sont enregistrés uniquement sur cet appareil. Ils sont inclus dans l’export/import manuel de progression.</div>
+        <div id="vocalStorageWarning" role="status" aria-live="polite"></div>
         <div class="v73-filters"><input id="vocalSearch" type="text" autocomplete="off" placeholder="Rechercher un vocal…"><select id="vocalCourse"></select><select id="vocalStateFilter"><option value="all">Tous</option><option value="todo">À écouter</option><option value="done">Écoutés</option><option value="favorites">Favoris</option></select></div>
       </div>
       <div id="vocalResume" class="card v73-resume hidden">
@@ -195,7 +204,7 @@ function populateCourses(){
   if([...sel.options].some(o=>o.value===current))sel.value=current;
 }
 
-function validState(){const ids=new Set(V.map(x=>x.id));VS.listened=VS.listened.filter(id=>ids.has(id));VS.favorites=VS.favorites.filter(id=>ids.has(id));playlist.ids=playlist.ids.filter(id=>ids.has(id));savePlaylist();if(VS.lastId&&!ids.has(VS.lastId)){VS.lastId=null;VS.lastAt=null}saveState()}
+function validState(){if(!V.length)return;const ids=new Set(V.map(x=>x.id));VS.listened=VS.listened.filter(id=>ids.has(id));VS.favorites=VS.favorites.filter(id=>ids.has(id));playlist.ids=playlist.ids.filter(id=>ids.has(id));savePlaylist();if(VS.lastId&&!ids.has(VS.lastId)){VS.lastId=null;VS.lastAt=null}saveState()}
 function updateStats(filteredCount){if($v('vocalCount'))$v('vocalCount').textContent=filteredCount;if($v('vocalListenedCount'))$v('vocalListenedCount').textContent=VS.listened.length;if($v('vocalTotalCount'))$v('vocalTotalCount').textContent=V.length;if($v('vocalFavoriteCount'))$v('vocalFavoriteCount').textContent=VS.favorites.length}
 
 function renderVocals(){
@@ -225,12 +234,12 @@ function renderPlayerActions(){
   if(!currentId)return;const done=has('listened',currentId),fav=has('favorites',currentId);const d=$v('vocalPlayerListened'),f=$v('vocalPlayerFavorite');if(d)d.textContent=done?'↩ Marquer à réécouter':'✅ Marquer écouté';if(f)f.textContent=fav?'♥ Retirer des favoris':'♡ Ajouter aux favoris';
 }
 function useDriveFallback(id){
-  const x=V.find(v=>v.id===id);if(!x)return;const fallback=$v('vocalFallback');if(fallback&&!fallback.classList.contains('hidden'))return;rememberPosition();positionReady=false;const a=$v('vocalAudio');if(a){a.pause();a.removeAttribute('src');a.load();a.classList.add('hidden')}const f=$v('vocalFrame');if(f)f.src=x.driveId?drivePreview(x.driveId):(localAudioSource(x)||'about:blank');fallback?.classList.remove('hidden');if(playlistActive)playlistMessage('Lecteur Drive : utilise Suivant pour passer au prochain audio.');
+  const x=V.find(v=>v.id===id);if(!x)return;const fallback=$v('vocalFallback');if(fallback&&!fallback.classList.contains('hidden'))return;savePlaybackPosition(true);positionReady=false;const a=$v('vocalAudio');if(a){a.pause();a.removeAttribute('src');a.load();a.classList.add('hidden')}const f=$v('vocalFrame');if(f)f.src=x.driveId?drivePreview(x.driveId):(localAudioSource(x)||'about:blank');fallback?.classList.remove('hidden');if(playlistActive)playlistMessage('Lecteur Drive : utilise Suivant pour passer au prochain audio.');
 }
 function playVocal(id,options={}){
-  const x=V.find(v=>v.id===id);if(!x)return;playlistMessage('');playlistActive=options.playlist===true;const previous=$v('vocalAudio');if(previous){rememberPosition();positionReady=false;previous.pause();currentId=null;previous.removeAttribute('src');previous.load()}const frame=$v('vocalFrame');if(frame)frame.src='about:blank';$v('vocalFallback')?.classList.add('hidden');currentId=id;lastSavedSecond=-1;rememberLast(id);$v('vocalPlayerCourse').textContent=`${x.course} • Vocal ${String(x.number).padStart(2,'0')}`;$v('vocalPlayerTitle').textContent=x.title;const note=$v('vocalProvisionalNote');if(note){note.textContent=x.provisional?'Provisoire — '+(x.provisionalReason||'Source officielle incomplète')+'. Voix de synthèse.':'';note.classList.toggle('hidden',!x.provisional);}const open=$v('vocalDrive');if(open){open.href=x.driveId?driveView(x.driveId):(localAudioSource(x)||'#');open.textContent=x.driveId?'Ouvrir dans Drive ↗':'Ouvrir le MP3 ↗';}const fb=$v('vocalFallbackBtn');if(fb)fb.classList.toggle('hidden',!x.driveId);renderPlayerActions();$v('vocalPlayer').classList.remove('hidden');const a=$v('vocalAudio');if(a){a.classList.remove('hidden');a.src=localAudioSource(x)||window.IFSI_AUDIO_MIRRORS?.sourceFor(x)||originalAudioSource(x);a.load();const p=a.play();if(p?.catch)p.catch(()=>{if(currentId===id&&$v('vocalFallback').classList.contains('hidden'))playlistMessage('Appuie sur Lecture dans le lecteur pour continuer.');})}renderPlaylist();if(!options.quiet){openPlaylist();$v('vocalPlayer').scrollIntoView({behavior:'smooth',block:'nearest'});}
+  const x=V.find(v=>v.id===id);if(!x)return;playlistMessage('');playlistActive=options.playlist===true;const previous=$v('vocalAudio');if(previous){savePlaybackPosition(true);positionReady=false;previous.pause();currentId=null;previous.removeAttribute('src');previous.load()}const frame=$v('vocalFrame');if(frame)frame.src='about:blank';$v('vocalFallback')?.classList.add('hidden');currentId=id;lastSavedSecond=-1;rememberLast(id);$v('vocalPlayerCourse').textContent=`${x.course} • Vocal ${String(x.number).padStart(2,'0')}`;$v('vocalPlayerTitle').textContent=x.title;const note=$v('vocalProvisionalNote');if(note){note.textContent=x.provisional?'Provisoire — '+(x.provisionalReason||'Source officielle incomplète')+'. Voix de synthèse.':'';note.classList.toggle('hidden',!x.provisional);}const open=$v('vocalDrive');if(open){open.href=x.driveId?driveView(x.driveId):(localAudioSource(x)||'#');open.textContent=x.driveId?'Ouvrir dans Drive ↗':'Ouvrir le MP3 ↗';}const fb=$v('vocalFallbackBtn');if(fb)fb.classList.toggle('hidden',!x.driveId);renderPlayerActions();$v('vocalPlayer').classList.remove('hidden');const a=$v('vocalAudio');if(a){a.classList.remove('hidden');a.src=localAudioSource(x)||window.IFSI_AUDIO_MIRRORS?.sourceFor(x)||originalAudioSource(x);a.load();const p=a.play();if(p?.catch)p.catch(()=>{if(currentId===id&&$v('vocalFallback').classList.contains('hidden'))playlistMessage('Appuie sur Lecture dans le lecteur pour continuer.');})}renderPlaylist();if(!options.quiet){openPlaylist();$v('vocalPlayer').scrollIntoView({behavior:'smooth',block:'nearest'});}
 }
-function closePlayer(){playlistMessage('');rememberPosition();positionReady=false;const a=$v('vocalAudio');if(a){a.pause();a.removeAttribute('src');a.load();a.classList.remove('hidden')}const f=$v('vocalFrame');if(f)f.src='about:blank';$v('vocalFallback')?.classList.add('hidden');$v('vocalPlayer')?.classList.add('hidden');currentId=null;playlistActive=false;lastSavedSecond=-1;renderPlaylist()}
+function closePlayer(){playlistMessage('');savePlaybackPosition(true);positionReady=false;const a=$v('vocalAudio');if(a){a.pause();a.removeAttribute('src');a.load();a.classList.remove('hidden')}const f=$v('vocalFrame');if(f)f.src='about:blank';$v('vocalFallback')?.classList.add('hidden');$v('vocalPlayer')?.classList.add('hidden');currentId=null;playlistActive=false;lastSavedSecond=-1;renderPlaylist()}
 function showVocals(){window.show?.('vocals')}
 window.showVocals=showVocals;
 
@@ -242,12 +251,19 @@ function studentVocals(rows){
   });
 }
 async function loadVocals(){
-  try{const r=await fetch('./vocals.json',{cache:'no-store'});if(!r.ok)throw new Error('catalogue indisponible');const catalogue=await r.json();await window.IFSI_AUDIO_MIRRORS?.ready;await window.IFSI_AUDIO_SERIES?.ready;V=studentVocals(window.IFSI_AUDIO_SERIES?window.IFSI_AUDIO_SERIES.applyVocals(catalogue):catalogue);V.sort((a,b)=>a.course.localeCompare(b.course,'fr')||a.number-b.number);validState();populateCourses();renderVocals();renderResume();setVersion();lockVersion();window.dispatchEvent(new CustomEvent('ifsi:v73-ready',{detail:{count:V.length}}));return true}
-  catch(e){console.error('Vocaux',e);const list=$v('vocalList');if(list)list.innerHTML='<div class="card v73-empty">Impossible de charger le catalogue des vocaux.</div>';return false}
+  try{const r=await fetch('./vocals.json',{cache:'no-store'});if(!r.ok)throw new Error('catalogue indisponible');const catalogue=await r.json();await window.IFSI_AUDIO_MIRRORS?.ready;await window.IFSI_AUDIO_SERIES?.ready;const incoming=studentVocals(window.IFSI_AUDIO_SERIES?window.IFSI_AUDIO_SERIES.applyVocals(catalogue):catalogue);
+    if(!incoming.length||incoming.some(v=>!v.id||!v.course||!v.title)||new Set(incoming.map(v=>v.id)).size!==incoming.length)throw Error('Catalogue audio incomplet');
+    V=incoming;V.sort((a,b)=>a.course.localeCompare(b.course,'fr')||a.number-b.number);validState();populateCourses();renderVocals();renderResume();setVersion();lockVersion();window.dispatchEvent(new CustomEvent('ifsi:v73-ready',{detail:{count:V.length}}));return true}
+  catch(e){console.error('Vocaux',e);const list=$v('vocalList');if(list){
+    list.innerHTML='<div class="card v73-empty" role="status">Catalogue audio indisponible. <button type="button" class="btn outline" id="vocalRetry">Réessayer</button></div>';
+    $v('vocalRetry').onclick=async function(){this.disabled=true;await loadVocals()};
+  }return false}
 }
 function setVersion(){const u=$v('update');if(u&&V.length)u.textContent=`Application prête • V${VERSION} locale : ${V.length} vocaux Drive, favoris, écoutés et reprise locale.`;const b=u?.parentElement?.querySelector('b');if(b)b.textContent=`V${VERSION} local`}
 function lockVersion(){let ticks=0;const t=setInterval(()=>{setVersion();if(++ticks>=40)clearInterval(t)},250)}
 
+window.addEventListener('pagehide',()=>savePlaybackPosition(true));
+document.addEventListener?.('visibilitychange',()=>{if(document.hidden)savePlaybackPosition(true)});
 addStyles();injectUI();loadVocals();
 window.addEventListener('storage',e=>{if(e.key===STORAGE){VS=loadState();renderVocals();renderResume();renderPlayerActions()}});
 window.addEventListener('storage',e=>{if(e.key===PLAYLIST_STORAGE){playlist=loadPlaylist();const ids=new Set(V.map(x=>x.id));playlist.ids=playlist.ids.filter(id=>ids.has(id));if(!playlist.ids.includes(currentId))playlistActive=false;renderVocals();}});

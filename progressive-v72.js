@@ -1,5 +1,6 @@
 (()=>{
 'use strict';
+const progressStorage=window.IFSI_PROGRESS_STORAGE||globalThis.localStorage;
 function difficulty(q){return window.IFSI_V72?.difficulty?.(q)||'medium'}
 function orderedProgressive(){
   if(!Array.isArray(Q)||!Q.length)return alert('Les questions ne sont pas encore chargées.');
@@ -20,9 +21,9 @@ function orderedProgressive(){
   begin(out);
   // begin() mélange les séries standards. Pour ce mode uniquement, on restaure l’ordre pédagogique.
   session=[...out];i=0;res=[];done=false;show('quiz');draw();
-  if(localStorage.getItem('ifsiabc_v7_mode')==='exam'){
-    const started=Number(localStorage.getItem('ifsiabc_v72_timer_start')||Date.now());
-    localStorage.setItem('ifsiabc_resume_v1',JSON.stringify({ids:session.map(q=>q.id),index:0,results:[],savedAt:Date.now(),mode:'exam',examAnswers:{},examStartedAt:started}));
+  if(progressStorage.getItem('ifsiabc_v7_mode')==='exam'){
+    const started=Number(progressStorage.getItem('ifsiabc_v72_timer_start')||Date.now());
+    progressStorage.setItem('ifsiabc_resume_v1',JSON.stringify({ids:session.map(q=>q.id),index:0,results:[],savedAt:Date.now(),mode:'exam',examAnswers:{},examStartedAt:started}));
   }
 }
 window.startProgressive=orderedProgressive;

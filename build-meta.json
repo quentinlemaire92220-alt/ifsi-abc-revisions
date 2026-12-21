@@ -1,6 +1,6 @@
 {
-  "version": "8.30.208",
-  "build": "8508",
-  "releasedAt": "2026-12-20",
-  "summary": "Un entraînement de 50 QCM corrigés sur les six attitudes de Porter rejoint le cours Relation soignant-soigné et écoute active."
+  "version": "8.30.209",
+  "build": "8509",
+  "releasedAt": "2026-12-21",
+  "summary": "Reprise audio plus fiable, avertissement si le stockage est saturé et nouvelle tentative après une coupure réseau."
 }

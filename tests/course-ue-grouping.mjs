@@ -68,3 +68,20 @@ if(documentRegistry.ueResources?.length){
  context.renderCourses74();assert.doesNotMatch(grid.innerHTML,/data-ue-resource=/,'Un recueil non autorisé ne doit pas être rendu');resource.publicationApproval.status=status;
 }
 console.log('PASS : rendu réel B1/B2/B3, futurs codes imbriqués, recherche détaillée, cours et comptages conservés.');
+
+// Les huit URL privées du 21/12 ne doivent pas ouvrir une demande d’accès.
+const sheets=[1,2,3].flatMap(n=>JSON.parse(fs.readFileSync('sheets-'+n+'.json')));
+const studentSheets=sheets.map(context.window.IFSI_COURSE_CLASSIFICATION.studentSheet);
+const hepatitis=courseById.get('hepatites_virales');
+const copy=studentSheets.find(s=>s.courseId===hepatitis.id);
+const artifacts=JSON.parse(fs.readFileSync('docs/course-deliveries.json')).courses.find(c=>c.courseId===hepatitis.id).publicArtifacts;
+for(const [role,url] of Object.entries({sheet:copy.url,qcm:hepatitis.qcmPdfUrl,flashcards:hepatitis.flashcardsPdfUrl})){
+ assert.equal(url,'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/'+artifacts[role].path);
+ assert.ok(fs.existsSync(artifacts[role].path));
+}
+assert.equal(hepatitis.additionalDocuments.find(x=>x.type==='flashcards').url,hepatitis.flashcardsPdfUrl);
+assert.equal(hepatitis.officialSupportUrl,null);
+assert.equal(copy.favoriteUrl,sheets.find(s=>s.courseId===hepatitis.id).url);
+assert.deepEqual(studentSheets.filter(x=>x.accessRestricted).map(x=>x.courseId).sort(),
+ ['competences_psychosociales','methodes_travail_reussite','prevention_ias_asepsie','vaccination_prs']);
+assert.equal(JSON.stringify(registry),untouched);
