@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8509Change",
+    "date": "2026-12-21",
+    "title": "V8.30.209 — Lecture et sauvegarde",
+    "copy": "Reprise audio plus fiable, avertissement si le stockage est saturé et nouvelle tentative après une coupure réseau.",
+    "type": "app",
+    "badges": [
+      "Vocaux",
+      "Progression"
+    ]
+  },
+  {
     "id": "v8508Change",
     "date": "2026-12-20",
     "title": "V8.30.208 — Mise à jour de l’application",

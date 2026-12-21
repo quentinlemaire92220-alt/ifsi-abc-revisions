@@ -1,4 +1,5 @@
 (()=>{'use strict';
+const progressStorage=window.IFSI_PROGRESS_STORAGE||globalThis.localStorage;
 const VERSION='8.30.57', $=id=>document.getElementById(id);
 const DOMAIN_LABELS={A:'Sciences humaines et droit',B:'Sciences biomédicales',C:'Sciences et techniques infirmières',D:'Communication et relation de soins',E:'Méthodes et outils',Autres:'Autres cours'};
 const state={open:false,domain:'all',course:'all',theme:'all',difficulty:'all',source:'all',count:'10',mode:'train'};
@@ -62,7 +63,7 @@ function start(){
   const shuffled=typeof shuffle==='function'?shuffle([...candidates]):[...candidates];
   if(typeof shuffle!=='function')for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]]}
   const selected=shuffled.slice(0,state.count==='all'?shuffled.length:Math.min(Number(state.count)||10,shuffled.length));
-  localStorage.setItem('ifsiabc_v7_mode',state.mode);
+  progressStorage.setItem('ifsiabc_v7_mode',state.mode);
   window.IFSI_V77?.track?.('qcm_start',{resource_type:'qcm',resource_id:'revision_qcm_par_cours',course_id:state.course==='all'?null:state.course,metadata:{domain:state.domain,theme:state.theme,difficulty:state.difficulty,source:state.source,mode:state.mode,count:selected.length}});
   begin(selected);
 }

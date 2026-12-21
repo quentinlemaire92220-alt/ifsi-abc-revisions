@@ -1,4 +1,5 @@
 (()=>{'use strict';
+const progressStorage=window.IFSI_PROGRESS_STORAGE||globalThis.localStorage;
 const V='8.30.38',KEY='ifsiabc_flashcards_v1',$=id=>document.getElementById(id),E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let deck=[],session=[],index=0,revealed=false,sessionMarks=[],activeCourse='all',mode='home',vocabularyMode=false;
 const now=()=>Date.now(),day=86400000;
@@ -10,10 +11,10 @@ const reviewedCardPairs=[
  ['voc:prevention_ias_asepsie_lex_067','voc:sterilisation','Le procédé s’applique à un matériel propre, avec un niveau d’assurance défini et un conditionnement adapté.'],
  ['voc:posture-professionnelle-td2','fc:D1_POSTURE_TD2_001','La posture professionnelle ne se réduit pas à la tenue.']
 ];
-const write=s=>localStorage.setItem(KEY,JSON.stringify(s));
+const write=s=>progressStorage.setItem(KEY,JSON.stringify(s));
 function read(){
  let progress;
- try{progress=JSON.parse(localStorage.getItem(KEY))||{cards:{},sessions:0}}catch{return {cards:{},sessions:0}}
+ try{progress=JSON.parse(progressStorage.getItem(KEY))||{cards:{},sessions:0}}catch{return {cards:{},sessions:0}}
  for(const [oldId,id] of reviewedCardPairs){
   const previous=progress.cards?.[oldId];
   if(!previous)continue;

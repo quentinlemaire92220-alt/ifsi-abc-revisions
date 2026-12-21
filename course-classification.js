@@ -42,8 +42,22 @@
   }));
   const isActive = id => id !== 'pssm';
   const courseTitle = id => names.get(id)?.[0];
+  // N’utiliser que les copies déjà publiées et de même empreinte.
+  const publishedCopies=new Map(Object.entries({
+    "1pMQAy8WlSatUsUtwbxNrb7F3O9_QthEI": "https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf",
+    "1qhBukiXlbHsgeRtL8__L3_iZuPTXOV73": "https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf",
+    "1Z6xRuwLyIda_RYnwnX5sF3EH9eD6XAgK": "https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf"
+}));
+  const restrictedSheets=new Set(["1jmXbi76eucP42lg4pJLU6MpApjIf1M8e", "1mlwgSvyVXpjGpHD3R08nfofWnUJ3MCCy", "1dx5oEeYoqkxMMhjT7CFrFW3g98hydUje", "1c0LUu4JhXGSO6GeLZCPlWiXb1heS3bL8"]);
+  const sourceId=url=>String(url||'').match(/^https:\/\/drive\.google\.com\/file\/d\/([\w-]+)/)?.[1];
   function studentRegistry(registry) {
     const courses = registry.courses.filter(c => isActive(c.id)).map(c => {
+      if(c.id==='hepatites_virales'){
+        const published=url=>publishedCopies.get(sourceId(url))||url;
+        c={...c,qcmPdfUrl:published(c.qcmPdfUrl),flashcardsPdfUrl:published(c.flashcardsPdfUrl),
+          additionalDocuments:(c.additionalDocuments||[]).map(doc=>({...doc,url:published(doc.url)}))};
+        if(sourceId(c.officialSupportUrl)==='1m4vefDhogYgSdimhAnUH1Rx6h70rDEif')c.officialSupportUrl=null;
+      }
       const namesForCourse = names.get(c.id);
       if (!namesForCourse) return c;
       const [label, ...extra] = namesForCourse;
@@ -54,6 +68,10 @@
     return {...registry, courses, ueResources};
   }
   function studentSheet(sheet) {
+    const id=sourceId(sheet.url);
+    if(restrictedSheets.has(id))sheet={...sheet,accessRestricted:true};
+    if(id==='1we0v8BkXplPY9H0fLfUPukRP1p_U4yMB')sheet={...sheet,sourceStatus:'archived'};
+    if(publishedCopies.has(id))sheet={...sheet,favoriteUrl:sheet.url,url:publishedCopies.get(id)};
     const title=courseTitle(sheet.courseId);
     if(!title)return sheet;
     if(sheet.courseId==='vaccination_prs'&&sheet.displayTitle==='Vaccination — travail PRS'

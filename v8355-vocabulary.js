@@ -1,4 +1,5 @@
 (()=>{'use strict';
+const progressStorage=window.IFSI_PROGRESS_STORAGE||globalThis.localStorage;
 const V='8.30.79',ID='v8355Vocab';
 const $=id=>document.getElementById(id);
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -110,7 +111,7 @@ function startQuiz(){
  const unique=new Map();for(const q of pool){const id=q.vocabularyTermId||q.id;if(!unique.has(id))unique.set(id,q)}
  if(!unique.size&&window.IFSI_QCM_LOAD?.status==='loading'&&window.IFSI_QCM_WHEN_READY)return window.IFSI_QCM_WHEN_READY(startQuiz);
  if(!unique.size||typeof begin!=='function')return;
- localStorage.setItem('ifsiabc_v7_mode','train');
+ progressStorage.setItem('ifsiabc_v7_mode','train');
  begin(shuffle([...unique.values()]).slice(0,10));
 }
 function back(){view='fiche';if(originCourse)window.IFSI_V74?.openCourse?.(courseName(originCourse));else window.IFSI_V74?.showCourses?.()||window.show?.('courses74')}

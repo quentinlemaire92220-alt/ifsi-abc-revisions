@@ -52,13 +52,15 @@ function eventForGroup(e,g){
 function isAmbiguous(e){return /niveau|cf groupe|selon groupe/i.test(String(e?.groupLabel||''))}
 function courseModel(c,r,terms,cards){
  const res=r||emptyResources();
- const hasOfficial=Boolean(c.officialSupportUrl||(c.officialSupportItems||[]).length);
+ const officialUrl=c.officialSupportUrl||c.officialSupportItems?.find(part=>part?.url)?.url||
+   window.IFSI_V74?.extraOfficial?.(c)?.[0]?.url||null;
+ const hasOfficial=Boolean(officialUrl);
  const sheets=(res.sheets||[]).length,qcm=(res.questions||[]).length;
  const count={sheets,qcm,infographics:(res.infographics||[]).length,vocals:(res.vocals||[]).length,
   vocabulary:Number.isInteger(terms)?terms:null,flashcards:Number.isInteger(cards)?cards:null};
  const hidden=c.showInCourses===false;
  const toReview=(!hasOfficial||!sheets||(!qcm&&!hidden));
- return {id:c.id,label:c.label,ue:c.ue,hidden,hasOfficial,officialUrl:c.officialSupportUrl||c.officialSupportItems?.[0]?.url||null,count,toReview};
+ return {id:c.id,label:c.label,ue:c.ue,hidden,hasOfficial,officialUrl,count,toReview};
 }
 function visibleModels(){
  const all=registry(),allCards=window.IFSI_V8338_FLASHCARDS?.getDeck?.()||null;
