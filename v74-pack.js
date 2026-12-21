@@ -363,7 +363,7 @@ function renderCourse74(){
   ${infos.length?`<div class="card v74-resource-block"><div class="row"><b>◫ Infographies</b><span class="badge">${infos.length}</span></div><div class="v74-resource-list">${infos.map(x=>resourceCard74(x,'info')).join('')}</div></div>`:''}
   ${d.vs.length?`<div class="card v74-resource-block"><div class="row"><b>🎧 Vocaux</b><span class="badge">${d.vs.length}</span></div><div class="v74-resource-list">${d.vs.map(v=>`<div class="v74-resource"><div class="row"><div><b>${esc74(v.title)}</b><div class="small">Vocal ${String(v.number).padStart(2,'0')}</div></div><span>${vf.has(v.id)?'♥':''}</span></div><div class="actions"><button class="btn primary" type="button" data-vocal74="${esc74(v.id)}">▶ Écouter</button><button class="v74-star ${vf.has(v.id)?'on':''}" type="button" data-vocalfav74="${esc74(v.id)}">${vf.has(v.id)?'★':'☆'}</button></div></div>`).join('')}</div></div>`:''}`;
   $74('v74BackCourses').onclick=showCourses74;
-  if($74('v74Course10'))$74('v74Course10').onclick=()=>begin(shuffle(d.qs).slice(0,Math.min(10,d.qs.length)));
+  if($74('v74Course10'))$74('v74Course10').onclick=()=>begin(shuffle(window.IFSI_QCM_SERIES?.distinct(d.qs)??d.qs).slice(0,Math.min(10,d.qs.length)));
   if($74('v74CourseAll'))$74('v74CourseAll').onclick=()=>begin(d.qs);
   box.querySelectorAll('[data-docfav]').forEach(b=>b.onclick=()=>{toggleDocFavorite74(b.dataset.docfav);renderCourse74()});
   box.querySelectorAll('[data-vocal74]').forEach(b=>b.onclick=()=>{window.showVocals?.();setTimeout(()=>window.IFSI_V73?.play?.(b.dataset.vocal74),80)});

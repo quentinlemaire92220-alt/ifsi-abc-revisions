@@ -2,6 +2,44 @@
 // Les identifiants des cours et les métadonnées des documents publiés restent historiques.
 (() => {
   'use strict';
+  // La banque et les reprises gardent leurs identifiants. Le tirage s’effectue
+  // après les filtres et avant la limite de taille d’une nouvelle série.
+  function seriesKey(q) {
+    if(q?.courseId!=='sante_mondiale_sante_france' ||
+       !/^(?:smf_20261103_q|c11_s1_q)\d{3}$/.test(q.id) ||
+       !q.question || !Array.isArray(q.choices) || !Array.isArray(q.answers))return null;
+    return JSON.stringify([q.question,q.choices,q.answers]);
+  }
+  function seriesPreferences(){
+    const read=(key,fallback)=>{
+      try{return JSON.parse((window.IFSI_PROGRESS_STORAGE||window.localStorage).getItem(key))??fallback}
+      catch{return fallback}
+    };
+    const stats=read('ifsiabc_stats',{}),fav=read('ifsiabc_favorites_v1',[]);
+    const favorites=new Set(Array.isArray(fav)?fav:[]);
+    const errors=new Set(Array.isArray(stats.errors)?stats.errors:[]);
+    const review=read('ifsiabc_v75_review_v1',{}),now=Date.now();
+    const priority=q=>errors.has(q.id)?3:review[q.id]?.due>0&&review[q.id].due<=now?2:favorites.has(q.id)?1:0;
+    const attempts=q=>Number(stats.v7QuestionStats?.[q.id]?.answered)||0;
+    return (a,b)=>priority(a)-priority(b)||attempts(b)-attempts(a)||
+      Number(a.id.startsWith('smf_'))-Number(b.id.startsWith('smf_'));
+  }
+  function distinctSeries(items,preferProgress=true){
+    const first=new Map(),skip=new Set();
+    let compare;
+    for(const q of items){
+      const key=seriesKey(q);
+      if(!key)continue;
+      const previous=first.get(key);
+      if(!previous){first.set(key,q);continue}
+      if(previous.id.startsWith('smf_')===q.id.startsWith('smf_'))continue;
+      if(preferProgress)compare??=seriesPreferences();
+      skip.add(compare&&compare(q,previous)>0?previous:q);
+    }
+    return skip.size?items.filter(q=>!skip.has(q)):items;
+  }
+  window.IFSI_QCM_SERIES={distinct:distinctSeries,count:items=>distinctSeries(items,false).length};
+
   const byCourse = new Map();
   const groups = {
     'B1.1': ['biomolecules', 'cellules_tissus', 'genetique', 'homeostasie',

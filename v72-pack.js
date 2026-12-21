@@ -50,12 +50,13 @@ function updateOnline(){const b=$72('v72Online');if(!b)return;b.textContent=navi
 function startProgressive(){
   if(!Array.isArray(Q)||!Q.length)return alert('Les questions ne sont pas encore chargées.');let pool=Q;
   const c=$72('course')?.value;if(c)pool=pool.filter(q=>(q.course||q.theme)===c);
+  pool=window.IFSI_QCM_SERIES?.distinct(pool)??pool;
   const groups={easy:shuffle(pool.filter(q=>pedagogicDifficulty(q)==='easy')),medium:shuffle(pool.filter(q=>pedagogicDifficulty(q)==='medium')),hard:shuffle(pool.filter(q=>pedagogicDifficulty(q)==='hard'))};
   const count=Math.min(n===999?pool.length:n,pool.length),out=[];const order=['easy','medium','hard'];let idx=0;while(out.length<count&&order.some(k=>groups[k].length)){const k=order[idx%3];if(groups[k].length)out.push(groups[k].shift());idx++}if(!out.length)return alert('Aucune question disponible.');begin(out)
 }
 window.startProgressive=startProgressive;
 
-function smartPick(pool,count){const x=st(),fs=favs(),errors=new Set(x.errors||[]),qs=x.v7QuestionStats||{},items=pool.map(q=>{let w=1;if(errors.has(q.id))w+=7;if(fs.has(q.id))w+=3;const s=qs[q.id];if(!s)w+=2;else w+=(1-(s.correct/Math.max(1,s.answered)))*4;if(personalStatus(q)==='⚠️ Difficile pour moi')w+=3;return{q,w}}),out=[];while(items.length&&out.length<count){let total=items.reduce((a,b)=>a+b.w,0),r=Math.random()*total,p=0;for(;p<items.length;p++){r-=items[p].w;if(r<=0)break}out.push(items.splice(Math.min(p,items.length-1),1)[0].q)}return out}
+function smartPick(pool,count){pool=window.IFSI_QCM_SERIES?.distinct(pool)??pool;const x=st(),fs=favs(),errors=new Set(x.errors||[]),qs=x.v7QuestionStats||{},items=pool.map(q=>{let w=1;if(errors.has(q.id))w+=7;if(fs.has(q.id))w+=3;const s=qs[q.id];if(!s)w+=2;else w+=(1-(s.correct/Math.max(1,s.answered)))*4;if(personalStatus(q)==='⚠️ Difficile pour moi')w+=3;return{q,w}}),out=[];while(items.length&&out.length<count){let total=items.reduce((a,b)=>a+b.w,0),r=Math.random()*total,p=0;for(;p<items.length;p++){r-=items[p].w;if(r<=0)break}out.push(items.splice(Math.min(p,items.length-1),1)[0].q)}return out}
 function startSmartV72(){let pool=Array.isArray(Q)?Q:[];const c=$72('course')?.value;if(c)pool=pool.filter(q=>(q.course||q.theme)===c);pool=filterDifficulty(pool);const count=Math.min(n===999?50:n,pool.length);const a=smartPick(pool,count);if(!a.length)return alert('Aucune question disponible avec ces filtres.');begin(a)}
 
 function saveCurrentExam(allowEmpty=true){const q=currentQ();if(!q)return false;const sel=[...document.querySelectorAll('#choices input:checked')].map(x=>+x.value);if(!allowEmpty&&!sel.length)return false;examAnswers[q.id]=sel;saveExamResume();return true}
@@ -88,7 +89,7 @@ function patchIncident(){const m=$72('v71ReportModal'),b=$72('v71ReportShare');i
 function injectChangelog(){const home=$72('home');if(!home||$72('v72Changelog'))return;const card=document.createElement('div');card.id='v72Changelog';card.className='card v72-changelog';card.innerHTML='<b>🆕 Nouveautés V7.2</b><details><summary class="small" style="cursor:pointer;margin-top:6px">Voir les changements</summary><div class="small" style="margin-top:8px;line-height:1.55">• Navigation Précédente/Suivante en examen<br>• Chronomètre facultatif et historique des sessions<br>• Difficulté pédagogique estimée + difficulté personnelle<br>• Filtres de difficulté et révision progressive<br>• Proposition d’amélioration et signalement standardisé<br>• Mode sombre et indicateur hors ligne<br>• TNR intégrés pour contrôler les régressions</div></details>';const app=[...home.querySelectorAll('.section')].find(x=>x.textContent.trim()==='Application');if(app)app.insertAdjacentElement('beforebegin',card);else home.appendChild(card)}
 
 const originalStartCustom=window.startCustom;
-window.startCustom=function(){let a=Q.filter(q=>(q.course||q.theme)===$72('course').value);if($72('theme').value!=='Tous les sous-thèmes')a=a.filter(q=>q.theme===$72('theme').value);a=filterDifficulty(a);if(!a.length)return alert('Aucune question disponible avec ces filtres.');begin(shuffle(a).slice(0,Math.min(n,a.length)))};
+window.startCustom=function(){let a=Q.filter(q=>(q.course||q.theme)===$72('course').value);if($72('theme').value!=='Tous les sous-thèmes')a=a.filter(q=>q.theme===$72('theme').value);a=filterDifficulty(a);if(!a.length)return alert('Aucune question disponible avec ces filtres.');begin(shuffle(window.IFSI_QCM_SERIES?.distinct(a)??a).slice(0,Math.min(n,a.length)))};
 window.startSmart=startSmartV72;
 
 const prevBegin=begin;
