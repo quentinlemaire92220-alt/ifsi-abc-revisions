@@ -7,6 +7,7 @@ function orderedProgressive(){
   let pool=Q;
   const course=document.getElementById('course')?.value;
   if(course)pool=pool.filter(q=>(q.course||q.theme)===course);
+  pool=window.IFSI_QCM_SERIES?.distinct(pool)??pool;
   const count=Math.min(n===999?pool.length:n,pool.length);
   const groups={
     easy:shuffle(pool.filter(q=>difficulty(q)==='easy')),

@@ -40,7 +40,7 @@ function populate(){
   const origin=$('v8357Source');if(origin)origin.value=state.source;
   $('v8357Count').value=state.count;
   $('v8357Mode').value=state.mode;
-  const n=pool().length,status=window.IFSI_QCM_LOAD?.status||'loading';
+  const matches=pool(),n=matches.length,unique=window.IFSI_QCM_SERIES?.count(matches)??n,status=window.IFSI_QCM_LOAD?.status||'loading';
   const launch=$('v8357Launch'),retry=$('v8357Retry'),counter=$('v8357Available');
   if(!n&&status==='loading'){
     counter.textContent='Chargement des QCM en cours…';
@@ -52,13 +52,13 @@ function populate(){
     if(retry)retry.hidden=true;
   }else{
     const missing=window.IFSI_QCM_LOAD?.failed?.length||0;
-    counter.textContent=n+' question'+(n>1?'s':'')+' disponible'+(n>1?'s':'')+(status==='partial'?' • banque partielle : '+missing+' pack'+(missing>1?'s':'')+' à récupérer':'');
+    counter.textContent=n+' question'+(n>1?'s':'')+' disponible'+(n>1?'s':'')+(unique<n?' • '+unique+' sans répétition par série':'')+(status==='partial'?' • banque partielle : '+missing+' pack'+(missing>1?'s':'')+' à récupérer':'');
     launch.disabled=!n;launch.textContent=n?'▶ Lancer mes QCM':'Aucun QCM pour ces filtres';
     if(retry){retry.hidden=status!=='partial';retry.disabled=status!=='partial'}
   }
 }
 function start(){
-  const candidates=pool();if(!candidates.length)return;
+  const matches=pool(),candidates=window.IFSI_QCM_SERIES?.distinct(matches)??matches;if(!candidates.length)return;
   if(typeof begin!=='function'){window.alert?.('Le moteur QCM est indisponible pour le moment.');return}
   const shuffled=typeof shuffle==='function'?shuffle([...candidates]):[...candidates];
   if(typeof shuffle!=='function')for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]]}

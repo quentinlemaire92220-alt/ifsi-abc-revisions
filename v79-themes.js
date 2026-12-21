@@ -6,7 +6,8 @@ let currentCourse='';
 let selectedThemes=new Set();
 let selectedDifficulty='all';
 let selectedCount=10;
-let selectedMode=localStorage.getItem(MODE_KEY)==='exam'?'exam':'train';
+const modeStore=window.IFSI_PROGRESS_STORAGE||globalThis.localStorage;
+let selectedMode=modeStore.getItem(MODE_KEY)==='exam'?'exam':'train';
 let rendering=false;
 
 const $79=id=>document.getElementById(id);
@@ -38,7 +39,7 @@ function activePool(course){
   let pool=questionsFor(course);
   if(selectedThemes.size)pool=pool.filter(q=>selectedThemes.has(themeOf(q)));
   if(selectedDifficulty!=='all')pool=pool.filter(q=>difficultyOf(q)===selectedDifficulty);
-  return pool;
+  return window.IFSI_QCM_SERIES?.distinct(pool,false)??pool;
 }
 function courseFromDOM(){return document.querySelector('#v74CourseDetail .v74-course-head h2')?.textContent?.trim()||''}
 function courseIdFor(course,qs){return qs.find(q=>q.courseId)?.courseId||window.IFSI_V741?.courseIdForLabel?.(course)||null}
@@ -51,7 +52,7 @@ function addStyles79(){
   `;document.head.appendChild(s);
 }
 
-function difficultyCounts(course){const base=selectedThemes.size?questionsFor(course).filter(q=>selectedThemes.has(themeOf(q))):questionsFor(course);return {all:base.length,easy:base.filter(q=>difficultyOf(q)==='easy').length,medium:base.filter(q=>difficultyOf(q)==='medium').length,hard:base.filter(q=>difficultyOf(q)==='hard').length}}
+function difficultyCounts(course){const base=selectedThemes.size?questionsFor(course).filter(q=>selectedThemes.has(themeOf(q))):questionsFor(course);const size=list=>window.IFSI_QCM_SERIES?.count(list)??list.length;return {all:size(base),easy:size(base.filter(q=>difficultyOf(q)==='easy')),medium:size(base.filter(q=>difficultyOf(q)==='medium')),hard:size(base.filter(q=>difficultyOf(q)==='hard'))}}
 function countOptions(available){const vals=[10,20,30,50];return vals.map(v=>`<button class="v79-chip ${selectedCount===v?'on':''}" data-v79count="${v}" type="button" ${available<v?'disabled':''}>${v}</button>`).join('')+`<button class="v79-chip ${selectedCount===999?'on':''}" data-v79count="999" type="button" ${!available?'disabled':''}>Toutes</button>`}
 
 function builderHTML(course){
@@ -82,9 +83,10 @@ function refreshCourse(course){
 
 function startCustom(course,opts){
   let pool=questionsFor(course);const themes=new Set(opts.themes||[]);if(themes.size)pool=pool.filter(q=>themes.has(themeOf(q)));if(opts.difficulty&&opts.difficulty!=='all')pool=pool.filter(q=>difficultyOf(q)===opts.difficulty);
+  pool=window.IFSI_QCM_SERIES?.distinct(pool)??pool;
   if(!pool.length)return alert('Aucune question disponible avec ces filtres.');
   const count=opts.count===999?pool.length:Math.min(Number(opts.count)||10,pool.length);const picked=(typeof shuffle==='function'?shuffle([...pool]):[...pool].sort(()=>Math.random()-.5)).slice(0,count);
-  localStorage.setItem(MODE_KEY,opts.mode==='exam'?'exam':'train');selectedMode=opts.mode==='exam'?'exam':'train';
+  modeStore.setItem(MODE_KEY,opts.mode==='exam'?'exam':'train');selectedMode=opts.mode==='exam'?'exam':'train';
   const cid=courseIdFor(course,pool);window.IFSI_V77?.track?.('qcm_start',{resource_type:'qcm',resource_id:'v79_'+(opts.source||'custom'),course_id:cid,metadata:{themes:[...themes],difficulty:opts.difficulty||'all',count,mode:selectedMode}});
   if(typeof begin==='function')begin(picked);else alert('Le moteur QCM n’est pas encore prêt.');
 }

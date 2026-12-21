@@ -12,9 +12,10 @@ let sessionConfidence={};
 let sessionStartedAtV75=0;
 let examRecorded=false;
 const $75=id=>document.getElementById(id);
-const readJSON=(k,d)=>{try{return JSON.parse(localStorage.getItem(k)||JSON.stringify(d))}catch{return d}};
-const writeJSON=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
-const mode=()=>localStorage.getItem('ifsiabc_v7_mode')==='exam'?'exam':'train';
+const sessionStorage75=window.IFSI_PROGRESS_STORAGE||globalThis.localStorage;
+const readJSON=(k,d)=>{try{return JSON.parse(sessionStorage75.getItem(k)||JSON.stringify(d))}catch{return d}};
+const writeJSON=(k,v)=>sessionStorage75.setItem(k,JSON.stringify(v));
+const mode=()=>sessionStorage75.getItem('ifsiabc_v7_mode')==='exam'?'exam':'train';
 const currentQ=()=>{try{return session?.[i]||null}catch{return null}};
 const shuffle=a=>[...a].sort(()=>Math.random()-.5);
 const isToday=ts=>{if(!ts)return false;const a=new Date(ts),b=new Date();return a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth()&&a.getDate()===b.getDate()};
@@ -92,11 +93,12 @@ function showNextReview(r){
 function classifyToday(){
   const now=Date.now(),x=typeof st==='function'?st():{},review=reviewState(),qstats=x.v7QuestionStats||{},errors=new Set(x.errors||[]);
   const usable=(Array.isArray(Q)?Q:[]).filter(q=>{const r=review[q.id],s=qstats[q.id];return !isToday(r?.last||s?.last)});
-  const due=usable.filter(q=>review[q.id]?.due&&review[q.id].due<=now);
-  const err=usable.filter(q=>errors.has(q.id));
-  const weak=usable.filter(q=>{const s=qstats[q.id];return s&&s.answered>=2&&(s.correct/Math.max(1,s.answered))<.7});
-  const unseen=usable.filter(q=>!qstats[q.id]||!qstats[q.id].answered);
-  return {due,err,weak,unseen,usable,review,qstats,errors};
+  const eligible=window.IFSI_QCM_SERIES?.distinct(usable)??usable;
+  const due=eligible.filter(q=>review[q.id]?.due&&review[q.id].due<=now);
+  const err=eligible.filter(q=>errors.has(q.id));
+  const weak=eligible.filter(q=>{const s=qstats[q.id];return s&&s.answered>=2&&(s.correct/Math.max(1,s.answered))<.7});
+  const unseen=eligible.filter(q=>!qstats[q.id]||!qstats[q.id].answered);
+  return {due,err,weak,unseen,usable:eligible,review,qstats,errors};
 }
 function uniqueAdd(out,seen,list,max){for(const q of shuffle(list)){if(out.length>=15||max<=0)break;if(seen.has(q.id))continue;seen.add(q.id);out.push(q);max--}}
 function scoreQuestion(q,c){

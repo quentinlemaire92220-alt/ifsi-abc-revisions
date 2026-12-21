@@ -401,7 +401,9 @@ jobs:
 
       - name: Vérifier le retour des QCM par cours V8.30.57
         if: ${{ !cancelled() }}
-        run: node tests/qcm-access-v8357.mjs
+        run: |
+          node tests/qcm-access-v8357.mjs
+          node tests/qcm-series-unique.mjs
 
       - name: Vérifier le préparateur d'annales 2025 sans publication
         if: ${{ !cancelled() }}

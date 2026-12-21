@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8510Change",
+    "date": "2026-12-21",
+    "title": "V8.30.210 — Séries sans répétition",
+    "copy": "Dans les nouvelles séries de Santé mondiale, une question identique n’apparaît qu’une fois. Les favoris et les séries en cours sont conservés.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "C1.1"
+    ]
+  },
+  {
     "id": "v8509Change",
     "date": "2026-12-21",
     "title": "V8.30.209 — Lecture et sauvegarde",

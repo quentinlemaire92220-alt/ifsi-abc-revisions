@@ -99,7 +99,7 @@ function weightedPick(pool,count,x){
 
 function startSmart(){
   if(!Array.isArray(Q)||!Q.length)return alert('Les questions ne sont pas encore chargées.');
-  const x=st();const count=Math.min(n===999?50:n,Q.length);const picked=weightedPick(Q,count,x);
+  const x=st();const count=Math.min(n===999?50:n,Q.length);const picked=weightedPick(window.IFSI_QCM_SERIES?.distinct(Q)??Q,count,x);
   if(!picked.length)return alert('Aucune question disponible.');
   begin(picked);
 }
