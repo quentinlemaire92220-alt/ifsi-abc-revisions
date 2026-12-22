@@ -1,0 +1,219 @@
+{
+  "version": "8.30.212",
+  "scope": "published_pdfs_only",
+  "authorization": "explicit_go_publication",
+  "review": "documentary_review",
+  "digestSha256": "50a9ac4764aa37b8a598869f61b84aff0d711991d18a43055172f97abed8cb80",
+  "documents": [
+    {
+      "courseId": "methodes_travail_reussite",
+      "templateConformance": {
+        "contract": "ifsi_pdf_template_v3",
+        "artifacts": {
+          "sheet": {
+            "path": "assets/revisions-8512/E3_Methodes_de_travail.pdf",
+            "templateId": "communication_written_v5.3_2026-10-24",
+            "templateSha256": "223b163f243373c03d87b8e7b8ec8ffd60a06ab883c40dabfa7a7dbbfe4b30cf",
+            "artifactSha256": "b5d5bc2c59e221d669cafb681d0b63e45d86ffdc2c89dac80f177a759828984a",
+            "pageCount": 7,
+            "status": "owner_accepted",
+            "reviewerRole": "owner",
+            "decision": "explicit_graphic_acceptance",
+            "method": "all_pages_compared_at_100_and_200_percent",
+            "pagesChecked": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "checks": {
+              "MODEL_COMPARISON": "PASS",
+              "BANDS_AND_TYPOGRAPHY": "PASS",
+              "MARGINS_AND_HIERARCHY": "PASS",
+              "COLOR_AND_BOXES": "PASS",
+              "NO_CLIPPING_OR_OVERLAP": "PASS",
+              "READABLE_AT_100_AND_200_PERCENT": "PASS",
+              "STRUCTURE_AND_PAGINATION": "PASS"
+            },
+            "reviewedAt": "2026-12-22T10:45:23+01:00",
+            "privateEvidenceSha256": "8668ec8f330088f502e29fc1477e1b3add3dce7efa948eac59de26f4de3f37da"
+          }
+        }
+      }
+    },
+    {
+      "courseId": "competences_psychosociales",
+      "templateConformance": {
+        "contract": "ifsi_pdf_template_v3",
+        "artifacts": {
+          "sheet": {
+            "path": "assets/revisions-8512/D1_Competences_psychosociales.pdf",
+            "templateId": "communication_written_v5.3_2026-10-24",
+            "templateSha256": "223b163f243373c03d87b8e7b8ec8ffd60a06ab883c40dabfa7a7dbbfe4b30cf",
+            "artifactSha256": "bb4183af7de17c4a4fa34505d88b2c25cfd640d684e7719e5e0f55cc61bf3031",
+            "pageCount": 7,
+            "status": "owner_accepted",
+            "reviewerRole": "owner",
+            "decision": "explicit_graphic_acceptance",
+            "method": "all_pages_compared_at_100_and_200_percent",
+            "pagesChecked": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "checks": {
+              "MODEL_COMPARISON": "PASS",
+              "BANDS_AND_TYPOGRAPHY": "PASS",
+              "MARGINS_AND_HIERARCHY": "PASS",
+              "COLOR_AND_BOXES": "PASS",
+              "NO_CLIPPING_OR_OVERLAP": "PASS",
+              "READABLE_AT_100_AND_200_PERCENT": "PASS",
+              "STRUCTURE_AND_PAGINATION": "PASS"
+            },
+            "reviewedAt": "2026-12-22T10:45:24+01:00",
+            "privateEvidenceSha256": "8668ec8f330088f502e29fc1477e1b3add3dce7efa948eac59de26f4de3f37da"
+          }
+        }
+      }
+    },
+    {
+      "courseId": "vaccination_prs",
+      "templateConformance": {
+        "contract": "ifsi_pdf_template_v3",
+        "artifacts": {
+          "sheet": {
+            "path": "assets/revisions-8512/C1_Vaccination_PRS.pdf",
+            "templateId": "communication_written_v5.3_2026-10-24",
+            "templateSha256": "223b163f243373c03d87b8e7b8ec8ffd60a06ab883c40dabfa7a7dbbfe4b30cf",
+            "artifactSha256": "9091993248d7d5f3735194f5adbe1a2a83b4d436b00b5e9b8ffa8049bce1cf75",
+            "pageCount": 7,
+            "status": "owner_accepted",
+            "reviewerRole": "owner",
+            "decision": "explicit_graphic_acceptance",
+            "method": "all_pages_compared_at_100_and_200_percent",
+            "pagesChecked": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "checks": {
+              "MODEL_COMPARISON": "PASS",
+              "BANDS_AND_TYPOGRAPHY": "PASS",
+              "MARGINS_AND_HIERARCHY": "PASS",
+              "COLOR_AND_BOXES": "PASS",
+              "NO_CLIPPING_OR_OVERLAP": "PASS",
+              "READABLE_AT_100_AND_200_PERCENT": "PASS",
+              "STRUCTURE_AND_PAGINATION": "PASS"
+            },
+            "reviewedAt": "2026-12-22T10:45:25+01:00",
+            "privateEvidenceSha256": "8668ec8f330088f502e29fc1477e1b3add3dce7efa948eac59de26f4de3f37da"
+          }
+        }
+      }
+    },
+    {
+      "courseId": "responsabilite_exercice_professionnel",
+      "templateConformance": {
+        "contract": "ifsi_pdf_template_v3",
+        "artifacts": {
+          "sheet": {
+            "path": "assets/revisions-8512/A2_Responsabilite.pdf",
+            "templateId": "communication_written_v5.3_2026-10-24",
+            "templateSha256": "223b163f243373c03d87b8e7b8ec8ffd60a06ab883c40dabfa7a7dbbfe4b30cf",
+            "artifactSha256": "959b4d269939fcd5d169706d0f2bd11cde7e71f3d255bd4d7f7003ad83badaa6",
+            "pageCount": 21,
+            "status": "owner_accepted",
+            "reviewerRole": "owner",
+            "decision": "explicit_graphic_acceptance",
+            "method": "all_pages_compared_at_100_and_200_percent",
+            "pagesChecked": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "checks": {
+              "MODEL_COMPARISON": "PASS",
+              "BANDS_AND_TYPOGRAPHY": "PASS",
+              "MARGINS_AND_HIERARCHY": "PASS",
+              "COLOR_AND_BOXES": "PASS",
+              "NO_CLIPPING_OR_OVERLAP": "PASS",
+              "READABLE_AT_100_AND_200_PERCENT": "PASS",
+              "STRUCTURE_AND_PAGINATION": "PASS"
+            },
+            "reviewedAt": "2026-12-22T10:45:26+01:00",
+            "privateEvidenceSha256": "8668ec8f330088f502e29fc1477e1b3add3dce7efa948eac59de26f4de3f37da"
+          },
+          "qcm": {
+            "path": "assets/revisions-8512/A2_Responsabilite_46_QCM.pdf",
+            "templateId": "communication_qcm_2026-10-24",
+            "templateSha256": "199f8d4fe7dcefcd76a8be90f097d652c0d1854407c91ce370a9099844e10ec7",
+            "artifactSha256": "a98a55d73101c0b6307c4bfbd8c94f15a7f946918ea5461df4f645398ae8ba2b",
+            "pageCount": 16,
+            "status": "owner_accepted",
+            "reviewerRole": "owner",
+            "decision": "explicit_graphic_acceptance",
+            "method": "all_pages_compared_at_100_and_200_percent",
+            "pagesChecked": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "checks": {
+              "MODEL_COMPARISON": "PASS",
+              "BANDS_AND_TYPOGRAPHY": "PASS",
+              "MARGINS_AND_HIERARCHY": "PASS",
+              "COLOR_AND_BOXES": "PASS",
+              "NO_CLIPPING_OR_OVERLAP": "PASS",
+              "READABLE_AT_100_AND_200_PERCENT": "PASS",
+              "STRUCTURE_AND_PAGINATION": "PASS"
+            },
+            "reviewedAt": "2026-12-22T10:45:28+01:00",
+            "privateEvidenceSha256": "8668ec8f330088f502e29fc1477e1b3add3dce7efa948eac59de26f4de3f37da"
+          }
+        }
+      }
+    }
+  ]
+}

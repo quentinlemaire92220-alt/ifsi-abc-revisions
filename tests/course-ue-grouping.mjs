@@ -83,5 +83,14 @@ assert.equal(hepatitis.additionalDocuments.find(x=>x.type==='flashcards').url,he
 assert.equal(hepatitis.officialSupportUrl,null);
 assert.equal(copy.favoriteUrl,sheets.find(s=>s.courseId===hepatitis.id).url);
 assert.deepEqual(studentSheets.filter(x=>x.accessRestricted).map(x=>x.courseId).sort(),
- ['competences_psychosociales','methodes_travail_reussite','prevention_ias_asepsie','vaccination_prs']);
+ ['prevention_ias_asepsie']);
+for(const id of ['competences_psychosociales','methodes_travail_reussite','vaccination_prs','responsabilite_exercice_professionnel']){
+  const sheet=studentSheets.find(s=>s.courseId===id);
+  assert.equal(sheet.favoriteUrl,sheets.find(s=>s.courseId===id).url);
+  assert.equal(sheet.provisional,false);
+  assert.ok(sheet.url.includes('/assets/revisions-8512/')&&fs.existsSync('assets/'+sheet.url.split('/assets/')[1]));
+  const c=courseById.get(id);
+  assert.equal(c.reviewedDocuments8512,id==='responsabilite_exercice_professionnel'?'sheet_qcm':'sheet');
+  if(c.reviewedDocuments8512==='sheet_qcm')assert.ok(c.qcmPdfUrl.endsWith('A2_Responsabilite_46_QCM.pdf')&&c.qcmPdfQuestionCount===46);
+}
 assert.equal(JSON.stringify(registry),untouched);

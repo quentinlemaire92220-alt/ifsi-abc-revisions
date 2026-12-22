@@ -87,7 +87,7 @@
     badge.type = 'button';
     badge.className = 'v8430-provisional';
     badge.textContent = sourceState(course).badge || (sourceState(course).received ? 'Ressources de révision en relecture' : 'Provisoire');
-    if (sourceState(course).audioOnly) badge.classList.add('v8511-reviewed');
+    if (sourceState(course).audioOnly || sourceState(course).documentsReviewed) badge.classList.add('v8511-reviewed');
     badge.title = statusWhy(course);
     badge.setAttribute('aria-label', badge.textContent + ' — ' + statusWhy(course));
     badge.setAttribute('aria-haspopup', 'dialog');
