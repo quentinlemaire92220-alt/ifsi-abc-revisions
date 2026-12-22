@@ -107,6 +107,24 @@ assert.match(studentPsy.sourceNote,/Nathalie Khatir/);
 assert.doesNotMatch(api.state(studentPsy).note,/à vérifier à l’écoute/);
 for(const id of ['diagnostic_bacteriologie','pharmacologie','systeme_cardiovasculaire'])assert.ok(status(id).reviewPending);
 
+// L’ancienne fiche reste signalée si la transformation du catalogue est absente.
+const cardioId='systeme_cardiovasculaire';
+const classifier=studentContext.window.IFSI_COURSE_CLASSIFICATION;
+const cardio=classifier.studentRegistry({courses:current}).courses.find(c=>c.id===cardioId);
+assert.equal(api.state(cardio).reviewPending,false);
+assert.equal(api.state(cardio).badge,'');
+assert.equal(cardio.qcmPdfQuestionCount,57);
+assert.ok(cardio.qcmPdfUrl.endsWith('/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf'));
+const cardioOriginal=sheets.find(s=>s.courseId===cardioId);
+const cardioSheet=classifier.studentSheet(cardioOriginal);
+assert.equal(cardioSheet.favoriteUrl,cardioOriginal.url);
+assert.equal(cardioSheet.pageCount,17);
+assert.ok(cardioSheet.url.endsWith('/revisions-8516/B1_Cardiovasculaire.pdf'));
+for(const url of [cardioSheet.url,cardio.qcmPdfUrl]){
+ const path='assets/'+url.split('/assets/')[1];
+ assert.equal(readFileSync(path).subarray(0,5).toString(),'%PDF-');
+ assert.ok(read('sw.js').includes('./'+path));
+}
 // Une seconde copie du même support ne rend pas la révision déjà approuvée obsolète.
 const rights=deliveries.find(c=>c.courseId==='droits_patients');
 assert.equal(rights.status,'complete');

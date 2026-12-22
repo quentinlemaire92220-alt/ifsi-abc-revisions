@@ -40,7 +40,17 @@ function load(ref) {
   const bank = qextra.flatMap(path => {
     const rows=current?(fs.existsSync(path)?read(path):[]):showJson(base,path,[]);
     // Old packs predate stable course metadata; only unchanged historical rows may be skipped.
-    return catalogueBanks.includes(path)&&!changed.includes(path)?rows.filter(q=>q.id&&q.courseId):rows;
+    if (!catalogueBanks.includes(path)) return rows;
+    const unlinked = q => !q.id || !q.courseId;
+    if (current && changed.includes(path)) {
+      // A mixed historical bank may contain unrelated rows predating course IDs.
+      // Compare the entire sequence, including multiplicity. Reject any edit,
+      // deletion or addition among those rows before comparing linked items.
+      const legacy = showJson(base,path).filter(unlinked);
+      if (JSON.stringify(legacy) !== JSON.stringify(rows.filter(unlinked)))
+        throw new Error(path+': question sans ID ou courseId ajoutée, modifiée ou supprimée');
+    }
+    return rows.filter(q=>!unlinked(q));
   });
   for (const item of bank) if (!item.id || !item.courseId)
     throw new Error('Question ajoutée sans ID ni courseId dans une banque QCM');

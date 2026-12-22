@@ -181,7 +181,12 @@
      if(course.id==='vih_b13_20261027'&&detail.querySelector('.v8430-provisional'))throw Error('Ancienne réserve VIH affichée');
      var reviewedPrivateOfficial=(course.officialSupport===true||course.nativeSupportAvailable===true||['vih_b13_20261027','responsabilite_exercice_professionnel','diagnostic_bacteriologie','infections_neuro_meningees','organisation_systeme_sante'].includes(course.id))&&!course.officialSupportUrl&&!(course.officialSupportItems||[]).length&&!(course.additionalDocuments||[]).some(function(doc){return doc.type==='official_support'});
      if(course.reviewedDocuments8512){
-       var revisedLinks=detail.querySelectorAll('a[href*="/assets/revisions-8512/"]');
+       var cardio=course.id==='systeme_cardiovasculaire';
+       var revisedLinks=detail.querySelectorAll(cardio?'a[href*="/assets/revisions-8516/"]':'a[href*="/assets/revisions-8512/"]');
+       if(cardio){
+         var filenames=Array.from(revisedLinks,function(a){return new URL(a.href).pathname.split('/').pop()}).sort();
+         if(filenames.join(',')!=='B1_Cardiovasculaire.pdf,B1_Cardiovasculaire_57_QCM.pdf')throw Error('Éditions cardiovasculaires absentes ou dupliquées');
+       }
        if(revisedLinks.length!==(course.reviewedDocuments8512==='sheet_qcm'?2:1))throw Error('Nombre de PDF incorrect pour '+course.id);
      }
      if(reviewedPrivateOfficial){
