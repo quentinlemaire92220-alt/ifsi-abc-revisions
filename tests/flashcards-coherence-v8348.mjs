@@ -50,3 +50,25 @@ for(const c of deck){
   if(m)assert.equal(c.answers.length,4,`Recto/verso incohérent: ${c.front}`);
 }
 console.log(`✅ V8.30.48 : cohérence recto/verso contrôlée sur ${deck.length} cartes de test`);
+
+// QCM et flashcards doivent utiliser les mêmes repères, sans changer les identifiants.
+{
+ const {runtimeDeck:buildVitals}=await import('./flashcards-runtime-fixture.mjs');
+ const active=await buildVitals({allCards:true});
+ for(const [suffix,answers,expected] of [
+   ['007',[1],['≥ 38 °C']],['008',[2],['< 35 °C']],
+   ['022',[0,1],['contraction isovolumétrique puis éjection','relaxation isovolumétrique puis remplissage']],
+   ['024',[0],['PAS ≥ 140 mmHg ou PAD ≥ 90 mmHg, ou les deux']]
+ ]){
+  const qid='v820_vitals_'+suffix;
+  const question=active.questions.find(item=>item.id===qid);
+  const cards=active.deck.filter(item=>item.qid===qid);
+  assert.deepEqual(Array.from(question.answers),answers);
+  assert.equal(cards.length,expected.length);
+  for(const [i,text] of expected.entries()){
+   assert.ok(question.choices[answers[i]].includes(text),qid);
+   assert.ok(cards.some(card=>card.answers.includes(text)),qid);
+  }
+  if(suffix==='007')assert.match(cards[0].front,/fièvre/);
+ }
+}

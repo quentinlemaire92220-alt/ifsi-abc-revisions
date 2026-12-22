@@ -145,3 +145,17 @@ assert.equal(quizLabels(nine).subtitle,'9 questions');
 assert.equal(quizLabels([...nine,{},{}]).subtitle,'10 questions aléatoires parmi 11');
 assert.equal(quizLabels([...nine,{}]).badge,'10 QCM');
 assert.equal(quizLabels([{}]).subtitle,'1 question');
+
+// Les ressources historiques restent accessibles. Chaque réserve désigne une limite précise.
+for(const [id,pattern] of Object.entries({
+  theorie_gestion_symptomes_td:/enregistrement original/,entretien_infirmier:/17 thèmes/,
+  diagnostic_bacteriologie:/deux planches/,infections_neuro_meningees:/ponction lombaire/,
+  ethique_infirmiere:/EHPAD/,parametres_vitaux:/température/,arthrose:/attribution/,
+  chirurgie_orthopedique:/hanche/,pharmacologie:/diaporama original/,
+  administration_medicamenteuse:/neuf questions/,fievre_retour_voyage_paludisme:/destination/
+})){
+ const state=status(id);
+ assert.equal(state.reviewPending,true,id);
+ assert.match(state.note,pattern,id);
+ assert.doesNotMatch(state.badge,/vérifié(?:e|s|es)?$/i);
+}

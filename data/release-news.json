@@ -1,5 +1,17 @@
 [
   {
+    "id": "v8518Change",
+    "date": "2026-12-22",
+    "title": "V8.30.218 — Paramètres vitaux et sources des cours",
+    "copy": "Quatre QCM et cinq flashcards précisent les repères de température, de pression artérielle et du cycle cardiaque. Les notices de onze cours indiquent les limites des sources disponibles.",
+    "type": "app",
+    "badges": [
+      "B3",
+      "QCM",
+      "Flashcards"
+    ]
+  },
+  {
     "id": "v8517Change",
     "date": "2026-12-22",
     "title": "V8.30.217 — QCM et planches de bactériologie",
