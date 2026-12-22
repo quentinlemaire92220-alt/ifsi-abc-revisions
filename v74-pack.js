@@ -14,8 +14,9 @@ const writeJSON74=(k,v)=>progressStorage.setItem(k,JSON.stringify(v));
 const qCourse=q=>q?.course||q?.theme||'';
 const vocals74=()=>window.IFSI_V73?.getVocals?.()||[];
 const vocalState74=()=>window.IFSI_V73?.getState?.()||readJSON74(VOCAL_KEY,{listened:[],favorites:[],lastId:null});
-const qFavs74=()=>new Set(readJSON74(Q_FAV_KEY,[]));
-const docFavs74=()=>new Set(readJSON74(DOC_FAV_KEY,[]));
+const favoriteSet74=items=>new Set(Array.isArray(items)?items.filter(id=>typeof id==='string'):[]);
+const qFavs74=()=>favoriteSet74(readJSON74(Q_FAV_KEY,[]));
+const docFavs74=()=>favoriteSet74(readJSON74(DOC_FAV_KEY,[]));
 const docKey74=(type,url)=>`${type}|${url}`;
 
 // Statuts de présentation limités aux ressources examinées. Aucun lien privé.
@@ -23,30 +24,30 @@ const receivedSourceUpdates74=Object.freeze({
   vih_b13_20261027:'Support officiel reçu. Le rapprochement des révisions reste à vérifier.',
   responsabilite_exercice_professionnel:'Le support officiel a été reçu. La comparaison des ressources du cours et du TD reste à terminer.',
   infections_neuro_meningees:'Support officiel reçu. Les fiches et les QCM restent à comparer au cours.',
-  diagnostic_bacteriologie:'Support officiel reçu. Les ressources de révision restent à comparer au cours.',
+  diagnostic_bacteriologie:'La comparaison des QCM et des infographies avec le support officiel reste à confirmer.',
   organisation_systeme_sante:'Support officiel reçu. Les deux vocaux ont été vérifiés à l’écoute.'
 });
 const resourceReviews74=Object.freeze({
-  roles_missions_ide:['Vocaux vérifiés','Les deux vocaux ont été vérifiés à l’écoute et à partir de la transcription. Le support officiel reste à confirmer.'],
-  organisation_systeme_sante:['Vocaux vérifiés',receivedSourceUpdates74.organisation_systeme_sante],
+  diagnostic_bacteriologie:['Révisions à vérifier',receivedSourceUpdates74.diagnostic_bacteriologie],
+  roles_missions_ide:['','Les deux vocaux ont été vérifiés à l’écoute et à partir de la transcription. Le support officiel reste à confirmer.'],
+  organisation_systeme_sante:['',receivedSourceUpdates74.organisation_systeme_sante],
   theorie_gestion_symptomes_td:['Ressources de révision en relecture','Le support officiel du TD a été comparé à la transcription. La vérification de l’enregistrement original et la validation scientifique finale restent à faire.'],
   entretien_infirmier:['Ressources de révision en relecture','La présentation de la fiche, des QCM et des flashcards a été approuvée. La vérification de l’oral et la relecture scientifique restent à terminer.'],
   fievre_retour_voyage_paludisme:['Provisoire','Les ressources reposent sur les captures et la transcription. Le support officiel complet reste à confirmer.'],
   parametres_vitaux:['Fiche provisoire','La source de la fiche reste à confirmer.'],
-  pharmacologie:['Fiches provisoires','Les fiches reposent sur des captures. Le support complet reste à confirmer.'],
+  pharmacologie:['Fiches provisoires','Les fiches reposent sur des captures du cours. Le diaporama original reste à retrouver.'],
   ethique_infirmiere:['Partie 2 provisoire','Le support référencé ne confirme pas la validation de la fiche de la deuxième partie.'],
   arthrose:['Fiche en relecture','La fiche reste à comparer au support officiel.'],
   chirurgie_orthopedique:['Fiche en relecture','La fiche reste à comparer au support officiel.'],
   droits_patients:['Révisions à vérifier','Les révisions existantes restent à comparer au dernier support reçu.'],
   systeme_cardiovasculaire:['Révisions à vérifier','La concordance des révisions avec le support de la première partie reste à confirmer.'],
-  administration_medicamenteuse:['Sources à vérifier','La provenance des diaporamas et leur concordance avec les ressources restent à confirmer.'],
-  psychometrie:['Vocaux à vérifier','La vérification du contenu parlé des vocaux reste à confirmer.']
+  administration_medicamenteuse:['Sources à vérifier','La provenance des diaporamas et leur concordance avec les ressources restent à confirmer.']
 });
 function sourceState74(course){
   const id=course?.id;
   if(course?.reviewedDocuments8512){
     return {received:true,documentsReviewed:true,audioOnly:false,revised:false,reviewPending:false,
-      badge:course.reviewedDocuments8512==='sheet_qcm'?'Fiche et QCM vérifiés':'Fiche vérifiée',note:course.sourceNote};
+      badge:'',note:course.sourceNote};
   }
   // Les anciennes versions du VIH gardent leur réserve. La révision officielle la remplace.
   const revised=id==='vih_b13_20261027'&&course.primarySheetResourceId==='vih_correction_20261109_sheet'&&course.sourceStatus==='official';
@@ -55,7 +56,7 @@ function sourceState74(course){
     (!!course.officialSupportUrl&&course.officialSupportCoverage!=='partial'));
   const detail=resourceReviews74[id];
   const audioOnly=id==='roles_missions_ide'||id==='organisation_systeme_sante';
-  const badge=detail?.[0]||(receipt?'Ressources de révision en relecture':'');
+  const badge=audioOnly?'':detail?.[0]||(receipt?'Ressources de révision en relecture':'');
   return {received,audioOnly,badge,revised,reviewPending:!audioOnly&&(!!badge||course?.provisional===true),
     note:(id==='fievre_retour_voyage_paludisme'&&course.sourceNote)||detail?.[1]||receipt||String(course?.sourceNote||'')};
 }
@@ -72,7 +73,10 @@ const studentDocumentLabel74=(label,course)=>sourceState74(course).received?Stri
 function addStyles74(){
   if($74('v74css'))return;
   const s=document.createElement('style');s.id='v74css';s.textContent=`
-  .v74-ue-study{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:16px;border:1px solid #c6b3ea;border-radius:16px;background:#f6f1ff;color:inherit;text-decoration:none;min-width:0}.v74-ue-study:focus-visible{outline:3px solid #6941c6;outline-offset:3px}.v74-ue-study>div{flex:1 1 230px;min-width:0}.v74-ue-study strong,.v74-ue-study small{display:block;overflow-wrap:anywhere}.v74-ue-study small{margin-top:5px;line-height:1.45;color:var(--muted)}.v74-ue-study .v74-study-open{padding:10px 14px;border-radius:10px;background:#6941c6;color:white;font-weight:700;min-height:44px;box-sizing:border-box}
+  .v74-ue-study{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:16px;border:1px solid #c6b3ea;border-radius:16px;background:#f6f1ff;color:inherit;text-decoration:none;min-width:0}body.v72-dark #v74CourseGrid .v74-ue-study{background:#302843;border-color:#68558d;color:#faf7ff}
+  body.v72-dark #v74CourseGrid .v74-ue-study small{color:#e2dbee}
+  body.v72-dark #v74CourseGrid .v74-ue-study .v74-study-open{background:#6941c6;color:white}
+  .v74-ue-study:focus-visible{outline:3px solid #6941c6;outline-offset:3px}.v74-ue-study>div{flex:1 1 230px;min-width:0}.v74-ue-study strong,.v74-ue-study small{display:block;overflow-wrap:anywhere}.v74-ue-study small{margin-top:5px;line-height:1.45;color:var(--muted)}.v74-ue-study .v74-study-open{padding:10px 14px;border-radius:10px;background:#6941c6;color:white;font-weight:700;min-height:44px;box-sizing:border-box}
   .app{padding-bottom:130px!important}\n  #v71SearchCard{display:none!important}.v74-search{display:grid;gap:9px}.v74-search-results{display:grid;gap:7px;max-height:460px;overflow:auto}.v74-search-item{display:block;width:100%;border:1px solid var(--line);border-radius:13px;padding:10px 11px;background:var(--card);color:var(--ink);text-align:left;text-decoration:none;cursor:pointer}.v74-search-item .kind{display:inline-block;font-size:10px;font-weight:900;border-radius:999px;padding:3px 7px;margin-right:6px;background:#eee8fb;color:#6941c6}.v74-search-item .sub{font-size:12px;color:var(--muted);margin-top:4px}
   .v74-dashboard{border:1px solid #cfc2ee;background:linear-gradient(135deg,#fff,#f7f3ff)}.v74-dashboard-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:11px}.v74-action{border:1px solid var(--line);border-radius:14px;padding:11px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer}.v74-action b{display:block;margin-bottom:3px}.v74-action .small{line-height:1.3}.v74-action:disabled{opacity:.55;cursor:not-allowed}.v74-priority{margin-top:10px;border-radius:14px;padding:11px;background:#eef9ff;border:1px solid #cae7f5}.v74-priority button{margin-top:8px}
   .v74-course-grid{display:grid;gap:16px}.v74-domain-group{border:1px solid var(--line);border-radius:20px;background:var(--card);overflow:hidden}.v74-domain-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;background:linear-gradient(135deg,#f7f3ff,#eefaf8);border-bottom:1px solid var(--line)}.v74-domain-title{display:flex;align-items:center;gap:10px}.v74-domain-badge{display:inline-flex;align-items:center;justify-content:center;padding:7px 11px;border-radius:999px;background:#6941c6;color:#fff;font-weight:900;font-size:12px}.v74-domain-name{font-weight:900;font-size:16px}.v74-domain-meta{font-size:11px;color:var(--muted);font-weight:800;margin-top:2px}.v74-domain-body{display:grid;gap:12px;padding:12px}.v74-ue-group{display:grid;gap:9px}.v74-ue-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 11px;border-radius:13px;background:#f8f6fc}.v74-ue-title{display:flex;align-items:center;gap:9px}.v74-ue-code{display:inline-flex;align-items:center;justify-content:center;min-width:52px;padding:6px 9px;border-radius:999px;background:#6941c6;color:white;font-weight:900;font-size:12px}.v74-ue-label{font-weight:900;font-size:15px}.v74-ue-count{font-size:11px;color:var(--muted);font-weight:800}.v74-ue-cards{display:grid;gap:9px}.v74-course-card{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--card);cursor:pointer;text-align:left}.v74-course-card:hover{border-color:#bbaae8}.v74-course-card h3{margin:5px 0 8px;font-size:16px}.v74-course-meta{display:flex;gap:6px;flex-wrap:wrap}.v74-pill{font-size:11px;font-weight:800;border-radius:999px;padding:4px 8px;background:#f2eff8;color:#5c3ba7}.v74-pill.ok{background:#eaf8ef;color:#216e3b}.v74-master{height:7px;background:#ede9f3;border-radius:99px;overflow:hidden;margin-top:10px}.v74-master>span{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--p))}
@@ -190,7 +194,16 @@ function renderSearch74(){
 function injectDashboard74(){
   const home=$74('home');if(!home||$74('v74Dashboard'))return;const card=document.createElement('div');card.id='v74Dashboard';card.className='card v74-dashboard';const grid=home.querySelector('.grid');if(grid)grid.insertAdjacentElement('afterend',card);else home.prepend(card);renderDashboard74();
 }
-function favoriteCounts74(){const q=qFavs74().size,v=(vocalState74().favorites||[]).length,d=docFavs74().size;return {q,v,d,total:q+v+d}}
+function favoriteItems74(){
+  const qf=qFavs74(),vf=favoriteSet74(vocalState74()?.favorites),df=docFavs74();
+  const qs=(Array.isArray(Q)?Q:[]).filter(q=>qf.has(q.id)),vs=vocals74().filter(v=>vf.has(v.id)),sheets=(Array.isArray(S)?S:[]).filter(x=>!unavailableSheet74(x)&&df.has(docKey74('sheet',x.favoriteUrl||x.url))&&!x.accessRestricted&&!replacedDocument74(x)),infos=(Array.isArray(I)?I:[]).filter(x=>!x.accessRestricted&&df.has(docKey74('info',x.url)));
+  const total=qs.length+vs.length+sheets.length+infos.length;
+  return {qs,vs,sheets,infos,total};
+}
+function favoriteCounts74(){
+ const {qs,vs,sheets,infos,total}=favoriteItems74();
+ return {q:qs.length,v:vs.length,d:sheets.length+infos.length,total};
+}
 function renderDashboard74(){
   const box=$74('v74Dashboard');if(!box)return;const stats=typeof st==='function'?st():{},errors=(stats.errors||[]).length,resume=readJSON74('ifsiabc_resume_v1',null),vs=vocalState74(),last=vocals74().find(v=>v.id===vs.lastId),fav=favoriteCounts74(),weak=weakestCourse74();
   box.innerHTML=`<div class="row"><div><b style="font-size:18px">🧭 Mon parcours</b><div class="small">Continue là où tu en es ou révise par cours.</div></div><span class="badge">${fav.total} favori${fav.total>1?'s':''}</span></div><div class="v74-dashboard-grid"><button class="v74-action" id="v74ResumeSeries" ${resume?'':'disabled'}><b>▶ Série en cours</b><div class="small">${resume?`Question ${(resume.index||0)+1} / ${(resume.ids||[]).length}`:'Aucune série interrompue'}</div></button><button class="v74-action" id="v74ResumeVocal" ${last?'':'disabled'}><b>🎧 Dernier vocal</b><div class="small">${last?esc74(last.title):'Aucun vocal consulté'}</div></button><button class="v74-action" id="v74Errors" ${errors?'':'disabled'}><b>↻ Erreurs à revoir</b><div class="small">${errors?`${errors} question${errors>1?'s':''}`:'Aucune erreur en attente'}</div></button><button class="v74-action" id="v74Courses"><b>📚 Mes cours</b><div class="small">Fiches, infographies, vocaux et QCM</div></button><button class="v74-action" id="v74Favorites"><b>⭐ Mes favoris</b><div class="small">${fav.q} QCM • ${fav.v} vocaux • ${fav.d} ressources</div></button></div>${weak?`<div class="v74-priority"><b>🎯 À renforcer : ${esc74(weak.course)}</b><div class="small">${weak.rate}% de réussite sur les réponses enregistrées • ${weak.err} erreur${weak.err>1?'s':''} à revoir.</div><button class="btn outline" id="v74WeakOpen">Ouvrir ce cours</button></div>`:''}`;
@@ -307,7 +320,7 @@ function courseQuestionCount74(count){
 }
 function renderCourse74(){
   const box=$74('v74CourseDetail');if(!box||!selectedCourse)return;
-  const d=courseData74(selectedCourse),vf=new Set(vocalState74().favorites||[]),mastery=d.rate??0;
+  const d=courseData74(selectedCourse),vf=favoriteSet74(vocalState74()?.favorites),mastery=d.rate??0;
   const labelOf=x=>String(x?.displayTitle||x?.label||x?.title||'');
   const sheets=[...d.sheets].filter(x=>!unavailableSheet74(x)).sort((a,b)=>Number(!!b.primaryRevision)-Number(!!a.primaryRevision)||labelOf(a).localeCompare(labelOf(b),'fr',{numeric:true,sensitivity:'base'}));
   const infos=[...d.infos].sort((a,b)=>labelOf(a).localeCompare(labelOf(b),'fr',{numeric:true,sensitivity:'base'}));
@@ -345,7 +358,7 @@ function renderCourse74(){
     parts.map(x=>'<a class="btn outline v74-official-part" href="'+esc74(x.url)+'" target="_blank" rel="noopener noreferrer">📄 '+esc74(x.title||'Partie du cours')+' ↗</a>').join('')+'</div>';
   const courseSourceHtml='<div data-reviewed-source="'+reviewedPrivateOfficial+'" class="card v74-resource-block v74-original-support"><div class="row"><b>📚 Support du cours (documents sources)</b></div><div class="small v74-source-status">'+supportStatus+'</div>'+
     (supportSource==='official'?resourceLinks(officialUrl,officialParts,'official'):reviewedPrivateOfficial?'<div class="small">Le support officiel a été reçu. Son original n’est pas partagé dans l’application.</div>':supportSource==='capture'?resourceLinks(captureUrl,captureParts,'capture'):courseMeta.sourceBasis==='course_captures'?'<div class="small">Les documents de révision ci-dessous intègrent les captures retrouvées. Le PDF natif officiel reste à rapprocher.</div>':'<div class="small">Aucun support officiel à ouvrir dans l’application pour ce cours.</div>')+
-    ((receivedOfficial.reviewPending||receivedOfficial.audioOnly||receivedOfficial.documentsReviewed||receivedOfficial.revised)&&receivedOfficial.note?'<div class="small v74-source-review-note">'+esc74(receivedOfficial.note)+'</div>':'')+
+    ((receivedOfficial.reviewPending||receivedOfficial.revised)&&receivedOfficial.note?'<div class="small v74-source-review-note">'+esc74(receivedOfficial.note)+'</div>':'')+
     (supportSource==='official'&&(captureUrl||captureParts.length)?'<details class="v74-source-archive"><summary>📸 Anciennes captures provisoires</summary>'+resourceLinks(captureUrl,captureParts,'capture')+'</details>':'')+
     '</div>';
   const children=(window.IFSI_V741?.getRegistry?.()?.courses||[]).filter(x=>x.parentId===courseMeta.id);
@@ -414,7 +427,7 @@ window.openCourse74=openCourse74;
 function toggleDocFavorite74(key){const f=docFavs74();f.has(key)?f.delete(key):f.add(key);writeJSON74(DOC_FAV_KEY,[...f]);renderDashboard74();renderFavorites74();enhanceResourceCards74()}
 function removeQFavorite74(id){const f=qFavs74();f.delete(id);writeJSON74(Q_FAV_KEY,[...f]);try{fill()}catch{}renderDashboard74();renderFavorites74()}
 function renderFavorites74(){
-  const box=$74('v74FavoritesBody');if(!box)return;const qf=qFavs74(),vf=new Set(vocalState74().favorites||[]),df=docFavs74();const qs=(Array.isArray(Q)?Q:[]).filter(q=>qf.has(q.id)),vs=vocals74().filter(v=>vf.has(v.id)),sheets=(Array.isArray(S)?S:[]).filter(x=>!unavailableSheet74(x)&&df.has(docKey74('sheet',x.favoriteUrl||x.url))&&!replacedDocument74(x)),infos=(Array.isArray(I)?I:[]).filter(x=>df.has(docKey74('info',x.url)));const total=qs.length+vs.length+sheets.length+infos.length;if($74('v74FavTotal'))$74('v74FavTotal').textContent=total;
+  const box=$74('v74FavoritesBody');if(!box)return;const {qs,vs,sheets,infos,total}=favoriteItems74();if($74('v74FavTotal'))$74('v74FavTotal').textContent=total;
   const qhtml=qs.map(q=>`<div class="v74-resource"><b>${esc74(q.question)}</b><div class="small">${esc74(qCourse(q))}${q.number?' • Q'+q.number:''}</div><div class="actions"><button class="btn primary" type="button" data-favqopen="${esc74(q.id)}">▶ Réviser</button><button class="v74-star on" type="button" data-favqremove="${esc74(q.id)}">★</button></div></div>`).join('');
   const vhtml=vs.map(v=>`<div class="v74-resource"><b>${esc74(v.title)}</b><div class="small">${esc74(v.course)} • Vocal ${String(v.number).padStart(2,'0')}</div><div class="actions"><button class="btn primary" type="button" data-favvopen="${esc74(v.id)}">▶ Écouter</button><button class="v74-star on" type="button" data-favvremove="${esc74(v.id)}">★</button></div></div>`).join('');
   box.innerHTML=`<div class="card v74-fav-section"><div class="row"><b>QCM</b><span class="badge">${qs.length}</span></div><div class="v74-fav-list" style="margin-top:8px">${qhtml||'<div class="v74-fav-empty">Aucun QCM favori.</div>'}</div></div><div class="card v74-fav-section"><div class="row"><b>🎧 Vocaux</b><span class="badge">${vs.length}</span></div><div class="v74-fav-list" style="margin-top:8px">${vhtml||'<div class="v74-fav-empty">Aucun vocal favori.</div>'}</div></div><div class="card v74-fav-section"><div class="row"><b>📄 Fiches</b><span class="badge">${sheets.length}</span></div><div class="v74-resource-list">${sheets.length?sheets.map(x=>resourceCard74(x,'sheet')).join(''):'<div class="v74-fav-empty">Aucune fiche favorite.</div>'}</div></div><div class="card v74-fav-section"><div class="row"><b>◫ Infographies</b><span class="badge">${infos.length}</span></div><div class="v74-resource-list">${infos.length?infos.map(x=>resourceCard74(x,'info')).join(''):'<div class="v74-fav-empty">Aucune infographie favorite.</div>'}</div></div>`;
@@ -424,7 +437,30 @@ function showFavorites74(){window.show('favorites74');renderFavorites74()}
 window.showFavorites74=showFavorites74;
 
 function enhanceResourceCards74(){
-  const defs=[['sheetList','sheet',()=>Array.isArray(S)?S:[]],['infoList','info',()=>Array.isArray(I)?I:[]]];for(const [listId,type,get] of defs){const list=$74(listId);if(!list)continue;for(const card of list.querySelectorAll('.sheet')){if(card.querySelector('.v74-docfav'))continue;const a=card.querySelector('a[href]');if(!a)continue;const item=get().find(x=>x.url===a.href||x.url===a.getAttribute('href'));if(!item)continue;const key=docKey74(type,item.favoriteUrl||item.url),b=document.createElement('button');b.type='button';b.className='btn outline full v74-docfav';const on=docFavs74().has(key);b.textContent=on?'★ Retirer des favoris':'☆ Ajouter aux favoris';b.onclick=()=>{toggleDocFavorite74(key);b.textContent=docFavs74().has(key)?'★ Retirer des favoris':'☆ Ajouter aux favoris'};card.appendChild(b)}}
+  const favorites=docFavs74();
+  for(const [listId,type,items] of [['sheetList','sheet',S],['infoList','info',I]]){
+    const list=$74(listId);
+    if(!list||!Array.isArray(items))continue;
+    for(const card of list.querySelectorAll('.sheet')){
+      const a=card.querySelector('a[href]');
+      const item=a&&items.find(x=>x.url===a.href||x.url===a.getAttribute('href'));
+      let button=card.querySelector('.v74-docfav');
+      if(!item){button?.remove();continue}
+      const key=docKey74(type,item.favoriteUrl||item.url);
+      if(!button){
+        button=document.createElement('button');
+        button.type='button';
+        button.className='btn outline full v74-docfav';
+        card.appendChild(button);
+      }
+      button.onclick=()=>toggleDocFavorite74(key);
+      const on=favorites.has(key);
+      if(button.getAttribute('aria-pressed')!==String(on)){
+        button.setAttribute('aria-pressed',String(on));
+        button.textContent=on?'★ Retirer des favoris':'☆ Ajouter aux favoris';
+      }
+    }
+  }
 }
 let resourceRenderPatched74=false;
 function patchResourceRender74(){
@@ -447,6 +483,10 @@ function refreshVisibleCourses74(){
 addStyles74();injectSections74();patchShow74();injectSearch74();injectDashboard74();injectNews74();
 patchResourceRender74();patchFill74();
 window.addEventListener('ifsi:course-resources',refreshVisibleCourses74);
+for(const event of ['ifsi:course-resources','ifsi:v73-ready','ifsi:qcm-load'])window.addEventListener(event,()=>{
+ if($74('v74Dashboard')?.offsetWidth)renderDashboard74();
+ if($74('v74FavoritesBody')?.offsetWidth)renderFavorites74();
+});
 window.addEventListener('ifsi:qcm-load',()=>{
   if(!selectedCourse||$74('course74')?.classList.contains('hidden')||displayedCourseData?.qs.length!==0)return;
   if(displayedQuestionCount!==courseQuestionCount74(0))renderCourse74();

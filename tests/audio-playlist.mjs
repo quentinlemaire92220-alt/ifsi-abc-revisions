@@ -8,7 +8,7 @@ function boot(saved={},mirrors=null){
   const storage=new Map(Object.entries(saved)),nodes=new Map();
   const make=id=>({id,options:[],value:id==='vocalCourse'?'Toutes les matières':'',textContent:'',innerHTML:'',disabled:false,checked:false,currentTime:0,duration:100,paused:true,src:'',dataset:{},classList:{add(){},remove(){},toggle(){},contains(){return true}},querySelectorAll(){return []},querySelector(){return null},setAttribute(){},removeAttribute(name){delete this[name]},load(){this.currentTime=0},pause(){this.paused=true},play(){this.paused=false;return Promise.resolve()},scrollIntoView(){},focus(){}});
   const listeners={};const context={console,Set,Map,JSON,Number,String,Array,Date,Promise,CustomEvent,fetch:async()=>({ok:true,json:async()=>entries}),localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},document:{getElementById:id=>{if(!nodes.has(id))nodes.set(id,make(id));return nodes.get(id)},querySelector:()=>null},window:{IFSI_AUDIO_MIRRORS:mirrors,dispatchEvent(){},addEventListener:(name,fn)=>{(listeners[name]??=[]).push(fn)},matchMedia:()=>({matches:false})},setInterval:()=>0,clearInterval(){}};
-  const instrumented=source.replace('addStyles();injectUI();loadVocals();','').replace('window.IFSI_V73={',`V=${JSON.stringify(entries)};window.test={loadVocals,clearCatalogue:()=>V=[],handleVocalEnded,setAutoplay:value=>playlist.autoplay=value,addPlaylist,editPlaylist,playPlaylist,stepPlaylist,playVocal,clearFinishedPosition,restorePosition,rememberPosition,closePlayer,validState,renderPlaylist,getActive:()=>playlistActive};window.IFSI_V73={`);
+  const instrumented=source.replace('addStyles();injectUI();loadVocals();','').replace('window.IFSI_V73={',`V=${JSON.stringify(entries)};window.test={toggleArray,loadVocals,clearCatalogue:()=>V=[],handleVocalEnded,setAutoplay:value=>playlist.autoplay=value,addPlaylist,editPlaylist,playPlaylist,stepPlaylist,playVocal,clearFinishedPosition,restorePosition,rememberPosition,closePlayer,validState,renderPlaylist,getActive:()=>playlistActive};window.IFSI_V73={`);
   vm.runInNewContext(instrumented,context);
   return {api:context.window.IFSI_V73,test:context.window.test,nodes,storage,listeners};
 }
@@ -59,3 +59,20 @@ protectedState.test.validState();
 assert.deepEqual(Array.from(protectedState.api.getPlaylist().ids),ids);
 assert.ok(protectedState.api.getState().favorites.includes(ids[0]));
 assert.ok(!Array.isArray(protectedState.api.getState().positions));
+
+const initial={
+ ifsiabc_vocals_v1:JSON.stringify({favorites:['absent'],listened:['absent'],lastId:'absent',positions:{absent:55}}),
+ ifsiabc_audio_playlist_v1:JSON.stringify({ids:[ids[0],'absent']})
+};
+const partial=boot(initial);
+partial.test.validState();
+assert.deepEqual(Object.fromEntries(partial.storage),initial);
+assert.deepEqual(Array.from(partial.api.getPlaylist().ids),[ids[0]]);
+partial.test.addPlaylist(ids[1]);
+partial.test.toggleArray('favorites',ids[1]);
+const saved=JSON.parse(partial.storage.get('ifsiabc_vocals_v1'));
+assert.deepEqual(saved.favorites,['absent',ids[1]]);
+assert.deepEqual(saved.listened,['absent']);
+assert.equal(saved.lastId,'absent');
+assert.equal(saved.positions.absent,55);
+assert.deepEqual(JSON.parse(partial.storage.get('ifsiabc_audio_playlist_v1')).ids,[ids[0],'absent',ids[1]]);

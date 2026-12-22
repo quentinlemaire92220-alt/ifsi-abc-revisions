@@ -36,6 +36,10 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
     match = re.search(r'const MEDIA_DIGESTS = (\{.*?\n\});', current_worker, re.S)
     hashes = json.loads(match[1])
     media = {name.removeprefix('./') for name in hashes}
+    # Microscopy plates have integrity metadata, but download only when opened.
+    plates = {str(f.relative_to(candidate)) for f in (candidate / 'assets/anatomy/micro').glob('*.webp')}
+    assert len(plates) == 26 and plates <= media
+    precached = media - plates
     old_build = json.loads((baseline / 'build-meta.json').read_text())['build']
     build = json.loads((candidate / 'build-meta.json').read_text())['build']
     if old_build == build:
@@ -53,7 +57,7 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
         }""")
         register(page, old_build)
         old_assets = set(context.service_workers[0].evaluate('BASE_ASSETS'))
-        changed = {name for name in media if './' + name not in old_assets or
+        changed = {name for name in precached if './' + name not in old_assets or
                    fingerprint((baseline / name).read_bytes()) != hashes['./' + name]}
         if damaged:
             # Reproduce a 503 cached by a legacy worker and a PDF evicted by the browser.
@@ -90,8 +94,27 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
         handler.do_GET = serve
         register(page, build)
         assert sorted(requests) == sorted(changed), requests
-        print(f'Upgrade {old_build} -> {build}: {len(media)-len(changed)}/{len(media)} media reused; '
+        print(f'Upgrade {old_build} -> {build}: {len(precached)-len(changed)}/{len(precached)} media reused; '
               f'{len(requests)} media requests', flush=True)
+
+        # Opening a plate must make exactly one request and cache the approved bytes.
+        def check_plates():
+            actual = page.evaluate("""async paths => {
+                const results = [];
+                for (const path of paths) {
+                    const response = await fetch('/'+path);
+                    if (!response.ok) throw Error(path);
+                    const sum = await crypto.subtle.digest('SHA-256', await response.arrayBuffer());
+                    results.push(btoa(String.fromCharCode(...new Uint8Array(sum))));
+                }
+                return results;
+            }""", sorted(plates))
+            assert actual == [hashes['./'+name] for name in sorted(plates)]
+
+        requests.clear()
+        blocked = precached
+        check_plates()
+        assert sorted(requests) == sorted(plates), requests
 
         def check_thumbnail(expected):
             digest = page.evaluate("""async path => {
@@ -109,6 +132,7 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
         requests.clear()
         check_thumbnail(hashes['./' + THUMBNAIL])
         context.set_offline(True)
+        check_plates()
         check_thumbnail(hashes['./' + THUMBNAIL])
         assert page.evaluate("""async path => {
             const r=await fetch('/'+path,{headers:{Range:'bytes=0-4'}});
@@ -124,7 +148,7 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
         # Keep the URL while changing the bytes in a fixture release. Refuse a corrupted
         # download, keep serving the active release, then retry with the approved bytes.
         next_build = build + '-fixture'
-        other = next(n for n in sorted(media) if n.endswith('.webp') and hashes['./'+n] != hashes['./'+THUMBNAIL])
+        other = next(n for n in sorted(precached) if n.endswith('.webp') and hashes['./'+n] != hashes['./'+THUMBNAIL])
         replacement = (candidate / other).read_bytes()
         next_hashes = {**hashes, './' + THUMBNAIL: fingerprint(replacement)}
         next_worker = current_worker[:match.start(1)] + json.dumps(next_hashes) + current_worker[match.end(1):]
