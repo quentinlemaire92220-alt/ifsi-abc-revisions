@@ -159,3 +159,4 @@ for(const [id,pattern] of Object.entries({
  assert.match(state.note,pattern,id);
  assert.doesNotMatch(state.badge,/vérifié(?:e|s|es)?$/i);
 }
+assert.ok(status('fievre_retour_voyage_paludisme').note.startsWith(course('fievre_retour_voyage_paludisme').sourceNote));

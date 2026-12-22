@@ -33,7 +33,7 @@ const resourceReviews74=Object.freeze({
   organisation_systeme_sante:['',receivedSourceUpdates74.organisation_systeme_sante],
   theorie_gestion_symptomes_td:['Ressources de révision en relecture','La fiche et les exercices reprennent le TD et sa transcription. L’enregistrement original n’a pas pu être comparé à la transcription.'],
   entretien_infirmier:['Ressources de révision en relecture','La présentation des documents a été approuvée. Les 17 thèmes de la fiche ont été rapprochés du support et des deux transcriptions. L’intégralité des échanges oraux reste à confirmer.'],
-  fievre_retour_voyage_paludisme:['Provisoire','Cours du 27/10/2026 sur 50 captures et une transcription. Support officiel attendu. Vérifier les recommandations à jour selon la destination, notamment pour la prévention et le traitement.'],
+  fievre_retour_voyage_paludisme:['Provisoire','Pour la prévention, tenir compte de la destination et des conditions du séjour.'],
   parametres_vitaux:['Fiche provisoire','Les PDF sont issus de la transcription. Pour la température, le cycle cardiaque et l’hypertension, les QCM et flashcards de l’application précisent les anciens repères des PDF. Le support enseignant reste à retrouver.'],
   pharmacologie:['Fiches provisoires','Les fiches reposent sur les captures et les notes disponibles. Les 68 corrigés concordent avec le PDF, mais le diaporama original reste à comparer.'],
   ethique_infirmiere:['Partie 2 provisoire','Le support de la première partie ne couvre pas à lui seul les éthiques du care. Le cas en EHPAD de la deuxième partie reste à rapprocher de sa source.'],
@@ -57,7 +57,8 @@ function sourceState74(course){
   const audioOnly=id==='roles_missions_ide'||id==='organisation_systeme_sante';
   const badge=audioOnly?'':detail?.[0]||(receipt?'Ressources de révision en relecture':'');
   return {received,audioOnly,badge,revised,reviewPending:!audioOnly&&(!!badge||course?.provisional===true),
-    note:detail?.[1]||receipt||String(course?.sourceNote||'')};
+    note:id==='fievre_retour_voyage_paludisme' ? [course?.sourceNote,detail?.[1]].filter(Boolean).join(' ') :
+      detail?.[1]||receipt||String(course?.sourceNote||'')};
 }
 const restrictedPlanche74=url=>/\/(?:1lG-rVWfoUMl9xqP3P2qHCvR-I5fVjjiK|1Xqb-kXAX0flb7hTZnXeqoajHHFu9ZJBo)\/view(?:[?#]|$)/.test(url);
 const replacedDocumentUrls74=new Set([
