@@ -34,13 +34,12 @@ const resourceReviews74=Object.freeze({
   theorie_gestion_symptomes_td:['Ressources de révision en relecture','Le support officiel du TD a été comparé à la transcription. La vérification de l’enregistrement original et la validation scientifique finale restent à faire.'],
   entretien_infirmier:['Ressources de révision en relecture','La présentation de la fiche, des QCM et des flashcards a été approuvée. La vérification de l’oral et la relecture scientifique restent à terminer.'],
   fievre_retour_voyage_paludisme:['Provisoire','Les ressources reposent sur les captures et la transcription. Le support officiel complet reste à confirmer.'],
-  parametres_vitaux:['Fiche provisoire','La source de la fiche reste à confirmer.'],
+  parametres_vitaux:['Fiche provisoire','La fiche repose sur la transcription du cours. La comparaison au support officiel reste à faire.'],
   pharmacologie:['Fiches provisoires','Les fiches reposent sur des captures du cours. Le diaporama original reste à retrouver.'],
   ethique_infirmiere:['Partie 2 provisoire','Le support référencé ne confirme pas la validation de la fiche de la deuxième partie.'],
-  arthrose:['Fiche en relecture','La fiche reste à comparer au support officiel.'],
-  chirurgie_orthopedique:['Fiche en relecture','La fiche reste à comparer au support officiel.'],
-  droits_patients:['Révisions à vérifier','Les révisions existantes restent à comparer au dernier support reçu.'],
-  systeme_cardiovasculaire:['Révisions à vérifier','La concordance des révisions avec le support de la première partie reste à confirmer.'],
+  arthrose:['Fiche provisoire','La fiche repose sur la transcription. Le support officiel est désormais disponible.'],
+  chirurgie_orthopedique:['Fiche provisoire','La fiche repose sur la transcription. Consultez aussi les diapositives du cours sur le suivi après intervention.'],
+  systeme_cardiovasculaire:['Révisions à vérifier','La répartition de la volémie dans la fiche (page 10 du PDF) diffère de celle du diaporama (page 73). Consultez le support officiel pour ce passage.'],
   administration_medicamenteuse:['Sources à vérifier','La provenance des diaporamas et leur concordance avec les ressources restent à confirmer.']
 });
 function sourceState74(course){
@@ -238,6 +237,16 @@ function ueResources74(ue){
 function ueResourcesHtml74(ue){
   return ueResources74(ue).map(r=>`<a class="v74-ue-study" data-ue-resource="${esc74(r.id)}" href="${esc74(r.url)}" target="_blank" rel="noopener noreferrer"><div><strong>${esc74(r.title)}</strong><small>Fiche personnelle · ${esc74(r.pageCount)} pages</small><small>${esc74(r.description)}</small><small>${esc74(r.sourceLimitations)}</small></div><span class="v74-study-open">Ouvrir le recueil ↗</span></a>`).join('');
 }
+function courseQuizLabel74(questions){
+  const count=questions.length;
+  const vocabularyOnly=count>0&&questions.every(q=>!!q.vocabularyTermId);
+  const draw=Math.min(10,count);
+  const unit=draw===1?'question':'questions';
+  return {badge:count+(vocabularyOnly?' QCM de vocabulaire':' QCM'),
+    title:vocabularyOnly?'Réviser le vocabulaire':'Réviser ce cours',
+    subtitle:count>draw?draw+' questions aléatoires parmi '+count:draw+' '+unit,
+    all:vocabularyOnly?'Tous les QCM de vocabulaire':'Tous les QCM du cours'};
+}
 function renderCourses74(){
   const grid=$74('v74CourseGrid');if(!grid)return;
   const term=norm74($74('v74CourseSearch')?.value||'');
@@ -269,7 +278,7 @@ function renderCourses74(){
           const pct=d.rate??0;
           const showHeading=hasSubgroups&&(!i||meta.ue!==ordered[i-1].meta.ue);
           const heading=showHeading?`<h4 class="v74-subgroup" style="grid-column:1/-1;margin:8px 0 0">${esc74(window.IFSI_COURSE_CLASSIFICATION?.label(meta.ue)||meta.ue)}</h4>`:'';
-          return `${heading}<button data-course-ue="${esc74(meta.ue)}" class="v74-course-card" type="button" data-course74="${esc74(c)}"><div class="row"><span class="badge">${!d.qs.length&&d.vs.length&&sourceState74(registryCourse74(c)).audioOnly?d.vs.length+' vocaux':d.qs.length+' QCM'}</span><span class="v74-count">${d.rate===null?'Pas encore testé':d.rate+'%'}</span></div><h3>${esc74(c)}</h3><div class="v74-course-meta"><span class="v74-pill">📄 ${d.sheets.length} fiche${d.sheets.length>1?'s':''}</span><span class="v74-pill ${registryCourse74(c)?.officialSupportUrl?'ok':''}">${registryCourse74(c)?.officialSupportUrl?(registryCourse74(c)?.officialSupportCoverage==='partial'?'📘 Support partiel':'📘 Support officiel'):sourceState74(registryCourse74(c)).received?'📘 Support officiel reçu':registryCourse74(c)?.captureSupportUrl?'📸 Captures provisoires':'📝 Support officiel à confirmer'}</span>${d.sheets.some(x=>x.officialSupport===false)?'<span class="v74-pill" style="background:#f3effb;color:#5f43a3;border-color:#d8cbf2">📝 Notes / captures</span>':''}<span class="v74-pill">◫ ${d.infos.length} info</span>${window.IFSI_VOCAB?.countForCourse?.(courseMeta74(c).id)?`<span class="v74-pill">📘 ${window.IFSI_VOCAB.countForCourse(courseMeta74(c).id)} mots</span>`:''}<span class="v74-pill">🎧 ${d.vs.length} ${d.vs.length>1?'vocaux':'vocal'}</span>${d.err?`<span class="v74-pill">↻ ${d.err} erreur${d.err>1?'s':''}</span>`:''}${d.listenedCount?`<span class="v74-pill ok">✓ ${d.listenedCount}/${d.vs.length} vocaux</span>`:''}</div><div class="v74-master"><span style="width:${pct}%"></span></div></button>`}).join('')}</div>
+          return `${heading}<button data-course-ue="${esc74(meta.ue)}" class="v74-course-card" type="button" data-course74="${esc74(c)}"><div class="row"><span class="badge">${!d.qs.length&&d.vs.length&&sourceState74(registryCourse74(c)).audioOnly?d.vs.length+' vocaux':courseQuizLabel74(d.qs).badge}</span><span class="v74-count">${d.rate===null?'Pas encore testé':d.rate+'%'}</span></div><h3>${esc74(c)}</h3><div class="v74-course-meta"><span class="v74-pill">📄 ${d.sheets.length} fiche${d.sheets.length>1?'s':''}</span><span class="v74-pill ${registryCourse74(c)?.officialSupportUrl?'ok':''}">${registryCourse74(c)?.officialSupportUrl?(registryCourse74(c)?.officialSupportCoverage==='partial'?'📘 Support partiel':'📘 Support officiel'):sourceState74(registryCourse74(c)).received?'📘 Support officiel reçu':registryCourse74(c)?.captureSupportUrl?'📸 Captures provisoires':'📝 Support officiel à confirmer'}</span>${d.sheets.some(x=>x.officialSupport===false)?'<span class="v74-pill" style="background:#f3effb;color:#5f43a3;border-color:#d8cbf2">📝 Notes / captures</span>':''}<span class="v74-pill">◫ ${d.infos.length} info</span>${window.IFSI_VOCAB?.countForCourse?.(courseMeta74(c).id)?`<span class="v74-pill">📘 ${window.IFSI_VOCAB.countForCourse(courseMeta74(c).id)} mots</span>`:''}<span class="v74-pill">🎧 ${d.vs.length} ${d.vs.length>1?'vocaux':'vocal'}</span>${d.err?`<span class="v74-pill">↻ ${d.err} erreur${d.err>1?'s':''}</span>`:''}${d.listenedCount?`<span class="v74-pill ok">✓ ${d.listenedCount}/${d.vs.length} vocaux</span>`:''}</div><div class="v74-master"><span style="width:${pct}%"></span></div></button>`}).join('')}</div>
       </div>`}).join('')}</div>
     </section>`
   }).join('')||'<div class="card small">Aucun cours trouvé.</div>';
@@ -326,6 +335,7 @@ function renderCourse74(){
   const infos=[...d.infos].sort((a,b)=>labelOf(a).localeCompare(labelOf(b),'fr',{numeric:true,sensitivity:'base'}));
   const courseMeta=registryCourse74(selectedCourse)||{};
   displayedCourseData=d;
+  const quizLabel=courseQuizLabel74(d.qs);
   displayedQuestionCount=courseQuestionCount74(d.qs.length);
   displayedCourseMeta=courseMeta;
   // Documents et archives déjà référencés sur Drive ou sur le site de l'application.
@@ -400,7 +410,7 @@ function renderCourse74(){
   const downloadCards74=approvedDownloads74.map(x=>'<div class="v74-resource"><b>'+esc74(x.label)+'</b><div class="actions"><a class="btn primary" href="./'+esc74(x.path)+'" download>Télécharger le ZIP</a></div></div>').join('');
   box.innerHTML=`<div class="card v74-course-head"><button class="btn outline v74-back" id="v74BackCourses">← Mes cours</button><div class="row"><div><div class="small">COURS</div><h2>${esc74(d.course)}</h2></div><span class="badge">${displayedQuestionCount}</span></div><div class="v74-course-meta"><span class="v74-pill">${d.seen}/${d.qs.length} questions vues</span><span class="v74-pill">${d.rate===null?'Pas encore de score':d.rate+'% réussite'}</span><span class="v74-pill">${d.err} erreur${d.err>1?'s':''}</span>${d.vs.length?`<span class="v74-pill ok">🎧 ${d.listenedCount}/${d.vs.length} écoutés</span>`:''}</div><div class="v74-master"><span style="width:${mastery}%"></span></div></div>
   ${downloadCards74?`<div class="card v74-resource-block v74-approved-downloads"><div class="row"><b>📦 Ressources à télécharger</b></div><div class="v74-resource-list">${downloadCards74}</div></div>`:''}
-  ${d.qs.length||qcmPdfCards?`<div class="card v74-resource-block v74-qcm-section"><div class="row"><b>🧠 QCM</b></div>${d.qs.length?`<div class="v74-course-actions"><button class="btn primary" id="v74Course10"><b>▶ Réviser ce cours</b><small>10 questions aléatoires parmi ${d.qs.length}</small></button><button class="btn secondary" id="v74CourseAll"><b>📚 Tous les QCM du cours</b><small>${d.qs.length} questions</small></button></div>`:''}${qcmPdfCards?`<div class="v74-resource-list">${qcmPdfCards}</div>`:''}</div>`:''}
+  ${d.qs.length||qcmPdfCards?`<div class="card v74-resource-block v74-qcm-section"><div class="row"><b>🧠 QCM</b></div>${d.qs.length?`<div class="v74-course-actions"><button class="btn primary" id="v74Course10"><b>▶ ${quizLabel.title}</b><small>${quizLabel.subtitle}</small></button><button class="btn secondary" id="v74CourseAll"><b>📚 ${quizLabel.all}</b><small>${d.qs.length} question${d.qs.length===1?"":"s"}</small></button></div>`:''}${qcmPdfCards?`<div class="v74-resource-list">${qcmPdfCards}</div>`:''}</div>`:''}
   ${courseSourceHtml}
   ${childSupportHtml}
   ${extraDocs?`<div class="card v74-resource-block"><div class="row"><b>📚 Documents du cours</b></div><div class="v74-resource-list">${extraDocs}</div></div>`:''}

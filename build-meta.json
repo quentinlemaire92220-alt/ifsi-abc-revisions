@@ -1,6 +1,6 @@
 {
-  "version": "8.30.213",
-  "build": "8513",
+  "version": "8.30.214",
+  "build": "8514",
   "releasedAt": "2026-12-22",
-  "summary": "Les planches de microscopie s’ouvrent directement dans l’application. Le recueil B2 est lisible en mode sombre et les favoris audio sont préservés en cas de chargement partiel."
+  "summary": "Les cours qui proposent uniquement des QCM de vocabulaire le précisent. Les séries courtes affichent le nombre réel de questions. Les alertes de plusieurs cours ont été revues."
 }

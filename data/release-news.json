@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8514Change",
+    "date": "2026-12-22",
+    "title": "V8.30.214 — Cours et questions de vocabulaire",
+    "copy": "Les cours qui proposent uniquement des QCM de vocabulaire le précisent. Les séries courtes affichent le nombre réel de questions. Les alertes de plusieurs cours ont été revues.",
+    "type": "app",
+    "badges": [
+      "Cours",
+      "QCM"
+    ]
+  },
+  {
     "id": "v8513Change",
     "date": "2026-12-22",
     "title": "V8.30.213 — Atlas et favoris",

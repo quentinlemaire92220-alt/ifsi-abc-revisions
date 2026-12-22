@@ -106,3 +106,24 @@ assert.match(current.find(c=>c.id==='psychometrie').sourceNote,/à vérifier à 
 assert.match(studentPsy.sourceNote,/Nathalie Khatir/);
 assert.doesNotMatch(api.state(studentPsy).note,/à vérifier à l’écoute/);
 for(const id of ['diagnostic_bacteriologie','pharmacologie','systeme_cardiovasculaire'])assert.ok(status(id).reviewPending);
+
+// Une seconde copie du même support ne rend pas la révision déjà approuvée obsolète.
+const rights=deliveries.find(c=>c.courseId==='droits_patients');
+assert.equal(rights.status,'complete');
+assert.equal(rights.validated,true);
+assert.deepEqual(rights.blockers,[]);
+assert.equal(rights.pedagogicalNonRegression.decision,'full_review_recorded');
+assert.equal(rights.pedagogicalNonRegression.sourceCoverage,'complete');
+assert.ok(current.find(c=>c.id===rights.courseId).officialSupportUrl.includes('/'+rights.supportDriveId+'/'));
+assert.equal((await import('node:crypto')).createHash('sha256').update(readFileSync(rights.publicArtifacts.sheet.path)).digest('hex'),rights.pedagogicalNonRegression.sheetSha256);
+assert.equal(status(rights.courseId).reviewPending,false);
+assert.equal(status(rights.courseId).badge,'');
+for(const id of ['arthrose','chirurgie_orthopedique','parametres_vitaux'])assert.ok(status(id).reviewPending);
+
+const quizLabels=runInNewContext(source.slice(source.indexOf('function courseQuizLabel74('),source.indexOf('function renderCourses74('))+'courseQuizLabel74');
+const nine=Array.from({length:9},(_,i)=>({vocabularyTermId:'v'+i}));
+assert.equal(quizLabels(nine).badge,'9 QCM de vocabulaire');
+assert.equal(quizLabels(nine).subtitle,'9 questions');
+assert.equal(quizLabels([...nine,{},{}]).subtitle,'10 questions aléatoires parmi 11');
+assert.equal(quizLabels([...nine,{}]).badge,'10 QCM');
+assert.equal(quizLabels([{}]).subtitle,'1 question');
