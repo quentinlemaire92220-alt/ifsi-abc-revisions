@@ -59,7 +59,7 @@
     });
   }
   function isProvisional(course) {
-    return !!course && (course.provisional === true ||
+    return !!course && (!!sourceState(course).badge || course.provisional === true ||
       /^provisional/i.test(String(course.sourceStatus || '')) ||
       /\bPROVISOIRE\b/i.test(String(course.label || '')));
   }
@@ -71,6 +71,7 @@
   }
   function statusWhy(course) {
     var state = sourceState(course);
+    if (state.badge && state.note) return state.note;
     if (state.received) return state.note || 'Support officiel reçu ; relecture des ressources encore en cours.';
     if (!course) return 'Support officiel complet non confirmé.';
     if (course.officialSupportUrl && course.officialSupportCoverage === 'partial')
@@ -85,9 +86,10 @@
     var badge = document.createElement('button');
     badge.type = 'button';
     badge.className = 'v8430-provisional';
-    badge.textContent = sourceState(course).received ? 'Ressources de révision en relecture' : 'Provisoire';
+    badge.textContent = sourceState(course).badge || (sourceState(course).received ? 'Ressources de révision en relecture' : 'Provisoire');
+    if (sourceState(course).audioOnly) badge.classList.add('v8511-reviewed');
     badge.title = statusWhy(course);
-    badge.setAttribute('aria-label', (sourceState(course).received ? 'Relecture des ressources de révision : ' : 'Cours provisoire : ') + statusWhy(course));
+    badge.setAttribute('aria-label', badge.textContent + ' — ' + statusWhy(course));
     badge.setAttribute('aria-haspopup', 'dialog');
     badge.addEventListener('click', function (event) {
       event.stopPropagation();
@@ -164,7 +166,7 @@
       }});
       document.body.appendChild(dialog);
     }
-    dialog.querySelector('#v8431ProvisionalTitle').textContent = sourceState(course).received ? 'Pourquoi ces ressources sont-elles en relecture ?' : 'Pourquoi ce cours est provisoire ?';
+    dialog.querySelector('#v8431ProvisionalTitle').textContent = sourceState(course).badge || (sourceState(course).received ? 'Pourquoi ces ressources sont-elles en relecture ?' : 'Pourquoi ce cours est provisoire ?');
     dialog.querySelector('.v8431-dialog-course').textContent = cleanTitle(course.label);
     dialog.querySelector('#v8431ProvisionalReason').textContent = statusWhy(course);
     var sources = dialog.querySelector('#v8431ProvisionalSources');
@@ -514,6 +516,8 @@
   #v74CourseDetail .mku-progress .v74-course-meta{margin:5px 0;gap:5px}
   #v74CourseDetail .v8430-course-status{margin:10px 0 3px}
   .v8430-provisional{background:#fff0d8!important;color:#99500d!important;border-color:#f4d3a3!important;border-radius:9px!important;font-weight:650!important}
+  body #v74CourseGrid .v8430-provisional.v8511-reviewed,body #v74CourseDetail .v8430-provisional.v8511-reviewed{background:#e2f5ee!important;color:#145843!important;border-color:#a4d5c2!important}
+  body.v72-dark #v74CourseGrid .v8430-provisional.v8511-reviewed,body.v72-dark #v74CourseDetail .v8430-provisional.v8511-reviewed{background:#163e35!important;color:#c6fae8!important;border-color:#488f79!important}
   .v8430-provisional::after{content:' ⓘ';font-size:13px;margin-left:6px}
   #v74CourseDetail .v8430-provisional{font-size:11px;padding:3px 9px;min-height:32px}
   #v74CourseDetail .mku-resources-title{display:flex;gap:9px;align-items:center;margin:10px 0 12px;font-size:17px;color:#19143f}
@@ -596,7 +600,7 @@
   function classify(block){
     var heading=block.querySelector(':scope > .row b');var text=fold(heading?.textContent);
     if(block.classList.contains('v74-approved-downloads'))return {key:'downloads',n:'+',color:'#6b9aba',bg:'#e0f0f6',sub:'Scripts de révision et lot complet à télécharger.'};
-    if(block.classList.contains('v74-original-support'))return {key:'support',n:1,color:'#a17bd6',bg:'#e9dbff',sub:'Le support officiel du cours.'};
+    if(block.classList.contains('v74-original-support'))return {key:'support',n:1,color:'#a17bd6',bg:'#e9dbff',sub:block.querySelector('.v74-source-status')?.textContent||'Sources du cours.'};
     if(block.classList.contains('v74-child-supports'))return {key:'parts',n:1,color:'#a17bd6',bg:'#e9dbff',sub:'Les documents officiels par sous-cours.'};
     if(text.includes('fiches de revision'))return {key:'revision',n:2,color:'#49ac94',bg:'#d9f2ea',sub:'L’essentiel à retenir.'};
     if(block.classList.contains('v74-qcm-section'))return {key:'quiz',n:3,color:'#ee7094',bg:'#ffe0e9',sub:'Testez vos connaissances.'};
