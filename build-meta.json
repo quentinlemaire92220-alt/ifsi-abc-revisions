@@ -1,6 +1,6 @@
 {
-  "version": "8.30.212",
-  "build": "8512",
+  "version": "8.30.213",
+  "build": "8513",
   "releasedAt": "2026-12-22",
-  "summary": "Les fiches de méthodes de travail, compétences psychosociales, vaccination et responsabilité sont disponibles. En A2, retrouvez aussi les 46 QCM corrigés en PDF."
+  "summary": "Les planches de microscopie s’ouvrent directement dans l’application. Le recueil B2 est lisible en mode sombre et les favoris audio sont préservés en cas de chargement partiel."
 }

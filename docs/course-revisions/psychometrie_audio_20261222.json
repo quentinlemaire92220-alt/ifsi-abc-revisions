@@ -1,0 +1,19 @@
+{
+  "courseId": "psychometrie",
+  "date": "2026-12-22",
+  "scope": "vocals",
+  "status": "owner_approved",
+  "artifactSha256s": {
+    "psychometrie_vocal_01": "bf9d26d5b5f0500f231296dd3c6ed6797c8087c0354c37862772476a205a5363",
+    "psychometrie_vocal_02": "a4e44ceba2eb46868d7f2941c6470c787dcb772d26dbbed79af79e517cd5199a",
+    "psychometrie_vocal_03": "11d5a9074b25e7f46c2530b17c6f715a52823d4af8d4c53ee78f7437bfe5b791",
+    "psychometrie_vocal_04": "c6fef4c85c4e427dd541ec4bc8b225f44676980cdfe7fb0c95eb944846d95209",
+    "psychometrie_vocal_05": "56fd6abb125abb0cf8a4aa15094faad7ff4a97ae9dd0e8bb796f7b7657fa577c",
+    "psychometrie_vocal_06": "aa0b1655140212affc6289ec23c40d9b1356f24d6201ab3a1a9c0de46b67de1f",
+    "psychometrie_vocal_07": "3e1ebe7120c399e034b6227c54b3e112f76abc1a16e77cbe3f2dd9207c8b7502",
+    "psychometrie_vocal_08": "bd14eb4de7c76463ee15a6263c296116d50c3574c7940e6cbab4441b800b635f",
+    "psychometrie_vocal_09": "a03526060df8326a657e180ea3ef03cb0077180bc1d9185e8233f634987133c8",
+    "psychometrie_vocal_10": "ee7aa1cc4fd8947b4896ee81ba936b18afce1fca110f22af0debacdc44bf3e03",
+    "psychometrie_vocal_11": "3b25445534987e6ff3fb5b7487ded12e212f24281e313d6b483dcea3e5fc7776"
+  }
+}

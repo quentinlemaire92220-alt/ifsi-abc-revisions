@@ -1,5 +1,5 @@
 {
-  "version": "8.30.212",
+  "version": "8.30.213",
   "courses": [
     {
       "id": "biomolecules",
@@ -4181,7 +4181,7 @@
       "nativeSupportAvailable": true,
       "provisional": false,
       "sourceStatus": "official",
-      "sourceNote": "Cours personnel construit à partir du support officiel de Nathalie Khatir (2026), complété par les explications du cours. Les limites de cotation présentées sont explicitées. Les vocaux sont vérifiés techniquement ; leur contenu parlé reste à vérifier à l’écoute.",
+      "sourceNote": "Cours personnel construit à partir du support officiel de Nathalie Khatir (2026), complété par les explications du cours. Les limites de cotation présentées sont explicitées.",
       "primarySheetResourceId": "psychometrie_fiche_20261112",
       "canonicalQuestionIds": [
         "PSYM-Q001",

@@ -75,7 +75,7 @@ for(const c of current.filter(c=>api.state(c).audioOnly)){
   const lot=deliveries.find(l=>l.courseId===c.id);
   assert.equal(lot.publicationApproval.scope,'audio_only');
   assert.equal(api.state(c).received,lot.sourceBasis.nativeSupportAvailable);
-  assert.equal(api.state(c).badge,'Vocaux vérifiés');
+  assert.equal(api.state(c).badge,'');
   assert.equal(tracks.filter(v=>v.courseId===c.id).length,2);
   assert.equal(reviewed.filter(v=>v.courseId===c.id).length,2);
 }
@@ -87,3 +87,17 @@ assert.equal(plates.length,2);
 assert.ok(plates.every(d=>/^Planche anatomique/.test(d.label)));
 assert.ok(source.includes('=>restrictedPlanche74(url)'));
 assert.equal(restricted('https://drive.google.com/file/d/autre/view'),false);
+
+// Décision ultérieure du propriétaire, limitée aux onze fichiers du lot initial.
+const approval=JSON.parse(read('docs/course-revisions/psychometrie_audio_20261222.json'));
+const lotPsy=deliveries.find(c=>c.courseId===approval.courseId);
+assert.equal(approval.status,'owner_approved');
+assert.equal(approval.scope,'vocals');
+assert.deepEqual(approval.artifactSha256s,lotPsy.audioOwnerReview.artifactSha256s);
+const idsPsy=tracks.filter(x=>x.courseId==='psychometrie').map(x=>x.id);
+assert.equal(idsPsy.length,11);
+assert.deepEqual(idsPsy.sort(),Object.keys(approval.artifactSha256s).sort());
+assert.equal(status('psychometrie').reviewPending,false);
+assert.equal(status('psychometrie').badge,'');
+assert.doesNotMatch(status('psychometrie').note,/à vérifier à l’écoute/);
+for(const id of ['diagnostic_bacteriologie','pharmacologie','systeme_cardiovasculaire'])assert.ok(status(id).reviewPending);

@@ -94,10 +94,27 @@ async function testViewport(width,height){
    assert.fail('Banque QCM et navigation indisponibles après '+navigationType);
   }
   await waitForBank('navigate');
+  const atlas=await cmd('Runtime.evaluate',{expression:`(async()=>{
+    IFSI_V82.showAnatomy();
+    const images=IFSI_V8318.atlas().map(d=>new URL(d.src,location.href));
+    const sizes=await Promise.all(images.map(async url=>{
+      if(url.origin!==location.origin)return 0;
+      const response=await fetch(url);
+      const image=await createImageBitmap(await response.blob());
+      const size=image.width;image.close();return size;
+    }));
+    return [sizes.filter(Boolean).length,document.getElementById('v82AnatomyBody').textContent.includes('ATLAS PROVISOIRE'),IFSI_V741.resourcesForCourse('systeme_reproducteur').questions.length];
+  })()`,awaitPromise:true,returnByValue:true});
+  console.log('Atlas',atlas.result?.value,atlas.exceptionDetails?.text);
+  assert.equal(atlas.result?.value?.[0],26);
+  assert.equal(atlas.result.value[1],false);
+  assert.ok(atlas.result.value[2]>0);
   if(width===390){
    offline=true;
    await cmd('Page.reload');
    await waitForBank('reload');
+   const cached=await cmd('Runtime.evaluate',{expression:`Promise.all(IFSI_V8318.atlas().map(async d=>(await fetch(d.src)).ok))`,awaitPromise:true,returnByValue:true});
+   assert.deepEqual(cached.result.value,Array(26).fill(true),'Planches déjà consultées indisponibles hors ligne');
    assert.deepEqual(blockedStartupRequests,[],'Le redémarrage a attendu le réseau pour une ressource installée');
    clean+=' • premier lancement sans rechargement, redémarrage hors ligne avec QCM complets';
   }

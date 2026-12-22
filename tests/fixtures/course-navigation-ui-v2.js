@@ -59,6 +59,7 @@
     });
   }
   function isProvisional(course) {
+    if (sourceState(course).audioOnly || sourceState(course).documentsReviewed) return false;
     return !!course && (!!sourceState(course).badge || course.provisional === true ||
       /^provisional/i.test(String(course.sourceStatus || '')) ||
       /\bPROVISOIRE\b/i.test(String(course.label || '')));
@@ -87,7 +88,6 @@
     badge.type = 'button';
     badge.className = 'v8430-provisional';
     badge.textContent = sourceState(course).badge || (sourceState(course).received ? 'Ressources de révision en relecture' : 'Provisoire');
-    if (sourceState(course).audioOnly || sourceState(course).documentsReviewed) badge.classList.add('v8511-reviewed');
     badge.title = statusWhy(course);
     badge.setAttribute('aria-label', badge.textContent + ' — ' + statusWhy(course));
     badge.setAttribute('aria-haspopup', 'dialog');
@@ -516,8 +516,6 @@
   #v74CourseDetail .mku-progress .v74-course-meta{margin:5px 0;gap:5px}
   #v74CourseDetail .v8430-course-status{margin:10px 0 3px}
   .v8430-provisional{background:#fff0d8!important;color:#99500d!important;border-color:#f4d3a3!important;border-radius:9px!important;font-weight:650!important}
-  body #v74CourseGrid .v8430-provisional.v8511-reviewed,body #v74CourseDetail .v8430-provisional.v8511-reviewed{background:#e2f5ee!important;color:#145843!important;border-color:#a4d5c2!important}
-  body.v72-dark #v74CourseGrid .v8430-provisional.v8511-reviewed,body.v72-dark #v74CourseDetail .v8430-provisional.v8511-reviewed{background:#163e35!important;color:#c6fae8!important;border-color:#488f79!important}
   .v8430-provisional::after{content:' ⓘ';font-size:13px;margin-left:6px}
   #v74CourseDetail .v8430-provisional{font-size:11px;padding:3px 9px;min-height:32px}
   #v74CourseDetail .mku-resources-title{display:flex;gap:9px;align-items:center;margin:10px 0 12px;font-size:17px;color:#19143f}
@@ -584,7 +582,7 @@
   body.v72-dark #v74CourseDetail .mku-path>summary,body.v72-dark #v74CourseDetail .mku-number,body.v72-dark #v74CourseGrid .mku-code{background:#3a2c50;color:#d9c3ff}
   body.v72-dark #v74CourseDetail .mku-primary .mku-number{background:#9566ce;color:white}
   body.v72-dark #v74CourseGrid .mku-thumbnail{background:#3a2c50}
-  body.v72-dark #v74CourseGrid .v8433-card-actions .v74-tile-support{background:transparent;border:0;color:#d9c3ff}
+  body.v72-dark #v74CourseGrid .v8433-card-actions .btn,body.v72-dark #v74CourseGrid .v8433-card-actions .v74-tile-support{background:transparent;border:0;color:#d9c3ff}
   @media(min-width:800px){#v74CourseDetail{padding-top:12px}#v74CourseDetail .mku-toggle{padding:14px 20px;grid-template-columns:28px 54px minmax(0,1fr) 20px;gap:16px;min-height:90px}#v74CourseDetail .mku-copy b{font-size:16px}#v74CourseDetail .mku-subtitle{font-size:12px}#v74CourseDetail .mku-panel{padding:0 22px 18px}#v74CourseDetail .v74-course-head h2{font-size:29px}}
   @media(max-width:690px){#v74CourseGrid .v8433-card-actions .btn,#v74CourseGrid .v8433-card-actions .v74-tile-support,#v74CourseGrid .v8433-card-actions .v8430-provisional,#v74CourseGrid .mku-card-info>summary{min-height:44px!important}#v74CourseGrid .mku-card-info:not([open]){width:44px}#v74CourseDetail .v74-back{min-height:44px}#v74CourseDetail .mku-path>summary,#v74CourseDetail .mku-progress>summary,#v74CourseDetail .v8430-provisional{min-height:36px}}
   `;

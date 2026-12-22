@@ -16,10 +16,11 @@ const QUESTION_REWRITES={
   }
 };
 
-function readFavs(){try{return new Set(JSON.parse(localStorage.getItem(FAV_KEY)||'[]'))}catch{return new Set()}}
-function writeFavs(set){localStorage.setItem(FAV_KEY,JSON.stringify([...set]))}
-function getResume(){try{return JSON.parse(localStorage.getItem(RESUME_KEY)||'null')}catch{return null}}
-function setResume(v){if(v)localStorage.setItem(RESUME_KEY,JSON.stringify(v));else localStorage.removeItem(RESUME_KEY)}
+const progressStoreV9=()=>window.IFSI_PROGRESS_STORAGE||globalThis.localStorage;
+function readFavs(){try{const ids=JSON.parse(progressStoreV9().getItem(FAV_KEY)||'[]');return new Set(Array.isArray(ids)?ids:[])}catch{return new Set()}}
+function writeFavs(set){try{progressStoreV9().setItem(FAV_KEY,JSON.stringify([...set]))}catch{}}
+function getResume(){try{return JSON.parse(progressStoreV9().getItem(RESUME_KEY)||'null')}catch{return null}}
+function setResume(v){try{if(v)progressStoreV9().setItem(RESUME_KEY,JSON.stringify(v));else progressStoreV9().removeItem(RESUME_KEY)}catch{}}
 function answerLetters(arr){return (arr||[]).map(j=>'ABCDE'[j]).filter(Boolean).join(', ')||'Aucune'}
 function cleanQuestionPrompt(text){
   const cleaned=String(text||'')

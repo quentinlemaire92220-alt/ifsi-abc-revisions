@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8513Change",
+    "date": "2026-12-22",
+    "title": "V8.30.213 — Atlas et favoris",
+    "copy": "Les planches de microscopie s’ouvrent directement dans l’application. Le recueil B2 est lisible en mode sombre et les favoris audio sont préservés en cas de chargement partiel.",
+    "type": "app",
+    "badges": [
+      "Cours",
+      "Vocaux"
+    ]
+  },
+  {
     "id": "v8512Change",
     "date": "2026-12-22",
     "title": "V8.30.212 — Quatre fiches et un QCM corrigé",

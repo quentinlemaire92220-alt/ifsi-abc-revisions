@@ -8,7 +8,10 @@ const source=fs.readFileSync(workerPath,'utf8');
 const assets=source.match(/const BASE_ASSETS=(\[.*?\]);/s);
 assert.ok(assets,'Liste de précache introuvable');
 const digests={};
-for(const name of vm.runInNewContext(assets[1],Object.create(null))){
+// Les grandes planches sont mises en cache à la consultation, hors précache.
+const folder='./assets/anatomy/micro/';
+const onDemand=fs.readdirSync(folder).filter(name=>name.endsWith('.webp')).sort().map(name=>folder+name);
+for(const name of [...onDemand,...vm.runInNewContext(assets[1],Object.create(null))]){
   if(/\.(pdf|png|jpe?g|webp|svg|gif|avif)$/i.test(name)){
     digests[name]=createHash('sha256').update(fs.readFileSync(name)).digest('base64');
   }

@@ -9,7 +9,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const readJSON=(k,d)=>{try{return JSON.parse(progressStorage.getItem(k)||JSON.stringify(d))}catch{return d}};
 const writeJSON=(k,v)=>progressStorage.setItem(k,JSON.stringify(v));
 const isExam=()=>new URLSearchParams(location.search).get('testschema')!=='1'&&progressStorage.getItem('ifsiabc_v7_mode')==='exam';
-const favs=()=>new Set(readJSON(K.favs,[]));
+const favs=()=>{const ids=readJSON(K.favs,[]);return new Set(Array.isArray(ids)?ids:[])};
 const currentQ=()=>{try{return session?.[i]||null}catch{return null}};
 function fixKnownContent72(){if(!Array.isArray(Q))return false;const q=Q.find(x=>x?.id==='homeostasie_070');if(!q)return false;q.question='Quels éléments concluent correctement les dernières diapositives ?';q.choices=['Une kaliémie anormale permet à elle seule de connaître sans examen supplémentaire toute la cause.','Tous les mécanismes homéostatiques restent nécessairement aussi efficaces avec l’âge.','Un défaut d’élimination rénale peut contribuer à une hyperkaliémie.','Hypokaliémie et hyperkaliémie peuvent être associées à des troubles cardiaques.','Un déséquilibre homéostatique peut s’accompagner de pathologies.'];q.answers=[2,3,4];q.explanation='Le cours relie les troubles du potassium aux troubles cardiaques et conclut sur les risques des déséquilibres, sans diagnostic automatique. (Support : diapo(s) 90–91.)';return true;}
 
