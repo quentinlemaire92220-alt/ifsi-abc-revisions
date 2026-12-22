@@ -51,7 +51,22 @@ for(const name of files){
       const trimFooter=text=>text.split('IFSI - Domaine B | QCM PROVISOIRE - Paramètres vitaux Page ')[0];
       assert.deepEqual([...item.answers],original.answers);
       assert.deepEqual([...item.choices],original.choices.map(trimFooter));
-      assert.equal(item.explanation,trimFooter(original.explanation));
+      const exp=trimFooter(original.explanation);
+      assert.equal(item.explanation,item.id==='v820_vitals_050'?exp.split(' NOTE PROVISOIRE Ce QCM a été construit')[0]:exp);
+      if(item.id==='v820_vitals_010')assert.doesNotMatch(item.question,/transcript/);
+    }
+    if(/^v820_ethique_|^care_p02_031$|^v820_arthrose_040$/.test(item.id)){
+      assert.deepEqual([...item.answers],original.answers);
+      assert.equal(item.choices.length,original.choices.length);
+      const fields=[...item.choices,item.explanation];
+      for(const field of fields){
+        assert.ok(field.trim());
+        assert.doesNotMatch(field,/Introduction à l’éthique infirmière .1.2. - QCM| CONTRÔLE DE COHÉRENCE 50 questions| Cas [1245] (?:-|et)| Attention : QCM provisoire construit/);
+      }
+      if(item.id==='care_p02_031'){assert.match(item.question,/EHPAD/);assert.doesNotMatch(item.question,/familles/);}
+      const once=JSON.stringify(item);
+      wording.polishQuestion(item);
+      assert.equal(JSON.stringify(item),once);
     }
     assert.doesNotMatch(item.question,sourceReference,`${name}:${item.id} conserve une référence au support`);
   }
@@ -60,3 +75,12 @@ for(const name of files){
 assert.match(source,/body\.v72-dark \.qcm-answer-summary\{background:#282332;color:#f4f0fb/);
 assert.match(source,/body\.v72-dark \.mastery-note\{background:#23313f;color:#c8eaff/);
 console.log(`✅ QCM V8.30.75 : contraste sombre et ${audited} formulations autonomes contrôlés`);
+for(const file of ['qextra-33.txt','qextra-41.txt']){
+ const original=decode(file).find(q=>q.id==='v820_chirortho_016');
+ const item=wording.polishQuestion(structuredClone(original));
+ assert.deepEqual([...item.answers],original.answers);
+ assert.match(item.choices[original.choices.indexOf('A lieu le jour même.')],/si l’état/);
+ assert.ok(item.choices.some(c=>c.includes('consignes postopératoires')));
+ assert.doesNotMatch(item.explanation,/kiné|Le cours insiste/);
+ assert.equal(JSON.stringify(wording.polishQuestion(item)),JSON.stringify(item));
+}
