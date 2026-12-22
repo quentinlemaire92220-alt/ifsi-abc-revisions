@@ -47,6 +47,12 @@ for(const name of files){
   for(const original of decode(name)){
     const item={...original,choices:[...(original.choices||[])],answers:[...(original.answers||[])]};
     wording.polishQuestion(item);audited++;
+    if(original.courseId==='parametres_vitaux'&&/^v820_vitals_/.test(original.id)){
+      const trimFooter=text=>text.split('IFSI - Domaine B | QCM PROVISOIRE - Paramètres vitaux Page ')[0];
+      assert.deepEqual([...item.answers],original.answers);
+      assert.deepEqual([...item.choices],original.choices.map(trimFooter));
+      assert.equal(item.explanation,trimFooter(original.explanation));
+    }
     assert.doesNotMatch(item.question,sourceReference,`${name}:${item.id} conserve une référence au support`);
   }
 }

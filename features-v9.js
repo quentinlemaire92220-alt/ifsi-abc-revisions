@@ -37,6 +37,12 @@ function cleanQuestionPrompt(text){
 }
 function polishQuestion(q){
   if(!q||typeof q!=='object')return q;
+  if(q.courseId==='parametres_vitaux'&&/^v820_vitals_/.test(q.id)){
+    // Pied de page collé à certaines propositions et explications lors de l’import.
+    const clean=text=>text.replace(/IFSI - Domaine B [|] QCM PROVISOIRE - Paramètres vitaux Page [0-9]+$/,'');
+    if(Array.isArray(q.choices))q.choices=q.choices.map(clean);
+    if(typeof q.explanation==='string')q.explanation=clean(q.explanation);
+  }
   const rewrite=QUESTION_REWRITES[q.id];
   if(rewrite)Object.assign(q,rewrite,{choices:[...rewrite.choices],answers:[...rewrite.answers]});
   else q.question=cleanQuestionPrompt(q.question);

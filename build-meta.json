@@ -1,6 +1,6 @@
 {
-  "version": "8.30.213",
-  "build": "8513",
+  "version": "8.30.215",
+  "build": "8515",
   "releasedAt": "2026-12-22",
-  "summary": "Les planches de microscopie s’ouvrent directement dans l’application. Le recueil B2 est lisible en mode sombre et les favoris audio sont préservés en cas de chargement partiel."
+  "summary": "Les planches ont une présentation commune. Les aperçus et les zooms utilisent les images du site. Les illustrations consultées restent disponibles hors ligne tant que le cache est conservé."
 }

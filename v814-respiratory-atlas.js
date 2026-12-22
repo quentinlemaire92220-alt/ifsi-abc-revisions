@@ -12,7 +12,11 @@ const ATLAS=[
  {id:'resp_atlas_06',n:6,title:'Alvéoles pulmonaires & échanges gazeux',sub:'Structure alvéolaire, membrane et hématose',src:'https://drive.google.com/thumbnail?id=1SDHGvwcbP7fdsFZk_ljdeKxwIbGeeRSr&sz=w1800',zoomSrc:'https://drive.google.com/thumbnail?id=1SDHGvwcbP7fdsFZk_ljdeKxwIbGeeRSr&sz=w2400',labels:['Bronchiole respiratoire','Conduit alvéolaire','Sac alvéolaire','Alvéoles pulmonaires','Pneumocyte de type I','Pneumocyte de type II','Macrophage alvéolaire','Membrane alvéolo-capillaire','Capillaire sanguin','Hématie']},
  {id:'resp_atlas_07',n:7,title:'Vascularisation pulmonaire',sub:'Circulation pulmonaire et systémique',src:'https://drive.google.com/thumbnail?id=1NlKD6v4iFgbXsnwpJS1IT4fBeqoz4Sl7&sz=w1800',zoomSrc:'https://drive.google.com/thumbnail?id=1NlKD6v4iFgbXsnwpJS1IT4fBeqoz4Sl7&sz=w2400',labels:['Artère pulmonaire droite','Artère pulmonaire gauche','Veines pulmonaires droites','Veines pulmonaires gauches','Petite circulation','Grande circulation','Ventricule droit','Ventricule gauche']},
  {id:'resp_atlas_08',n:8,title:'Muscles respiratoires',sub:'Rôle dans la ventilation',src:'https://drive.google.com/thumbnail?id=1tUgY_VkNhKJcIoFIsu3ZV8jt4LASXyB-&sz=w1800',zoomSrc:'https://drive.google.com/thumbnail?id=1tUgY_VkNhKJcIoFIsu3ZV8jt4LASXyB-&sz=w2400',labels:['Diaphragme','Centre tendineux','Muscles intercostaux externes','Muscles intercostaux internes','Sterno-cléido-mastoïdien','Scalènes','Muscles abdominaux']}
-];
+].map(item=>{
+ if(item.needsReview)return {...item,src:'',zoomSrc:''};
+ const src='./assets/anatomy/atlas/'+item.id+'.webp';
+ return {...item,src,zoomSrc:src};
+});
 let active=ATLAS[0].id,zoomScale=1,zx=0,zy=0,pointers=new Map(),lastDist=0;
 function css(){if($('v814css'))return;const s=document.createElement('style');s.id='v814css';s.textContent=`
 .v814-crop{position:relative;overflow:hidden;background:#fff;aspect-ratio:3/4;border-radius:12px}.v814-crop>img{position:absolute;width:400%!important;max-width:none!important;height:auto!important;object-fit:unset!important;border-radius:0!important}
@@ -26,12 +30,12 @@ function cropMedia(d,cls=''){if(d.needsReview)return '<div class="v814-review" r
 function favs(){try{return new Set(JSON.parse(localStorage.getItem(FAV)||'[]'))}catch{return new Set()}}
 function toggleFav(id){const f=favs();f.has(id)?f.delete(id):f.add(id);localStorage.setItem(FAV,JSON.stringify([...f]));render();decorateCatalog()}
 function ensure(){if($(SECTION))return;const app=document.querySelector('.app');if(!app)return;const s=document.createElement('section');s.id=SECTION;s.className='hidden';s.innerHTML='<div id="v814Body"></div>';const q=$('quiz');if(q)q.insertAdjacentElement('beforebegin',s);else app.appendChild(s)}
-function show(id=active){if(ATLAS.some(x=>x.id===id))active=id;ensure();document.querySelectorAll('.app > section').forEach(x=>x.classList.add('hidden'));$(SECTION).classList.remove('hidden');render();scrollTo({top:0,behavior:'smooth'})}
+function show(id=active){if(ATLAS.some(x=>x.id===id&&!x.needsReview))active=id;ensure();document.querySelectorAll('.app > section').forEach(x=>x.classList.add('hidden'));$(SECTION).classList.remove('hidden');render();scrollTo({top:0,behavior:'smooth'})}
 function back(){window.IFSI_V82?.showAnatomy?.()}
 function render(){
  const d=ATLAS.find(x=>x.id===active)||ATLAS[0],f=favs(),b=$('v814Body');if(!b)return;
  b.innerHTML=`<div class="v814-page"><div class="v814-head"><button id="v814Back" class="btn outline">← Anatomie</button><div class="row" style="margin-top:8px"><div><span class="badge">🫁 Système respiratoire • Planche ${d.n}/8</span><h2>${E(d.title)}</h2><div class="small">${E(d.sub)}</div></div><button id="v814Fav" class="btn outline">${f.has(d.id)?'★ Favori':'☆ Favori'}</button></div></div>
- <div class="card"><div class="v814-thumbs">${ATLAS.map(x=>`<button class="v814-thumb ${x.id===active?'on':''}" data-v814id="${x.id}"><div class="v814-thumb-media">${cropMedia(x)}</div><b>${x.n}/8 — ${E(x.title)}</b><small>${E(x.sub)}</small></button>`).join('')}</div></div>
+ <div class="card"><div class="v814-thumbs">${ATLAS.filter(x=>!x.needsReview).map(x=>`<button class="v814-thumb ${x.id===active?'on':''}" data-v814id="${x.id}"><div class="v814-thumb-media">${cropMedia(x)}</div><b>${x.n}/8 — ${E(x.title)}</b><small>${E(x.sub)}</small></button>`).join('')}</div></div>
  <div class="v814-work"><div class="v814-main"><div class="row"><div><b style="font-size:18px">Planche ${d.n}/8</b><div class="small">Ébauche anatomique adaptée au format IFSI ABC Révisions</div></div><span class="badge">Apprendre</span></div><div id="v814Main" class="v814-mainmedia">${cropMedia(d)}<button id="v814ZoomOpen" class="v814-zoomopen" ${d.needsReview?'disabled':''}>🔍 Agrandir</button></div><div class="v814-note">🧪 Validation médicale non tracée dans le dossier Versions validées. Série en révision : les versions muettes « S’entraîner » et « Tester » seront activées après validation des planches individuelles.</div></div>
  <aside class="v814-side"><b>Structures principales</b><div class="small">${d.labels.length} repères affichés sur cette planche</div>${d.labels.map((x,i)=>`<div class="v814-label"><span class="v814-num">${i+1}</span><span>${E(x)}</span></div>`).join('')}</aside></div></div>
  <div id="v814Zoom" class="v814-zoom hidden"><div class="v814-zoombar"><div id="v814ZTitle" class="v814-ztitle"></div><div class="v814-zctrl"><button id="v814Minus">−</button><button id="v814Reset">100%</button><button id="v814Plus">+</button><button id="v814Close">✕</button></div></div><div id="v814ZStage" class="v814-zstage"><div class="v814-zframe"><div id="v814ZLayer" class="v814-zlayer">${d.needsReview?cropMedia(d):d.crop?cropMedia(d):`<img class="v814-direct" src="${E(d.zoomSrc||d.src)}" alt="${E(d.title)}">`}</div></div><div class="v814-help">Pincer / molette pour zoomer • glisser pour déplacer</div></div></div>`;
@@ -50,14 +54,11 @@ function bindZoom(){
  st.onpointermove=e=>{if(!pointers.has(e.pointerId))return;const prev=pointers.get(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pointers.size===1&&zoomScale>1){zx+=e.clientX-prev.x;zy+=e.clientY-prev.y;applyZoom()}else if(pointers.size===2){const p=[...pointers.values()],dist=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);if(lastDist){zoomScale=Math.max(1,Math.min(5,zoomScale*(dist/lastDist)));applyZoom()}lastDist=dist}};
  const end=e=>{pointers.delete(e.pointerId);if(pointers.size<2)lastDist=0};st.onpointerup=end;st.onpointercancel=end
 }
-function cardHtml(d){
- const fav=favs().has(d.id);
- return `<article class="v82-resp-card v814-card"><div class="v82-resp-preview">${cropMedia(d)}<span class="v82-resp-index">Planche ${d.n}/8</span></div><div class="v82-resp-content"><div class="v82-resp-top"><div><h4>${E(d.title)}</h4><div class="v82-resp-sub">${E(d.sub)}</div></div><button class="v82-resp-fav" type="button" data-v814fav="${d.id}">${fav?'★':'☆'}</button></div><div class="v82-resp-actions"><button class="btn primary" data-v814open="${d.id}">👁️ Apprendre</button><button class="btn outline" disabled>🧠 Bientôt</button><button class="btn outline" disabled>❓ Bientôt</button></div><div class="v82-source-note">🧪 Planche provisoire • validation médicale non tracée</div></div></article>`
-}
+function cardHtml(d){return window.IFSI_V82.atlasCard(d,'v814',favs().has(d.id),{total:ATLAS.length,warning:'Planche provisoire · validation médicale non documentée.',number:d.n})}
 function decorateCatalog(){
  const sys=document.querySelector('#v82AnatomyBody [data-v82system="systeme_respiratoire"]');if(!sys)return;
- const badge=sys.querySelector('.v82-system-meta .badge');if(badge&&badge.textContent!=='8 planches')badge.textContent='8 planches';
- const list=sys.querySelector('.v82-resp-list');if(!list||list.dataset.v814==='1')return;list.dataset.v814='1';list.innerHTML=ATLAS.map(cardHtml).join('');
+ const badge=sys.querySelector('.v82-system-meta .badge');if(badge&&badge.textContent!=='7 planches disponibles')badge.textContent='7 planches disponibles';
+ const list=sys.querySelector('.v82-resp-list');if(!list||list.dataset.v814==='1')return;list.dataset.v814='1';list.innerHTML=ATLAS.filter(d=>!d.needsReview).map(cardHtml).join('');
  list.querySelectorAll('[data-v814open]').forEach(b=>b.onclick=()=>show(b.dataset.v814open));list.querySelectorAll('[data-v814fav]').forEach(b=>b.onclick=e=>{e.stopPropagation();const id=b.dataset.v814fav;const f=favs();f.has(id)?f.delete(id):f.add(id);localStorage.setItem(FAV,JSON.stringify([...f]));decorateCatalog();const sys2=document.querySelector('#v82AnatomyBody [data-v82system="systeme_respiratoire"] .v82-resp-list');if(sys2){sys2.dataset.v814='';decorateCatalog()}})
 }
 function init(){css();ensure();decorateCatalog();const root=$('v82AnatomyBody');if(root&&!root.dataset.v814obs){root.dataset.v814obs='1';new MutationObserver(()=>requestAnimationFrame(decorateCatalog)).observe(root,{childList:true,subtree:true})}}

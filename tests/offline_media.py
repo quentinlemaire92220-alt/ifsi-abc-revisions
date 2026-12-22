@@ -36,9 +36,12 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
     match = re.search(r'const MEDIA_DIGESTS = (\{.*?\n\});', current_worker, re.S)
     hashes = json.loads(match[1])
     media = {name.removeprefix('./') for name in hashes}
-    # Microscopy plates have integrity metadata, but download only when opened.
+    # Atlas and microscopy plates have integrity metadata, but download only when opened.
     plates = {str(f.relative_to(candidate)) for f in (candidate / 'assets/anatomy/micro').glob('*.webp')}
     assert len(plates) == 26 and plates <= media
+    atlas = {str(f.relative_to(candidate)) for f in (candidate / 'assets/anatomy/atlas').glob('*.webp')}
+    assert len(atlas) == 52 and atlas <= media
+    plates.update(atlas)
     precached = media - plates
     old_build = json.loads((baseline / 'build-meta.json').read_text())['build']
     build = json.loads((candidate / 'build-meta.json').read_text())['build']
