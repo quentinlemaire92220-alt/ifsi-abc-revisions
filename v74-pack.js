@@ -52,8 +52,8 @@ function sourceState74(course){
   const detail=resourceReviews74[id];
   const audioOnly=id==='roles_missions_ide'||id==='organisation_systeme_sante';
   const badge=detail?.[0]||(receipt?'Ressources de révision en relecture':'');
-  return {received,audioOnly,badge,reviewPending:!audioOnly&&(!!badge||course?.provisional===true),
-    note:detail?.[1]||receipt||String(course?.sourceNote||'')};
+  return {received,audioOnly,badge,revised,reviewPending:!audioOnly&&(!!badge||course?.provisional===true),
+    note:(id==='fievre_retour_voyage_paludisme'&&course.sourceNote)||detail?.[1]||receipt||String(course?.sourceNote||'')};
 }
 const restrictedPlanche74=url=>/\/(?:1lG-rVWfoUMl9xqP3P2qHCvR-I5fVjjiK|1Xqb-kXAX0flb7hTZnXeqoajHHFu9ZJBo)\/view(?:[?#]|$)/.test(url);
 const replacedDocumentUrls74=new Set([
@@ -341,7 +341,7 @@ function renderCourse74(){
     parts.map(x=>'<a class="btn outline v74-official-part" href="'+esc74(x.url)+'" target="_blank" rel="noopener noreferrer">📄 '+esc74(x.title||'Partie du cours')+' ↗</a>').join('')+'</div>';
   const courseSourceHtml='<div data-reviewed-source="'+reviewedPrivateOfficial+'" class="card v74-resource-block v74-original-support"><div class="row"><b>📚 Support du cours (documents sources)</b></div><div class="small v74-source-status">'+supportStatus+'</div>'+
     (supportSource==='official'?resourceLinks(officialUrl,officialParts,'official'):reviewedPrivateOfficial?'<div class="small">Le support officiel a été reçu. Son original n’est pas partagé dans l’application.</div>':supportSource==='capture'?resourceLinks(captureUrl,captureParts,'capture'):courseMeta.sourceBasis==='course_captures'?'<div class="small">Les documents de révision ci-dessous intègrent les captures retrouvées. Le PDF natif officiel reste à rapprocher.</div>':'<div class="small">Aucun support officiel à ouvrir dans l’application pour ce cours.</div>')+
-    ((receivedOfficial.reviewPending||receivedOfficial.audioOnly)&&receivedOfficial.note?'<div class="small v74-source-review-note">'+esc74(receivedOfficial.note)+'</div>':'')+
+    ((receivedOfficial.reviewPending||receivedOfficial.audioOnly||receivedOfficial.revised)&&receivedOfficial.note?'<div class="small v74-source-review-note">'+esc74(receivedOfficial.note)+'</div>':'')+
     (supportSource==='official'&&(captureUrl||captureParts.length)?'<details class="v74-source-archive"><summary>📸 Anciennes captures provisoires</summary>'+resourceLinks(captureUrl,captureParts,'capture')+'</details>':'')+
     '</div>';
   const children=(window.IFSI_V741?.getRegistry?.()?.courses||[]).filter(x=>x.parentId===courseMeta.id);

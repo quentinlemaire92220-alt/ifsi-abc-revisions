@@ -517,6 +517,7 @@
   #v74CourseDetail .v8430-course-status{margin:10px 0 3px}
   .v8430-provisional{background:#fff0d8!important;color:#99500d!important;border-color:#f4d3a3!important;border-radius:9px!important;font-weight:650!important}
   body #v74CourseGrid .v8430-provisional.v8511-reviewed,body #v74CourseDetail .v8430-provisional.v8511-reviewed{background:#e2f5ee!important;color:#145843!important;border-color:#a4d5c2!important}
+  body.v72-dark #v74CourseGrid .v8430-provisional.v8511-reviewed,body.v72-dark #v74CourseDetail .v8430-provisional.v8511-reviewed{background:#163e35!important;color:#c6fae8!important;border-color:#488f79!important}
   .v8430-provisional::after{content:' ⓘ';font-size:13px;margin-left:6px}
   #v74CourseDetail .v8430-provisional{font-size:11px;padding:3px 9px;min-height:32px}
   #v74CourseDetail .mku-resources-title{display:flex;gap:9px;align-items:center;margin:10px 0 12px;font-size:17px;color:#19143f}
