@@ -94,6 +94,14 @@ function examAnswerIndices(answers,questions,toStorage){
  }
  return result;
 }
+function vocabPrompt(term,courseId){
+ const prefix='Vocabulaire — '+courseName(courseId)+' : ';
+ if(courseId==='administration_medicamenteuse'){
+  if(term.id==='enrich_formule_concentration')return prefix+'une solution contient 20 mg de substance dans un volume final de 10 mL. Quelle grandeur exprime le résultat de 2 mg/mL ?';
+  if(term.id==='enrich_debit_perfusion')return prefix+'une pompe affiche 25 mL/h. Quelle grandeur indique cette valeur ?';
+ }
+ return prefix+'quel terme correspond à cette définition ? '+term.definition;
+}
 function questions(){
  const currentRegistry=window.IFSI_V741?.getRegistry?.();
  if(questionCache&&questionRegistry===currentRegistry&&questionData===data)return questionCache;
@@ -101,7 +109,7 @@ function questions(){
  return questionCache=balanceAnswerPositions(data.filter(term=>!term.qcmQuestionId).flatMap(term=>term.courseIds.filter(courseId=>!term.qcmQuestionIdsByCourse?.[courseId]).map(courseId=>{
  const q=makeQuestion(term,forCourse(courseId));
  return {id:'vocab_'+courseId+'_'+term.id,courseId,course:courseName(courseId),theme:'Vocabulaire',difficulty:'easy',kind:'Vocabulaire',vocabularyTermId:term.id,
- question:'Vocabulaire — '+courseName(courseId)+' : quel terme correspond à cette définition ? '+term.definition,
+ question:vocabPrompt(term,courseId),
  choices:q.options.map(x=>x.term),answers:[q.answer],explanation:term.term+' : '+term.definition+(term.distinction?' À distinguer : '+term.distinction:''),officialSupport:false,sourceType:term.sourceType};
 })));}
 function startQuiz(){

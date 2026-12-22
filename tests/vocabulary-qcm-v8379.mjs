@@ -58,3 +58,9 @@ assert.ok(module.includes('id="vgCourseSheet"'));assert.ok(module.includes('id="
 assert.ok(!module.includes('vgCourseFlash'));assert.ok(!module.includes('data-vg="flashcards"'));
 assert.ok(!module.includes('ifsiabc_vocab_scores_v1'));
 console.log(`✅ ${qs.length} QCM de vocabulaire, 45 cours, moteur commun, filtres et hydratation idempotente`);
+for(const [id,unit,label] of [['enrich_formule_concentration','2 mg/mL','Concentration massique'],['enrich_debit_perfusion','25 mL/h','Débit de perfusion']]){
+ const item=qs.find(q=>q.id==='vocab_administration_medicamenteuse_'+id);
+ assert.ok(item.question.includes(unit));
+ assert.equal(item.choices[item.answers[0]],label);
+ assert.ok(qs.filter(q=>q.vocabularyTermId===id && q.courseId!==item.courseId).every(q=>q.question.includes('cette définition')));
+}

@@ -43,6 +43,36 @@ function polishQuestion(q){
     if(Array.isArray(q.choices))q.choices=q.choices.map(clean);
     if(typeof q.explanation==='string')q.explanation=clean(q.explanation);
   }
+  // Retirer seulement les en-têtes et les notes de fabrication accolés au texte.
+  if(q.courseId==='ethique_infirmiere' && /^v820_ethique_/.test(q.id)){
+    const clean=text=>text
+      .replace(/ Cas (?:1 - Refus de transfusion|2 - Contention en EHPAD|4 - Secret et partenaire|5 et synthèse)$/,'')
+      .replace(/Introduction à l’éthique infirmière [(]1[/]2[)] - QCM$/,'');
+    if(Array.isArray(q.choices))q.choices=q.choices.map(clean);
+    if(typeof q.explanation==='string'){
+      q.explanation=clean(q.explanation);
+      if(q.id==='v820_ethique_050')q.explanation=q.explanation.split(' CONTRÔLE DE COHÉRENCE 50 questions')[0];
+    }
+  }
+  if(q.id==='care_p02_031' && q.question?.includes('dans la situation racontée')){
+    q.question='Dans le cas étudié en EHPAD, l’équipe décide provisoirement de ne pas intervenir. Que retenir de cette décision ?';
+  }
+  if(q.id==='v820_vitals_010')q.question=q.question?.replace(' selon le transcript ?', ' ?');
+  if(q.id==='v820_vitals_050' && typeof q.explanation==='string'){
+    q.explanation=q.explanation.split(' NOTE PROVISOIRE Ce QCM a été construit')[0];
+  }
+  if(q.id==='v820_arthrose_040' && typeof q.explanation==='string'){
+    q.explanation=q.explanation.split(' Attention : QCM provisoire construit')[0];
+  }
+  if(q.id==='v820_chirortho_016' && Array.isArray(q.choices)){
+    q.question='Après une prothèse totale de hanche programmée, que retenir du premier lever ?';
+    q.choices=q.choices.map(text=>{
+      if(text==='A lieu le jour même.')return 'Il peut être envisagé le jour même si l’état de la personne le permet.';
+      if(text.startsWith("Peut être réalisé avec l'équipe soignante"))return 'Il se prépare avec l’équipe en tenant compte des consignes postopératoires et de la tolérance.';
+      return text;
+    });
+    q.explanation='Une mobilisation précoce aide à limiter les complications de l’alitement. Le premier lever est accompagné et adapté à la situation. Le début de la rééducation le jour même, si possible, ne signifie pas que chaque patient doit se lever ce jour-là.';
+  }
   const rewrite=QUESTION_REWRITES[q.id];
   if(rewrite)Object.assign(q,rewrite,{choices:[...rewrite.choices],answers:[...rewrite.answers]});
   else q.question=cleanQuestionPrompt(q.question);
