@@ -81,6 +81,15 @@ for(const name of filenames){
   // the app presents after its tested, fact-preserving display normalization.
   const displayed=next.map(q=>{
    if(!presented.has(q.courseId))return q;
+   // A previous edition in a mixed pack can predate explicit flashcards.
+   // Require the exact original row and still run the QCM autonomy checks below.
+   if(q.flashcards===undefined){
+     const prior=previous.filter(item=>item.id===q.id);
+     assert.equal(prior.length,1,q.id+': question sans cartes explicites non reconnue');
+     assert.deepEqual(q,prior[0],q.id+': modification sans cartes explicites');
+     assert.equal(next.filter(item=>item.id===q.id).length,1,q.id+': doublon');
+     return q;
+   }
    const cards=live.deck.filter(c=>c.qid===q.id);
    assert.equal(cards.length,q.flashcards.length,q.id+': une carte explicite échappe au contrôle');
    const ordered=q.flashcards.every(f=>f.preserveReviewedText===true)?q.flashcards.map(f=>cards.find(c=>c.sourceFront===f.front)):cards;
