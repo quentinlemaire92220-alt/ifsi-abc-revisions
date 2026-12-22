@@ -89,7 +89,9 @@
   const restrictedSheets=new Set(["1jmXbi76eucP42lg4pJLU6MpApjIf1M8e", "1mlwgSvyVXpjGpHD3R08nfofWnUJ3MCCy", "1dx5oEeYoqkxMMhjT7CFrFW3g98hydUje", "1c0LUu4JhXGSO6GeLZCPlWiXb1heS3bL8"]);
   const sourceId=url=>String(url||'').match(/^https:\/\/drive\.google\.com\/file\/d\/([\w-]+)/)?.[1];
   // Remplacer uniquement les éditions historiques désignées, en gardant les clés des favoris.
+  const cardioPdf = suffix=>'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8516/B1_Cardiovasculaire'+suffix+'.pdf';
   const editions8512 = Object.freeze({
+    systeme_cardiovasculaire: ['1cg5sQD7cSQqCwIUqzQNnfAlIMkH4HWcf','B1_Cardiovasculaire','Système cardiovasculaire',17],
     methodes_travail_reussite: ['1jmXbi76eucP42lg4pJLU6MpApjIf1M8e','E3_Methodes_de_travail','Méthodes de travail et aide à la réussite',7],
     competences_psychosociales: ['1dx5oEeYoqkxMMhjT7CFrFW3g98hydUje','D1_Competences_psychosociales','Compétences psychosociales',7],
     vaccination_prs: ['1c0LUu4JhXGSO6GeLZCPlWiXb1heS3bL8','C1_Vaccination_PRS','Vaccination et projet régional de santé',7],
@@ -103,7 +105,12 @@
       if(c.id==='psychometrie'){
         c={...c,sourceNote:String(c.sourceNote||'').replace(' Les vocaux sont vérifiés techniquement ; leur contenu parlé reste à vérifier à l’écoute.','')};
       }
-      if(Object.hasOwn(editions8512,c.id)){
+      if(c.id==='systeme_cardiovasculaire'){
+        c={...c,officialSupport:true,nativeSupportAvailable:true,officialSupportCoverage:'received',
+          sourceStatus:'official',provisional:false,reviewedDocuments8512:'sheet_qcm',
+          sourceNote:'Fiche et corrigés fondés sur le support écrit du cours du 5 octobre 2026.',
+          qcmPdfUrl:cardioPdf('_57_QCM'),qcmPdfQuestionCount:57};
+      }else if(Object.hasOwn(editions8512,c.id)){
         const qcm=c.id==='responsabilite_exercice_professionnel' && sourceId(c.qcmPdfUrl)==='1G0EA9vtXbwSbDRI77sSInGlMDxYnKqPN';
         c={...c,officialSupport:true,nativeSupportAvailable:true,officialSupportCoverage:'received',
           sourceStatus:'official',provisional:false,reviewedDocuments8512:qcm?'sheet_qcm':'sheet',
@@ -131,7 +138,7 @@
     const edition=editions8512[sheet.courseId];
     if(edition && id && edition[0]===id){
       const [,file,label,pageCount]=edition;
-      return {...sheet,url:pdf8512(file),favoriteUrl:sheet.url,driveId:null,accessRestricted:false,
+      return {...sheet,url:sheet.courseId==='systeme_cardiovasculaire'?cardioPdf(''):pdf8512(file),favoriteUrl:sheet.url,driveId:null,accessRestricted:false,
         title:file+'.pdf',label,displayTitle:label+' — fiche de révision ('+pageCount+' pages)',
         sheetFormat:'written',pageCount,provisional:false,officialSupport:true,sourceBasis:'official_support',
         sourceNote:'Fiche vérifiée avec le support du cours.',sourceStatus:'active'};

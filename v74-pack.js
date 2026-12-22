@@ -39,7 +39,7 @@ const resourceReviews74=Object.freeze({
   ethique_infirmiere:['Partie 2 provisoire','Le support référencé ne confirme pas la validation de la fiche de la deuxième partie.'],
   arthrose:['Fiche provisoire','La fiche repose sur la transcription. Le support officiel est désormais disponible.'],
   chirurgie_orthopedique:['Fiche provisoire','La fiche repose sur la transcription. Consultez aussi les diapositives du cours sur le suivi après intervention.'],
-  systeme_cardiovasculaire:['Révisions à vérifier','La répartition de la volémie dans la fiche (page 10 du PDF) diffère de celle du diaporama (page 73). Consultez le support officiel pour ce passage.'],
+  systeme_cardiovasculaire:['Révisions à vérifier','Cette ancienne édition ne reprend pas la répartition de la volémie de la diapositive 73.'],
   administration_medicamenteuse:['Sources à vérifier','La provenance des diaporamas et leur concordance avec les ressources restent à confirmer.']
 });
 function sourceState74(course){
