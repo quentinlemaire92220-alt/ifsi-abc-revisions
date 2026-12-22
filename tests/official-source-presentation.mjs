@@ -43,3 +43,47 @@ for(const text of ['!unavailableSheet74(x)&&!replacedDocument74(x)','&&!replaced
 assert.ok(nav.includes("sourceState(course).note || EXPLANATION"),'Explication doit utiliser le statut documentaire actuel');
 console.log('PASS : réception officielle et relecture distinctes ; 4 liens remplacés et 3 fiches archivées masqués ; dernier PDF et cours sans support préservés.');
 
+// Le registre actuel complète la vue historique sans modifier les lots signés.
+const current=JSON.parse(read('course-registry-v741.json')).courses;
+const status=id=>api.state(current.find(c=>c.id===id));
+assert.equal(status('vih_b13_20261027').reviewPending,false);
+assert.equal(status('theorie_gestion_symptomes_td').reviewPending,true);
+assert.match(status('entretien_infirmier').note,/approuvée/);
+for(const id of ['diagnostic_bacteriologie','infections_neuro_meningees']){
+  assert.ok(status(id).received&&status(id).reviewPending);
+  assert.ok(!current.find(c=>c.id===id).officialSupportUrl);
+}
+const player=read('vocals-v73.js');
+const episode=runInNewContext(player.slice(player.indexOf('const reviewedEpisodes73='),player.indexOf('let V=[];'))+'episodeReview73');
+const deliveries=JSON.parse(read('docs/course-deliveries.json')).courses;
+const tracks=JSON.parse(read('vocals.json'));
+const mirrors=JSON.parse(read('audio-drive-mirrors-v1.json')).entries;
+const reviewed=tracks.filter(episode);
+assert.equal(reviewed.length,8);
+for(const v of reviewed){
+  const lot=deliveries.find(c=>c.courseId===v.courseId);
+  assert.equal(lot.pedagogicalValidated,true);
+  assert.equal(lot.publicationApproval.status,'approved');
+  assert.equal(lot.interactiveAudioReview.listeningReview,'completed');
+  assert.equal(lot.interactiveAudioReview.documentaryReview,'completed');
+  const proof=lot.interactiveAudioReview.episodes.find(e=>e.vocalId===v.id);
+  assert.equal(proof.audioSha256,mirrors.find(m=>m.id===v.id&&m.driveId===v.driveId).sourceSha256);
+  assert.equal(episode({...v,courseId:'other'}),'');
+  assert.equal(episode({...v,id:'other'}),'');
+}
+for(const c of current.filter(c=>api.state(c).audioOnly)){
+  const lot=deliveries.find(l=>l.courseId===c.id);
+  assert.equal(lot.publicationApproval.scope,'audio_only');
+  assert.equal(api.state(c).received,lot.sourceBasis.nativeSupportAvailable);
+  assert.equal(api.state(c).badge,'Vocaux vérifiés');
+  assert.equal(tracks.filter(v=>v.courseId===c.id).length,2);
+  assert.equal(reviewed.filter(v=>v.courseId===c.id).length,2);
+}
+assert.equal(current.filter(c=>api.state(c).audioOnly).length,2);
+console.log('PASS : statuts actuels et 8 épisodes rapprochés des preuves de revue et des copies audio.');
+const restricted=runInNewContext(helpers+'\nrestrictedPlanche74');
+const plates=current.find(c=>c.id==='stomatotherapie').additionalDocuments.filter(d=>restricted(d.url));
+assert.equal(plates.length,2);
+assert.ok(plates.every(d=>/^Planche anatomique/.test(d.label)));
+assert.ok(source.includes('=>restrictedPlanche74(url)'));
+assert.equal(restricted('https://drive.google.com/file/d/autre/view'),false);

@@ -18,18 +18,44 @@ const qFavs74=()=>new Set(readJSON74(Q_FAV_KEY,[]));
 const docFavs74=()=>new Set(readJSON74(DOC_FAV_KEY,[]));
 const docKey74=(type,url)=>`${type}|${url}`;
 
-// Réception documentaire vérifiée le 03/11/2026. Aucun lien privé ni
-// validation pédagogique implicite : les lots historiques restent intacts.
+// Statuts de présentation limités aux ressources examinées. Aucun lien privé.
 const receivedSourceUpdates74=Object.freeze({
-  vih_b13_20261027:'Support officiel reçu. Le rapprochement des révisions reste à vérifier, notamment le cas final et les points signalés sur la prévention.',
-  responsabilite_exercice_professionnel:'Le support officiel a été reçu. La relecture porte sur les ressources de révision et sur la distinction entre le cours et le TD.'
+  vih_b13_20261027:'Support officiel reçu. Le rapprochement des révisions reste à vérifier.',
+  responsabilite_exercice_professionnel:'Le support officiel a été reçu. La comparaison des ressources du cours et du TD reste à terminer.',
+  infections_neuro_meningees:'Support officiel reçu. Les fiches et les QCM restent à comparer au cours.',
+  diagnostic_bacteriologie:'Support officiel reçu. Les ressources de révision restent à comparer au cours.',
+  organisation_systeme_sante:'Support officiel reçu. Les deux vocaux ont été vérifiés à l’écoute.'
+});
+const resourceReviews74=Object.freeze({
+  roles_missions_ide:['Vocaux vérifiés','Les deux vocaux ont été vérifiés à l’écoute et à partir de la transcription. Le support officiel reste à confirmer.'],
+  organisation_systeme_sante:['Vocaux vérifiés',receivedSourceUpdates74.organisation_systeme_sante],
+  theorie_gestion_symptomes_td:['Ressources de révision en relecture','Le support officiel du TD a été comparé à la transcription. La vérification de l’enregistrement original et la validation scientifique finale restent à faire.'],
+  entretien_infirmier:['Ressources de révision en relecture','La présentation de la fiche, des QCM et des flashcards a été approuvée. La vérification de l’oral et la relecture scientifique restent à terminer.'],
+  fievre_retour_voyage_paludisme:['Provisoire','Les ressources reposent sur les captures et la transcription. Le support officiel complet reste à confirmer.'],
+  parametres_vitaux:['Fiche provisoire','La source de la fiche reste à confirmer.'],
+  pharmacologie:['Fiches provisoires','Les fiches reposent sur des captures. Le support complet reste à confirmer.'],
+  ethique_infirmiere:['Partie 2 provisoire','Le support référencé ne confirme pas la validation de la fiche de la deuxième partie.'],
+  arthrose:['Fiche en relecture','La fiche reste à comparer au support officiel.'],
+  chirurgie_orthopedique:['Fiche en relecture','La fiche reste à comparer au support officiel.'],
+  droits_patients:['Révisions à vérifier','Les révisions existantes restent à comparer au dernier support reçu.'],
+  systeme_cardiovasculaire:['Révisions à vérifier','La concordance des révisions avec le support de la première partie reste à confirmer.'],
+  administration_medicamenteuse:['Sources à vérifier','La provenance des diaporamas et leur concordance avec les ressources restent à confirmer.'],
+  psychometrie:['Vocaux à vérifier','La vérification du contenu parlé des vocaux reste à confirmer.']
 });
 function sourceState74(course){
-  const receipt=receivedSourceUpdates74[course?.id];
-  const received=!!course&&(course.officialSupport===true||course.nativeSupportAvailable===true||!!receipt);
-  return {received,reviewPending:received&&(!!receipt||course.provisional===true),
-    note:receipt||String(course?.sourceNote||'')};
+  const id=course?.id;
+  // Les anciennes versions du VIH gardent leur réserve. La révision officielle la remplace.
+  const revised=id==='vih_b13_20261027'&&course.primarySheetResourceId==='vih_correction_20261109_sheet'&&course.sourceStatus==='official';
+  const receipt=!revised&&receivedSourceUpdates74[id];
+  const received=!!course&&(course.officialSupport===true||course.nativeSupportAvailable===true||!!receipt||
+    (!!course.officialSupportUrl&&course.officialSupportCoverage!=='partial'));
+  const detail=resourceReviews74[id];
+  const audioOnly=id==='roles_missions_ide'||id==='organisation_systeme_sante';
+  const badge=detail?.[0]||(receipt?'Ressources de révision en relecture':'');
+  return {received,audioOnly,badge,reviewPending:!audioOnly&&(!!badge||course?.provisional===true),
+    note:detail?.[1]||receipt||String(course?.sourceNote||'')};
 }
+const restrictedPlanche74=url=>/\/(?:1lG-rVWfoUMl9xqP3P2qHCvR-I5fVjjiK|1Xqb-kXAX0flb7hTZnXeqoajHHFu9ZJBo)\/view(?:[?#]|$)/.test(url);
 const replacedDocumentUrls74=new Set([
   'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_Revision.pdf',
   'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_40.pdf',
@@ -226,7 +252,7 @@ function renderCourses74(){
           const pct=d.rate??0;
           const showHeading=hasSubgroups&&(!i||meta.ue!==ordered[i-1].meta.ue);
           const heading=showHeading?`<h4 class="v74-subgroup" style="grid-column:1/-1;margin:8px 0 0">${esc74(window.IFSI_COURSE_CLASSIFICATION?.label(meta.ue)||meta.ue)}</h4>`:'';
-          return `${heading}<button data-course-ue="${esc74(meta.ue)}" class="v74-course-card" type="button" data-course74="${esc74(c)}"><div class="row"><span class="badge">${d.qs.length} QCM</span><span class="v74-count">${d.rate===null?'Pas encore testé':d.rate+'%'}</span></div><h3>${esc74(c)}</h3><div class="v74-course-meta"><span class="v74-pill">📄 ${d.sheets.length} fiche${d.sheets.length>1?'s':''}</span><span class="v74-pill ${registryCourse74(c)?.officialSupportUrl?'ok':''}">${registryCourse74(c)?.officialSupportUrl?(registryCourse74(c)?.officialSupportCoverage==='partial'?'📘 Support partiel':'📘 Support officiel'):sourceState74(registryCourse74(c)).received?'📘 Support officiel reçu':registryCourse74(c)?.captureSupportUrl?'📸 Captures provisoires':'📝 Source du cours absente'}</span>${d.sheets.some(x=>x.officialSupport===false)?'<span class="v74-pill" style="background:#f3effb;color:#5f43a3;border-color:#d8cbf2">📝 Notes / captures</span>':''}<span class="v74-pill">◫ ${d.infos.length} info</span>${window.IFSI_VOCAB?.countForCourse?.(courseMeta74(c).id)?`<span class="v74-pill">📘 ${window.IFSI_VOCAB.countForCourse(courseMeta74(c).id)} mots</span>`:''}<span class="v74-pill">🎧 ${d.vs.length} ${d.vs.length>1?'vocaux':'vocal'}</span>${d.err?`<span class="v74-pill">↻ ${d.err} erreur${d.err>1?'s':''}</span>`:''}${d.listenedCount?`<span class="v74-pill ok">✓ ${d.listenedCount}/${d.vs.length} vocaux</span>`:''}</div><div class="v74-master"><span style="width:${pct}%"></span></div></button>`}).join('')}</div>
+          return `${heading}<button data-course-ue="${esc74(meta.ue)}" class="v74-course-card" type="button" data-course74="${esc74(c)}"><div class="row"><span class="badge">${!d.qs.length&&d.vs.length&&sourceState74(registryCourse74(c)).audioOnly?d.vs.length+' vocaux':d.qs.length+' QCM'}</span><span class="v74-count">${d.rate===null?'Pas encore testé':d.rate+'%'}</span></div><h3>${esc74(c)}</h3><div class="v74-course-meta"><span class="v74-pill">📄 ${d.sheets.length} fiche${d.sheets.length>1?'s':''}</span><span class="v74-pill ${registryCourse74(c)?.officialSupportUrl?'ok':''}">${registryCourse74(c)?.officialSupportUrl?(registryCourse74(c)?.officialSupportCoverage==='partial'?'📘 Support partiel':'📘 Support officiel'):sourceState74(registryCourse74(c)).received?'📘 Support officiel reçu':registryCourse74(c)?.captureSupportUrl?'📸 Captures provisoires':'📝 Support officiel à confirmer'}</span>${d.sheets.some(x=>x.officialSupport===false)?'<span class="v74-pill" style="background:#f3effb;color:#5f43a3;border-color:#d8cbf2">📝 Notes / captures</span>':''}<span class="v74-pill">◫ ${d.infos.length} info</span>${window.IFSI_VOCAB?.countForCourse?.(courseMeta74(c).id)?`<span class="v74-pill">📘 ${window.IFSI_VOCAB.countForCourse(courseMeta74(c).id)} mots</span>`:''}<span class="v74-pill">🎧 ${d.vs.length} ${d.vs.length>1?'vocaux':'vocal'}</span>${d.err?`<span class="v74-pill">↻ ${d.err} erreur${d.err>1?'s':''}</span>`:''}${d.listenedCount?`<span class="v74-pill ok">✓ ${d.listenedCount}/${d.vs.length} vocaux</span>`:''}</div><div class="v74-master"><span style="width:${pct}%"></span></div></button>`}).join('')}</div>
       </div>`}).join('')}</div>
     </section>`
   }).join('')||'<div class="card small">Aucun cours trouvé.</div>';
@@ -314,8 +340,8 @@ function renderCourse74(){
     (url?'<a class="btn outline v74-official-link" href="'+esc74(url)+'" target="_blank" rel="noopener noreferrer">'+(kind==='official'?(courseMeta.officialSupportCoverage==='partial'?'📘 Support officiel partiel ↗':'📘 Ouvrir le support officiel ↗'):'📸 Ouvrir les captures provisoires ↗')+'</a>':'')+
     parts.map(x=>'<a class="btn outline v74-official-part" href="'+esc74(x.url)+'" target="_blank" rel="noopener noreferrer">📄 '+esc74(x.title||'Partie du cours')+' ↗</a>').join('')+'</div>';
   const courseSourceHtml='<div data-reviewed-source="'+reviewedPrivateOfficial+'" class="card v74-resource-block v74-original-support"><div class="row"><b>📚 Support du cours (documents sources)</b></div><div class="small v74-source-status">'+supportStatus+'</div>'+
-    (supportSource==='official'?resourceLinks(officialUrl,officialParts,'official'):reviewedPrivateOfficial?'<div class="small">Le support officiel a été reçu. Son original n’est pas partagé dans l’application.</div>':supportSource==='capture'?resourceLinks(captureUrl,captureParts,'capture'):courseMeta.sourceBasis==='course_captures'?'<div class="small">Les documents de révision ci-dessous intègrent les captures retrouvées. Le PDF natif officiel reste à rapprocher.</div>':'<div class="small">Aucun PDF officiel ni capture de cours n’est encore référencé sur Drive.</div>')+
-    (receivedOfficial.reviewPending&&receivedOfficial.note?'<div class="small v74-source-review-note">'+esc74(receivedOfficial.note)+'</div>':'')+
+    (supportSource==='official'?resourceLinks(officialUrl,officialParts,'official'):reviewedPrivateOfficial?'<div class="small">Le support officiel a été reçu. Son original n’est pas partagé dans l’application.</div>':supportSource==='capture'?resourceLinks(captureUrl,captureParts,'capture'):courseMeta.sourceBasis==='course_captures'?'<div class="small">Les documents de révision ci-dessous intègrent les captures retrouvées. Le PDF natif officiel reste à rapprocher.</div>':'<div class="small">Aucun support officiel à ouvrir dans l’application pour ce cours.</div>')+
+    ((receivedOfficial.reviewPending||receivedOfficial.audioOnly)&&receivedOfficial.note?'<div class="small v74-source-review-note">'+esc74(receivedOfficial.note)+'</div>':'')+
     (supportSource==='official'&&(captureUrl||captureParts.length)?'<details class="v74-source-archive"><summary>📸 Anciennes captures provisoires</summary>'+resourceLinks(captureUrl,captureParts,'capture')+'</details>':'')+
     '</div>';
   const children=(window.IFSI_V741?.getRegistry?.()?.courses||[]).filter(x=>x.parentId===courseMeta.id);
@@ -348,7 +374,9 @@ function renderCourse74(){
   const extraDocs=(courseMeta.additionalDocuments||[])
     .filter(x=>x.category!=='anatomy'&&studentVisibleDocument74(x)&&!p1HiddenDocument74(x)&&!isQcmDocument74(x)&&!officialDocuments.includes(x))
     .map(x=>['📄',studentDocumentLabel74(x.label,courseMeta),driveUrl(x.url)]).filter(x=>x[2])
-    .map(([icon,label,url])=>'<div class="v74-resource"><b>'+icon+' '+esc74(label)+'</b><div class="actions"><a class="btn primary" href="'+esc74(url)+'" target="_blank" rel="noopener">Ouvrir ↗</a></div></div>')
+    .map(([icon,label,url])=>restrictedPlanche74(url)
+      ? '<div class="v74-resource"><b>'+icon+' '+esc74(label)+'</b><span class="badge">Accès restreint</span></div>'
+      : '<div class="v74-resource"><b>'+icon+' '+esc74(label)+'</b><div class="actions"><a class="btn primary" href="'+esc74(url)+'" target="_blank" rel="noopener">Ouvrir ↗</a></div></div>')
     .join('');
 
   const approvedDownloads74=window.IFSI_AUDIO_SERIES?.downloadsFor?.(courseMeta.id)||[];

@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8511Change",
+    "date": "2026-12-22",
+    "title": "V8.30.211 — Statut des ressources",
+    "copy": "Les cours distinguent les vocaux vérifiés, les supports reçus et les ressources qui restent à relire.",
+    "type": "app",
+    "badges": [
+      "Cours",
+      "Vocaux"
+    ]
+  },
+  {
     "id": "v8510Change",
     "date": "2026-12-21",
     "title": "V8.30.210 — Séries sans répétition",
