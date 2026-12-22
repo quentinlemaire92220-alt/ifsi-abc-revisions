@@ -180,6 +180,12 @@
      if(audioOnly&&detail.querySelector('.v8511-reviewed')?.textContent!=='Vocaux vérifiés')throw Error('Validation audio absente pour '+course.id);
      if(course.id==='vih_b13_20261027'&&detail.querySelector('.v8430-provisional'))throw Error('Ancienne réserve VIH affichée');
      var reviewedPrivateOfficial=(course.officialSupport===true||course.nativeSupportAvailable===true||['vih_b13_20261027','responsabilite_exercice_professionnel','diagnostic_bacteriologie','infections_neuro_meningees','organisation_systeme_sante'].includes(course.id))&&!course.officialSupportUrl&&!(course.officialSupportItems||[]).length&&!(course.additionalDocuments||[]).some(function(doc){return doc.type==='official_support'});
+     if(course.reviewedDocuments8512){
+       var expectedBadge=course.reviewedDocuments8512==='sheet_qcm'?'Fiche et QCM vérifiés':'Fiche vérifiée';
+       if(detail.querySelector('.v8511-reviewed')?.textContent!==expectedBadge)throw Error('Statut PDF absent pour '+course.id);
+       var revisedLinks=detail.querySelectorAll('a[href*="/assets/revisions-8512/"]');
+       if(revisedLinks.length!==(course.reviewedDocuments8512==='sheet_qcm'?2:1))throw Error('Nombre de PDF incorrect pour '+course.id);
+     }
      if(reviewedPrivateOfficial){
        official++;
        if(support.dataset.reviewedSource!=='true'||!support.textContent.includes('Support officiel reçu'))throw Error('Rapprochement officiel privé absent pour '+course.id);

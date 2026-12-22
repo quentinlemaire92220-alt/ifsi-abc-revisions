@@ -88,8 +88,24 @@
 }));
   const restrictedSheets=new Set(["1jmXbi76eucP42lg4pJLU6MpApjIf1M8e", "1mlwgSvyVXpjGpHD3R08nfofWnUJ3MCCy", "1dx5oEeYoqkxMMhjT7CFrFW3g98hydUje", "1c0LUu4JhXGSO6GeLZCPlWiXb1heS3bL8"]);
   const sourceId=url=>String(url||'').match(/^https:\/\/drive\.google\.com\/file\/d\/([\w-]+)/)?.[1];
+  // Remplacer uniquement les éditions historiques désignées, en gardant les clés des favoris.
+  const editions8512 = Object.freeze({
+    methodes_travail_reussite: ['1jmXbi76eucP42lg4pJLU6MpApjIf1M8e','E3_Methodes_de_travail','Méthodes de travail et aide à la réussite',7],
+    competences_psychosociales: ['1dx5oEeYoqkxMMhjT7CFrFW3g98hydUje','D1_Competences_psychosociales','Compétences psychosociales',7],
+    vaccination_prs: ['1c0LUu4JhXGSO6GeLZCPlWiXb1heS3bL8','C1_Vaccination_PRS','Vaccination et projet régional de santé',7],
+    responsabilite_exercice_professionnel: ['1we0v8BkXplPY9H0fLfUPukRP1p_U4yMB','A2_Responsabilite','Responsabilité et exercice professionnel',21]
+  });
+  const pdf8512 = name=>'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8512/'+name+'.pdf';
   function studentRegistry(registry) {
     const courses = registry.courses.filter(c => isActive(c.id)).map(c => {
+      if(Object.hasOwn(editions8512,c.id)){
+        const qcm=c.id==='responsabilite_exercice_professionnel' && sourceId(c.qcmPdfUrl)==='1G0EA9vtXbwSbDRI77sSInGlMDxYnKqPN';
+        c={...c,officialSupport:true,nativeSupportAvailable:true,officialSupportCoverage:'received',
+          sourceStatus:'official',provisional:false,reviewedDocuments8512:qcm?'sheet_qcm':'sheet',
+          sourceNote:qcm?'La fiche et les 46 QCM corrigés ont été vérifiés avec le cours et le TD.':'La fiche de révision a été vérifiée avec le support du cours.',
+          ...(qcm?{qcmPdfUrl:pdf8512('A2_Responsabilite_46_QCM'),
+            additionalDocuments:(c.additionalDocuments||[]).filter(doc=>sourceId(doc.url)!==editions8512[c.id][0])}:{})};
+      }
       if(c.id==='hepatites_virales'){
         const published=url=>publishedCopies.get(sourceId(url))||url;
         c={...c,qcmPdfUrl:published(c.qcmPdfUrl),flashcardsPdfUrl:published(c.flashcardsPdfUrl),
@@ -107,6 +123,14 @@
   }
   function studentSheet(sheet) {
     const id=sourceId(sheet.url);
+    const edition=editions8512[sheet.courseId];
+    if(edition && id && edition[0]===id){
+      const [,file,label,pageCount]=edition;
+      return {...sheet,url:pdf8512(file),favoriteUrl:sheet.url,driveId:null,accessRestricted:false,
+        title:file+'.pdf',label,displayTitle:label+' — fiche de révision ('+pageCount+' pages)',
+        sheetFormat:'written',pageCount,provisional:false,officialSupport:true,sourceBasis:'official_support',
+        sourceNote:'Fiche vérifiée avec le support du cours.',sourceStatus:'active'};
+    }
     if(restrictedSheets.has(id))sheet={...sheet,accessRestricted:true};
     if(id==='1we0v8BkXplPY9H0fLfUPukRP1p_U4yMB')sheet={...sheet,sourceStatus:'archived'};
     if(publishedCopies.has(id))sheet={...sheet,favoriteUrl:sheet.url,url:publishedCopies.get(id)};
