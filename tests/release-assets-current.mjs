@@ -56,3 +56,6 @@ for(const d of read('docs/course-deliveries.json').courses.filter(d=>d.publicArt
    'Miroir runtime absent pour un cours sans dérogation legacy approuvée');
 }
 console.log('PASS release : versions croissantes, index/précache présents, secours SW et banques/PDF');
+
+// Une version périmée ici provoquerait un rechargement au premier démarrage.
+assert.ok(index.includes("event.data.build!=='"+meta.build+"'"),'Le document et le service worker doivent annoncer le même build');

@@ -260,7 +260,7 @@ if('serviceWorker'in navigator){
  workers.addEventListener('message',async event=>{
   if(event.source!==workers.controller||!event.source||event.data?.type!=='IFSI_ACTIVE_BUILD'||event.source===handled)return;
   handled=event.source;
-  if(event.data.build!=='8516'){location.reload();return}
+  if(event.data.build!=='8517'){location.reload();return}
   // Les premières réponses peuvent provenir du serveur avant la prise de contrôle.
   // Recharger les banques enrichies une fois, sans interrompre la navigation en cours.
   const pendingBank=qcmLoadPromise||firstQcmLoad;
