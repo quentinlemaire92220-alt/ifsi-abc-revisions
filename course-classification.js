@@ -98,6 +98,11 @@
   const pdf8512 = name=>'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8512/'+name+'.pdf';
   function studentRegistry(registry) {
     const courses = registry.courses.filter(c => isActive(c.id)).map(c => {
+      // La réserve figure dans le registre historique de première livraison.
+      // L’approbation du lot de 11 vocaux ne modifie que la présentation étudiante.
+      if(c.id==='psychometrie'){
+        c={...c,sourceNote:String(c.sourceNote||'').replace(' Les vocaux sont vérifiés techniquement ; leur contenu parlé reste à vérifier à l’écoute.','')};
+      }
       if(Object.hasOwn(editions8512,c.id)){
         const qcm=c.id==='responsabilite_exercice_professionnel' && sourceId(c.qcmPdfUrl)==='1G0EA9vtXbwSbDRI77sSInGlMDxYnKqPN';
         c={...c,officialSupport:true,nativeSupportAvailable:true,officialSupportCoverage:'received',
