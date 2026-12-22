@@ -23,24 +23,24 @@ const docKey74=(type,url)=>`${type}|${url}`;
 const receivedSourceUpdates74=Object.freeze({
   vih_b13_20261027:'Support officiel reçu. Le rapprochement des révisions reste à vérifier.',
   responsabilite_exercice_professionnel:'Le support officiel a été reçu. La comparaison des ressources du cours et du TD reste à terminer.',
-  infections_neuro_meningees:'Support officiel reçu. Les fiches et les QCM restent à comparer au cours.',
-  diagnostic_bacteriologie:'La comparaison des QCM et des infographies avec le support officiel reste à confirmer.',
+  infections_neuro_meningees:'Support officiel reçu. Pour la ponction lombaire, le corrigé distingue la surveillance de la prévention des céphalées. La consigne de repos du diaporama reste à préciser avec l’équipe enseignante.',
+  diagnostic_bacteriologie:'Les deux planches sont aussi réunies en un seul recueil. Leurs légendes restent à comparer au support du cours.',
   organisation_systeme_sante:'Support officiel reçu. Les deux vocaux ont été vérifiés à l’écoute.'
 });
 const resourceReviews74=Object.freeze({
   diagnostic_bacteriologie:['Révisions à vérifier',receivedSourceUpdates74.diagnostic_bacteriologie],
   roles_missions_ide:['','Les deux vocaux ont été vérifiés à l’écoute et à partir de la transcription. Le support officiel reste à confirmer.'],
   organisation_systeme_sante:['',receivedSourceUpdates74.organisation_systeme_sante],
-  theorie_gestion_symptomes_td:['Ressources de révision en relecture','Le support officiel du TD a été comparé à la transcription. La vérification de l’enregistrement original et la validation scientifique finale restent à faire.'],
-  entretien_infirmier:['Ressources de révision en relecture','La présentation de la fiche, des QCM et des flashcards a été approuvée. La vérification de l’oral et la relecture scientifique restent à terminer.'],
-  fievre_retour_voyage_paludisme:['Provisoire','Les ressources reposent sur les captures et la transcription. Le support officiel complet reste à confirmer.'],
-  parametres_vitaux:['Fiche provisoire','La fiche repose sur la transcription du cours. La comparaison au support officiel reste à faire.'],
-  pharmacologie:['Fiches provisoires','Les fiches reposent sur des captures du cours. Le diaporama original reste à retrouver.'],
-  ethique_infirmiere:['Partie 2 provisoire','Le support référencé ne confirme pas la validation de la fiche de la deuxième partie.'],
-  arthrose:['Fiche provisoire','La fiche repose sur la transcription. Le support officiel est désormais disponible.'],
-  chirurgie_orthopedique:['Fiche provisoire','La fiche repose sur la transcription. Consultez aussi les diapositives du cours sur le suivi après intervention.'],
+  theorie_gestion_symptomes_td:['Ressources de révision en relecture','La fiche et les exercices reprennent le TD et sa transcription. L’enregistrement original n’a pas pu être comparé à la transcription.'],
+  entretien_infirmier:['Ressources de révision en relecture','La présentation des documents a été approuvée. Les 17 thèmes de la fiche ont été rapprochés du support et des deux transcriptions. L’intégralité des échanges oraux reste à confirmer.'],
+  fievre_retour_voyage_paludisme:['Provisoire','Pour la prévention, tenir compte de la destination et des conditions du séjour.'],
+  parametres_vitaux:['Fiche provisoire','Les PDF sont issus de la transcription. Pour la température, le cycle cardiaque et l’hypertension, les QCM et flashcards de l’application précisent les anciens repères des PDF. Le support enseignant reste à retrouver.'],
+  pharmacologie:['Fiches provisoires','Les fiches reposent sur les captures et les notes disponibles. Les 68 corrigés concordent avec le PDF, mais le diaporama original reste à comparer.'],
+  ethique_infirmiere:['Partie 2 provisoire','Le support de la première partie ne couvre pas à lui seul les éthiques du care. Le cas en EHPAD de la deuxième partie reste à rapprocher de sa source.'],
+  arthrose:['Fiche provisoire','La fiche repose sur les notes du cours médical. L’attribution du cours chirurgical dans les anciens documents reste à confirmer.'],
+  chirurgie_orthopedique:['Fiche provisoire','La fiche repose sur la transcription. Les consignes pour la hanche et le genou sont distinctes. Le premier lever après prothèse de hanche est à adapter à la situation.'],
   systeme_cardiovasculaire:['Révisions à vérifier','Cette ancienne édition ne reprend pas la répartition de la volémie de la diapositive 73.'],
-  administration_medicamenteuse:['Sources à vérifier','La provenance des diaporamas et leur concordance avec les ressources restent à confirmer.']
+  administration_medicamenteuse:['Sources à vérifier','Les neuf questions portent sur le vocabulaire. Les documents de révision restent à rapprocher de l’ensemble des supports de séance.'],
 });
 function sourceState74(course){
   const id=course?.id;
@@ -57,7 +57,8 @@ function sourceState74(course){
   const audioOnly=id==='roles_missions_ide'||id==='organisation_systeme_sante';
   const badge=audioOnly?'':detail?.[0]||(receipt?'Ressources de révision en relecture':'');
   return {received,audioOnly,badge,revised,reviewPending:!audioOnly&&(!!badge||course?.provisional===true),
-    note:(id==='fievre_retour_voyage_paludisme'&&course.sourceNote)||detail?.[1]||receipt||String(course?.sourceNote||'')};
+    note:id==='fievre_retour_voyage_paludisme' ? [course?.sourceNote,detail?.[1]].filter(Boolean).join(' ') :
+      detail?.[1]||receipt||String(course?.sourceNote||'')};
 }
 const restrictedPlanche74=url=>/\/(?:1lG-rVWfoUMl9xqP3P2qHCvR-I5fVjjiK|1Xqb-kXAX0flb7hTZnXeqoajHHFu9ZJBo)\/view(?:[?#]|$)/.test(url);
 const replacedDocumentUrls74=new Set([
