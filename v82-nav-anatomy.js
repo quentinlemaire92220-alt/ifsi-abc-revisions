@@ -56,6 +56,32 @@ function css(){
   #v82Anatomy .card{margin-top:12px}
   body.v72-dark .v82-primary,body.v72-dark .v82-nav,body.v72-dark .v82-pagehead,body.v72-dark .v82-card,body.v72-dark .v82-future span,body.v72-dark .v82-system,body.v72-dark .v82-board,body.v72-dark .v82-resp-card{background:#211e2a;color:#f4f0fb;border-color:#3b3548}body.v72-dark .v82-nav small{color:#bbb3c8}
   @media(max-width:760px){.v82-navgrid,.v82-grid{grid-template-columns:1fr}.v82-nav{min-height:0}.v82-actions{grid-template-columns:1fr 1fr auto}.v82-system-head{align-items:flex-start}.v82-board{grid-template-columns:58px minmax(0,1fr)}.v82-board-thumb,.v82-board-icon{width:58px;height:52px}.v82-board-actions{grid-column:1/-1;justify-content:stretch}.v82-board-actions .btn{flex:1}.v82-toggle{font-size:12px;padding:8px 9px}.v82-resp-card{grid-template-columns:1fr}.v82-resp-preview{min-height:190px}.v82-resp-actions{grid-template-columns:repeat(3,1fr)}}
+
+  #v82AnatomyBody .v82-system-main>div{min-width:0;overflow-wrap:anywhere}
+  #v82AnatomySearch{border:1px solid var(--line);border-radius:14px;padding:13px 15px;background:var(--card);color:var(--ink);font:inherit}
+  #v82AnatomySearch::placeholder{color:var(--muted)}
+  #v82AnatomyBody .atlas-card{grid-template-columns:minmax(195px,36%) minmax(0,1fr);gap:22px;padding:16px;align-items:stretch}
+  #v82AnatomyBody .atlas-card .v82-resp-preview{height:236px;display:grid;place-items:center;min-height:0;border:1px solid var(--line)}
+  #v82AnatomyBody .atlas-card .v82-resp-preview img{position:absolute;inset:0;max-height:none;object-fit:contain}
+  #v82AnatomyBody .atlas-card .v82-resp-preview img[hidden]{display:none}
+  #v82AnatomyBody .atlas-card .v815-panel{height:100%;aspect-ratio:3/4}
+  .atlas-card .atlas-kicker{display:block;color:#6443b9;font-size:12px;font-weight:800;letter-spacing:.04em}
+  body.v72-dark .atlas-card .atlas-kicker,body.v72-dark .atlas-card .v82-resp-fav{color:#dacbff}
+  #v82AnatomyBody .atlas-card .v82-resp-top>div{overflow-wrap:anywhere;min-width:0}
+  #v82AnatomyBody .atlas-card .v82-resp-fav{width:44px;height:44px;flex-shrink:0;border:1px solid var(--line);border-radius:50%;line-height:1}
+  #v82AnatomyBody .atlas-card .v82-resp-actions{display:flex;padding-top:16px}
+  #v82AnatomyBody .atlas-card .v82-resp-actions .btn{min-height:44px;padding:10px 20px;font-size:14px}
+  #v82AnatomyBody .atlas-card .v82-source-note{font-size:12px;line-height:1.45;margin-top:12px}
+  #v82AnatomyBody .atlas-card .atlas-warning{color:#8f4b00}
+  body.v72-dark #v82AnatomyBody .atlas-card .atlas-warning{color:#ffcd86}
+  #v82AnatomyBody .atlas-card .v82-resp-preview{cursor:zoom-in}
+  #v82AnatomyBody .atlas-unavailable:not([hidden]){position:absolute;inset:0;display:grid;place-items:center;padding:18px;color:var(--muted);background:var(--card);text-align:center}
+  @media(max-width:680px){
+   #v82AnatomyBody .atlas-card{grid-template-columns:minmax(0,1fr);gap:14px;padding:12px}
+   #v82AnatomyBody .atlas-card .v82-resp-actions .btn{width:100%}
+   #v82AnatomyBody .v82-system-head{flex-wrap:wrap}
+   #v82AnatomyBody .v82-system-head>.v82-toggle{flex:1 0 auto;min-height:44px}
+  }
   `;document.head.appendChild(s)
 }
 function registry(){return window.IFSI_V741?.getRegistry?.()?.courses||[]}
@@ -143,6 +169,37 @@ function boardsFor(def){
   // Les autres atlas sont injectés uniquement par leur module anatomique dédié, alimenté depuis 06 - Planches anatomiques.
   return []
 }
+// Une présentation commune, avec les identifiants et les commandes de chaque atlas.
+function atlasCard(d,key,fav,{number=d.n,total,media,warning='',extra=false}={}){
+ const label=E(d.title),id=E(d.id);
+ const preview=media||`<img loading="lazy" data-atlas-preview src="${E(d.src)}" alt="${label}"><span class="atlas-unavailable" role="status">Chargement…</span>`;
+ const note=warning?`<div class="v82-source-note atlas-warning">${E(warning)}</div>`:'';
+ return `<article class="v82-resp-card atlas-card ${key}-card" data-plate="${id}">
+  <div class="v82-resp-preview">${preview}</div>
+  <div class="v82-resp-content">
+   <div class="v82-resp-top"><div>
+    <span class="atlas-kicker">Planche ${number} / ${total}</span>
+    <h4>${label}</h4>
+    <div class="v82-resp-sub">${E(d.sub)}${extra?' · Complément anatomie':''}</div>
+   </div><button class="v82-resp-fav" type="button" aria-label="Favori · ${label}" aria-pressed="${fav}" data-${key}fav="${id}">${fav?'★':'☆'}</button></div>
+   ${note}
+   <div class="v82-resp-actions"><button class="btn primary" type="button" data-${key}open="${id}" aria-label="Voir la planche · ${label}">👁️ Voir la planche</button></div>
+  </div></article>`;
+}
+function previewStatus(event){
+  const image=event.target;
+  if(!image.matches?.('img[data-atlas-preview]'))return;
+  const message=image.nextElementSibling;
+  if(!message)return;
+  message.hidden=event.type==='load';
+  if(!message.hidden)message.textContent='Aperçu indisponible. Ouvrez la planche pour réessayer.';
+}
+document.addEventListener('load',previewStatus,true);
+document.addEventListener('error',previewStatus,true);
+document.addEventListener('click',event=>{
+  const preview=event.target.closest?.('#v82AnatomyBody .atlas-card .v82-resp-preview');
+  if(preview)preview.parentElement.querySelector('.v82-resp-actions button')?.click();
+});
 function respBoardRow(b){
   const m=window.IFSI_V83?.diagramMastery?.(b.id)||{mastered:0,total:0,pct:0};
   const fav=window.IFSI_V83?.isFavorite?.(b.id);
@@ -294,5 +351,5 @@ function init(){
 let tries=0,linked=false;const timer=setInterval(()=>{tries++;if(init()){if(!linked)linked=links();clearInterval(timer)}else if(tries>260)clearInterval(timer)},150);
 window.addEventListener('ifsi:v741-ready',()=>{hierarchy();if(!linked)linked=links()});
 window.addEventListener('storage',()=>{hierarchy();renderAnatomy()});
-window.IFSI_V82={version:V,showAnatomy,showSystemBoards,startSystem:startCourse,startMixed:mixed,openSystem};
+window.IFSI_V82={version:V,atlasCard,showAnatomy,showSystemBoards,startSystem:startCourse,startMixed:mixed,openSystem};
 })();

@@ -39,10 +39,7 @@ function bindZoom(){
  st.onpointermove=e=>{if(!pointers.has(e.pointerId))return;const prev=pointers.get(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pointers.size===1&&zoomScale>1){zx+=e.clientX-prev.x;zy+=e.clientY-prev.y;applyZoom()}else if(pointers.size===2){const p=[...pointers.values()],dist=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);if(lastDist){zoomScale=Math.max(1,Math.min(5,zoomScale*(dist/lastDist)));applyZoom()}lastDist=dist}};
  const end=e=>{pointers.delete(e.pointerId);if(pointers.size<2)lastDist=0};st.onpointerup=end;st.onpointercancel=end
 }
-function cardHtml(d){
- const fav=favs().has(d.id);
- return `<article class="v82-resp-card vsens-card"><div class="v82-resp-preview">${cropMedia(d)}<span class="v82-resp-index">Planche ${d.n}/7</span></div><div class="v82-resp-content"><div class="v82-resp-top"><div><h4>${E(d.title)}</h4><div class="v82-resp-sub">${E(d.sub)}</div></div><button class="v82-resp-fav" type="button" data-vsensfav="${d.id}">${fav?'★':'☆'}</button></div><div class="v82-resp-actions"><button class="btn primary" data-vsensopen="${d.id}">👁️ Apprendre</button><button class="btn outline" disabled>🧠 Bientôt</button><button class="btn outline" disabled>❓ Bientôt</button></div><div class="v82-source-note">Planche provisoire • revue anatomique indépendante non tracée</div></div></article>`
-}
+function cardHtml(d){return window.IFSI_V82.atlasCard(d,'vsens',favs().has(d.id),{total:ATLAS.length,warning:'Planche provisoire · validation médicale non documentée.'})}
 function decorateCatalog(){
  const sys=document.querySelector('#v82AnatomyBody [data-v82system="organes_des_sens_b11"]');if(!sys)return;
  const badge=sys.querySelector('.v82-system-meta .badge');if(badge&&badge.textContent!=='7 planches')badge.textContent='7 planches';

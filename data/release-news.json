@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8515Change",
+    "date": "2026-12-22",
+    "title": "V8.30.215 — Planches anatomiques",
+    "copy": "Les planches ont une présentation commune. Les aperçus et les zooms utilisent les images du site. Les illustrations consultées restent disponibles hors ligne tant que le cache est conservé.",
+    "type": "app",
+    "badges": [
+      "Anatomie",
+      "Planches"
+    ]
+  },
+  {
     "id": "v8514Change",
     "date": "2026-12-22",
     "title": "V8.30.214 — Cours et questions de vocabulaire",

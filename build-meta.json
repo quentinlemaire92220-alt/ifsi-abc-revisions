@@ -1,6 +1,6 @@
 {
-  "version": "8.30.214",
-  "build": "8514",
+  "version": "8.30.215",
+  "build": "8515",
   "releasedAt": "2026-12-22",
-  "summary": "Les cours qui proposent uniquement des QCM de vocabulaire le précisent. Les séries courtes affichent le nombre réel de questions. Les alertes de plusieurs cours ont été revues."
+  "summary": "Les planches ont une présentation commune. Les aperçus et les zooms utilisent les images du site. Les illustrations consultées restent disponibles hors ligne tant que le cache est conservé."
 }
