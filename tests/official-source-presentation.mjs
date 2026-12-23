@@ -181,3 +181,25 @@ for (const [id,count] of [['arthrose',40],['chirurgie_orthopedique',30]]) {
   assert.ok(read('sw.js').includes('"./'+path+'": "'+hash+'"'));
  }
 }
+
+// L'ancienne édition et ses avertissements sont conservés dans le registre d'origine.
+for(const [id,pages,count] of [['parametres_vitaux',18,50],['ethique_infirmiere',20,60]]){
+ const c=classifier.studentRegistry({courses:current}).courses.find(x=>x.id===id);
+ const previous=sheets.find(x=>x.courseId===id&&(id!=='ethique_infirmiere'||x.partId==='p02'));
+ const sheet=classifier.studentSheet(previous);
+ assert.equal(sheet.favoriteUrl,previous.url);
+ assert.equal(sheet.pageCount,pages);
+ assert.equal(sheet.provisional,false);
+ assert.equal(api.state(c).reviewPending,false);
+ assert.equal(api.state(c).badge,'');
+ assert.equal(c.qcmPdfQuestionCount,count);
+ assert.equal(c.officialSupportUrl,current.find(x=>x.id===id).officialSupportUrl);
+ for(const url of [sheet.url,c.qcmPdfUrl]){
+  const path='assets/revisions-8520/'+url.split('/revisions-8520/')[1];
+  const hash=(await import('node:crypto')).createHash('sha256').update(readFileSync(path)).digest('base64');
+  assert.ok(read('sw.js').includes('"./'+path+'": "'+hash+'"'));
+ }
+}
+const edits=JSON.parse(read('qextra-63.txt'));
+assert.equal(new Set(edits.map(q=>q.id)).size,110);
+assert.deepEqual(edits.filter(q=>q.caseId==='care_ehpad').map(q=>q.id),Array.from({length:12},(_,i)=>'care_p02_0'+(25+i)));

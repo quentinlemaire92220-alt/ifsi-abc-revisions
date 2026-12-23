@@ -482,6 +482,8 @@ const FLASHCARD_REWRITES={
   "v820_ias_083": "Combien de doses de vaccin contre la varicelle sont prévues pour un soignant non immunisé ?",
   "v820_histoire_049": "Quelles évolutions historiques ont structuré la profession infirmière ?",
   "v820_epist_038": "Quels effets la pandémie et le confinement ont-ils eus sur l'accès aux soins ?",
+  "v820_vitals_015": "Chez un adulte au repos, à quelle plage de fréquences par minute correspondent 30 à 40 pulsations régulières comptées en 30 secondes ?",
+  "v820_vitals_023": "Une pression artérielle de 12/7 en cmHg chez un adulte au repos correspond à quelle pression en mmHg ?",
   "v820_vitals_024": "Chez l’adulte hors grossesse, quels seuils définissent une hypertension artérielle persistante en consultation ?",
   "v820_vitals_007": "Chez l’adulte, à partir de quelle température corporelle évoque-t-on habituellement une fièvre ?",
   "v820_vitals_037": "Quel seuil de saturation pulsée en oxygène (SpO₂) est utilisé comme repère de désaturation ?",
@@ -536,6 +538,8 @@ function revisionAnswers(qid,items){
 function revisionExplanation(qid,text){
  const grounded={
   v820_ias_083:'Deux doses sont retenues pour le schéma vaccinal mentionné chez le soignant non immunisé ; vérifier les recommandations en vigueur.',
+  v820_vitals_015:'Sur un pouls régulier, multiplier par deux le nombre de pulsations comptées en 30 secondes donne une estimation par minute. Si le rythme est irrégulier, compter pendant une minute complète.',
+  v820_vitals_023:'Un cmHg vaut 10 mmHg. Multiplier chaque valeur par dix donne 120/70 mmHg. Cet exemple ne fixe pas une cible individuelle.',
   v820_vitals_034:'Une saturation à 100 % ne suffit pas à elle seule : une polypnée importante reste un signe clinique nécessitant une évaluation.',
   droit_intro_005:'La déontologie infirmière figure dans le Code de la santé publique et acquiert ainsi un cadre juridique.'
  };
