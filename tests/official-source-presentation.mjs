@@ -160,3 +160,24 @@ for(const [id,pattern] of Object.entries({
  assert.doesNotMatch(state.badge,/vérifié(?:e|s|es)?$/i);
 }
 assert.ok(status('fievre_retour_voyage_paludisme').note.startsWith(course('fievre_retour_voyage_paludisme').sourceNote));
+
+// Les documents révisés remplacent seulement les deux éditions B1 en vue étudiante.
+for (const [id,count] of [['arthrose',40],['chirurgie_orthopedique',30]]) {
+ const c=classifier.studentRegistry({courses:current}).courses.find(x=>x.id===id);
+ const previous=sheets.find(x=>x.courseId===id);
+ const sheet=classifier.studentSheet(previous);
+ assert.equal(sheet.favoriteUrl,previous.url);
+ assert.equal(sheet.pageCount,15);
+ assert.equal(sheet.provisional,false);
+ assert.equal(api.state(c).reviewPending,false);
+ assert.equal(api.state(c).badge,'');
+ assert.equal(c.qcmPdfQuestionCount,count);
+ assert.equal(c.officialSupportUrl,current.find(x=>x.id===id).officialSupportUrl);
+ for(const url of [sheet.url,c.qcmPdfUrl]){
+  const path='assets/revisions-8519/'+url.split('/revisions-8519/')[1];
+  const bytes=readFileSync(path);
+  assert.equal(bytes.subarray(0,5).toString(),'%PDF-');
+  const hash=(await import('node:crypto')).createHash('sha256').update(bytes).digest('base64');
+  assert.ok(read('sw.js').includes('"./'+path+'": "'+hash+'"'));
+ }
+}

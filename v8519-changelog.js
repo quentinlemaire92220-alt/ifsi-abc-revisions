@@ -1,0 +1,142 @@
+// Généré avec node tools/build-release-news.mjs depuis data/release-news.json.
+window.IFSI_RELEASE_NEWS = {
+  "entries": [
+    {
+      "id": "v8519Change",
+      "date": "2026-12-23",
+      "title": "V8.30.219 — Arthrose et chirurgie orthopédique",
+      "copy": "Deux fiches de 15 pages et 70 QCM corrigés dans Appareil locomoteur. Retrouvez les signes de l’arthrose, le parcours opératoire et les alertes après chirurgie.",
+      "type": "app",
+      "badges": [
+        "B1",
+        "Fiches",
+        "QCM"
+      ]
+    },
+    {
+      "id": "v8518Change",
+      "date": "2026-12-22",
+      "title": "V8.30.218 — Paramètres vitaux et sources des cours",
+      "copy": "Quatre QCM et cinq flashcards précisent les repères de température, de pression artérielle et du cycle cardiaque. Les notices de onze cours indiquent les limites des sources disponibles.",
+      "type": "app",
+      "badges": [
+        "B3",
+        "QCM",
+        "Flashcards"
+      ]
+    },
+    {
+      "id": "v8517Change",
+      "date": "2026-12-22",
+      "title": "V8.30.217 — QCM et planches de bactériologie",
+      "copy": "Dix-neuf questions ou corrigés ont été précisés. Deux exercices distinguent concentration et débit. Les titres en diagnostic bactériologique permettent de choisir entre le recueil et les deux planches individuelles.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Vocabulaire",
+        "Infographies"
+      ]
+    },
+    {
+      "id": "v8516Change",
+      "date": "2026-12-22",
+      "title": "V8.30.216 — Système cardiovasculaire",
+      "copy": "La fiche du système cardiovasculaire et ses 57 QCM corrigés sont disponibles. Douze questions ont été précisées dans l’application, notamment sur la répartition du sang et les phases du cycle cardiaque.",
+      "type": "resource",
+      "badges": [
+        "B1",
+        "Fiche",
+        "QCM"
+      ]
+    },
+    {
+      "id": "v8515Change",
+      "date": "2026-12-22",
+      "title": "V8.30.215 — Planches anatomiques",
+      "copy": "Les planches ont une présentation commune. Les aperçus et les zooms utilisent les images du site. Les illustrations consultées restent disponibles hors ligne tant que le cache est conservé.",
+      "type": "app",
+      "badges": [
+        "Anatomie",
+        "Planches"
+      ]
+    },
+    {
+      "id": "v8514Change",
+      "date": "2026-12-22",
+      "title": "V8.30.214 — Cours et questions de vocabulaire",
+      "copy": "Les cours qui proposent uniquement des QCM de vocabulaire le précisent. Les séries courtes affichent le nombre réel de questions. Les alertes de plusieurs cours ont été revues.",
+      "type": "app",
+      "badges": [
+        "Cours",
+        "QCM"
+      ]
+    },
+    {
+      "id": "v8513Change",
+      "date": "2026-12-22",
+      "title": "V8.30.213 — Atlas et favoris",
+      "copy": "Les planches de microscopie s’ouvrent directement dans l’application. Le recueil B2 est lisible en mode sombre et les favoris audio sont préservés en cas de chargement partiel.",
+      "type": "app",
+      "badges": [
+        "Cours",
+        "Vocaux"
+      ]
+    },
+    {
+      "id": "v8512Change",
+      "date": "2026-12-22",
+      "title": "V8.30.212 — Quatre fiches et un QCM corrigé",
+      "copy": "Les fiches de méthodes de travail, compétences psychosociales, vaccination et responsabilité sont disponibles. En A2, retrouvez aussi les 46 QCM corrigés en PDF.",
+      "type": "resource",
+      "badges": [
+        "Fiches",
+        "QCM"
+      ]
+    },
+    {
+      "id": "v8511Change",
+      "date": "2026-12-22",
+      "title": "V8.30.211 — Statut des ressources",
+      "copy": "Les cours distinguent les vocaux vérifiés, les supports reçus et les ressources qui restent à relire.",
+      "type": "app",
+      "badges": [
+        "Cours",
+        "Vocaux"
+      ]
+    },
+    {
+      "id": "v8510Change",
+      "date": "2026-12-21",
+      "title": "V8.30.210 — Séries sans répétition",
+      "copy": "Dans les nouvelles séries de Santé mondiale, une question identique n’apparaît qu’une fois. Les favoris et les séries en cours sont conservés.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "C1.1"
+      ]
+    },
+    {
+      "id": "v8509Change",
+      "date": "2026-12-21",
+      "title": "V8.30.209 — Lecture et sauvegarde",
+      "copy": "Reprise audio plus fiable, avertissement si le stockage est saturé et nouvelle tentative après une coupure réseau.",
+      "type": "app",
+      "badges": [
+        "Vocaux",
+        "Progression"
+      ]
+    },
+    {
+      "id": "v8508Change",
+      "date": "2026-12-20",
+      "title": "V8.30.208 — Mise à jour de l’application",
+      "copy": "Les 50 QCM corrigés sur les six attitudes de Porter sont disponibles dans le cours Relation soignant-soigné et écoute active.",
+      "type": "app",
+      "badges": [
+        "D1.1",
+        "QCM"
+      ]
+    }
+  ],
+  "latestResourceId": "v8516Change"
+};

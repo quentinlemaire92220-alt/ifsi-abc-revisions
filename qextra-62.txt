@@ -1,0 +1,1578 @@
+[
+  {
+    "id": "v820_arthrose_001",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 1,
+    "question": "L’arthrose est présentée dans le cours comme",
+    "choices": [
+      "Une maladie exclusivement musculaire.",
+      "Une infection articulaire obligatoire.",
+      "Une maladie de toute l’articulation.",
+      "Une maladie débutant par une altération du cartilage.",
+      "Une maladie limitée à la membrane synoviale."
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "explanation": "Le cours définit l’arthrose comme une maladie de toute l’articulation qui débute par l’altération du cartilage.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_002",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 2,
+    "question": "Parmi les structures articulaires citées",
+    "choices": [
+      "Le cartilage participe à l’amortissement.",
+      "La membrane synoviale produit le liquide articulaire.",
+      "La capsule est un muscle moteur.",
+      "L’os n’appartient pas à l’articulation décrite.",
+      "Les ligaments participent à la stabilité."
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "Cartilage, synoviale et ligaments ont les rôles décrits ; capsule et os font aussi partie de l’ensemble articulaire.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_003",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 3,
+    "question": "L’évolution cartilagineuse décrite peut comporter",
+    "choices": [
+      "Une altération initiale.",
+      "Une disparition locale du cartilage.",
+      "Une régénération complète spontanée obligatoire.",
+      "Une augmentation durable de l’épaisseur du cartilage atteint.",
+      "Des fissures."
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "L’évolution décrite va de l’altération aux fissures, à l’amincissement puis à la disparition locale du cartilage.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_004",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 4,
+    "question": "Les réactions osseuses associées à l’arthrose comprennent",
+    "choices": [
+      "Une fracture obligatoire.",
+      "Les ostéophytes.",
+      "Les géodes.",
+      "Une disparition de tout os sous-chondral.",
+      "La condensation osseuse."
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Ostéophytes, géodes et condensation sont les réactions osseuses citées.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_005",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 5,
+    "question": "L’arthrose primitive",
+    "choices": [
+      "N’a pas de cause unique identifiée.",
+      "Atteint obligatoirement une seule articulation.",
+      "Est toujours due à une fracture.",
+      "Est la forme majoritaire présentée.",
+      "Est une maladie monogénique dans le cours."
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "explanation": "La forme primitive est majoritaire et sans cause unique identifiée.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_006",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 6,
+    "question": "Quels facteurs favorisants de l’arthrose primitive sont cités ?",
+    "choices": [
+      "La sédentarité.",
+      "Une infection virale obligatoire.",
+      "Le surpoids/obésité.",
+      "L’âge.",
+      "Une douleur passagère sans atteinte articulaire comme cause suffisante."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Âge, sédentarité, surpoids/obésité et contraintes sportives excessives sont cités parmi les facteurs favorisants.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_007",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 7,
+    "question": "À propos de la composante héréditaire",
+    "choices": [
+      "Elle rend l’arthrose autosomique dominante.",
+      "Elle signifie qu’un gène unique est toujours responsable.",
+      "Elle exclut les facteurs environnementaux.",
+      "Elle concerne uniquement les hommes.",
+      "Elle est distinguée d’une maladie génétique monogénique."
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Une prédisposition familiale peut accroître le risque sans déterminer à elle seule la maladie.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_008",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 8,
+    "question": "Une arthrose secondaire peut être favorisée par",
+    "choices": [
+      "Le simple fait d’avoir une radio normale.",
+      "Une fracture touchant l’articulation.",
+      "Un effort ponctuel sans lésion comme cause certaine.",
+      "Un traumatisme articulaire.",
+      "Une autre maladie ostéo-articulaire."
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "Traumatisme, fracture, lésion méniscale et autres maladies articulaires peuvent conduire à une arthrose secondaire.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_009",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 9,
+    "question": "Concernant arthrose et symptômes",
+    "choices": [
+      "Toute arthrose visible doit être opérée.",
+      "La sévérité radiologique n’est pas strictement parallèle aux symptômes.",
+      "Une image très évoluée implique toujours une douleur majeure.",
+      "Une arthrose radiologique peut être asymptomatique.",
+      "Une arthrose cervicale radiologique est toujours douloureuse."
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "Une arthrose visible peut être asymptomatique ; l’importance radiologique n’impose pas l’importance clinique.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_010",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 10,
+    "question": "Les localisations primitives fréquentes citées comprennent",
+    "choices": [
+      "La hanche.",
+      "Le genou.",
+      "Le poignet comme localisation exclusive.",
+      "Uniquement l’épaule.",
+      "Le rachis."
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "Genou, hanche, rachis et mains/doigts font partie des localisations fréquentes retenues.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_011",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 11,
+    "question": "Les deux symptômes principaux de l’arthrose sont",
+    "choices": [
+      "La gêne fonctionnelle.",
+      "La fièvre constante.",
+      "La douleur.",
+      "L’éruption cutanée.",
+      "L’hémorragie articulaire obligatoire."
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "explanation": "Douleur et gêne fonctionnelle sont les deux symptômes principaux.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_012",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 12,
+    "question": "L’interrogatoire d’une douleur arthrosique doit notamment préciser",
+    "choices": [
+      "Uniquement le résultat d’une radiographie ancienne.",
+      "Uniquement le groupe sanguin.",
+      "La localisation.",
+      "L’intensité et l’horaire.",
+      "L’irradiation."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "L’interrogatoire doit préciser les caractéristiques de la douleur et son retentissement.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_013",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 13,
+    "question": "Le profil mécanique de la douleur arthrosique comporte typiquement",
+    "choices": [
+      "Une douleur nocturne constante typique.",
+      "Une douleur plutôt en fin de journée.",
+      "Une majoration avec l’activité/les contraintes.",
+      "Une amélioration au repos.",
+      "Un dérouillage matinal de quatre-vingt-dix minutes typique."
+    ],
+    "answers": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Le profil mécanique est lié à l’activité, amélioré au repos et plutôt marqué en fin de journée.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_014",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 14,
+    "question": "Une douleur chronique est définie oralement comme durant",
+    "choices": [
+      "Plus de trois mois.",
+      "Toujours plus de dix ans.",
+      "Plus de trois jours.",
+      "Exactement une semaine.",
+      "Moins de vingt-quatre heures."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Le cours donne le repère de plus de trois mois pour une douleur chronique.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_015",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 15,
+    "question": "Un début brutal d’une douleur articulaire est",
+    "choices": [
+      "Moins typique de l’arthrose habituelle.",
+      "Synonyme certain d’arthrose primitive.",
+      "La présentation obligatoire de l’arthrose.",
+      "Sans intérêt à l’interrogatoire.",
+      "Un élément qui doit faire discuter d’autres causes."
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "explanation": "Un début brutal est atypique pour l’évolution arthrosique habituelle et fait discuter d’autres causes.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_016",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 16,
+    "question": "Le retentissement fonctionnel peut être évalué par",
+    "choices": [
+      "La couleur des yeux.",
+      "Le seul degré de pincement sur un cliché.",
+      "La distance de marche.",
+      "La durée de marche.",
+      "La capacité à se lever d’une chaise."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Le retentissement est évalué par des capacités concrètes de marche, lever de chaise et activités quotidiennes.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_017",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 17,
+    "question": "Lors de l’examen clinique, on peut rechercher",
+    "choices": [
+      "Une déformation.",
+      "Une limitation de mobilité.",
+      "Un gonflement/épanchement.",
+      "Uniquement une anomalie biologique.",
+      "Une atteinte cutanée obligatoire."
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "L’examen clinique recherche mobilité, déformations et gonflement/épanchement.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_018",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 18,
+    "question": "À propos de la biologie dans l’arthrose",
+    "choices": [
+      "La biologie remplace la radiographie.",
+      "La CRP est toujours élevée.",
+      "La biologie suffit à confirmer l’arthrose.",
+      "Un syndrome inflammatoire biologique n’est pas attendu habituellement dans le cours.",
+      "Une hyperleucocytose est obligatoire."
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "Le syndrome inflammatoire biologique n’est pas attendu habituellement dans l’arthrose décrite.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_019",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 19,
+    "question": "Lors d’un premier épisode de gonflement du genou, le cours insiste sur",
+    "choices": [
+      "La seule prise d’un antalgique sans évaluation.",
+      "La ponction articulaire.",
+      "L’absence totale d’examen.",
+      "La chirurgie immédiate.",
+      "L’analyse du liquide articulaire."
+    ],
+    "answers": [
+      1,
+      4
+    ],
+    "explanation": "Au premier gonflement du genou, le cours insiste sur la ponction et l’analyse du liquide.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_020",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 20,
+    "question": "Le liquide articulaire de l’arthrose est présenté comme",
+    "choices": [
+      "Toujours inflammatoire en poussée.",
+      "Toujours hémorragique.",
+      "Non inflammatoire.",
+      "Toujours purulent.",
+      "Inutile à analyser lors d’un premier gonflement."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Dans une arthrose non compliquée, le liquide est habituellement non inflammatoire. Une articulation chaude et gonflée impose de rechercher d’autres causes.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_021",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 21,
+    "question": "L’examen d’imagerie principal pour diagnostiquer l’arthrose est",
+    "choices": [
+      "La scintigraphie obligatoire.",
+      "La radiographie.",
+      "Le scanner systématique.",
+      "L’IRM systématique.",
+      "L’échographie seule."
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "La radiographie est explicitement présentée comme l’examen d’imagerie principal.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_022",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 22,
+    "question": "Quels signes radiographiques classiques sont cités ?",
+    "choices": [
+      "Condensation osseuse.",
+      "Une augmentation constante de l’épaisseur du cartilage.",
+      "Pincement articulaire localisé.",
+      "Ostéophytes.",
+      "Élargissement obligatoire de l’interligne."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Les quatre signes classiques cités sont pincement, ostéophytes, condensation et géodes.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_023",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 23,
+    "question": "Le pincement articulaire radiologique traduit indirectement",
+    "choices": [
+      "Une augmentation obligatoire du liquide synovial.",
+      "Une infection certaine.",
+      "Une fracture récente certaine.",
+      "La diminution du cartilage.",
+      "La réduction de l’espace articulaire."
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "explanation": "Le pincement correspond à la réduction de l’interligne et reflète indirectement la perte cartilagineuse.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_024",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 24,
+    "question": "À propos de l’évolution",
+    "choices": [
+      "Les lésions radiologiques ne s’améliorent pas habituellement.",
+      "Les symptômes sont forcément constants.",
+      "Elle est généralement lente.",
+      "Elle se fait sur plusieurs années.",
+      "Toute arthrose évolue rapidement en quelques jours."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "L’évolution est lente, sur des années ; les images progressent mais les symptômes peuvent fluctuer.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_025",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 25,
+    "question": "Quel axe non médicamenteux de la prise en charge est mis en avant ?",
+    "choices": [
+      "L’immobilisation prolongée.",
+      "Les antibiotiques.",
+      "La chirurgie immédiate.",
+      "Le repos strict permanent.",
+      "La rééducation."
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "La rééducation est présentée comme le maître mot de la prise en charge.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_026",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 26,
+    "question": "La prise en charge non chirurgicale comprend",
+    "choices": [
+      "La mise au repos strict et permanent de toute articulation atteinte.",
+      "Kinésithérapie.",
+      "Prise en charge du surpoids/obésité.",
+      "Activité physique adaptée.",
+      "Arrêt définitif de toute activité."
+    ],
+    "answers": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Activité adaptée, kinésithérapie, renforcement et prise en charge pondérale sont les mesures citées.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_027",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 27,
+    "question": "Quels sports sont explicitement cités comme adaptés ?",
+    "choices": [
+      "Natation.",
+      "Cyclisme.",
+      "Sauts répétés à fort impact uniquement.",
+      "Sport très intense obligatoire.",
+      "Immobilité."
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "explanation": "Natation et cyclisme sont explicitement proposés comme activités adaptées.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_028",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 28,
+    "question": "Concernant les antalgiques et anti-inflammatoires",
+    "choices": [
+      "Les anti-inflammatoires peuvent être utilisés dans certaines poussées.",
+      "Il existe dans le cours un traitement de fond qui guérit le cartilage.",
+      "Les antalgiques peuvent être utiles lors des épisodes douloureux.",
+      "Les antalgiques constituent un traitement de fond curatif de l’arthrose.",
+      "Les corticoïdes sont décrits comme anti-inflammatoires."
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Antalgiques, anti-inflammatoires selon le contexte et corticoïdes sont distingués ; aucun traitement de fond curatif n’est présenté.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_029",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 29,
+    "question": "Une infiltration articulaire de corticoïdes est évoquée",
+    "choices": [
+      "Même sans gonflement de façon systématique.",
+      "En cas d’articulation gonflée dans certaines situations.",
+      "Comme un geste proche de la ponction mais avec injection.",
+      "Comme traitement obligatoire quotidien.",
+      "Comme chirurgie prothétique."
+    ],
+    "answers": [
+      1,
+      2
+    ],
+    "explanation": "L’infiltration est un geste d’injection intra-articulaire, évoqué notamment en présence de gonflement.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_030",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 30,
+    "question": "La chirurgie dans l’arthrose",
+    "choices": [
+      "Est indiquée sur la seule radiographie.",
+      "Est le premier traitement de toute arthrose.",
+      "N’est pas toujours nécessaire.",
+      "Est décidée sur la seule présence d’un ostéophyte.",
+      "Peut être envisagée si le retentissement fonctionnel devient important malgré la prise en charge."
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "explanation": "La chirurgie n’est pas systématique et dépend notamment du retentissement fonctionnel après traitement non chirurgical.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_031",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 31,
+    "question": "Pour la gonarthrose, les radiographies sont idéalement réalisées",
+    "choices": [
+      "Toujours allongé uniquement.",
+      "Uniquement en IRM.",
+      "Sans appui exclusivement.",
+      "En charge, debout.",
+      "Uniquement après chirurgie."
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "Les clichés en charge montrent les espaces articulaires sous la contrainte du poids du corps. Le choix dépend de la prescription et des capacités de la personne.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_032",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 32,
+    "question": "Les incidences du genou évoquées comprennent",
+    "choices": [
+      "Profil.",
+      "Face.",
+      "Uniquement une incidence du bassin.",
+      "Défilé fémoro-patellaire.",
+      "Un cliché du bassin comme unique incidence du genou."
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Face, profil, schuss et défilé fémoro-patellaire sont cités.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_033",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 33,
+    "question": "L’arthrose fémoro-patellaire peut donner",
+    "choices": [
+      "Une douleur exclusivement nocturne.",
+      "Une douleur antérieure du genou.",
+      "Une douleur obligatoirement inguinale.",
+      "Une douleur lors de la flexion/descente des escaliers.",
+      "Une absence totale de gêne."
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "L’atteinte fémoro-patellaire donne notamment une douleur antérieure lors de la flexion et des escaliers.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_034",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 34,
+    "question": "Pour la coxarthrose, le cours évoque",
+    "choices": [
+      "Une irradiation possible vers la cuisse.",
+      "Une douleur obligatoirement limitée au dos.",
+      "L’absence de retentissement fonctionnel.",
+      "Une douleur souvent antérieure/inguinale.",
+      "L’observation de la marche."
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "La coxarthrose peut donner une douleur antérieure/inguinale irradiant vers la cuisse ; la marche est observée.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_035",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 35,
+    "question": "Le bilan radiographique de hanche évoqué comprend",
+    "choices": [
+      "Un bassin de face.",
+      "Aucune imagerie.",
+      "Un faux profil.",
+      "Uniquement un scanner.",
+      "Une radiographie du crâne."
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "explanation": "Le bassin de face et le faux profil sont les incidences citées pour la hanche.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_036",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 36,
+    "question": "Concernant l’arthrose du rachis",
+    "choices": [
+      "Elle peut toucher les articulations postérieures.",
+      "Elle touche exclusivement le disque et épargne toujours les articulations postérieures.",
+      "Elle ne peut jamais comprimer une racine.",
+      "Elle peut s’associer à une atteinte discale.",
+      "Elle peut donner une douleur locale."
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "Le rachis peut être atteint au disque et aux articulations postérieures, avec douleurs locales ou radiculaires.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_037",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 37,
+    "question": "Les douleurs radiculaires citées en lien avec le rachis comprennent",
+    "choices": [
+      "Douleur dentaire.",
+      "Migraine obligatoire.",
+      "Otalgie obligatoire.",
+      "Sciatique.",
+      "Cruralgie."
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "explanation": "Sciatique et cruralgie sont citées comme exemples de douleurs radiculaires.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_038",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 38,
+    "question": "L’arthrose des mains est décrite comme",
+    "choices": [
+      "Exclusivement traumatique.",
+      "Pouvant toucher les interphalangiennes distales.",
+      "Toujours sans déformation.",
+      "Fréquente chez la femme.",
+      "Pouvant toucher le pouce."
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "L’arthrose digitale est fréquente chez la femme et touche notamment pouce et interphalangiennes distales.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_039",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 39,
+    "question": "Parmi les messages de fin de cours à connaître",
+    "choices": [
+      "La mémorisation de toutes les références commerciales de prothèses.",
+      "Localisations habituelles.",
+      "Définition de l’arthrose.",
+      "Détails exhaustifs de tous les stades histologiques.",
+      "Examens à réaliser."
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "La conclusion orale recentre l’apprentissage sur définition, localisations, douleur et examens.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_arthrose_040",
+    "ue": "S1 B1",
+    "course": "Arthrose",
+    "courseId": "arthrose",
+    "theme": "Arthrose",
+    "number": 40,
+    "question": "Quelles propositions résument la démarche du cours médical sur l’arthrose ?",
+    "choices": [
+      "L’activité physique adaptée est encouragée.",
+      "On traite un patient symptomatique et son retentissement, pas une radio isolée.",
+      "Toute arthrose nécessite une prothèse.",
+      "La radiographie est centrale dans le diagnostic.",
+      "La fiche médicale détaille aussi les techniques opératoires."
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Le raisonnement clinique porte sur le patient et sa fonction ; activité adaptée et radiographie ont une place centrale. Le cours chirurgical est annoncé séparément.",
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+  },
+  {
+    "id": "v820_chirortho_001",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 1,
+    "question": "La coxarthrose correspond à",
+    "choices": [
+      "L'arthrose de la hanche.",
+      "Une arthrose du rachis cervical.",
+      "Une pathologie pouvant conduire à une PTH.",
+      "Une indication chirurgicale systématique.",
+      "L'arthrose du genou."
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "explanation": "La coxarthrose est l'arthrose de hanche ; la PTH peut être proposée si douleur et gêne persistent malgré le traitement médical.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_002",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 2,
+    "question": "La gonarthrose correspond à",
+    "choices": [
+      "Une pathologie pouvant conduire à une PTG.",
+      "L’arthrose de la base du pouce.",
+      "L'arthrose de l'épaule.",
+      "L'arthrose du genou.",
+      "Une radiculalgie."
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "explanation": "La gonarthrose est l'arthrose du genou et peut conduire à une PTG dans les situations retenues.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_003",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 3,
+    "question": "L'omarthrose est",
+    "choices": [
+      "L’arthrose du coude.",
+      "Un terme que le cours demande de connaître.",
+      "Une complication de PTH.",
+      "L'arthrose de l'épaule.",
+      "L'arthrose du pouce."
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "L’omarthrose touche l’articulation de l’épaule. La rhizarthrose concerne la base du pouce.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_004",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 4,
+    "question": "La rhizarthrose concerne",
+    "choices": [
+      "La hanche.",
+      "L'articulation entre trapèze et premier métacarpien.",
+      "L’articulation de la cheville.",
+      "La base du pouce.",
+      "Le genou."
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "Le cours situe la rhizarthrose à la base du pouce entre trapèze et premier métacarpien.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_005",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 5,
+    "question": "La chirurgie de l'arthrose est envisagée surtout si",
+    "choices": [
+      "Une anomalie radiologique isolée suffit à imposer une prothèse.",
+      "La gêne retentit sur la vie quotidienne.",
+      "Le bénéfice attendu paraît supérieur aux risques.",
+      "Le patient souhaite marcher 25 km malgré une gêne minime.",
+      "Le patient reste douloureux malgré le traitement médical."
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Douleur persistante, retentissement fonctionnel et balance bénéfice-risque sont centraux.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_006",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 6,
+    "question": "Pour évaluer le retentissement d'une coxarthrose, le cours recherche",
+    "choices": [
+      "Uniquement l'âge.",
+      "La seule mesure de la pression artérielle.",
+      "Le périmètre de marche.",
+      "L'utilisation d'une canne.",
+      "L'enraidissement de la hanche."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Le cours insiste sur marche, canne et raideur, pas sur l'âge seul.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_007",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 7,
+    "question": "Une PTH remplace",
+    "choices": [
+      "La rotule.",
+      "Le genou.",
+      "L'acétabulum.",
+      "Le col fémoral.",
+      "La tête fémorale."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "La PTH remplace tête et col du fémur ainsi que l'acétabulum.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_008",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 8,
+    "question": "Le bénéfice principal annoncé d'une PTH est",
+    "choices": [
+      "Supprimer le besoin de suivi postopératoire.",
+      "Garantir l'absence totale de douleur.",
+      "Diminuer fortement la douleur.",
+      "Améliorer certaines activités quotidiennes.",
+      "Améliorer la souplesse."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Le cours promet surtout moins de douleur et plus de souplesse, sans garantir zéro douleur.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_009",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 9,
+    "question": "La durée moyenne de PTH évoquée est",
+    "choices": [
+      "15 à 20 ans.",
+      "Elle peut dépasser 20 ans si absence de douleur et d'usure radiologique.",
+      "Une durée fixe imposant un changement automatique.",
+      "Elle nécessite un suivi.",
+      "Elle se limite toujours à cinq ans."
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Le cours cite 15-20 ans en moyenne, mais le changement dépend de l'usure/douleur et le suivi se poursuit.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_010",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 10,
+    "question": "Par rapport à une première pose, comment une reprise de prothèse peut-elle se présenter ?",
+    "choices": [
+      "Avec de meilleurs résultats que la première pose.",
+      "Un geste réalisable sans évaluation préopératoire.",
+      "Plus risqué.",
+      "Avec de moins bons résultats.",
+      "Plus long."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Une reprise peut être plus longue et plus complexe, avec des risques accrus et un bénéfice parfois moindre. Le résultat dépend de la situation.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_011",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 11,
+    "question": "Les complications citées après PTH comprennent",
+    "choices": [
+      "Luxation.",
+      "Infection.",
+      "Hématome.",
+      "Absence totale de risque thromboembolique.",
+      "Une luxation obligatoire après chaque premier lever."
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Hématome, infection, luxation et risques thromboemboliques sont cités.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_012",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 12,
+    "question": "Une luxation correspond à",
+    "choices": [
+      "Une perte complète de contact entre deux surfaces articulaires.",
+      "Une simple douleur sans déplacement.",
+      "Une usure radiographique sans déplacement.",
+      "Une complication possible de PTH.",
+      "Une complication présentée comme très fréquente de PTG."
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "explanation": "La luxation est une perte complète de contact ; elle est possible après PTH et beaucoup plus rare après PTG.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_013",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 13,
+    "question": "Avant l'intervention, l'infirmière de coordination peut expliquer",
+    "choices": [
+      "La suppression du suivi après le retour à domicile.",
+      "Uniquement le geste chirurgical détaillé.",
+      "La douche préopératoire.",
+      "Le mode de sortie.",
+      "Le jeûne."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "La coordination prépare les étapes du séjour et le retour. Le geste opératoire ne résume pas le parcours.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_014",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 14,
+    "question": "J0 signifie",
+    "choices": [
+      "Une arrivée systématique la veille.",
+      "Le sixième jour postopératoire.",
+      "Le jour de l'intervention.",
+      "Un terme utilisé dans les services.",
+      "Le jour de la première consultation chirurgicale."
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "explanation": "J0 désigne le jour même de l’intervention chirurgicale. Les jours postopératoires suivants sont ensuite notés J1, J2, etc. ; J0 n’est donc ni la veille ni le sixième jour.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_015",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 15,
+    "question": "Après PTH sans complication, l'hospitalisation citée est",
+    "choices": [
+      "Un séjour obligatoire en centre de rééducation pour chaque patient.",
+      "8 à 10 jours systématiquement.",
+      "Parfois une chirurgie ambulatoire dans certains centres.",
+      "24 à 48 heures.",
+      "Toujours supérieure à une semaine."
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "explanation": "Le cours cite 24-48 h et indique que certains centres réalisent parfois l'intervention en ambulatoire.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_016",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 16,
+    "question": "Après une prothèse totale de hanche programmée, que retenir du premier lever ?",
+    "choices": [
+      "Il peut être envisagé le jour même si l’état de la personne le permet.",
+      "Le délai est fixé uniquement par l’âge.",
+      "Il se prépare avec l’équipe en tenant compte des consignes postopératoires et de la tolérance.",
+      "Participe à la prévention des complications du décubitus.",
+      "Doit attendre cinq jours."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Une mobilisation précoce aide à limiter les complications de l’alitement. Le premier lever est accompagné et adapté à la situation. Le début de la rééducation le jour même, si possible, ne signifie pas que chaque patient doit se lever ce jour-là.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_017",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 17,
+    "question": "En postopératoire de PTH, on surveille notamment",
+    "choices": [
+      "Uniquement le résultat de la radiographie à six semaines.",
+      "Pression artérielle.",
+      "Uniquement la cicatrice.",
+      "Hématome.",
+      "Fréquence cardiaque."
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "La surveillance est globale : constantes, saignement/hématome, complications thromboemboliques, miction, etc.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_018",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 18,
+    "question": "Des signes cités d'embolie pulmonaire sont",
+    "choices": [
+      "Désaturation.",
+      "Dyspnée.",
+      "Bradycardie isolée obligatoire.",
+      "Tachycardie.",
+      "Une douleur chronique isolée du pouce."
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Dyspnée, tachycardie et désaturation sont explicitement citées.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_019",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 19,
+    "question": "Concernant la reprise de la miction",
+    "choices": [
+      "Le sondage est présenté comme la première action systématique.",
+      "Le lever et l'accompagnement aux toilettes sont privilégiés avant de conclure à un échec.",
+      "Elle est sans rapport avec la surveillance postopératoire.",
+      "Elle est surveillée.",
+      "La morphine peut compliquer la situation."
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "Le cours insiste sur lever/toilettes avant d'envisager un sondage et évoque l'effet des antalgiques.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_020",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 20,
+    "question": "La NFS postopératoire sert notamment à surveiller",
+    "choices": [
+      "La position de la tête prothétique.",
+      "L'usure de la prothèse.",
+      "Une anémie.",
+      "L'hémoglobine.",
+      "Les pertes sanguines indirectement."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "La numération formule sanguine permet de suivre l’hémoglobine. Son évolution aide à rechercher une anémie, à interpréter avec la clinique.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_021",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 21,
+    "question": "Concernant la PTG",
+    "choices": [
+      "Elle est présentée comme plus douloureuse que la PTH en postopératoire.",
+      "Elle traite la gonarthrose dans certaines situations.",
+      "Elle remplace l’articulation de la hanche.",
+      "La luxation y est présentée comme plus fréquente qu'après PTH.",
+      "La rééducation de la flexion est importante."
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "PTG pour gonarthrose ; douleur postop plus importante et rééducation de flexion ; luxation beaucoup plus rare qu'à la hanche.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_022",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 22,
+    "question": "Après PTG, le cours cite",
+    "choices": [
+      "Rééducation active.",
+      "Absence de mobilisation du genou.",
+      "Renforcement musculaire.",
+      "Rééducation passive.",
+      "Une immobilisation obligatoire jusqu’au retrait des fils."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "La rééducation combine active, renforcement et passive.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_023",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 23,
+    "question": "L'arthromoteur",
+    "choices": [
+      "Mobilise passivement le genou.",
+      "Peut être mis en place par les soignants selon l'organisation évoquée.",
+      "Il vérifie directement la position de la prothèse.",
+      "Remplace toute rééducation active.",
+      "Réalise flexion et extension programmées."
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "L'arthromoteur assure une mobilisation passive ; il ne remplace pas la rééducation active.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_024",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 24,
+    "question": "Concernant la récupération",
+    "choices": [
+      "Après PTG, le résultat est plutôt apprécié vers six mois.",
+      "Le retrait des fils indique que la récupération est achevée.",
+      "La PTG est toujours indolore à un mois.",
+      "Après PTH, le cours évoque une nette amélioration vers un mois.",
+      "Le cours distingue nettement les deux temporalités."
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "Le cours illustre des temporalités différentes, environ un mois pour une amélioration après PTH et six mois pour apprécier le résultat après PTG. Ces exemples ne fixent pas un délai de récupération garanti.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_025",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 25,
+    "question": "Les ostéophytes du rachis peuvent",
+    "choices": [
+      "Comprimer des structures nerveuses.",
+      "Augmenter obligatoirement la hauteur du disque.",
+      "Élargir systématiquement les orifices de sortie des nerfs.",
+      "Réduire le canal vertébral.",
+      "Participer à des radiculalgies."
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "Les ostéophytes rétrécissent le canal et peuvent comprimer les structures nerveuses.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_026",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 26,
+    "question": "Une radiculalgie est",
+    "choices": [
+      "Pouvant être due à une hernie ou à un ostéophyte.",
+      "Toujours une fracture.",
+      "Une douleur du rachis pouvant suivre un trajet radiculaire.",
+      "Une douleur exclusivement musculaire sans participation nerveuse.",
+      "Une douleur liée à la compression d'une racine nerveuse."
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Le cours définit la radiculalgie par la compression radiculaire, due notamment à hernie ou arthrose.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_027",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 27,
+    "question": "La névralgie cervico-brachiale",
+    "choices": [
+      "Correspond à une gonarthrose.",
+      "Peut donner des douleurs dans le membre supérieur.",
+      "Atteint exclusivement la face antérieure de la cuisse.",
+      "Est une radiculalgie cervicale.",
+      "A un trajet dépendant de la racine comprimée."
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "La NCB est cervicale et irradie selon la racine atteinte.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_028",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 28,
+    "question": "La cruralgie est reliée dans le cours à",
+    "choices": [
+      "Aux racines cervicales C5 et C6.",
+      "Une radiculalgie.",
+      "L5 ou S1.",
+      "L3 ou L4.",
+      "Une douleur antérieure de cuisse pouvant aller au genou."
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "Les racines L3 ou L4 peuvent donner une douleur antérieure de cuisse. Le trajet d’une sciatique L5 ou S1 est différent.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_029",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 29,
+    "question": "La sciatique est reliée dans le cours à",
+    "choices": [
+      "À une lésion isolée du nerf médian au poignet.",
+      "Uniquement au nerf sciatique sans atteinte radiculaire.",
+      "Une compression radiculaire.",
+      "L5 ou S1.",
+      "Une hernie discale ou de l'arthrose."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Le cours définit ici la sciatique comme radiculalgie L5/S1 due à hernie, arthrose ou les deux.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  },
+  {
+    "id": "v820_chirortho_030",
+    "ue": "S1 B1",
+    "course": "Chirurgie orthopédique",
+    "courseId": "chirurgie_orthopedique",
+    "theme": "Arthrose et chirurgie orthopédique",
+    "number": 30,
+    "question": "Après laminectomie, quels éléments peuvent faire évoquer un hématome extradural ?",
+    "choices": [
+      "Douleurs.",
+      "Une cicatrice ancienne indolore, sans modification neurologique.",
+      "Amélioration neurologique immédiate obligatoire.",
+      "Drain de Redon qui ne donne plus.",
+      "Déficit neurologique ou paralysie."
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "Une douleur inhabituelle associée à un arrêt du drainage ou à une anomalie neurologique fait craindre une compression. Alerter en urgence sans attendre la paralysie. L’arrêt du drainage isolé ne prouve pas le diagnostic.",
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+  }
+]

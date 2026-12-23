@@ -1,0 +1,92 @@
+{
+  "contract": "ifsi_pdf_template_v3",
+  "courseId": "arthrose",
+  "artifacts": {
+    "sheet": {
+      "path": "assets/revisions-8519/B1_Arthrose_Fiche.pdf",
+      "templateId": "communication_written_v5.3_2026-10-24",
+      "templateSha256": "223b163f243373c03d87b8e7b8ec8ffd60a06ab883c40dabfa7a7dbbfe4b30cf",
+      "artifactSha256": "0a8ba0c407884a551f7873f5fceb48e1fb6a7fe9f3feb3372a9d80218a109efd",
+      "pageCount": 15,
+      "status": "owner_accepted",
+      "method": "agent_all_pages_inspected_owner_publication_accepted",
+      "decision": "explicit_publication_acceptance",
+      "reviewerRole": "agent",
+      "acceptanceBy": "owner",
+      "authorization": "explicit_go_publication",
+      "pagesChecked": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "reviewedAt": "2026-12-23T07:51:34.426671+00:00",
+      "checks": {
+        "MODEL_COMPARISON": "PASS",
+        "BANDS_AND_TYPOGRAPHY": "PASS",
+        "MARGINS_AND_HIERARCHY": "PASS",
+        "COLOR_AND_BOXES": "PASS",
+        "NO_CLIPPING_OR_OVERLAP": "PASS",
+        "ALL_PAGES_RENDERED_AND_INSPECTED": "PASS",
+        "STRUCTURE_AND_PAGINATION": "PASS"
+      },
+      "privateEvidenceSha256": "db47ff63b32375c76e793614eab9fd2cea118b940bac8ea159521a1a614ff2fd",
+      "ownerApprovalEvidenceSha256": "16f1236c64ad3a447c82c09785e4f63bc9f85285320b5abcd592099a1f45d53b"
+    },
+    "qcm": {
+      "path": "assets/revisions-8519/B1_Arthrose_QCM.pdf",
+      "templateId": "communication_qcm_2026-10-24",
+      "templateSha256": "199f8d4fe7dcefcd76a8be90f097d652c0d1854407c91ce370a9099844e10ec7",
+      "artifactSha256": "49712005378788a76b661719a12093c5c639d1d2f3f1885da3dce987a3b7d097",
+      "pageCount": 17,
+      "status": "owner_accepted",
+      "method": "agent_all_pages_inspected_owner_publication_accepted",
+      "decision": "explicit_publication_acceptance",
+      "reviewerRole": "agent",
+      "acceptanceBy": "owner",
+      "authorization": "explicit_go_publication",
+      "pagesChecked": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "reviewedAt": "2026-12-23T07:51:34.428492+00:00",
+      "checks": {
+        "MODEL_COMPARISON": "PASS",
+        "BANDS_AND_TYPOGRAPHY": "PASS",
+        "MARGINS_AND_HIERARCHY": "PASS",
+        "COLOR_AND_BOXES": "PASS",
+        "NO_CLIPPING_OR_OVERLAP": "PASS",
+        "ALL_PAGES_RENDERED_AND_INSPECTED": "PASS",
+        "STRUCTURE_AND_PAGINATION": "PASS"
+      },
+      "privateEvidenceSha256": "15bef31afbc6a807c9438f71bf46441e2d9f6795b8ad3237d8130ebd5f1ae8cb",
+      "ownerApprovalEvidenceSha256": "16f1236c64ad3a447c82c09785e4f63bc9f85285320b5abcd592099a1f45d53b"
+    }
+  }
+}
