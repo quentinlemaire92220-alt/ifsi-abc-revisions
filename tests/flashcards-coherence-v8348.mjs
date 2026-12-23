@@ -56,9 +56,9 @@ console.log(`✅ V8.30.48 : cohérence recto/verso contrôlée sur ${deck.length
  const {runtimeDeck:buildVitals}=await import('./flashcards-runtime-fixture.mjs');
  const active=await buildVitals({allCards:true});
  for(const [suffix,answers,expected] of [
-   ['007',[1],['≥ 38 °C']],['008',[2],['< 35 °C']],
-   ['022',[0,1],['contraction isovolumétrique puis éjection','relaxation isovolumétrique puis remplissage']],
-   ['024',[0],['PAS ≥ 140 mmHg ou PAD ≥ 90 mmHg, ou les deux']]
+   ['007',[3],['≥ 38 °C']],['008',[0],['< 35 °C']],
+   ['022',[0,2],['relaxation isovolumétrique puis remplissage','contraction isovolumétrique puis éjection']],
+   ['024',[2],['PAS ≥ 140 mmHg ou PAD ≥ 90 mmHg, ou les deux']]
  ]){
   const qid='v820_vitals_'+suffix;
   const question=active.questions.find(item=>item.id===qid);

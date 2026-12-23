@@ -91,6 +91,13 @@
   // Remplacer uniquement les éditions historiques désignées, en gardant les clés des favoris.
   const cardioPdf = suffix=>'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8516/B1_Cardiovasculaire'+suffix+'.pdf';
   const b1Pdf = file=>'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8519/'+file+'.pdf';
+  const revisions8520 = Object.freeze({
+    parametres_vitaux: {previous:'1_MOHrTS4FGAv_XauGjqZGksR64r9qq_s',file:'B3_Parametres_vitaux',
+      label:'Paramètres vitaux',pages:18,count:50,note:'Les repères du TD sont distingués des objectifs individuels de soins.'},
+    ethique_infirmiere: {previous:'1S2FRYmuEz-BURIabkoRZSeA4vTo0Bwuw',file:'A21_Ethiques_du_care_P2',
+      label:'Éthiques du care — partie 2',pages:20,count:60,note:'Le support écrit concerne la première partie. Le cas en EHPAD est adapté de la deuxième séance.'}
+  });
+  const pdf8520 = (edition,kind)=> 'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8520/'+edition.file+'_'+kind+'_V3.pdf';
   const editions8512 = Object.freeze({
     arthrose: ['1DtIH7sC6LaWDfk6MpTX5PNxHhCuupjE-','B1_Arthrose_Fiche','Arthrose',15,40],
     chirurgie_orthopedique: ['1xDKsKP_wxaJb3BIDxllM1djltMgngjWV','B1_Chirurgie_orthopedique_Fiche','Chirurgie orthopédique',15,30],
@@ -108,7 +115,11 @@
       if(c.id==='psychometrie'){
         c={...c,sourceNote:String(c.sourceNote||'').replace(' Les vocaux sont vérifiés techniquement ; leur contenu parlé reste à vérifier à l’écoute.','')};
       }
-      if(Object.hasOwn(editions8512,c.id) && editions8512[c.id][4]){
+      if(Object.hasOwn(revisions8520,c.id)){
+        const edition=revisions8520[c.id];
+        c={...c,officialSupport:true,provisional:false,reviewedDocuments8512:'sheet_qcm',sourceNote:edition.note,
+          qcmPdfUrl:pdf8520(edition,'QCM'),qcmPdfQuestionCount:edition.count};
+      }else if(Object.hasOwn(editions8512,c.id) && editions8512[c.id][4]){
         const [,file,,,count]=editions8512[c.id];
         c={...c,officialSupport:true,nativeSupportAvailable:true,officialSupportCoverage:'received',
           sourceStatus:'official',provisional:false,reviewedDocuments8512:'sheet_qcm',
@@ -144,6 +155,12 @@
   }
   function studentSheet(sheet) {
     const id=sourceId(sheet.url);
+    const updated=revisions8520[sheet.courseId];
+    if(updated && id===updated.previous){
+      return {...sheet,url:pdf8520(updated,'Fiche'),favoriteUrl:sheet.url,driveId:null,accessRestricted:false,
+        title:updated.file+'_Fiche_V3.pdf',label:updated.label,displayTitle:updated.label+' — fiche de révision ('+updated.pages+' pages)',
+        sheetFormat:'written',pageCount:updated.pages,provisional:false,sourceNote:updated.note,sourceStatus:'active'};
+    }
     const edition=editions8512[sheet.courseId];
     if(edition && id && edition[0]===id){
       const [,file,label,pageCount]=edition;

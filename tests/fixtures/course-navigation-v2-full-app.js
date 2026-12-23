@@ -187,7 +187,13 @@
      if(course.reviewedDocuments8512){
        var cardio=course.id==='systeme_cardiovasculaire';
        var b1Edition={arthrose:'B1_Arthrose',chirurgie_orthopedique:'B1_Chirurgie_orthopedique'}[course.id];
-       var revisedLinks=detail.querySelectorAll(b1Edition?'a[href*="/assets/revisions-8519/"]':cardio?'a[href*="/assets/revisions-8516/"]':'a[href*="/assets/revisions-8512/"]');
+       var edition8520={parametres_vitaux:'B3_Parametres_vitaux',ethique_infirmiere:'A21_Ethiques_du_care_P2'}[course.id];
+       var revisedLinks=detail.querySelectorAll(edition8520?'a[href*="/assets/revisions-8520/"]':b1Edition?'a[href*="/assets/revisions-8519/"]':cardio?'a[href*="/assets/revisions-8516/"]':'a[href*="/assets/revisions-8512/"]');
+       if(edition8520){
+         var pdfNames=Array.from(revisedLinks,function(a){return new URL(a.href).pathname.split('/').pop()}).sort();
+         if(pdfNames.join(',')!==edition8520+'_Fiche_V3.pdf,'+edition8520+'_QCM_V3.pdf')throw Error('Édition 8520 absente ou dupliquée pour '+course.id);
+         if(course.id==='ethique_infirmiere'&&!detail.querySelector('a[href*="1f3U91NKQVUAAGoHFTUc1jbbzQyBwIab1"]'))throw Error('Première partie d’éthique absente');
+       }
        if(b1Edition){
          var b1Names=Array.from(revisedLinks,function(a){return new URL(a.href).pathname.split('/').pop()}).sort();
          if(b1Names.join(',')!==b1Edition+'_Fiche.pdf,'+b1Edition+'_QCM.pdf')throw Error('Fiche ou QCM absent, inversé ou dupliqué pour '+course.id);

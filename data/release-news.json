@@ -1,5 +1,18 @@
 [
   {
+    "id": "v8520Change",
+    "date": "2026-12-23",
+    "title": "V8.30.220 — Paramètres vitaux et éthiques du care",
+    "copy": "Retrouvez les fiches enrichies et 110 QCM corrigés sur les paramètres vitaux et les éthiques du care. Le cas en EHPAD accompagne chaque question concernée.",
+    "type": "app",
+    "badges": [
+      "B3",
+      "A2.1",
+      "Fiches",
+      "QCM"
+    ]
+  },
+  {
     "id": "v8519Change",
     "date": "2026-12-23",
     "title": "V8.30.219 — Arthrose et chirurgie orthopédique",
