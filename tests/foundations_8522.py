@@ -1,0 +1,114 @@
+"""Real worker, Cache Storage and IndexedDB, isolated browser profile."""
+import json
+import re
+
+
+def check_foundations(browser, directory, site):
+    source = (directory / 'sw.js').read_text()
+    pdfs = json.loads(re.search(r'const DEFERRED_PDFS = (.*?);', source)[1])
+    assert pdfs and all(name.endswith('.pdf') and size > 500000 for name, size in pdfs.items())
+    with site(directory) as (server, url):
+        context = browser.new_context(viewport={'width': 390, 'height': 844})
+        page = context.new_page()
+        page.set_default_timeout(90000)
+        page.add_init_script("""if(!localStorage.seeded){
+            localStorage.seeded='1';
+            localStorage.ifsiabc_favorites_v1='["saved"]';
+            localStorage.ifsiabc_analytics_optout_v1='1';
+            localStorage.ifsiabc_followup_private_sources_v1='excluded';
+        }""")
+        page.goto(url, wait_until='domcontentloaded')
+        page.wait_for_function("navigator.serviceWorker.controller && window.IFSI_QCM_LOAD?.status==='ready'")
+        worker = context.service_workers[0]
+        def count():
+            return worker.evaluate("""async () => {
+                const keys=new Set((await (await caches.open(mediaCacheName())).keys()).map(r=>r.url));
+                return Object.keys(DEFERRED_PDFS).filter(k=>keys.has(mediaKey(k))).length;
+            }""")
+        assert count() == 0
+        # A first open puts a complete PDF in cache even for a range request.
+        first, _, third = list(pdfs)[:3]
+        probe = """async path => {
+            const r=await fetch(path,{headers:{Range:'bytes=0-4'}});
+            return [r.status,await r.text()];
+        }"""
+        assert page.evaluate(probe, first) == [206, '%PDF-']
+        assert count() == 1
+        page.locator('#v87Settings').click()
+        page.locator('#v87DataPanel > summary').click()
+        page.wait_for_function("!document.getElementById('packDownload').disabled")
+        handler = server.RequestHandlerClass
+        original = handler.do_GET
+        def fail_one(req):
+            if req.path == list(pdfs)[-2][1:]:
+                req.send_error(503)
+            else:
+                original(req)
+        handler.do_GET = fail_one
+        page.locator('#packDownload').click()
+        page.wait_for_function("document.getElementById('packStatus').textContent.includes('connexion')")
+        assert count() == 2
+        handler.do_GET = original
+        page.locator('#packDownload').click()
+        page.wait_for_function("document.getElementById('packStatus').textContent.includes('disponibles hors ligne')")
+        assert count() == len(pdfs)
+        rows = """async () => {
+          const db=await new Promise((ok,no)=>{const r=indexedDB.open('ifsiabc-revisions-local');r.onsuccess=()=>ok(r.result);r.onerror=no});
+          return new Promise((ok,no)=>{
+           const r=db.transaction('progress').objectStore('progress').getAll();
+           r.onsuccess=()=>{db.close();ok(Object.fromEntries(r.result.filter(x=>x.key).map(x=>[x.key,x.value])))};
+           r.onerror=no;
+          });
+        }"""
+        values = page.evaluate(rows)
+        assert values['ifsiabc_favorites_v1'] == '["saved"]'
+        assert 'ifsiabc_followup_private_sources_v1' not in values and 'ifsiabc_analytics_optout_v1' not in values
+        page.evaluate("""IFSI_PROGRESS_STORAGE.setItem('ifsiabc_favorites_v1','["new"]')""")
+        page.wait_for_function("async () => (await (" + rows + ")()).ifsiabc_favorites_v1==='[\"new\"]'")
+        page.evaluate("localStorage.removeItem('ifsiabc_favorites_v1')")
+        page.once('dialog', lambda dialog: dialog.accept())
+        with page.expect_navigation(wait_until='domcontentloaded'):
+            page.locator('#recoverCopy').click()
+        assert page.evaluate('localStorage.ifsiabc_favorites_v1') == '["new"]'
+        # Simulate eviction and stale bytes. Restore the identical module and
+        # duplicate entry page locally without any network.
+        worker.evaluate("""async () => {
+          const cache=await caches.open(CACHE),old=await caches.open('ifsi-abc-v-fixture');
+          const path='./progress-backup.js';
+          await old.put(path,await cache.match(path));
+          await cache.put(path,new Response('obsolete'));
+          await cache.delete('./index.html');
+        }""")
+        serve = server.finish_request
+        server.finish_request = lambda sock, _: sock.close()
+        context.set_offline(True)
+        page.reload(wait_until='domcontentloaded')
+        page.wait_for_function("window.IFSI_BACKUP && window.IFSI_QCM_LOAD?.status==='ready'")
+        assert page.evaluate(probe, third) == [206, '%PDF-']
+        assert worker.evaluate("""async () => {
+          const c=await caches.open(CACHE);
+          for(const k of ['./index.html','./progress-backup.js'])
+            if(!await matchesDigest(await c.match(k),SHELL_HASHES[k]))return false;
+          return true;
+        }""")
+        # A previous release with a different digest cannot supply the file.
+        assert awaitable_repair(worker, False) is False
+        server.finish_request = serve
+        context.set_offline(False)
+        assert awaitable_repair(worker, True) is True
+        context.close()
+        print('PASS IndexedDB, private exclusions, PDF pack retry, offline range and repair', flush=True)
+
+
+def awaitable_repair(worker, online):
+    return worker.evaluate("""async online => {
+      const path='./progress-backup.js',c=await caches.open(CACHE);
+      if(!online){
+        await c.delete(path);
+        await (await caches.open('ifsi-abc-v-fixture')).put(path,new Response('wrong build'));
+      }
+      try{await cachedBuildAsset(path)}
+      catch(e){if(online)throw e;return !!await c.match(path)}
+      if(!online)throw Error('Untrusted fallback');
+      return matchesDigest(await c.match(path),SHELL_HASHES[path]);
+    }""", online)

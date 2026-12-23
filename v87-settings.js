@@ -84,6 +84,12 @@ function addSection(){if($('settings87'))return;const app=document.querySelector
 <details id="v87DataPanel" class="v87-card v87-expand"><summary>💾 Données et sauvegardes</summary>
  <p>Exporter tes résultats ou sauvegarder les données locales de l’application.</p>
  <div class="v87-actions"><button id="v87ExportResults" class="btn outline" type="button">Exporter mes résultats</button><button id="v87ExportBackup" class="btn outline" type="button">Sauvegarde complète</button></div>
+ <p id="copyStatus" role="status"></p>
+ <button id="recoverCopy" class="btn outline" type="button" hidden>Restaurer la copie locale</button>
+ <p>Cette copie reste sur cet appareil. Exporte un fichier avant de changer de téléphone ou d’effacer les données du navigateur.</p>
+ <b>PDF hors ligne</b>
+ <p id="packStatus" role="status">Les gros PDF sont conservés à la première ouverture.</p>
+ <button id="packDownload" class="btn outline" type="button" disabled>Télécharger les PDF restants</button>
 </details>
 <details id="v87LogDisclosure" class="v87-card v87-expand"><summary>🧾 Journal des évolutions</summary>
  <p>Retrouve toutes les mises à jour de l’application et des ressources.</p><div id="v87Log" class="v87-log"></div>
@@ -113,6 +119,32 @@ function patchNavigation(){if(window.__v87navpatch)return;window.__v87navpatch=1
 function showSettings(){window.show?.('home');$('home')?.classList.add('hidden');['courses74','course74','vocals','v81Hub','anatomy82','anatomy83','v814RespAtlas','v815UrinaryAtlas','v816EndocrineAtlas','v817ImmuneAtlas','v822NervousAtlas','v823CardiovascularAtlas','v824DigestiveAtlas','v829LocomotorAtlas','courseFollowup'].forEach(id=>$(id)?.classList.add('hidden'));$('settings87')?.classList.remove('hidden');render();active();window.scrollTo({top:0,behavior:'smooth'})}
 function switchState(id,on){$(id)?.classList.toggle('on',!!on);$(id)?.setAttribute('aria-pressed',on?'true':'false')}
 function download(name,obj){const a=document.createElement('a'),b=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)}
+let packBusy=false;
+function requestPack(download){
+ const label=$('packStatus'),button=$('packDownload'),worker=navigator.serviceWorker?.controller;
+ button.disabled=true;
+ if(!worker){label.textContent='Attends la fin de l’installation puis rouvre cette rubrique.';return}
+ packBusy=true;
+ const channel=new MessageChannel();
+ let timer;
+ function finish(message,retry){
+  clearTimeout(timer);channel.port1.close();packBusy=false;
+  button.disabled=!retry;label.textContent=message;
+ }
+ function watch(){
+  clearTimeout(timer);
+  timer=setTimeout(()=>finish('Téléchargement interrompu. Tu peux reprendre les fichiers restants.',true),60000);
+ }
+ channel.port1.onmessage=({data})=>{
+  if(data.error){finish('Vérifie la connexion et l’espace disponible avant de reprendre.',true);return}
+  const message=data.missing?data.missing+' PDF à télécharger ('+(data.bytes/1e6).toFixed(1)+' Mo).':'Tous les PDF du lot sont disponibles hors ligne.';
+  if(data.done)finish(message,!!data.missing);
+  else{label.textContent=message;watch()}
+ };
+ label.textContent=download?'Téléchargement en cours…':'Vérification des PDF…';
+ watch();
+ worker.postMessage({type:'IFSI_PDF_PACK',download},[channel.port2]);
+}
 function backup(){window.IFSI_BACKUP.download()}
 function esc87(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 async function versionLog() {
@@ -167,6 +199,12 @@ function bind(){
  $('v87Analytics').onclick=()=>{const on=!(window.IFSI_V77?.enabled?.()??localStorage.getItem(K.analytics)!=='1');window.IFSI_V77?.setEnabled?.(on);if(!window.IFSI_V77?.setEnabled)localStorage.setItem(K.analytics,on?'0':'1');render()};
  $('v87ExportResults').onclick=()=>{if(typeof window.exportStats==='function')window.exportStats();else{const x=typeof window.st==='function'?window.st():{};download('IFSI_ABC_resultats.json',x)}};
  $('v87ExportBackup').onclick=backup;
+ $('v87DataPanel').addEventListener('toggle',()=>{
+  if(!$('v87DataPanel').open)return;
+  window.IFSI_BACKUP?.copyPanel?.($('recoverCopy'),$('copyStatus'));
+  if(!packBusy)requestPack(false);
+ });
+ $('packDownload').onclick=()=>requestPack(true);
  $('v87Whatsapp').onclick=shareLatestResourceWhatsapp;
  $('v87Followup').onclick=()=>window.IFSI_COURSE_FOLLOWUP?.show?.();
  $('v87AuditOpen').onclick=()=>{const panel=$('v821AuditCard');if(!panel)return alert('Le contrôle qualité est indisponible.');panel.open=true;panel.scrollIntoView({block:'start',behavior:'smooth'})};

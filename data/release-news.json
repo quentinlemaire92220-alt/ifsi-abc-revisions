@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8522Change",
+    "date": "2026-12-23",
+    "title": "V8.30.222 — Installation allégée et copie de secours",
+    "copy": "Les gros PDF se téléchargent à la première ouverture. Dans Réglages, ouvre Données et sauvegardes pour les conserver hors ligne ou retrouver la copie locale de ta progression.",
+    "type": "app",
+    "badges": [
+      "Progression",
+      "Hors ligne"
+    ]
+  },
+  {
     "id": "v8521Change",
     "date": "2026-12-23",
     "title": "V8.30.221 — Sauvegardes et mises à jour",
