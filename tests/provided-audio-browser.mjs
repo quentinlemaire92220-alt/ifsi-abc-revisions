@@ -1,4 +1,5 @@
 // Actual Chromium media playback: no mocked audio element or synthetic ended event.
+import {createHash} from 'node:crypto';
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
@@ -10,6 +11,16 @@ if(!series){console.log('No provided series to test');process.exit(0)}
 const ranges=[];
 const audioSite='/ifsi-abc-audio-2/';
 const offloadedFolders=new Set(fs.readFileSync('_config.yml','utf8').match(/^  - assets\/audio\/[\w-]+$/gm).map(line=>line.split('/')[2]));
+// The local server replaces the second audio origin. Pin its exact bytes after
+// checking the production script against the real worker manifest.
+const digest=js=>createHash('sha256').update(js).digest('base64');
+const player=fs.readFileSync('vocals-v73.js','utf8');
+const localPlayer=player.replace('https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/',audioSite);
+assert.notEqual(localPlayer,player);
+const worker=fs.readFileSync('sw.js','utf8');
+const entry=js=>'"./vocals-v73.js":"'+digest(js)+'"';
+assert.ok(worker.includes(entry(player)),'Empreinte de production du lecteur incohérente');
+const localWorker=worker.replace(entry(player),entry(localPlayer));
 const server=http.createServer((req,res)=>{
  let name=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(name==='/')name='/index.html';
  const hosted=name.startsWith(audioSite);
@@ -17,8 +28,8 @@ const server=http.createServer((req,res)=>{
  const offloaded=sourcePath.startsWith('/assets/audio/')&&offloadedFolders.has(sourcePath.split('/')[3]);
  if(hosted!==offloaded)return res.writeHead(404).end();
  const p=path.resolve(root,'.'+sourcePath);if(!p.startsWith(root+path.sep)||!fs.existsSync(p)||!fs.statSync(p).isFile())return res.writeHead(404).end();
- if(name==='/vocals-v73.js'){
-  const js=fs.readFileSync(p,'utf8').replace('https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/',audioSite);
+ if(name==='/vocals-v73.js'||name==='/sw.js'){
+  const js=name==='/vocals-v73.js'?localPlayer:localWorker;
   return res.writeHead(200,{'Content-Type':'text/javascript','Cache-Control':'no-store'}).end(js);
  }
  const size=fs.statSync(p).size,mime={'.html':'text/html','.js':'text/javascript','.json':'application/json','.mp3':'audio/mpeg','.css':'text/css','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.webmanifest':'application/manifest+json'}[path.extname(p)]||'application/octet-stream';

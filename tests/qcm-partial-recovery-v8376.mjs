@@ -36,7 +36,30 @@ await vm.runInContext('loadExtras()',worker);
 assert.equal(calls.get('./qextra-17.txt'),2,'La banque complète ne doit pas être rechargée');
 for(const token of ["X-IFSI-QCM-Status","X-IFSI-QCM-Failed-Packs","X-IFSI-QCM-Loaded-Packs","X-IFSI-QCM-Expected-Packs"])assert.ok(sw.includes(token),`En-tête de diagnostic absent : ${token}`);
 assert.match(sw,/BASE_ASSETS\.filter\(name=>!ALL_EXTRA_NAMES\.includes\(name\)\)/,'Les packs QCM optionnels ne doivent pas bloquer l’installation du Service Worker');
-assert.match(sw,/Promise\.all\(ALL_EXTRA_NAMES\.map\(async name=>\{try\{await cache\.add\(name\)\}catch/,'Le préchargement des packs optionnels doit tolérer un échec isolé');
+// Exercise the real install handler instead of matching the old cache.add syntax.
+async function installWithGap(active,broken){
+ const stored=new Set(),handlers={};
+ const env={
+  URL,Request,Response,console:{warn(){}},
+  self:{registration:{scope:'https://example.test/',active},clients:{matchAll:async()=>[]},
+   skipWaiting:async()=>{},addEventListener:(type,fn)=>{handlers[type]=fn}},
+  caches:{keys:async()=>[],open:async()=>({put:async name=>stored.add(name)})},
+  fetch:async req=>{
+   assert.match(req.integrity,/^sha256-/);
+   if(req.url.endsWith('/'+broken))throw Error('missing '+broken);
+   return new Response('fixture');
+  }
+ };
+ vm.runInNewContext(sw+'\ninstallMedia=async()=>{};',env);
+ let result;
+ handlers.install({waitUntil:p=>{result=p}});
+ await result;
+ assert.equal(stored.has('./'+broken),false);
+ assert.equal([...stored].filter(name=>name.startsWith('./qextra-')).length,expected-1);
+}
+await installWithGap(null,'qextra-17.txt');
+await assert.rejects(installWithGap({},'qextra-17.txt'),/missing qextra-17/);
+await assert.rejects(installWithGap(null,'index.html'),/missing index/);
 
 const index=fs.readFileSync('index.html','utf8');
 const boot=index.slice(index.indexOf('window.IFSI_QCM_LOAD={'),index.indexOf('\nfunction fill(){'));
