@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8521Change",
+    "date": "2026-12-23",
+    "title": "V8.30.221 — Sauvegardes et mises à jour",
+    "copy": "Les réglages et la progression utilisent la même sauvegarde. Tu peux annuler le dernier import. Ferme les onglets de révision pour appliquer une mise à jour sans interrompre une série.",
+    "type": "app",
+    "badges": [
+      "Progression",
+      "Hors ligne"
+    ]
+  },
+  {
     "id": "v8520Change",
     "date": "2026-12-23",
     "title": "V8.30.220 — Paramètres vitaux et éthiques du care",

@@ -18,7 +18,25 @@ for(const name of [...onDemand,...vm.runInNewContext(assets[1],Object.create(nul
 }
 const table=/const MEDIA_DIGESTS = \{[\s\S]*?\n\};/;
 assert.ok(table.test(source)&&Object.keys(digests).length,'Table des médias introuvable');
-const updated=source.replace(table,'const MEDIA_DIGESTS = '+JSON.stringify(digests,null,2)+';');
+let updated=source.replace(table,'const MEDIA_DIGESTS = '+JSON.stringify(digests,null,2)+';');
+// Include all supplemental banks, even those outside the historical BASE_ASSETS list.
+const names=vm.runInNewContext(source.slice(0,source.indexOf('const ALL_EXTRA_NAMES='))+
+ '[...new Set([...BASE_ASSETS,...LEGACY_EXTRA_NAMES,...OVERRIDE_EXTRA_NAMES])]',Object.create(null));
+const shell={};
+let total=0,core=0,banks=0;
+for(const name of names){
+ assert.ok(/^\.\/[a-zA-Z0-9_./-]*$/.test(name)&&!name.includes('..')&&(name==='./pathologies-cloud-private-v1.js'||name==='./pathologies-private-review-v1.js'||name==='./v8399-reproductive-private-review.js'||!/private|transcript|\.env/i.test(name)),name);
+ const bytes=fs.readFileSync(name==='./'?'index.html':name);
+ total+=bytes.length;
+ if(Object.hasOwn(digests,name))continue;
+ if(/qextra-|questions-|course-banks/.test(name))banks+=bytes.length;else core+=bytes.length;
+ shell[name]=createHash('sha256').update(bytes).digest('base64');
+}
+console.log({core,banks,media:total-core-banks,total});
+assert.ok(total<=160000000&&core<=12000000&&banks<=35000000,'Budget du précache dépassé');
+const pattern=/const SHELL_HASHES = .*?;/;
+assert.ok(pattern.test(updated));
+updated=updated.replace(pattern,'const SHELL_HASHES = '+JSON.stringify(shell)+';');
 if(process.argv.includes('--check')){
   assert.ok(source===updated,'Empreintes de médias périmées. Exécuter node tools/build-offline-media.mjs');
 }else{

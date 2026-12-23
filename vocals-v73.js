@@ -26,6 +26,7 @@ const PLAYLIST_STORAGE='ifsiabc_audio_playlist_v1';
 let playlist=loadPlaylist(),playlistActive=false,playlistOpen=false;
 function loadPlaylist(){try{const p=JSON.parse(localStorage.getItem(PLAYLIST_STORAGE)||'{}');return {ids:[...new Set((Array.isArray(p.ids)?p.ids:[]).filter(id=>typeof id==='string'))],autoplay:p.autoplay!==false};}catch{return {ids:[],autoplay:true}}}
 const unsavedAudio=new Set();
+window.IFSI_AUDIO_PENDING=()=>unsavedAudio.size>0;
 function persistAudio(key,value){
   try{localStorage.setItem(key,JSON.stringify(value));unsavedAudio.delete(key)}
   catch{unsavedAudio.add(key)}
