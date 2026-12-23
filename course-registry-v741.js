@@ -131,11 +131,13 @@ async function applyAudioMetadata(){
     notifyResources();
   }catch(error){console.warn('Métadonnées audio indisponibles',error)}
 }
-async function boot(){
-  try{
+async function loadRegistry(){
     const response=await fetch('./course-registry-v741.json',{cache:'no-store'});
     if(!response.ok)throw Error('registre indisponible');
     const raw=await response.json();
+    if(!Array.isArray(raw?.courses)||!raw.courses.length||
+       raw.courses.some(c=>!c?.id||!c.label)||new Set(raw.courses.map(c=>c.id)).size!==raw.courses.length)
+      throw Error('Catalogue invalide');
     registry=window.IFSI_COURSE_CLASSIFICATION?.studentRegistry?.(raw)||raw;
     buildCourseIndexes();
     refreshCourseResources();
@@ -144,7 +146,10 @@ async function boot(){
     if(grid)new MutationObserver(annotateCourseCards).observe(grid,{childList:true,subtree:true});
     window.dispatchEvent(new CustomEvent('ifsi:v741-ready'));
     applyAudioMetadata();
-  }catch(error){console.error('V7.4.1 registre cours',error)}
+}
+async function boot(){
+  if(window.IFSI_RESOURCE_LOAD)return window.IFSI_RESOURCE_LOAD.run('registry','le catalogue des cours',loadRegistry);
+  try{await loadRegistry()}catch(error){console.error('V7.4.1 registre cours',error)}
 }
 window.IFSI_V741={version:VERSION,getRegistry:()=>registry,audit,resolveLabel,resolveResource,courseIdForLabel,resourcesForCourse,rebuildResourceIndex:refreshCourseResources,getLastAudit:()=>lastAudit};
 window.addEventListener('ifsi:v73-ready',refreshCourseResources);

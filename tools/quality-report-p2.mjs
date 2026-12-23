@@ -1,6 +1,7 @@
 // P2 : contrôle local GitHub, en lecture seule (aucun accès direct Drive/Supabase).
 import fs from 'node:fs';
 import path from 'node:path';
+import vm from 'node:vm';
 import {createHash} from 'node:crypto';
 import {pathToFileURL} from 'node:url';
 const readJson=p=>JSON.parse(fs.readFileSync(p,'utf8'));
@@ -23,7 +24,20 @@ const ATLAS=[
 const makeIssue=(severity,type,key,detail,courseId='')=>({
  id:type+':'+key,severity,type,detail:clean(detail),courseId:clean(courseId)
 });
+// Use the UI's eligibility rules for both sides of a comparison. The base
+// release may predate the shared resolver, so load it relative to this tool.
+function presentation(){
+ const context=vm.createContext({window:{}});
+ for(const name of ['course-classification.js','v8378-qcm-feedback.js','v74-pack.js']){
+  const file=name==='v74-pack.js'?new URL('../'+name,import.meta.url):name;
+  vm.runInContext(fs.readFileSync(file,'utf8'),context,{filename:name});
+ }
+ return context.window;
+}
 export function scanQuality({questions,deck,registry,snapshot,sheets,infographics,vocals,atlasCounts={}}){
+ const ui=presentation(),observations=[];
+ const active=new Map(ui.IFSI_COURSE_CLASSIFICATION.studentRegistry(registry).courses.map(c=>[c.id,c]));
+ const note=(type,id,detail,cid)=>observations.push(makeIssue('info',type,id,detail,cid));
  const issues=new Map(),courseIds=new Set(registry.courses.map(c=>c.id));
  const add=(severity,type,key,detail,cid='')=>{
   const issue=makeIssue(severity,type,key,detail,cid);
@@ -56,20 +70,24 @@ export function scanQuality({questions,deck,registry,snapshot,sheets,infographic
  sheets.forEach(x=>register('fiche',x));
  infographics.forEach(x=>register('infographie',x));
  vocals.forEach(x=>register('vocal',x));
- for(const c of registry.courses){
-  if(c.showInCourses===false)continue;
-  const additional=(c.additionalDocuments||[]).some(doc=>{
-   const label=[doc.label,doc.category,doc.visibility,doc.status].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-   if(doc.type!=='official_support'||/\b(?:scripts?\s+voc(?:al|aux)|transcription|confidentiel|confidential|interne|internal|prive|private|owner.only)\b/.test(label))return false;
-   return /^https:\/\/drive\.google\.com\/(?:file\/d\/|drive\/folders\/)[A-Za-z0-9_-]+(?:\/view)?(?:\?.*)?$/.test(doc.url)||
-    (/^https:\/\/quentinlemaire92220-alt\.github\.io\/ifsi-abc-revisions\/assets\/[A-Za-z0-9_./-]+\.(?:pdf|zip|html)$/.test(doc.url)&&!doc.url.split('/').includes('..'));
-  });
-  if(!c.officialSupportUrl&&!(c.officialSupportItems||[]).some(x=>x?.url)&&!additional)
-   add('warning','official_link_not_catalogued',c.id,'Lien officiel non référencé ; fichier Drive non vérifié',c.id);
-  if(!sheets.some(x=>x.courseId===c.id))
-   add('warning','sheet_not_catalogued',c.id,'Fiche non directement cataloguée ; vérifier les cours parents',c.id);
+ for(const source of registry.courses){
+  if(source.showInCourses===false)continue;
+  const c=active.get(source.id),plan=ui.IFSI_V74.supportPlan(c||source);
+  const id=source.id;
+  if(plan.supportSource!=='official'){
+   if(!c)note('inactive_support',id,'Cours hors catalogue étudiant',id);
+   else if(plan.receivedOfficial.received&&!c.officialSupportUrl&&!c.officialSupportItems?.length)
+    note('received_without_public_link',id,'Support déclaré reçu, sans lien étudiant. Diffusion non présumée.',id);
+   else add('warning','official_link_not_catalogued',id,'Pas de lien officiel utilisable. Vérifier la source et les droits de partage.',id);
+  }
+  if(!sheets.some(x=>x.courseId===id&&x.sourceStatus!=='archived'&&x.url)){
+   if(!c)note('inactive_sheet',id,'Cours hors catalogue étudiant',id);
+   else if(plan.receivedOfficial.audioOnly&&vocals.some(x=>x.courseId===id))
+    note('audio_only',id,'Parcours audio sans fiche prévue',id);
+   else add('warning','sheet_not_catalogued',id,'Fiche active non référencée. Vérifier le rattachement et les documents disponibles.',id);
+  }
  }
- const known=new Set(),groups=new Map();
+ const known=new Set(),groups=new Map(),displayGroups=new Map();
  for(const q of questions){
   const id=text(q.id),cid=text(q.courseId||q.course||q.theme||'sans_cours');
   if(!id){add('error','qcm_missing_id',hash(JSON.stringify(q).slice(0,250)),'Identifiant absent',cid);continue}
@@ -89,7 +107,17 @@ export function scanQuality({questions,deck,registry,snapshot,sheets,infographic
   else if(!courseIds.has(q.courseId))add('error','qcm_course_unknown',id,'courseId absent du registre',cid);
   const arr=q.answers;
   if(!Array.isArray(arr)||!arr.length||arr.some(x=>!Number.isInteger(x)||x<0||x>=q.choices.length))continue;
-  const fmt=q.choices.length,group=groups.get(cid)||{total:0,byFormat:new Map()};
+  accumulate(groups,cid,q.choices.length,arr);
+  const order=ui.IFSI_QCM_FEEDBACK.choiceOrder(q,questions);
+  if(order&&(order.length!==q.choices.length||new Set(order).size!==order.length||
+     order.some(i=>!Number.isInteger(i)||i<0||i>=order.length))){
+   add('error','qcm_display_order',id,'Permutation des propositions invalide',cid);
+   continue;
+  }
+  accumulate(displayGroups,cid,q.choices.length,order?arr.map(i=>order.indexOf(i)):arr);
+ }
+ function accumulate(groups,cid,fmt,arr){
+  const group=groups.get(cid)||{total:0,byFormat:new Map()};
   group.total++;
   const data=group.byFormat.get(fmt)||{n:0,pos:Array(fmt).fill(0),byGood:new Map()};
   data.n++;
@@ -99,6 +127,7 @@ export function scanQuality({questions,deck,registry,snapshot,sheets,infographic
   data.byGood.set(arr.length,by);
   group.byFormat.set(fmt,data);groups.set(cid,group);
  }
+ function checkBalance(groups,add){
  for(const [cid,group] of groups){
   if(group.total<10)continue;
   for(const [n,d] of group.byFormat){
@@ -114,6 +143,11 @@ export function scanQuality({questions,deck,registry,snapshot,sheets,infographic
     add('warning','qcm_balance_position',cid+':'+n,'Positions '+d.pos.join(' / '),cid);
   }
  }
+ }
+ checkBalance(displayGroups,add);
+ checkBalance(groups,(_,type,key,detail,cid)=>{
+  if(!issues.has(type+':'+key))note(type,key,detail+' dans la banque. Seuil non atteint à l’écran.',cid);
+ });
  const cardIds=new Set(),fronts=new Set();
  for(const c of deck){
   const id=text(c.id||c.qid)||hash(c.front),cid=text(c.courseId||'sans_cours'),front=text(c.front),ans=c.answers;
@@ -129,7 +163,7 @@ export function scanQuality({questions,deck,registry,snapshot,sheets,infographic
   if(front&&fronts.has(key))add('warning','flashcard_duplicate_front',id,'Recto identique dans le même cours',cid);
   fronts.add(key);
  }
- return {counts,issues:[...issues.values()].sort((a,b)=>a.id.localeCompare(b.id,'fr'))};
+ return {counts,observations,issues:[...issues.values()].sort((a,b)=>a.id.localeCompare(b.id,'fr'))};
 }
 export function compareReports(current,baseline=null){
  const a=new Set((baseline?.issues||[]).map(x=>x.id)),b=new Set(current.issues.map(x=>x.id));
@@ -153,6 +187,12 @@ export function toMarkdown(report,c){
   lines.push('| Niveau | Règle | Référence | Description |','|---|---|---|---|');
   for(const x of list.slice(0,60))lines.push('| '+clean(x.severity)+' | '+clean(x.type)+' | '+clean(x.id)+' | '+clean(x.detail)+' |');
   if(list.length>60)lines.push('Autres anomalies dans le rapport JSON : '+(list.length-60)+'.');
+ }
+ if(report.observations?.length){
+  lines.push('','### Écarts documentés hors alertes actives',
+   'Réception déclarée et accès public sont distincts. Les banques et leurs corrigés sont conservés. Les seuils de répartition sont aussi appliqués aux positions affichées.',
+   '','| Cours | Règle | Constat |','|---|---|---|');
+  for(const item of report.observations)lines.push('| '+clean(item.courseId)+' | '+clean(item.type)+' | '+clean(item.detail)+' |');
  }
  lines.push('','Les avertissements sont à vérifier, ils ne bloquent pas la PR. Les erreurs structurelles bloquent. Le rapport ne modifie aucun contenu.');
  return lines.join('\n')+'\n';

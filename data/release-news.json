@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8523Change",
+    "date": "2026-12-23",
+    "title": "V8.30.223 — Reprise du chargement des cours",
+    "copy": "Si le catalogue, les fiches ou les infographies ne se chargent pas, tu peux réessayer sans quitter ta série. Les ressources déjà chargées restent disponibles.",
+    "type": "app",
+    "badges": [
+      "Cours",
+      "Fiches"
+    ]
+  },
+  {
     "id": "v8522Change",
     "date": "2026-12-23",
     "title": "V8.30.222 — Installation allégée et copie de secours",

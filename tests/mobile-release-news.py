@@ -297,6 +297,45 @@ def check_progressive_offline(browser, directory):
         context.close()
 
 
+def check_resource_retry(browser, directory):
+    # Simulate the first page load before the service worker controls the tab.
+    with site(directory) as (_, url):
+        context = browser.new_context(service_workers='block', viewport={'width': 390, 'height': 844})
+        page = context.new_page()
+        page.add_init_script("""localStorage.setItem('ifsiabc_analytics_optout_v1','1');
+          const realFetch=window.fetch.bind(window);
+          window.attempts={};
+          window.fetch=async (input,...args)=>{
+            const name=new URL(input.url||input,location.href).pathname.split('/').pop();
+            const attempt=attempts[name]=(attempts[name]||0)+1;
+            if(name==='sheets-2.json'&&attempt===1)return new Response('offline',{status:503});
+            if(name==='course-registry-v741.json'&&attempt===1)return Response.json({courses:[]});
+            if(name==='infographics.json'&&attempt<3)return Response.json({unexpected:true});
+            return realFetch(input,...args);
+          };
+        """)
+        page.goto(url, wait_until='domcontentloaded')
+        page.wait_for_function("IFSI_RESOURCE_LOAD.missing().length===3 && S.length>0")
+        assert page.locator('#resourceNotice').is_visible()
+        page.evaluate("window.IFSI_QCM_ENSURE()")
+        page.wait_for_function("Q.length>0")
+        page.evaluate("startQuick()")
+        page.locator('#quiz').wait_for()
+        before = page.evaluate("[session[i].id,i,S.length,attempts['sheets-1.json'],attempts['sheets-3.json']]")
+        page.locator('#retryResources').click()
+        page.wait_for_function("IFSI_RESOURCE_LOAD.missing().join()==='infographics'")
+        assert page.evaluate("S.length") > before[2]
+        assert page.evaluate("IFSI_V741.getRegistry().courses.length") > 0
+        page.locator('#retryResources').click()
+        page.wait_for_function("!IFSI_RESOURCE_LOAD.missing().length && I.length>0")
+        assert page.locator('#resourceNotice').is_hidden()
+        assert page.locator('#quiz').is_visible()
+        assert page.evaluate("[session[i].id,i,attempts['sheets-1.json'],attempts['sheets-3.json']]") == before[:2]+before[3:]
+        assert page.evaluate("[attempts['course-registry-v741.json'],attempts['sheets-2.json'],attempts['infographics.json']]") == [2,2,3]
+        context.close()
+        print('PASS selective recovery during quiz, invalid registry, HTTP 503 and malformed catalogue', flush=True)
+
+
 def check_early_revision(browser, directory):
     # Keep sheets pending so the background timer cannot win the race with the student.
     with site(directory) as (_, url):
@@ -368,6 +407,7 @@ if __name__ == '__main__':
         run(browser, candidate, candidate, upgrade=False)
         check_progressive_offline(browser, candidate)
         check_early_revision(browser, candidate)
+        check_resource_retry(browser, candidate)
         check_foundations(browser, candidate, site)
         check_media_updates(browser, args.baseline.resolve(), candidate, site)
         if 'const MEDIA_DIGESTS' not in (args.baseline / 'sw.js').read_text():

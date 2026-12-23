@@ -1,6 +1,6 @@
 {
-  "version": "8.30.222",
-  "build": "8522",
+  "version": "8.30.223",
+  "build": "8523",
   "releasedAt": "2026-12-23",
-  "summary": "Les gros PDF se téléchargent à la première ouverture. Dans Réglages, ouvre Données et sauvegardes pour les conserver hors ligne ou retrouver la copie locale de ta progression."
+  "summary": "Si le catalogue, les fiches ou les infographies ne se chargent pas, tu peux réessayer sans quitter ta série. Les ressources déjà chargées restent disponibles."
 }

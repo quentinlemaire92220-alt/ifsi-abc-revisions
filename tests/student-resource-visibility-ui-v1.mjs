@@ -19,7 +19,15 @@ assert.ok(start>=0 && end>start,'Filtre des documents internes absent');
 const visible=runInNewContext(source.slice(start,end)+'\nstudentVisibleDocument74;');
 assert.equal(typeof visible,'function');
 assert.ok(source.includes("x.category!=='anatomy'&&studentVisibleDocument74(x)"),'Filtre non branché sur Documents du cours');
-assert.ok(source.includes('const parts=uniqueSupportParts74(url,'),'Sous-cours non dédupliqués');
+assert.ok(source.includes('officialParts:parts,receivedOfficial:state}=supportPlan74(child)'),'Sous-cours non raccordés au catalogue');
+const ui={window:{}};
+runInNewContext(source,ui);
+const url='https://drive.google.com/file/d/example/view';
+const distinct='https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/';
+const plan=ui.window.IFSI_V74.supportPlan({officialSupportUrl:url,officialSupportItems:[
+ {url},{url:distinct+'a.pdf'},{url:distinct+'b.pdf'},{url:distinct+'a.pdf'},
+ {url:distinct+'interne.pdf',visibility:'private'},{url:'https://example.test/untrusted.pdf'}]});
+assert.deepEqual(Array.from(plan.officialParts,p=>p.url),[distinct+'a.pdf',distinct+'b.pdf']);
 assert.ok(registry.courses.length>=50,'Les cours historiques ne doivent pas disparaitre');
 const audited=JSON.parse(readFileSync(resolve(root,'resource-audit-v821.json'),'utf8'));
 assert.equal(registry.courses.length,audited.expectedTotals.courses,'Total des cours non conforme a l’inventaire audite');

@@ -286,10 +286,13 @@ function renderCourses74(){
   grid.querySelectorAll('[data-course74]').forEach(b=>{
     b.onclick=()=>openCourse74(b.dataset.course74);
     const course=registryCourse74(b.dataset.course74);
-    const official=course?.officialSupportUrl;
-    const captures=sourceState74(course).received?'':course?.captureSupportUrl;
-    const url=official||captures;
-    if(!url||!/^https:\/\/drive\.google\.com\/(?:file\/d\/|drive\/folders\/)[A-Za-z0-9_-]+/.test(url))return;
+    if(!course)return;
+    const plan=supportPlan74(course);
+    const official=plan.supportSource==='official';
+    const parts=official?plan.officialParts:plan.captureParts;
+    // Un support multipartite sans lien principal reste accessible via le détail.
+    const url=(official?plan.officialUrl:plan.captureUrl)||(parts.length===1?parts[0].url:'');
+    if(!url)return;
     const tile=document.createElement('div');tile.className='v74-course-tile';
     b.parentNode.insertBefore(tile,b);tile.appendChild(b);
     const link=document.createElement('a');link.className='btn outline v74-tile-support';link.href=url;
@@ -314,7 +317,7 @@ function extraOfficial74(course){
   return (course.additionalDocuments||[]).filter(doc=>doc.type==='official_support'&&studentVisibleDocument74(doc)&&studentSourceUrl74(doc.url));
 }
 const studentVisibleDocument74=doc=>{
-  const type=String([doc?.label,doc?.category,doc?.visibility,doc?.status].join(' '))
+  const type=String([doc?.label,doc?.title,doc?.category,doc?.visibility,doc?.status].join(' '))
     .normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   return !/(?:^|\b)(?:scripts?\s+voc(?:al|aux)|transcription|confidentiel|confidential|interne|internal|prive|private|owner.only)(?:\b|$)/.test(type);
 };
@@ -328,24 +331,15 @@ function courseQuestionCount74(count){
   if(!count && (status==='error'||status==='partial'))return 'QCM indisponibles';
   return count+' question'+(count>1?'s':'');
 }
-function renderCourse74(){
-  const box=$74('v74CourseDetail');if(!box||!selectedCourse)return;
-  const d=courseData74(selectedCourse),vf=favoriteSet74(vocalState74()?.favorites),mastery=d.rate??0;
-  const labelOf=x=>String(x?.displayTitle||x?.label||x?.title||'');
-  const sheets=[...d.sheets].filter(x=>!unavailableSheet74(x)).sort((a,b)=>Number(!!b.primaryRevision)-Number(!!a.primaryRevision)||labelOf(a).localeCompare(labelOf(b),'fr',{numeric:true,sensitivity:'base'}));
-  const infos=[...d.infos].sort((a,b)=>labelOf(a).localeCompare(labelOf(b),'fr',{numeric:true,sensitivity:'base'}));
-  const courseMeta=registryCourse74(selectedCourse)||{};
-  displayedCourseData=d;
-  const quizLabel=courseQuizLabel74(d.qs);
-  displayedQuestionCount=courseQuestionCount74(d.qs.length);
-  displayedCourseMeta=courseMeta;
+function supportPlan74(courseMeta={}){
   // Documents et archives déjà référencés sur Drive ou sur le site de l'application.
   const driveUrl=studentSourceUrl74;
   // Dédupliquer seulement la présentation : les supports et leur registre approuvé restent intacts.
   const uniqueSupportParts74=(primaryUrl,parts)=>{
     const driveIdentity=u=>{
       const path=String(u||'').split('?')[0].split('#')[0];
-      return (path.split('/file/d/')[1]||path.split('/folders/')[1]||path).split('/')[0];
+      const drive=path.split('/file/d/')[1]||path.split('/folders/')[1];
+      return drive?drive.split('/')[0]:path;
     };
     const seen=new Set(primaryUrl?[driveIdentity(primaryUrl)]:[]);
     return parts.filter(part=>{
@@ -359,9 +353,24 @@ function renderCourse74(){
   const receivedOfficial=sourceState74(courseMeta);
   const captureUrl=receivedOfficial.received?'':driveUrl(courseMeta.captureSupportUrl);
   const officialDocuments=extraOfficial74(courseMeta);
-  const officialParts=uniqueSupportParts74(officialUrl,[...(Array.isArray(courseMeta.officialSupportItems)?courseMeta.officialSupportItems.filter(x=>driveUrl(x.url)):[]),...officialDocuments.map(x=>({url:x.url,title:x.label}))]);
-  const captureParts=uniqueSupportParts74(captureUrl,!receivedOfficial.received&&Array.isArray(courseMeta.captureSupportItems)?courseMeta.captureSupportItems.filter(x=>driveUrl(x.url)):[]);
+  const officialParts=uniqueSupportParts74(officialUrl,[...(Array.isArray(courseMeta.officialSupportItems)?courseMeta.officialSupportItems.filter(x=>x&&studentVisibleDocument74(x)&&driveUrl(x.url)):[]),...officialDocuments.map(x=>({url:x.url,title:x.label}))]);
+  const captureParts=uniqueSupportParts74(captureUrl,!receivedOfficial.received&&Array.isArray(courseMeta.captureSupportItems)?courseMeta.captureSupportItems.filter(x=>x&&studentVisibleDocument74(x)&&driveUrl(x.url)):[]);
   const supportSource=officialUrl||officialParts.length?'official':captureUrl||captureParts.length?'capture':'missing';
+  return {officialUrl,receivedOfficial,captureUrl,officialDocuments,officialParts,captureParts,supportSource};
+}
+function renderCourse74(){
+  const box=$74('v74CourseDetail');if(!box||!selectedCourse)return;
+  const d=courseData74(selectedCourse),vf=favoriteSet74(vocalState74()?.favorites),mastery=d.rate??0;
+  const labelOf=x=>String(x?.displayTitle||x?.label||x?.title||'');
+  const sheets=[...d.sheets].filter(x=>!unavailableSheet74(x)).sort((a,b)=>Number(!!b.primaryRevision)-Number(!!a.primaryRevision)||labelOf(a).localeCompare(labelOf(b),'fr',{numeric:true,sensitivity:'base'}));
+  const infos=[...d.infos].sort((a,b)=>labelOf(a).localeCompare(labelOf(b),'fr',{numeric:true,sensitivity:'base'}));
+  const courseMeta=registryCourse74(selectedCourse)||{};
+  displayedCourseData=d;
+  const quizLabel=courseQuizLabel74(d.qs);
+  displayedQuestionCount=courseQuestionCount74(d.qs.length);
+  displayedCourseMeta=courseMeta;
+  const driveUrl=studentSourceUrl74;
+  const {officialUrl,receivedOfficial,captureUrl,officialDocuments,officialParts,captureParts,supportSource}=supportPlan74(courseMeta);
   const reviewedPrivateOfficial=receivedOfficial.received;
   const supportStatus=supportSource==='official'?(courseMeta.officialSupportCoverage==='partial'?'📘 Support officiel partiel':'✅ Support officiel du professeur'):reviewedPrivateOfficial?'📘 Support officiel reçu':supportSource==='capture'?'⏳ Support officiel en attente · 📸 Captures du cours — provisoires':courseMeta.sourceBasis==='course_captures'?'⏳ Support officiel en attente · captures intégrées aux révisions':'⏳ Support officiel en attente · Support du cours non disponible';
   const resourceLinks=(url,parts,kind)=>'<div class="v74-original-docs">'+
@@ -374,10 +383,10 @@ function renderCourse74(){
     '</div>';
   const children=(window.IFSI_V741?.getRegistry?.()?.courses||[]).filter(x=>x.parentId===courseMeta.id);
   const childSupportHtml=children.length?'<div class="card v74-resource-block v74-child-supports"><div class="row"><b>📚 Supports officiels par sous-cours</b><span class="badge">'+children.length+'</span></div><div class="v74-resource-list">'+children.map(child=>{
-    const url=typeof child.officialSupportUrl==='string'&&/^https:\/\/drive\.google\.com\/(?:file\/d\/|drive\/folders\/)[A-Za-z0-9_-]+/.test(child.officialSupportUrl)?child.officialSupportUrl:'';
+    const {officialUrl:url,officialParts:parts,receivedOfficial:state}=supportPlan74(child);
     const title=esc74(child.label),partial=child.officialSupportCoverage==='partial';
-    const link=url?'<a class="btn outline v74-child-link" target="_blank" rel="noopener noreferrer" href="'+esc74(url)+'">'+(partial?'📘 Support partiel ↗':'📘 Support officiel ↗')+'</a>':'<span class="v74-official-empty" role="status">⏳ Support officiel en attente · Support officiel non disponible</span>';
-    const parts=uniqueSupportParts74(url,Array.isArray(child.officialSupportItems)?child.officialSupportItems.filter(p=>/^https:\/\/drive\.google\.com\/file\/d\/[A-Za-z0-9_-]+/.test(p.url||'')):[]);
+    const link=url?'<a class="btn outline v74-child-link" target="_blank" rel="noopener noreferrer" href="'+esc74(url)+'">'+(partial?'📘 Support partiel ↗':'📘 Support officiel ↗')+'</a>':
+      parts.length?'':'<span class="v74-official-empty" role="status">'+(state.received?'Support reçu, original non partagé':'⏳ Support officiel en attente · Support officiel non disponible')+'</span>';
     const pdf=child.reviewedDocuments8512==='sheet_qcm'&&child.qcmPdfUrl?
       '<a class="btn outline v74-child-link" href="'+esc74(child.qcmPdfUrl)+'" target="_blank" rel="noopener noreferrer">QCM PDF · '+Number(child.qcmPdfQuestionCount)+' questions ↗</a>':'';
     return '<div class="v74-resource"><b>'+title+'</b><div class="v74-subcourse-actions">'+link+pdf+'</div>'+parts.map(p=>'<a class="btn outline v74-child-part" href="'+esc74(p.url)+'" target="_blank" rel="noopener noreferrer">📄 '+esc74(p.title||'Partie du cours')+' ↗</a>').join('')+'</div>';
@@ -493,6 +502,7 @@ function refreshVisibleCourses74(){
   });
   if(!sameResources||registryCourse74(selectedCourse)!==displayedCourseMeta)renderCourse74();
 }
+if(typeof document!=='undefined'){
 addStyles74();injectSections74();patchShow74();injectSearch74();injectDashboard74();injectNews74();
 patchResourceRender74();patchFill74();
 window.addEventListener('ifsi:course-resources',refreshVisibleCourses74);
@@ -505,5 +515,6 @@ window.addEventListener('ifsi:qcm-load',()=>{
   if(displayedQuestionCount!==courseQuestionCount74(0))renderCourse74();
 });
 window.addEventListener('storage',()=>{renderDashboard74();renderCourses74();renderFavorites74();if(selectedCourse)renderCourse74();enhanceResourceCards74()});
-window.IFSI_V74={version:VERSION,extraOfficial:extraOfficial74,sourceState:sourceState74,showCourses:showCourses74,openCourse:openCourse74,showFavorites:showFavorites74,resourceFavorites:()=>[...docFavs74()],courses:allCourses74,refreshCourses:renderCourses74,refreshCourse:renderCourse74};
+}
+window.IFSI_V74={version:VERSION,supportPlan:supportPlan74,extraOfficial:extraOfficial74,sourceState:sourceState74,showCourses:showCourses74,openCourse:openCourse74,showFavorites:showFavorites74,resourceFavorites:()=>[...docFavs74()],courses:allCourses74,refreshCourses:renderCourses74,refreshCourse:renderCourse74};
 })();
