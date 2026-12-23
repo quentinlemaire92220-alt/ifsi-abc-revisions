@@ -55,6 +55,15 @@ console.log(`✅ V8.30.48 : cohérence recto/verso contrôlée sur ${deck.length
 {
  const {runtimeDeck:buildVitals}=await import('./flashcards-runtime-fixture.mjs');
  const active=await buildVitals({allCards:true});
+ for(const [suffix,answer,front,explanation] of [
+   ['015','60-80/min',/30 secondes/,/multiplier par deux/i],
+   ['023','120/70 mmHg',/12\/7 en cmHg/,/10 mmHg/]
+ ]){
+   const card=active.deck.find(item=>item.qid==='v820_vitals_'+suffix);
+   assert.ok(card?.answers.includes(answer));
+   assert.match(card.front,front);
+   assert.match(card.explanation,explanation);
+ }
  for(const [suffix,answers,expected] of [
    ['007',[3],['≥ 38 °C']],['008',[0],['< 35 °C']],
    ['022',[0,2],['relaxation isovolumétrique puis remplissage','contraction isovolumétrique puis éjection']],
