@@ -96,7 +96,12 @@ function restore(values){
   alert('Des modifications ne sont pas enregistrées. Libère de l’espace avant de restaurer.');return;
  }
  if(!confirm('Ferme les autres onglets IFSI ABC. Remplacer les données présentes dans la sauvegarde et conserver les autres ?'))return;
- try{replace(values);location.reload()}
+ try{
+  replace(values);
+  if(typeof indexedDB==='undefined')location.reload();
+  else Promise.race([sync(Object.keys(values)),new Promise(resolve=>setTimeout(resolve,3000))])
+   .finally(()=>location.reload());
+ }
  catch{alert('Restauration interrompue. Vérifie l’espace disponible et recharge l’application avant de continuer.')}
 }
 async function load(e){
@@ -107,7 +112,87 @@ async function load(e){
 try{recover()}catch{
  try{if(localStorage.getItem(journal))alert('Récupération incomplète. Libère de l’espace puis recharge cette page.')}catch{}
 }
-window.IFSI_BACKUP={download,load,snapshot,parse,replace,
+// First migration step. Keep synchronous reads and all existing local keys.
+// IndexedDB stores only revision data. Restoring it always needs confirmation.
+const mirrored=/^ifsiabc_(?:stats|favorites_v1|resume_v1|flashcards_v1|vocals_v1|audio_playlist_v1|v74_resource_favorites_v1|v72_history|v75_review_v1|v81_activity_v1|exercise_progress_v1|math_cases_progress_v1|pathologies_progress_v1|\w+_favs_v1|\w+_mastery_v1)$/;
+let connection;
+function database(){
+ if(connection)return connection;
+ connection=new Promise((resolve,reject)=>{
+  const req=indexedDB.open('ifsiabc-revisions-local',1);
+  req.onupgradeneeded=()=>req.result.createObjectStore('progress');
+  req.onerror=()=>reject(req.error);
+  req.onblocked=()=>reject(Error('Copie indisponible'));
+  req.onsuccess=()=>{
+   const db=req.result;
+   db.onversionchange=()=>{db.close();connection=null};
+   db.onclose=()=>{connection=null};
+   resolve(db);
+  };
+ }).catch(error=>{connection=null;throw error});
+ return connection;
+}
+async function transact(mode,run){
+ const db=await database();
+ return new Promise((resolve,reject)=>{
+  const tx=db.transaction('progress',mode);
+  tx.onabort=()=>reject(tx.error||Error('Transaction interrompue'));
+  const result=run(tx.objectStore('progress'));
+  tx.oncomplete=()=>resolve(result?.result);
+ });
+}
+let lastError=false;
+async function sync(keys){
+ try{
+  const selected=keys.filter(k=>mirrored.test(k)&&portable(k));
+  if(!selected.length)return;
+  await transact('readwrite',store=>{
+   // Re-read after opening the database so a late callback cannot replay stale data.
+   if(localStorage.getItem(journal)!==null)throw Error('Import en cours');
+   const entries=selected.map(k=>[k,localStorage.getItem(k)]);
+   for(const [k,v] of entries)if(v!==null)validate(k,v);
+   for(const [k,v] of entries){
+    if(v===null)store.delete(k);
+    else store.put({key:k,value:v},k);
+   }
+   store.put({at:Date.now()},'updated');
+  });
+  lastError=false;
+ }catch{lastError=true}
+}
+async function readCopy(){
+ const rows=await transact('readonly',store=>store.getAll());
+ const values=Object.fromEntries(rows.filter(r=>mirrored.test(r.key)).map(r=>[r.key,r.value]));
+ return {values,at:rows.find(r=>r.at)?.at};
+}
+async function copyPanel(button,label){
+ try{
+  const {values,at}=await readCopy();
+  const exists=Object.keys(values).length>0;
+  button.hidden=!exists;
+  label.textContent=lastError?'Copie locale incomplète. Exporte ta progression.':
+   exists?'Copie sur cet appareil du '+new Date(at).toLocaleString('fr-FR')+'.':'La première révision créera une copie sur cet appareil.';
+  button.onclick=async()=>{
+   try{
+    const copy=await readCopy();
+    restore(parse({format,version:1,values:copy.values}));
+   }catch{alert('Copie indisponible. Utilise une sauvegarde exportée.')}
+  };
+ }catch{button.hidden=true;label.textContent='Copie locale indisponible. Tu peux toujours exporter un fichier.'}
+}
+if(typeof indexedDB!=='undefined'){
+ try{
+  // Legacy modules such as atlas favorites still write directly to localStorage.
+  // Leave the copy recoverable when the primary data is missing.
+  const collect=()=>{
+   try{void sync(Object.keys(localStorage).filter(k=>mirrored.test(k)))}
+   catch{lastError=true}
+  };
+  collect();
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)collect()});
+ }catch{lastError=true}
+}
+window.IFSI_BACKUP={download,load,snapshot,parse,replace,sync,copyPanel,
  hasPrevious(){try{return !!localStorage.getItem(previous)}catch{return false}},
  undo(){restore(JSON.parse(localStorage.getItem(previous)))}
 };

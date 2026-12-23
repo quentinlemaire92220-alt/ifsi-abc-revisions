@@ -28,7 +28,7 @@ function loadPlaylist(){try{const p=JSON.parse(localStorage.getItem(PLAYLIST_STO
 const unsavedAudio=new Set();
 window.IFSI_AUDIO_PENDING=()=>unsavedAudio.size>0;
 function persistAudio(key,value){
-  try{localStorage.setItem(key,JSON.stringify(value));unsavedAudio.delete(key)}
+  try{localStorage.setItem(key,JSON.stringify(value));unsavedAudio.delete(key);window.IFSI_BACKUP?.sync?.([key])}
   catch{unsavedAudio.add(key)}
   const warning=document.getElementById('vocalStorageWarning');
   if(warning)warning.textContent=unsavedAudio.size?'Stockage indisponible. Certaines modifications restent limitées à cette session.':'';

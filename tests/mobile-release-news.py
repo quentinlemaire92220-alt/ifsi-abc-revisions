@@ -177,8 +177,20 @@ def run(browser, baseline, candidate, upgrade):
             page.wait_for_function('async () => !!(await navigator.serviceWorker.getRegistration()).waiting', timeout=180_000)
             assert page.locator('#quiz').is_visible() and page.locator('#qtext').inner_text() == question
             # Leave the scope to release the old worker, as when closing the last study tab.
+            build = json.loads((candidate / 'build-meta.json').read_text())['build']
+            previous = next(w for w in context.service_workers if w.evaluate('BUILD') != build)
+            # A PDF tab can appear after the link click has already returned.
+            # Close every last client, as required by the deferred update.
+            for popup in context.pages:
+                if popup != page:
+                    popup.close()
             page.goto('about:blank')
-            page.wait_for_timeout(500)
+            # Do not let a fixed delay race Chromium's release of the previous client.
+            deadline = time.monotonic() + 30
+            while previous in context.service_workers:
+                if time.monotonic() >= deadline:
+                    raise AssertionError('The waiting worker never activated after leaving the quiz')
+                page.wait_for_timeout(100)
             page.goto(url, wait_until='commit')
             page.wait_for_function('v=>window.IFSI_APP_VERSION===v', arg=version, timeout=180_000)
             print(f'After update including activation: {open_sheet(page, started)}s', flush=True)
@@ -343,6 +355,7 @@ def check_early_revision(browser, directory):
 
 if __name__ == '__main__':
     from offline_media import check_media_updates
+    from foundations_8522 import check_foundations
 
     parser = argparse.ArgumentParser()
     parser.add_argument('baseline', type=Path)
@@ -355,6 +368,7 @@ if __name__ == '__main__':
         run(browser, candidate, candidate, upgrade=False)
         check_progressive_offline(browser, candidate)
         check_early_revision(browser, candidate)
+        check_foundations(browser, candidate, site)
         check_media_updates(browser, args.baseline.resolve(), candidate, site)
         if 'const MEDIA_DIGESTS' not in (args.baseline / 'sw.js').read_text():
             check_media_updates(browser, args.baseline.resolve(), candidate, site, damaged=True)

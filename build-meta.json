@@ -1,6 +1,6 @@
 {
-  "version": "8.30.221",
-  "build": "8521",
+  "version": "8.30.222",
+  "build": "8522",
   "releasedAt": "2026-12-23",
-  "summary": "Les réglages et la progression utilisent la même sauvegarde. Tu peux annuler le dernier import. Ferme les onglets de révision pour appliquer une mise à jour sans interrompre une série."
+  "summary": "Les gros PDF se téléchargent à la première ouverture. Dans Réglages, ouvre Données et sauvegardes pour les conserver hors ligne ou retrouver la copie locale de ta progression."
 }
