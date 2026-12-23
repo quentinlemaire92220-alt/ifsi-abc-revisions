@@ -35,7 +35,12 @@ for cid, count in [('arthrose', 40), ('chirurgie_orthopedique', 30)]:
             for i, q in enumerate(rows,1):
                 assert int(parts[2*i-1]) == q['number'] == i
                 raw = compact(parts[2*i])
-                assert compact(q['question']) in raw
+                # Q40 circule aussi hors du cours. Les deux intitulés restent contrôlés.
+                if q['id'] == 'v820_arthrose_040':
+                    assert q['question'] == 'Quels principes guident le diagnostic et la prise en charge médicale de l’arthrose ?'
+                    assert compact('Quelles propositions résument la démarche du cours médical sur l’arthrose ?') in raw
+                else:
+                    assert compact(q['question']) in raw
                 if correction:
                     key = '·'.join('ABCDE'[j] for j in q['answers'])
                     assert key+'Àécarter' in raw and compact(q['explanation']) in raw

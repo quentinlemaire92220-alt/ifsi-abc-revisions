@@ -876,7 +876,7 @@
     "courseId": "arthrose",
     "theme": "Arthrose",
     "number": 40,
-    "question": "Quelles propositions résument la démarche du cours médical sur l’arthrose ?",
+    "question": "Quels principes guident le diagnostic et la prise en charge médicale de l’arthrose ?",
     "choices": [
       "L’activité physique adaptée est encouragée.",
       "On traite un patient symptomatique et son retentissement, pas une radio isolée.",
