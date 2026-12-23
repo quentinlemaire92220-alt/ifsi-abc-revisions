@@ -6,6 +6,8 @@ Pour tout nouveau vocal réellement fourni et destiné à l’application, appli
 
 # PRIORITÉ v1.49 — NON-RÉGRESSION PÉDAGOGIQUE (28/10/2026)
 
+Une fiche de révision doit conserver toutes les informations importantes, y compris celles absentes des QCM. Comparer les objectifs, mécanismes, signes d’alerte, exemples, conduites à tenir et nuances des sources au contenu expliqué dans la fiche. Si la synthèse fait perdre une notion essentielle, ajouter l’explication utile avant de demander la validation finale. La longueur de la fiche ne constitue jamais un motif de suppression.
+
 Pour toute **création ou régénération de fiche**, appliquer **avant rédaction** `docs/PEDAGOGICAL_NON_REGRESSION_V149.md` et `docs/skills/controle-non-regression-pedagogique-v149.md`, en complément du modèle écrit V5.3 et du contrat trame V3. Inventorier la dernière fiche, ses versions et lexiques, le support officiel et toutes les transcriptions PLAUD/captures ; établir une **matrice privée de couverture ET d'héritage**. Une notion seulement mentionnée n'est pas considérée comme suffisamment traitée lorsqu'un mécanisme ou une application sont nécessaires. Comparer le fond **avant/après**, documenter `conservée / enrichie / corrigée / fusionnée / manquante`, bloquer toute perte inexpliquée ou source essentielle non rapprochée. Ne rien publier, ne migrer aucune ancienne fiche, et ne jamais stocker ces preuves privées sur GitHub. Le dépôt de sources seul ne déclenche pas une génération. Les règles V3/V5.3/QCM/flashcards/vocaux ne changent pas.
 
 ---

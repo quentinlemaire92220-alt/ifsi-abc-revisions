@@ -180,9 +180,18 @@
      if((audioOnly||course.reviewedDocuments8512)&&detail.querySelector('.v8430-provisional'))throw Error('Pastille inutile pour '+course.id);
      if(course.id==='vih_b13_20261027'&&detail.querySelector('.v8430-provisional'))throw Error('Ancienne réserve VIH affichée');
      var reviewedPrivateOfficial=(course.officialSupport===true||course.nativeSupportAvailable===true||['vih_b13_20261027','responsabilite_exercice_professionnel','diagnostic_bacteriologie','infections_neuro_meningees','organisation_systeme_sante'].includes(course.id))&&!course.officialSupportUrl&&!(course.officialSupportItems||[]).length&&!(course.additionalDocuments||[]).some(function(doc){return doc.type==='official_support'});
+     if(course.id==='appareil_locomoteur'){
+       var family=Array.from(detail.querySelectorAll('a[href*="/assets/revisions-8519/"]'),function(a){return new URL(a.href).pathname.split('/').pop()}).sort();
+       if(family.join(',')!=='B1_Arthrose_Fiche.pdf,B1_Arthrose_QCM.pdf,B1_Chirurgie_orthopedique_Fiche.pdf,B1_Chirurgie_orthopedique_QCM.pdf')throw Error('Les quatre documents B1 doivent rester accessibles depuis le système locomoteur');
+     }
      if(course.reviewedDocuments8512){
        var cardio=course.id==='systeme_cardiovasculaire';
-       var revisedLinks=detail.querySelectorAll(cardio?'a[href*="/assets/revisions-8516/"]':'a[href*="/assets/revisions-8512/"]');
+       var b1Edition={arthrose:'B1_Arthrose',chirurgie_orthopedique:'B1_Chirurgie_orthopedique'}[course.id];
+       var revisedLinks=detail.querySelectorAll(b1Edition?'a[href*="/assets/revisions-8519/"]':cardio?'a[href*="/assets/revisions-8516/"]':'a[href*="/assets/revisions-8512/"]');
+       if(b1Edition){
+         var b1Names=Array.from(revisedLinks,function(a){return new URL(a.href).pathname.split('/').pop()}).sort();
+         if(b1Names.join(',')!==b1Edition+'_Fiche.pdf,'+b1Edition+'_QCM.pdf')throw Error('Fiche ou QCM absent, inversé ou dupliqué pour '+course.id);
+       }
        if(cardio){
          var filenames=Array.from(revisedLinks,function(a){return new URL(a.href).pathname.split('/').pop()}).sort();
          if(filenames.join(',')!=='B1_Cardiovasculaire.pdf,B1_Cardiovasculaire_57_QCM.pdf')throw Error('Éditions cardiovasculaires absentes ou dupliquées');

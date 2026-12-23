@@ -378,7 +378,9 @@ function renderCourse74(){
     const title=esc74(child.label),partial=child.officialSupportCoverage==='partial';
     const link=url?'<a class="btn outline v74-child-link" target="_blank" rel="noopener noreferrer" href="'+esc74(url)+'">'+(partial?'📘 Support partiel ↗':'📘 Support officiel ↗')+'</a>':'<span class="v74-official-empty" role="status">⏳ Support officiel en attente · Support officiel non disponible</span>';
     const parts=uniqueSupportParts74(url,Array.isArray(child.officialSupportItems)?child.officialSupportItems.filter(p=>/^https:\/\/drive\.google\.com\/file\/d\/[A-Za-z0-9_-]+/.test(p.url||'')):[]);
-    return '<div class="v74-resource"><b>'+title+'</b><div class="v74-subcourse-actions">'+link+'</div>'+parts.map(p=>'<a class="btn outline v74-child-part" href="'+esc74(p.url)+'" target="_blank" rel="noopener noreferrer">📄 '+esc74(p.title||'Partie du cours')+' ↗</a>').join('')+'</div>';
+    const pdf=child.reviewedDocuments8512==='sheet_qcm'&&child.qcmPdfUrl?
+      '<a class="btn outline v74-child-link" href="'+esc74(child.qcmPdfUrl)+'" target="_blank" rel="noopener noreferrer">QCM PDF · '+Number(child.qcmPdfQuestionCount)+' questions ↗</a>':'';
+    return '<div class="v74-resource"><b>'+title+'</b><div class="v74-subcourse-actions">'+link+pdf+'</div>'+parts.map(p=>'<a class="btn outline v74-child-part" href="'+esc74(p.url)+'" target="_blank" rel="noopener noreferrer">📄 '+esc74(p.title||'Partie du cours')+' ↗</a>').join('')+'</div>';
   }).join('')+'</div></div>':'';
   // Masquage d'affichage seulement : aucune mutation des lots approuvés.
   const p1HiddenDocument74=doc=>{
