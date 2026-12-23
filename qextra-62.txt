@@ -19,7 +19,8 @@
       3
     ],
     "explanation": "Le cours définit l’arthrose comme une maladie de toute l’articulation qui débute par l’altération du cartilage.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_002",
@@ -42,7 +43,8 @@
       4
     ],
     "explanation": "Cartilage, synoviale et ligaments ont les rôles décrits ; capsule et os font aussi partie de l’ensemble articulaire.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_003",
@@ -65,7 +67,8 @@
       4
     ],
     "explanation": "L’évolution décrite va de l’altération aux fissures, à l’amincissement puis à la disparition locale du cartilage.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_004",
@@ -88,7 +91,8 @@
       4
     ],
     "explanation": "Ostéophytes, géodes et condensation sont les réactions osseuses citées.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_005",
@@ -110,7 +114,8 @@
       3
     ],
     "explanation": "La forme primitive est majoritaire et sans cause unique identifiée.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_006",
@@ -133,7 +138,8 @@
       3
     ],
     "explanation": "Âge, sédentarité, surpoids/obésité et contraintes sportives excessives sont cités parmi les facteurs favorisants.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_007",
@@ -154,7 +160,8 @@
       4
     ],
     "explanation": "Une prédisposition familiale peut accroître le risque sans déterminer à elle seule la maladie.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "easy"
   },
   {
     "id": "v820_arthrose_008",
@@ -177,7 +184,8 @@
       4
     ],
     "explanation": "Traumatisme, fracture, lésion méniscale et autres maladies articulaires peuvent conduire à une arthrose secondaire.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_009",
@@ -199,7 +207,8 @@
       3
     ],
     "explanation": "Une arthrose visible peut être asymptomatique ; l’importance radiologique n’impose pas l’importance clinique.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_010",
@@ -222,7 +231,8 @@
       4
     ],
     "explanation": "Genou, hanche, rachis et mains/doigts font partie des localisations fréquentes retenues.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_011",
@@ -244,7 +254,8 @@
       2
     ],
     "explanation": "Douleur et gêne fonctionnelle sont les deux symptômes principaux.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_012",
@@ -267,7 +278,8 @@
       4
     ],
     "explanation": "L’interrogatoire doit préciser les caractéristiques de la douleur et son retentissement.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_013",
@@ -290,7 +302,8 @@
       3
     ],
     "explanation": "Le profil mécanique est lié à l’activité, amélioré au repos et plutôt marqué en fin de journée.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_014",
@@ -311,7 +324,8 @@
       0
     ],
     "explanation": "Le cours donne le repère de plus de trois mois pour une douleur chronique.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "easy"
   },
   {
     "id": "v820_arthrose_015",
@@ -333,7 +347,8 @@
       4
     ],
     "explanation": "Un début brutal est atypique pour l’évolution arthrosique habituelle et fait discuter d’autres causes.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_016",
@@ -356,7 +371,8 @@
       4
     ],
     "explanation": "Le retentissement est évalué par des capacités concrètes de marche, lever de chaise et activités quotidiennes.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_017",
@@ -379,7 +395,8 @@
       2
     ],
     "explanation": "L’examen clinique recherche mobilité, déformations et gonflement/épanchement.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_018",
@@ -400,7 +417,8 @@
       3
     ],
     "explanation": "Le syndrome inflammatoire biologique n’est pas attendu habituellement dans l’arthrose décrite.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "easy"
   },
   {
     "id": "v820_arthrose_019",
@@ -422,7 +440,8 @@
       4
     ],
     "explanation": "Au premier gonflement du genou, le cours insiste sur la ponction et l’analyse du liquide.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_020",
@@ -443,7 +462,8 @@
       2
     ],
     "explanation": "Dans une arthrose non compliquée, le liquide est habituellement non inflammatoire. Une articulation chaude et gonflée impose de rechercher d’autres causes.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "easy"
   },
   {
     "id": "v820_arthrose_021",
@@ -464,7 +484,8 @@
       1
     ],
     "explanation": "La radiographie est explicitement présentée comme l’examen d’imagerie principal.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "easy"
   },
   {
     "id": "v820_arthrose_022",
@@ -487,7 +508,8 @@
       3
     ],
     "explanation": "Les quatre signes classiques cités sont pincement, ostéophytes, condensation et géodes.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_023",
@@ -509,7 +531,8 @@
       4
     ],
     "explanation": "Le pincement correspond à la réduction de l’interligne et reflète indirectement la perte cartilagineuse.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_024",
@@ -532,7 +555,8 @@
       3
     ],
     "explanation": "L’évolution est lente, sur des années ; les images progressent mais les symptômes peuvent fluctuer.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_025",
@@ -553,7 +577,8 @@
       4
     ],
     "explanation": "La rééducation est présentée comme le maître mot de la prise en charge.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "easy"
   },
   {
     "id": "v820_arthrose_026",
@@ -576,7 +601,8 @@
       3
     ],
     "explanation": "Activité adaptée, kinésithérapie, renforcement et prise en charge pondérale sont les mesures citées.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_027",
@@ -598,7 +624,8 @@
       1
     ],
     "explanation": "Natation et cyclisme sont explicitement proposés comme activités adaptées.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_028",
@@ -621,7 +648,8 @@
       4
     ],
     "explanation": "Antalgiques, anti-inflammatoires selon le contexte et corticoïdes sont distingués ; aucun traitement de fond curatif n’est présenté.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_029",
@@ -643,7 +671,8 @@
       2
     ],
     "explanation": "L’infiltration est un geste d’injection intra-articulaire, évoqué notamment en présence de gonflement.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_030",
@@ -665,7 +694,8 @@
       4
     ],
     "explanation": "La chirurgie n’est pas systématique et dépend notamment du retentissement fonctionnel après traitement non chirurgical.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_031",
@@ -686,7 +716,8 @@
       3
     ],
     "explanation": "Les clichés en charge montrent les espaces articulaires sous la contrainte du poids du corps. Le choix dépend de la prescription et des capacités de la personne.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "easy"
   },
   {
     "id": "v820_arthrose_032",
@@ -709,7 +740,8 @@
       3
     ],
     "explanation": "Face, profil, schuss et défilé fémoro-patellaire sont cités.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_033",
@@ -731,7 +763,8 @@
       3
     ],
     "explanation": "L’atteinte fémoro-patellaire donne notamment une douleur antérieure lors de la flexion et des escaliers.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_034",
@@ -754,7 +787,8 @@
       4
     ],
     "explanation": "La coxarthrose peut donner une douleur antérieure/inguinale irradiant vers la cuisse ; la marche est observée.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_035",
@@ -776,7 +810,8 @@
       2
     ],
     "explanation": "Le bassin de face et le faux profil sont les incidences citées pour la hanche.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_036",
@@ -799,7 +834,8 @@
       4
     ],
     "explanation": "Le rachis peut être atteint au disque et aux articulations postérieures, avec douleurs locales ou radiculaires.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_037",
@@ -821,7 +857,8 @@
       4
     ],
     "explanation": "Sciatique et cruralgie sont citées comme exemples de douleurs radiculaires.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "medium"
   },
   {
     "id": "v820_arthrose_038",
@@ -844,7 +881,8 @@
       4
     ],
     "explanation": "L’arthrose digitale est fréquente chez la femme et touche notamment pouce et interphalangiennes distales.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_039",
@@ -867,7 +905,8 @@
       4
     ],
     "explanation": "La conclusion orale recentre l’apprentissage sur définition, localisations, douleur et examens.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_arthrose_040",
@@ -890,7 +929,8 @@
       3
     ],
     "explanation": "Le raisonnement clinique porte sur le patient et sa fonction ; activité adaptée et radiographie ont une place centrale. Le cours chirurgical est annoncé séparément.",
-    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW"
+    "sourceId": "15yCHmUh4znFD6dftq-owSt-SE2C5FCDW",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_001",
@@ -912,7 +952,8 @@
       2
     ],
     "explanation": "La coxarthrose est l'arthrose de hanche ; la PTH peut être proposée si douleur et gêne persistent malgré le traitement médical.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "medium"
   },
   {
     "id": "v820_chirortho_002",
@@ -934,7 +975,8 @@
       3
     ],
     "explanation": "La gonarthrose est l'arthrose du genou et peut conduire à une PTG dans les situations retenues.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "medium"
   },
   {
     "id": "v820_chirortho_003",
@@ -956,7 +998,8 @@
       3
     ],
     "explanation": "L’omarthrose touche l’articulation de l’épaule. La rhizarthrose concerne la base du pouce.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "medium"
   },
   {
     "id": "v820_chirortho_004",
@@ -978,7 +1021,8 @@
       3
     ],
     "explanation": "Le cours situe la rhizarthrose à la base du pouce entre trapèze et premier métacarpien.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "medium"
   },
   {
     "id": "v820_chirortho_005",
@@ -1001,7 +1045,8 @@
       4
     ],
     "explanation": "Douleur persistante, retentissement fonctionnel et balance bénéfice-risque sont centraux.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_006",
@@ -1024,7 +1069,8 @@
       4
     ],
     "explanation": "Le cours insiste sur marche, canne et raideur, pas sur l'âge seul.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_007",
@@ -1047,7 +1093,8 @@
       4
     ],
     "explanation": "La PTH remplace tête et col du fémur ainsi que l'acétabulum.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_008",
@@ -1070,7 +1117,8 @@
       4
     ],
     "explanation": "Le cours promet surtout moins de douleur et plus de souplesse, sans garantir zéro douleur.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_009",
@@ -1093,7 +1141,8 @@
       3
     ],
     "explanation": "Le cours cite 15-20 ans en moyenne, mais le changement dépend de l'usure/douleur et le suivi se poursuit.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_010",
@@ -1116,7 +1165,8 @@
       4
     ],
     "explanation": "Une reprise peut être plus longue et plus complexe, avec des risques accrus et un bénéfice parfois moindre. Le résultat dépend de la situation.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_011",
@@ -1139,7 +1189,8 @@
       2
     ],
     "explanation": "Hématome, infection, luxation et risques thromboemboliques sont cités.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_012",
@@ -1161,7 +1212,8 @@
       3
     ],
     "explanation": "La luxation est une perte complète de contact ; elle est possible après PTH et beaucoup plus rare après PTG.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "medium"
   },
   {
     "id": "v820_chirortho_013",
@@ -1184,7 +1236,8 @@
       4
     ],
     "explanation": "La coordination prépare les étapes du séjour et le retour. Le geste opératoire ne résume pas le parcours.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_014",
@@ -1206,7 +1259,8 @@
       3
     ],
     "explanation": "J0 désigne le jour même de l’intervention chirurgicale. Les jours postopératoires suivants sont ensuite notés J1, J2, etc. ; J0 n’est donc ni la veille ni le sixième jour.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "medium"
   },
   {
     "id": "v820_chirortho_015",
@@ -1228,7 +1282,8 @@
       3
     ],
     "explanation": "Le cours cite 24-48 h et indique que certains centres réalisent parfois l'intervention en ambulatoire.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "medium"
   },
   {
     "id": "v820_chirortho_016",
@@ -1251,7 +1306,8 @@
       3
     ],
     "explanation": "Une mobilisation précoce aide à limiter les complications de l’alitement. Le premier lever est accompagné et adapté à la situation. Le début de la rééducation le jour même, si possible, ne signifie pas que chaque patient doit se lever ce jour-là.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_017",
@@ -1274,7 +1330,8 @@
       4
     ],
     "explanation": "La surveillance est globale : constantes, saignement/hématome, complications thromboemboliques, miction, etc.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_018",
@@ -1297,7 +1354,8 @@
       3
     ],
     "explanation": "Dyspnée, tachycardie et désaturation sont explicitement citées.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_019",
@@ -1320,7 +1378,8 @@
       4
     ],
     "explanation": "Le cours insiste sur lever/toilettes avant d'envisager un sondage et évoque l'effet des antalgiques.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_020",
@@ -1343,7 +1402,8 @@
       4
     ],
     "explanation": "La numération formule sanguine permet de suivre l’hémoglobine. Son évolution aide à rechercher une anémie, à interpréter avec la clinique.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_021",
@@ -1366,7 +1426,8 @@
       4
     ],
     "explanation": "PTG pour gonarthrose ; douleur postop plus importante et rééducation de flexion ; luxation beaucoup plus rare qu'à la hanche.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_022",
@@ -1389,7 +1450,8 @@
       3
     ],
     "explanation": "La rééducation combine active, renforcement et passive.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_023",
@@ -1412,7 +1474,8 @@
       4
     ],
     "explanation": "L'arthromoteur assure une mobilisation passive ; il ne remplace pas la rééducation active.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_024",
@@ -1435,7 +1498,8 @@
       4
     ],
     "explanation": "Le cours illustre des temporalités différentes, environ un mois pour une amélioration après PTH et six mois pour apprécier le résultat après PTG. Ces exemples ne fixent pas un délai de récupération garanti.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_025",
@@ -1458,7 +1522,8 @@
       4
     ],
     "explanation": "Les ostéophytes rétrécissent le canal et peuvent comprimer les structures nerveuses.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_026",
@@ -1481,7 +1546,8 @@
       4
     ],
     "explanation": "Le cours définit la radiculalgie par la compression radiculaire, due notamment à hernie ou arthrose.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_027",
@@ -1504,7 +1570,8 @@
       4
     ],
     "explanation": "La NCB est cervicale et irradie selon la racine atteinte.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_028",
@@ -1527,7 +1594,8 @@
       4
     ],
     "explanation": "Les racines L3 ou L4 peuvent donner une douleur antérieure de cuisse. Le trajet d’une sciatique L5 ou S1 est différent.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_029",
@@ -1550,7 +1618,8 @@
       4
     ],
     "explanation": "Le cours définit ici la sciatique comme radiculalgie L5/S1 due à hernie, arthrose ou les deux.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   },
   {
     "id": "v820_chirortho_030",
@@ -1573,6 +1642,7 @@
       4
     ],
     "explanation": "Une douleur inhabituelle associée à un arrêt du drainage ou à une anomalie neurologique fait craindre une compression. Alerter en urgence sans attendre la paralysie. L’arrêt du drainage isolé ne prouve pas le diagnostic.",
-    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE"
+    "sourceId": "1TN3b3kuL6_1W0O-kLTzQxQdXh5rP6tQE",
+    "difficulty": "hard"
   }
 ]

@@ -34,6 +34,8 @@ for cid, count in [('arthrose', 40), ('chirurgie_orthopedique', 30)]:
             assert len(parts) == count*2 + 1
             for i, q in enumerate(rows,1):
                 assert int(parts[2*i-1]) == q['number'] == i
+                level = {'easy': 'Facile', 'medium': 'Moyen', 'hard': 'Difficile'}[q['difficulty']]
+                assert level in parts[2*i].splitlines(), (cid, i, level)
                 raw = compact(parts[2*i])
                 # Q40 circule aussi hors du cours. Les deux intitulés restent contrôlés.
                 if q['id'] == 'v820_arthrose_040':
