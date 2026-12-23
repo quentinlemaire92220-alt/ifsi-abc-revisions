@@ -29,3 +29,4 @@ db.removeItem('resume');assert.ok(notice.textContent);
 context.save(context.st());assert.equal(notice.textContent,'');
 assert.equal(JSON.parse(data.get('ifsiabc_stats')).answered,12);
 console.log('PASS progression locale, quota, récupération et données invalides');
+await import('./backup-recovery.mjs');

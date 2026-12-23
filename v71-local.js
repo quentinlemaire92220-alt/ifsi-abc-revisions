@@ -74,22 +74,17 @@ function injectBackup(){
   const card=sec.querySelector('.card');if(!card)return;const oldExport=[...card.querySelectorAll('button')].find(b=>b.textContent.includes('Exporter mes résultats'));
   const box=document.createElement('div');box.id='v71Backup';box.className='v71-backup';box.style.cssText='border-radius:14px;padding:12px;margin-top:14px';
   box.innerHTML='<b>💾 Transférer ma progression</b><div class="small" style="margin-top:5px">La synchronisation téléphone ↔ PC n’est pas automatique. Exporte une sauvegarde sur le premier appareil, puis importe ce fichier sur l’autre.</div><div class="v71-backup-actions"><button class="btn secondary" id="v71Export">⬇ Exporter la sauvegarde</button><button class="btn outline" id="v71Import">⬆ Importer une sauvegarde</button></div><input id="v71ImportFile" type="file" accept="application/json,.json" class="hidden">';
+  if(window.IFSI_BACKUP?.hasPrevious()){
+    const undo=document.createElement('button');
+    undo.className='btn outline';undo.textContent='Annuler le dernier import';
+    undo.onclick=window.IFSI_BACKUP.undo;
+    box.querySelector('.v71-backup-actions').appendChild(undo);
+  }
   if(oldExport)oldExport.insertAdjacentElement('beforebegin',box);else card.appendChild(box);
   document.getElementById('v71Export').onclick=exportBackup;document.getElementById('v71Import').onclick=()=>document.getElementById('v71ImportFile').click();document.getElementById('v71ImportFile').onchange=importBackup;
 }
-function exportBackup(){
-  const values={};for(let j=0;j<localStorage.length;j++){const k=localStorage.key(j);if(k?.startsWith('ifsiabc_'))values[k]=localStorage.getItem(k)}
-  const payload={app:'IFSI ABC Révisions',format:'ifsiabc-local-backup',version:1,exportedAt:new Date().toISOString(),values};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`IFSI_ABC_progression_${new Date().toISOString().slice(0,10)}.json`;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
-}
-async function importBackup(e){
-  const file=e.target.files?.[0];e.target.value='';if(!file)return;
-  try{const p=JSON.parse(await file.text());if(p?.format!=='ifsiabc-local-backup'||!p.values||typeof p.values!=='object')throw new Error('format');
-    if(!confirm('Importer cette sauvegarde remplacera la progression locale actuelle de cet appareil. Continuer ?'))return;
-    const remove=[];for(let j=0;j<localStorage.length;j++){const k=localStorage.key(j);if(k?.startsWith('ifsiabc_'))remove.push(k)}remove.forEach(k=>localStorage.removeItem(k));
-    for(const [k,v] of Object.entries(p.values))if(k.startsWith('ifsiabc_')&&typeof v==='string')localStorage.setItem(k,v);
-    alert('Sauvegarde importée. L’application va se recharger.');location.reload();
-  }catch{alert('Ce fichier ne semble pas être une sauvegarde IFSI ABC valide.')}
-}
+function exportBackup(){window.IFSI_BACKUP.download()}
+function importBackup(e){return window.IFSI_BACKUP.load(e)}
 
 function setVersion(){
   const u=document.getElementById('update');if(u&&Array.isArray(Q)&&Q.length)u.textContent='Application prête • V7.1 locale : recherche, compteurs, signalement et transfert manuel.';

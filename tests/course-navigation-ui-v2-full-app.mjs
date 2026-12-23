@@ -26,7 +26,7 @@ const server=http.createServer((req,res)=>{
    return;
  }
  if(name==='/'||name==='/index.html'){
-   res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store'}).end(testPage);return;
+   res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store'}).end(req.url.includes('?test=ui-v2-anti-freeze')?testPage:html);return;
  }
  if(name.includes('\0')||name.split('/').includes('..'))return res.writeHead(400).end();
  const abs=path.resolve(base,'.'+name);

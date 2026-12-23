@@ -20,7 +20,7 @@ PROFILE = dict(latency=80, downloadThroughput=2_000_000, uploadThroughput=1_000_
 
 
 @contextmanager
-def site(directory, local_pdf_links=False):
+def site(directory):
     @lru_cache(maxsize=1024)
     def etag_for(source):
         return '"' + hashlib.sha256(source.read_bytes()).hexdigest() + '"'
@@ -49,17 +49,7 @@ def site(directory, local_pdf_links=False):
                     self.end_headers()
                     return
                 del self.headers['If-Modified-Since']
-            # On Pages the absolute catalogue links and the worker share an origin.
-            if local_pdf_links and self.path == '/sheets-3.json':
-                data = (server.root / 'sheets-3.json').read_bytes().replace(
-                    b'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/', b'/assets/')
-                self.send_response(200)
-                self.send_header('Content-Type', 'application/json')
-                self.send_header('Content-Length', str(len(data)))
-                self.end_headers()
-                self.wfile.write(data)
-            else:
-                super().do_GET()
+            super().do_GET()
 
         def log_message(self, *args):
             pass
@@ -175,10 +165,21 @@ def run(browser, baseline, candidate, upgrade):
         print(f'{baseline.name}: cold={cold}s offline={offline}s', flush=True)
         version = json.loads((candidate / 'build-meta.json').read_text())['version']
         if upgrade and page.evaluate('window.IFSI_APP_VERSION') != version:
+            page.wait_for_function('Q.length > 0')
+            page.evaluate('startQuick()')
+            page.locator('#quiz').wait_for()
+            question = page.locator('#qtext').inner_text()
+            assert question.strip()
             server.root = candidate
             cdp.send('Network.emulateNetworkConditions', PROFILE)
             started = time.monotonic()
             page.evaluate('navigator.serviceWorker.getRegistration().then(r => r.update()).then(()=>true)')
+            page.wait_for_function('async () => !!(await navigator.serviceWorker.getRegistration()).waiting', timeout=180_000)
+            assert page.locator('#quiz').is_visible() and page.locator('#qtext').inner_text() == question
+            # Leave the scope to release the old worker, as when closing the last study tab.
+            page.goto('about:blank')
+            page.wait_for_timeout(500)
+            page.goto(url, wait_until='commit')
             page.wait_for_function('v=>window.IFSI_APP_VERSION===v', arg=version, timeout=180_000)
             print(f'After update including activation: {open_sheet(page, started)}s', flush=True)
         context.close()
@@ -187,7 +188,7 @@ def run(browser, baseline, candidate, upgrade):
 def check_progressive_offline(browser, directory):
     import pymupdf
 
-    with site(directory, local_pdf_links=True) as (server, url):
+    with site(directory) as (server, url):
         context = browser.new_context(viewport={'width': 390, 'height': 844},
                                       is_mobile=True, has_touch=True)
         context.add_init_script(r"""(() => {
@@ -199,7 +200,14 @@ def check_progressive_offline(browser, directory):
             }
             window.fetch = async (input, ...args) => {
                 const path = new URL(input.url || input, location.href).pathname;
-                if (path.endsWith('/sheets-3.json')) await gates.sheet;
+                if (path.endsWith('/sheets-3.json')) {
+                    await gates.sheet;
+                    // Translate Pages URLs in the client fixture, keeping the installation bytes intact.
+                    const result = await fetchData(input,...args);
+                    return new Response((await result.text()).replaceAll(
+                        'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/', '/assets/'),
+                        {status:result.status,headers:{'Content-Type':'application/json'}});
+                }
                 else if (/\/(sheets-[12]|questions-\d+|infographics|vocals|vocabulaire-v1|audio-series-v1)\.json$/.test(path))
                     await gates.rest;
                 return fetchData(input, ...args);

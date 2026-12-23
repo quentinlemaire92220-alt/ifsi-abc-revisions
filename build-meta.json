@@ -1,6 +1,6 @@
 {
-  "version": "8.30.220",
-  "build": "8520",
+  "version": "8.30.221",
+  "build": "8521",
   "releasedAt": "2026-12-23",
-  "summary": "Retrouvez les fiches enrichies et 110 QCM corrigés sur les paramètres vitaux et les éthiques du care. Le cas en EHPAD accompagne chaque question concernée."
+  "summary": "Les réglages et la progression utilisent la même sauvegarde. Tu peux annuler le dernier import. Ferme les onglets de révision pour appliquer une mise à jour sans interrompre une série."
 }
