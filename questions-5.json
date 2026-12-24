@@ -64597,7 +64597,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Un microbiote fait partie d’un environnement biologique. Sa présence ne définit pas une maladie.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que désigne le microbiote ?",
+        "answers": [
+          "Une communauté de micro-organismes d’un milieu"
+        ],
+        "explanation": "Un microbiote fait partie d’un environnement biologique. Sa présence ne définit pas une maladie."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_003",
@@ -64669,7 +64678,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La colonisation concerne la présence d’un micro-organisme chez la personne. Elle se distingue d’une infection symptomatique.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Qu’appelle-t-on une colonisation ?",
+        "answers": [
+          "La présence d’un micro-organisme sans manifestation infectieuse attribuable"
+        ],
+        "explanation": "La colonisation concerne la présence d’un micro-organisme chez la personne. Elle se distingue d’une infection symptomatique."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_006",
@@ -64741,7 +64759,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Le risque dépend entre autres des défenses de l’hôte et du site concerné.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que signifie le terme opportuniste en infectiologie ?",
+        "answers": [
+          "Un agent qui peut provoquer une maladie lorsque le terrain le favorise"
+        ],
+        "explanation": "Le risque dépend entre autres des défenses de l’hôte et du site concerné."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_009",
@@ -64813,7 +64840,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Une observation morphologique peut orienter le raisonnement. Elle ne détermine pas seule l’espèce ni le choix thérapeutique.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quelle information un examen direct peut-il apporter ?",
+        "answers": [
+          "Une orientation morphologique"
+        ],
+        "explanation": "Une observation morphologique peut orienter le raisonnement. Elle ne détermine pas seule l’espèce ni le choix thérapeutique."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_012",
@@ -64836,7 +64872,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Nommer une bactérie et démontrer sa responsabilité dans les symptômes sont deux étapes de raisonnement différentes.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que signifie une identification bactérienne ?",
+        "answers": [
+          "Un nom est attribué au micro-organisme retrouvé"
+        ],
+        "explanation": "Nommer une bactérie et démontrer sa responsabilité dans les symptômes sont deux étapes de raisonnement différentes."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_013",
@@ -65050,7 +65095,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La sensibilité concerne une bactérie et un antibiotique. La tolérance du patient relève d’autres informations.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quelle est la fonction d’un antibiogramme ?",
+        "answers": [
+          "Évaluer la sensibilité d’une bactérie à des antibiotiques"
+        ],
+        "explanation": "La sensibilité concerne une bactérie et un antibiotique. La tolérance du patient relève d’autres informations."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_022",
@@ -65096,7 +65150,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La catégorie S correspond à une forte probabilité de succès à exposition standard. Elle ne garantit pas la guérison.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que signifie S dans la classification EUCAST ?",
+        "answers": [
+          "Sensible à exposition standard"
+        ],
+        "explanation": "La catégorie S correspond à une forte probabilité de succès à exposition standard. Elle ne garantit pas la guérison."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_024",
@@ -65119,7 +65182,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La catégorie I fait partie des catégories sensibles. Elle implique une condition d’exposition à prendre en compte par le prescripteur.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que signifie I selon EUCAST ?",
+        "answers": [
+          "Sensible à exposition augmentée"
+        ],
+        "explanation": "La catégorie I fait partie des catégories sensibles. Elle implique une condition d’exposition à prendre en compte par le prescripteur."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_025",
@@ -65142,7 +65214,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La résistance concerne la bactérie et l’antibiotique considéré. Elle ne désigne pas une allergie du patient.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que signifie R selon EUCAST ?",
+        "answers": [
+          "Risque élevé d’échec pour l’antibiotique évalué même à exposition augmentée"
+        ],
+        "explanation": "La résistance concerne la bactérie et l’antibiotique considéré. Elle ne désigne pas une allergie du patient."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_026",
@@ -65310,7 +65391,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Une multirésistance concerne plusieurs antibiotiques. Le sigle ne décrit pas à lui seul la gravité clinique.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que désigne le sigle BMR ?",
+        "answers": [
+          "Bactérie multirésistante"
+        ],
+        "explanation": "Une multirésistance concerne plusieurs antibiotiques. Le sigle ne décrit pas à lui seul la gravité clinique."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_033",
@@ -65405,7 +65495,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Le choix initial repose sur une hypothèse clinique argumentée. Les nouvelles informations peuvent le modifier.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Qu’est-ce qu’un traitement probabiliste ?",
+        "answers": [
+          "Un traitement choisi avant la documentation complète de la cause"
+        ],
+        "explanation": "Le choix initial repose sur une hypothèse clinique argumentée. Les nouvelles informations peuvent le modifier."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_037",
@@ -65525,7 +65624,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Le terme décrit une localisation. Il ne suffit pas à évaluer le retentissement sur les organes.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que désigne une bactériémie ?",
+        "answers": [
+          "La présence de bactéries dans le sang"
+        ],
+        "explanation": "Le terme décrit une localisation. Il ne suffit pas à évaluer le retentissement sur les organes."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_042",
@@ -65548,7 +65656,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La gravité tient notamment à la dysfonction d’organe. Un résultat positif isolé ne définit pas le sepsis.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Qu’est-ce qui caractérise le sepsis ?",
+        "answers": [
+          "Une infection associée à une dysfonction d’organe menaçant le pronostic vital"
+        ],
+        "explanation": "La gravité tient notamment à la dysfonction d’organe. Un résultat positif isolé ne définit pas le sepsis."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_043",
@@ -65767,7 +65884,16 @@
     "announcedCorrectCount": 1,
     "explanation": "L’étiologie correspond à la cause. Un examen positif doit encore être rapproché de la situation clinique.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que recherche en premier lieu le diagnostic étiologique ?",
+        "answers": [
+          "La cause du tableau clinique"
+        ],
+        "explanation": "L’étiologie correspond à la cause. Un examen positif doit encore être rapproché de la situation clinique."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_052",
@@ -65983,7 +66109,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Le sérotypage affine la classification de certains groupes et peut aider au suivi épidémiologique. Il ne mesure pas la gravité clinique.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "À quoi correspond le sérotypage ?",
+        "answers": [
+          "Une distinction selon des caractères antigéniques"
+        ],
+        "explanation": "Le sérotypage affine la classification de certains groupes et peut aider au suivi épidémiologique. Il ne mesure pas la gravité clinique."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_001",
@@ -66006,7 +66141,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Les reins produisent l’urine. La vessie sert de réservoir avant son évacuation par l’urètre.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quel organe stocke l’urine avant la miction ?",
+        "answers": [
+          "La vessie"
+        ],
+        "explanation": "Les reins produisent l’urine. La vessie sert de réservoir avant son évacuation par l’urètre."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_002",
@@ -66077,7 +66221,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La bactérie E. coli prédomine (environ 60 à 80 % des cas). Les autres espèces peuvent aussi être en cause.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quelle bactérie prédomine dans les infections urinaires communautaires ?",
+        "answers": [
+          "Escherichia coli"
+        ],
+        "explanation": "La bactérie E. coli prédomine (environ 60 à 80 % des cas). Les autres espèces peuvent aussi être en cause."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_005",
@@ -66124,7 +66277,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La vidange élimine l’urine présente. L’obstacle et la rétention favorisent au contraire sa stagnation.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Qu’est-ce qui aide à limiter la stagnation urinaire ?",
+        "answers": [
+          "La vidange régulière de la vessie"
+        ],
+        "explanation": "La vidange élimine l’urine présente. L’obstacle et la rétention favorisent au contraire sa stagnation."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_007",
@@ -66270,7 +66432,16 @@
     "announcedCorrectCount": 1,
     "explanation": "L’urgenturie décrit le caractère impérieux du besoin. Elle ne renseigne pas sur le volume total.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Qu’est-ce qu’une urgenturie ?",
+        "answers": [
+          "Un besoin soudain difficile à différer"
+        ],
+        "explanation": "L’urgenturie décrit le caractère impérieux du besoin. Elle ne renseigne pas sur le volume total."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_013",
@@ -66417,7 +66588,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La fréquence respiratoire et la pression systolique remplissent chacune un critère. La vigilance est conservée. Le score ne suffit pas au diagnostic.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Une patiente infectée a une fréquence respiratoire de 24/min et une PAS de 96 mmHg. Elle est vigilante. Quel qSOFA ?",
+        "answers": [
+          "Deux"
+        ],
+        "explanation": "La fréquence respiratoire et la pression systolique remplissent chacune un critère. La vigilance est conservée. Le score ne suffit pas au diagnostic."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_019",
@@ -66489,7 +66669,16 @@
     "announcedCorrectCount": 1,
     "explanation": "On compte les épisodes de cystite sur douze mois, et non le nombre de mictions ou de résultats biologiques positifs.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "À partir de combien d’épisodes en douze mois parle-t-on de cystites récidivantes ?",
+        "answers": [
+          "Au moins quatre épisodes en douze mois"
+        ],
+        "explanation": "On compte les épisodes de cystite sur douze mois, et non le nombre de mictions ou de résultats biologiques positifs."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_022",
@@ -66803,7 +66992,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Les durées de lecture peuvent varier selon le dispositif et le paramètre. La notice fait référence.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quelle règle guide la lecture de la BU ?",
+        "answers": [
+          "Respecter le délai indiqué pour chaque paramètre"
+        ],
+        "explanation": "Les durées de lecture peuvent varier selon le dispositif et le paramètre. La notice fait référence."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_035",
@@ -66974,7 +67172,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La HAS situe le pivmécillinam en deuxième intention dans cette indication précise. Ce classement ne vaut pas pour une pyélonéphrite.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quel traitement est cité en première intention pour une cystite aiguë simple chez la femme selon la HAS ?",
+        "answers": [
+          "La fosfomycine-trométamol"
+        ],
+        "explanation": "La HAS situe le pivmécillinam en deuxième intention dans cette indication précise. Ce classement ne vaut pas pour une pyélonéphrite."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_042",
@@ -67217,7 +67424,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Le groupe de départ est constitué de personnes atteintes. On mesure la part de vrais positifs parmi elles.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Parmi 100 patients réellement atteints, 97 ont un test positif. Quelle grandeur vaut 97 % ?",
+        "answers": [
+          "La sensibilité"
+        ],
+        "explanation": "Le groupe de départ est constitué de personnes atteintes. On mesure la part de vrais positifs parmi elles."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_052",
@@ -67264,7 +67480,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La question porte sur toutes les personnes ayant un test positif. Parmi elles, 97 sur 164 sont malades, soit environ 59 %.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Un groupe comprend 97 vrais positifs et 67 faux positifs. Quelle fraction représente la valeur prédictive positive ?",
+        "answers": [
+          "97 / 164"
+        ],
+        "explanation": "La question porte sur toutes les personnes ayant un test positif. Parmi elles, 97 sur 164 sont malades, soit environ 59 %."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_054",
@@ -67287,7 +67512,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Plus la maladie est fréquente, plus les vrais positifs pèsent dans l’ensemble des tests positifs, à performances égales.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "À sensibilité et spécificité identiques, quel élément modifie la valeur prédictive positive ?",
+        "answers": [
+          "La fréquence de la maladie dans le groupe étudié"
+        ],
+        "explanation": "Plus la maladie est fréquente, plus les vrais positifs pèsent dans l’ensemble des tests positifs, à performances égales."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_055",
@@ -67310,7 +67544,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La spécificité part du groupe indemne. Pour interpréter un résultat positif, il faut aussi connaître la sensibilité et la fréquence de la maladie.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que permet de conclure une spécificité de 33 % à elle seule ?",
+        "answers": [
+          "Environ un tiers des sujets indemnes ont un test négatif"
+        ],
+        "explanation": "La spécificité part du groupe indemne. Pour interpréter un résultat positif, il faut aussi connaître la sensibilité et la fréquence de la maladie."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_056",

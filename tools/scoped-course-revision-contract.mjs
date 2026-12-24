@@ -36,7 +36,19 @@ function validateAdditiveQcmPdf(r,manifest,actual){
  assert.match(r.bankPath,/^data\/course-banks\/[a-z0-9_]+\.json$/);
  assert.equal(hash(r.bankPath),r.bankSha256);
  assert.deepEqual(actual.bank.map(q=>q.id),r.questionIds);
- assert.ok(actual.bank.length>0&&actual.bank.every(q=>q.courseId===r.courseId&&q.flashcards?.length===0));
+ assert.ok(actual.bank.length>0&&actual.bank.every(q=>q.courseId===r.courseId));
+ // Default remains QCM-only. Opt-in cards must reproduce a signed single-answer item exactly.
+ if(r.verbatimCardQuestionIds!==undefined){
+  const ids=new Set(r.verbatimCardQuestionIds);
+  assert.ok(ids.size>0);
+  assert.deepEqual(actual.bank.filter(q=>ids.has(q.id)).map(q=>q.id),r.verbatimCardQuestionIds);
+  for(const q of actual.bank){
+   if(ids.has(q.id))assert.equal(q.answers.length,1);
+   assert.deepEqual(q.flashcards,ids.has(q.id)?[{
+    kind:'Notion précise',front:q.question,answers:[q.choices[q.answers[0]]],explanation:q.explanation
+   }]:[]);
+  }
+ }else assert.ok(actual.bank.every(q=>q.flashcards?.length===0));
  const combined=[...old.rows['questions-5.json'],...actual.bank];
  assert.equal(new Set(combined.map(q=>q.id)).size,combined.length);
  const runtime=read('questions-5.json').filter(q=>q.courseId===r.courseId);

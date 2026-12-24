@@ -16679,7 +16679,24 @@
       "baselinePath": "docs/course-revisions/diagnostic_bacteriologie_20261224_baseline.json",
       "baselineSha256": "50382fd3577e33c3296c548e7a090ca1d508b4c419bb46c9f9d06ca4d757eaa8",
       "bankPath": "data/course-banks/diagnostic_bacteriologie_20261224.json",
-      "bankSha256": "d9af92404999e8ee228654eaad149dcd8ca271828a4bcb6fa098ef1fd0af3775",
+      "bankSha256": "f68ba9e3c7a5581737398ac7e13275801d4dcc9851e92f76e733e717b340b793",
+      "verbatimCardQuestionIds": [
+        "diagnostic_bacteriologie_b1_002",
+        "diagnostic_bacteriologie_b1_005",
+        "diagnostic_bacteriologie_b1_008",
+        "diagnostic_bacteriologie_b1_011",
+        "diagnostic_bacteriologie_b1_012",
+        "diagnostic_bacteriologie_b1_021",
+        "diagnostic_bacteriologie_b1_023",
+        "diagnostic_bacteriologie_b1_024",
+        "diagnostic_bacteriologie_b1_025",
+        "diagnostic_bacteriologie_b1_032",
+        "diagnostic_bacteriologie_b1_036",
+        "diagnostic_bacteriologie_b1_041",
+        "diagnostic_bacteriologie_b1_042",
+        "diagnostic_bacteriologie_b1_051",
+        "diagnostic_bacteriologie_b1_060"
+      ],
       "questionIds": [
         "diagnostic_bacteriologie_b1_001",
         "diagnostic_bacteriologie_b1_002",
@@ -16795,7 +16812,7 @@
               30
             ],
             "method": "agent_all_pages_inspected_owner_publication_accepted",
-            "reviewedAt": "2026-12-24T18:44:46.989Z",
+            "reviewedAt": "2026-12-24T18:54:35.288Z",
             "status": "owner_accepted",
             "reviewerRole": "agent",
             "acceptanceBy": "owner",
@@ -16819,8 +16836,8 @@
         "status": "approved",
         "authorization": "explicit_go_publication",
         "scope": "scoped_course_revision",
-        "approvedAt": "2026-12-24T18:44:46.989Z",
-        "bundleSha256": "e41d399a1acf7574587cb69a4bcb427ea4337be2f32ca06ca89f9d17d7ea6264"
+        "approvedAt": "2026-12-24T18:54:35.288Z",
+        "bundleSha256": "27fa2b4d3207f70bc984a14f0b16f16dff3c66343e51a26262ff3f9d191746ea"
       }
     },
     {
@@ -16832,7 +16849,21 @@
       "baselinePath": "docs/course-revisions/infections_urinaires_20261224_baseline.json",
       "baselineSha256": "932b9719e5c5f1f554473a29ba2c276efee4dc47ecdcbddfc569c81d6d47287a",
       "bankPath": "data/course-banks/infections_urinaires_20261224.json",
-      "bankSha256": "c0d9c64cefb281274200f8fba8da2e8854292329051ae109fe8086241a28498a",
+      "bankSha256": "75b3c6454941844b124fde0eb38758fefc908d54dd88e82e39cda2d5c923678f",
+      "verbatimCardQuestionIds": [
+        "infections_urinaires_b1_001",
+        "infections_urinaires_b1_004",
+        "infections_urinaires_b1_006",
+        "infections_urinaires_b1_012",
+        "infections_urinaires_b1_018",
+        "infections_urinaires_b1_021",
+        "infections_urinaires_b1_034",
+        "infections_urinaires_b1_041",
+        "infections_urinaires_b1_051",
+        "infections_urinaires_b1_053",
+        "infections_urinaires_b1_054",
+        "infections_urinaires_b1_055"
+      ],
       "questionIds": [
         "infections_urinaires_b1_001",
         "infections_urinaires_b1_002",
@@ -16948,7 +16979,7 @@
               30
             ],
             "method": "agent_all_pages_inspected_owner_publication_accepted",
-            "reviewedAt": "2026-12-24T18:44:46.989Z",
+            "reviewedAt": "2026-12-24T18:54:35.288Z",
             "status": "owner_accepted",
             "reviewerRole": "agent",
             "acceptanceBy": "owner",
@@ -16972,8 +17003,8 @@
         "status": "approved",
         "authorization": "explicit_go_publication",
         "scope": "scoped_course_revision",
-        "approvedAt": "2026-12-24T18:44:46.989Z",
-        "bundleSha256": "5e3cca574d7294232e505c4af58bd4c7eee4263885297b4de78cbd4624206a4a"
+        "approvedAt": "2026-12-24T18:54:35.288Z",
+        "bundleSha256": "c65118ffeef1a692d11561dcae447749488003ae7dc5938311e84eb63875a6ab"
       }
     }
   ],

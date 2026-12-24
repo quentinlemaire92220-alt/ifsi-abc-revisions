@@ -44,7 +44,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Un microbiote fait partie d’un environnement biologique. Sa présence ne définit pas une maladie.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que désigne le microbiote ?",
+        "answers": [
+          "Une communauté de micro-organismes d’un milieu"
+        ],
+        "explanation": "Un microbiote fait partie d’un environnement biologique. Sa présence ne définit pas une maladie."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_003",
@@ -116,7 +125,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La colonisation concerne la présence d’un micro-organisme chez la personne. Elle se distingue d’une infection symptomatique.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Qu’appelle-t-on une colonisation ?",
+        "answers": [
+          "La présence d’un micro-organisme sans manifestation infectieuse attribuable"
+        ],
+        "explanation": "La colonisation concerne la présence d’un micro-organisme chez la personne. Elle se distingue d’une infection symptomatique."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_006",
@@ -188,7 +206,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Le risque dépend entre autres des défenses de l’hôte et du site concerné.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que signifie le terme opportuniste en infectiologie ?",
+        "answers": [
+          "Un agent qui peut provoquer une maladie lorsque le terrain le favorise"
+        ],
+        "explanation": "Le risque dépend entre autres des défenses de l’hôte et du site concerné."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_009",
@@ -260,7 +287,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Une observation morphologique peut orienter le raisonnement. Elle ne détermine pas seule l’espèce ni le choix thérapeutique.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quelle information un examen direct peut-il apporter ?",
+        "answers": [
+          "Une orientation morphologique"
+        ],
+        "explanation": "Une observation morphologique peut orienter le raisonnement. Elle ne détermine pas seule l’espèce ni le choix thérapeutique."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_012",
@@ -283,7 +319,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Nommer une bactérie et démontrer sa responsabilité dans les symptômes sont deux étapes de raisonnement différentes.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que signifie une identification bactérienne ?",
+        "answers": [
+          "Un nom est attribué au micro-organisme retrouvé"
+        ],
+        "explanation": "Nommer une bactérie et démontrer sa responsabilité dans les symptômes sont deux étapes de raisonnement différentes."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_013",
@@ -497,7 +542,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La sensibilité concerne une bactérie et un antibiotique. La tolérance du patient relève d’autres informations.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quelle est la fonction d’un antibiogramme ?",
+        "answers": [
+          "Évaluer la sensibilité d’une bactérie à des antibiotiques"
+        ],
+        "explanation": "La sensibilité concerne une bactérie et un antibiotique. La tolérance du patient relève d’autres informations."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_022",
@@ -543,7 +597,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La catégorie S correspond à une forte probabilité de succès à exposition standard. Elle ne garantit pas la guérison.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que signifie S dans la classification EUCAST ?",
+        "answers": [
+          "Sensible à exposition standard"
+        ],
+        "explanation": "La catégorie S correspond à une forte probabilité de succès à exposition standard. Elle ne garantit pas la guérison."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_024",
@@ -566,7 +629,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La catégorie I fait partie des catégories sensibles. Elle implique une condition d’exposition à prendre en compte par le prescripteur.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que signifie I selon EUCAST ?",
+        "answers": [
+          "Sensible à exposition augmentée"
+        ],
+        "explanation": "La catégorie I fait partie des catégories sensibles. Elle implique une condition d’exposition à prendre en compte par le prescripteur."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_025",
@@ -589,7 +661,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La résistance concerne la bactérie et l’antibiotique considéré. Elle ne désigne pas une allergie du patient.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que signifie R selon EUCAST ?",
+        "answers": [
+          "Risque élevé d’échec pour l’antibiotique évalué même à exposition augmentée"
+        ],
+        "explanation": "La résistance concerne la bactérie et l’antibiotique considéré. Elle ne désigne pas une allergie du patient."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_026",
@@ -757,7 +838,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Une multirésistance concerne plusieurs antibiotiques. Le sigle ne décrit pas à lui seul la gravité clinique.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que désigne le sigle BMR ?",
+        "answers": [
+          "Bactérie multirésistante"
+        ],
+        "explanation": "Une multirésistance concerne plusieurs antibiotiques. Le sigle ne décrit pas à lui seul la gravité clinique."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_033",
@@ -852,7 +942,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Le choix initial repose sur une hypothèse clinique argumentée. Les nouvelles informations peuvent le modifier.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Qu’est-ce qu’un traitement probabiliste ?",
+        "answers": [
+          "Un traitement choisi avant la documentation complète de la cause"
+        ],
+        "explanation": "Le choix initial repose sur une hypothèse clinique argumentée. Les nouvelles informations peuvent le modifier."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_037",
@@ -972,7 +1071,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Le terme décrit une localisation. Il ne suffit pas à évaluer le retentissement sur les organes.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que désigne une bactériémie ?",
+        "answers": [
+          "La présence de bactéries dans le sang"
+        ],
+        "explanation": "Le terme décrit une localisation. Il ne suffit pas à évaluer le retentissement sur les organes."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_042",
@@ -995,7 +1103,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La gravité tient notamment à la dysfonction d’organe. Un résultat positif isolé ne définit pas le sepsis.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Qu’est-ce qui caractérise le sepsis ?",
+        "answers": [
+          "Une infection associée à une dysfonction d’organe menaçant le pronostic vital"
+        ],
+        "explanation": "La gravité tient notamment à la dysfonction d’organe. Un résultat positif isolé ne définit pas le sepsis."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_043",
@@ -1214,7 +1331,16 @@
     "announcedCorrectCount": 1,
     "explanation": "L’étiologie correspond à la cause. Un examen positif doit encore être rapproché de la situation clinique.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que recherche en premier lieu le diagnostic étiologique ?",
+        "answers": [
+          "La cause du tableau clinique"
+        ],
+        "explanation": "L’étiologie correspond à la cause. Un examen positif doit encore être rapproché de la situation clinique."
+      }
+    ]
   },
   {
     "id": "diagnostic_bacteriologie_b1_052",
@@ -1430,6 +1556,15 @@
     "announcedCorrectCount": 1,
     "explanation": "Le sérotypage affine la classification de certains groupes et peut aider au suivi épidémiologique. Il ne mesure pas la gravité clinique.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "À quoi correspond le sérotypage ?",
+        "answers": [
+          "Une distinction selon des caractères antigéniques"
+        ],
+        "explanation": "Le sérotypage affine la classification de certains groupes et peut aider au suivi épidémiologique. Il ne mesure pas la gravité clinique."
+      }
+    ]
   }
 ]

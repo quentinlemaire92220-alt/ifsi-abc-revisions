@@ -20,7 +20,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Les reins produisent l’urine. La vessie sert de réservoir avant son évacuation par l’urètre.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quel organe stocke l’urine avant la miction ?",
+        "answers": [
+          "La vessie"
+        ],
+        "explanation": "Les reins produisent l’urine. La vessie sert de réservoir avant son évacuation par l’urètre."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_002",
@@ -91,7 +100,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La bactérie E. coli prédomine (environ 60 à 80 % des cas). Les autres espèces peuvent aussi être en cause.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quelle bactérie prédomine dans les infections urinaires communautaires ?",
+        "answers": [
+          "Escherichia coli"
+        ],
+        "explanation": "La bactérie E. coli prédomine (environ 60 à 80 % des cas). Les autres espèces peuvent aussi être en cause."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_005",
@@ -138,7 +156,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La vidange élimine l’urine présente. L’obstacle et la rétention favorisent au contraire sa stagnation.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Qu’est-ce qui aide à limiter la stagnation urinaire ?",
+        "answers": [
+          "La vidange régulière de la vessie"
+        ],
+        "explanation": "La vidange élimine l’urine présente. L’obstacle et la rétention favorisent au contraire sa stagnation."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_007",
@@ -284,7 +311,16 @@
     "announcedCorrectCount": 1,
     "explanation": "L’urgenturie décrit le caractère impérieux du besoin. Elle ne renseigne pas sur le volume total.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Qu’est-ce qu’une urgenturie ?",
+        "answers": [
+          "Un besoin soudain difficile à différer"
+        ],
+        "explanation": "L’urgenturie décrit le caractère impérieux du besoin. Elle ne renseigne pas sur le volume total."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_013",
@@ -431,7 +467,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La fréquence respiratoire et la pression systolique remplissent chacune un critère. La vigilance est conservée. Le score ne suffit pas au diagnostic.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Une patiente infectée a une fréquence respiratoire de 24/min et une PAS de 96 mmHg. Elle est vigilante. Quel qSOFA ?",
+        "answers": [
+          "Deux"
+        ],
+        "explanation": "La fréquence respiratoire et la pression systolique remplissent chacune un critère. La vigilance est conservée. Le score ne suffit pas au diagnostic."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_019",
@@ -503,7 +548,16 @@
     "announcedCorrectCount": 1,
     "explanation": "On compte les épisodes de cystite sur douze mois, et non le nombre de mictions ou de résultats biologiques positifs.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "À partir de combien d’épisodes en douze mois parle-t-on de cystites récidivantes ?",
+        "answers": [
+          "Au moins quatre épisodes en douze mois"
+        ],
+        "explanation": "On compte les épisodes de cystite sur douze mois, et non le nombre de mictions ou de résultats biologiques positifs."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_022",
@@ -817,7 +871,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Les durées de lecture peuvent varier selon le dispositif et le paramètre. La notice fait référence.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quelle règle guide la lecture de la BU ?",
+        "answers": [
+          "Respecter le délai indiqué pour chaque paramètre"
+        ],
+        "explanation": "Les durées de lecture peuvent varier selon le dispositif et le paramètre. La notice fait référence."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_035",
@@ -988,7 +1051,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La HAS situe le pivmécillinam en deuxième intention dans cette indication précise. Ce classement ne vaut pas pour une pyélonéphrite.",
     "difficulty": "easy",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Quel traitement est cité en première intention pour une cystite aiguë simple chez la femme selon la HAS ?",
+        "answers": [
+          "La fosfomycine-trométamol"
+        ],
+        "explanation": "La HAS situe le pivmécillinam en deuxième intention dans cette indication précise. Ce classement ne vaut pas pour une pyélonéphrite."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_042",
@@ -1231,7 +1303,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Le groupe de départ est constitué de personnes atteintes. On mesure la part de vrais positifs parmi elles.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Parmi 100 patients réellement atteints, 97 ont un test positif. Quelle grandeur vaut 97 % ?",
+        "answers": [
+          "La sensibilité"
+        ],
+        "explanation": "Le groupe de départ est constitué de personnes atteintes. On mesure la part de vrais positifs parmi elles."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_052",
@@ -1278,7 +1359,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La question porte sur toutes les personnes ayant un test positif. Parmi elles, 97 sur 164 sont malades, soit environ 59 %.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Un groupe comprend 97 vrais positifs et 67 faux positifs. Quelle fraction représente la valeur prédictive positive ?",
+        "answers": [
+          "97 / 164"
+        ],
+        "explanation": "La question porte sur toutes les personnes ayant un test positif. Parmi elles, 97 sur 164 sont malades, soit environ 59 %."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_054",
@@ -1301,7 +1391,16 @@
     "announcedCorrectCount": 1,
     "explanation": "Plus la maladie est fréquente, plus les vrais positifs pèsent dans l’ensemble des tests positifs, à performances égales.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "À sensibilité et spécificité identiques, quel élément modifie la valeur prédictive positive ?",
+        "answers": [
+          "La fréquence de la maladie dans le groupe étudié"
+        ],
+        "explanation": "Plus la maladie est fréquente, plus les vrais positifs pèsent dans l’ensemble des tests positifs, à performances égales."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_055",
@@ -1324,7 +1423,16 @@
     "announcedCorrectCount": 1,
     "explanation": "La spécificité part du groupe indemne. Pour interpréter un résultat positif, il faut aussi connaître la sensibilité et la fréquence de la maladie.",
     "difficulty": "hard",
-    "flashcards": []
+    "flashcards": [
+      {
+        "kind": "Notion précise",
+        "front": "Que permet de conclure une spécificité de 33 % à elle seule ?",
+        "answers": [
+          "Environ un tiers des sujets indemnes ont un test négatif"
+        ],
+        "explanation": "La spécificité part du groupe indemne. Pour interpréter un résultat positif, il faut aussi connaître la sensibilité et la fréquence de la maladie."
+      }
+    ]
   },
   {
     "id": "infections_urinaires_b1_056",
