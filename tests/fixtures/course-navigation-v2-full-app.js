@@ -150,7 +150,12 @@
        const resources=window.IFSI_V741.resourcesForCourse(course.id);
        const published=resources.sheets.filter(x=>x.resourceId===course.id+'_fiche_8525');
        if(published.length!==1||!linksAfter.includes(published[0].url))throw Error('Fiche illustrée B1 inaccessible : '+course.id);
-       if(resources.questions.length!==60||!linksAfter.some(url=>url.includes('/b1-8524/')))throw Error('QCM B1 perdus : '+course.id);
+       // Les questions de vocabulaire sont ajoutées au chargement, en plus de la série publiée.
+       const series=resources.questions.filter(q=>q.id.startsWith(course.id+'_b1_'));
+       const ids=new Set(series.map(q=>q.id));
+       if(series.length!==60||Array.from({length:60},(_,i)=>course.id+'_b1_'+String(i+1).padStart(3,'0')).some(id=>!ids.has(id)))
+         throw Error('Série de 60 QCM incomplète : '+course.id+' ('+series.length+')');
+       if(!linksAfter.some(url=>url.endsWith('/b1-8524/B1_'+course.id+'_QCM_60.pdf')))throw Error('PDF QCM B1 absent : '+course.id);
        if(S.filter(x=>x.url===published[0].url).length!==1)throw Error('Doublon dans les fiches : '+course.id);
      }
      if(course.primarySheetResourceId){
