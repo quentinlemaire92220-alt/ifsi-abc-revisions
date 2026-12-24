@@ -1,3 +1,5 @@
+> **Préparation hybride sur demande.** Pour une fiche illustrée, consulter la [charte hybride](CHARTE_HYBRIDE_B1.md). Seul le profil explicite `hybrid_v1` permet les images matricielles déclarées dans les fiches. Conserver la trame écrite par défaut et toutes les validations de publication.
+
 # Trame commune fiche de révision et QCM — V3
 
 **Directive du 26/10/2026, pour ChatGPT et Work.** Lire ce contrat AVANT toute production ou réparation de fiche/QCM. Il complète les contrôles V2, pédagogiques et de publication, sans remplacer leurs exigences. Les fichiers historiques inchangés et leurs accords sont conservés.

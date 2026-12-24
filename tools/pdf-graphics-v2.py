@@ -3,6 +3,7 @@
 Checks measurable properties; NEVER substitutes for page-by-page human review.
 Not a generator, cannot set human approval flags.
 """
+import hashlib
 import argparse, json, math, re, statistics, sys
 from pathlib import Path
 import fitz
@@ -64,9 +65,58 @@ def ordered_sections(pages):
         if found!=1:return False
     return True
 
-def validate(path, kind="revision", min_body_pt=9, expect_pages=None, check_checkbox=True):
+def hybrid_errors(doc, kind, manifest):
+    """Match every displayed raster occurrence to its page, pixels and caption."""
+    if kind != 'revision':
+        return ['HYBRID_SHEET_ONLY']
+    if not isinstance(manifest, dict) or manifest.get('profile') != 'hybrid_v1':
+        return ['HYBRID_PROFILE']
+    expected = manifest.get('figures')
+    if not isinstance(expected, list) or not expected:
+        return ['HYBRID_INVENTORY']
+    errors = []
+    index = 0
+    for number, page in enumerate(doc, 1):
+        info = page.get_image_info(xrefs=True)
+        if not info and not page.get_images(full=True):
+            continue
+        prefix = f'p{number}:'
+        if {im['xref'] for im in info} != {im[0] for im in page.get_images(full=True)}:
+            errors.append(prefix + 'HYBRID_IMAGE_RESOURCES')
+        body = fitz.Rect(36, 49, page.rect.width - 36, page.rect.height - 46)
+        words = [w for w in page.get_text('words') if body.contains(fitz.Rect(w[:4]))]
+        text = ' '.join(w[4] for w in words)
+        boxes = []
+        for image in info:
+            entry = expected[index] if index < len(expected) else None
+            index += 1
+            if not isinstance(entry, dict) or type(entry.get('page')) is not int or entry['page'] != number:
+                errors.append(prefix + 'HYBRID_INVENTORY')
+                continue
+            xref = image['xref']
+            if not xref or entry.get('sha256') != hashlib.sha256(doc.extract_image(xref)['image']).hexdigest():
+                errors.append(prefix + 'HYBRID_IMAGE_SHA')
+            caption = entry.get('caption')
+            if not isinstance(caption, str) or not caption.strip() or caption.strip() not in text:
+                errors.append(prefix + 'HYBRID_CAPTION')
+            box = fitz.Rect(image['bbox'])
+            if box.is_empty or not body.contains(box):
+                errors.append(prefix + 'HYBRID_BOUNDS')
+            if any(box.intersects(b) for b in boxes) or any(box.intersects(fitz.Rect(w[:4])) for w in words):
+                errors.append(prefix + 'HYBRID_OVERLAP')
+            boxes.append(box)
+        if not any(w[4] for w in words if all(not b.intersects(fitz.Rect(w[:4])) for b in boxes)):
+            errors.append(prefix + 'HYBRID_TEXT')
+    if index != len(expected):
+        errors.append('HYBRID_INVENTORY')
+    return errors
+
+
+def validate(path, kind="revision", min_body_pt=9, expect_pages=None, check_checkbox=True, hybrid=None):
     errors=[]; pages_out=[]
     with fitz.open(path) as doc:
+        if hybrid is not None:
+            errors.extend(hybrid_errors(doc, kind, hybrid))
         if not doc or (expect_pages is not None and len(doc)!=expect_pages):
             errors.append("PAGE_COUNT")
         for ix,page in enumerate(doc):
@@ -76,7 +126,7 @@ def validate(path, kind="revision", min_body_pt=9, expect_pages=None, check_chec
             b=regions(page)
             if not any(r.y0 <= 67 and r.y1 <= 100 for r in b): pe.append("PURPLE_TOP_MISSING")
             if not any(r.y0 >= h-100 and r.y1 >= h-10 for r in b): pe.append("PURPLE_BOTTOM_MISSING")
-            if page.get_images(full=True): pe.append("RASTER_IMAGE_PRESENT")
+            if hybrid is None and (page.get_images(full=True) or page.get_image_info()): pe.append("RASTER_IMAGE_PRESENT")
             lines=[]; bodies=[]; choices=[]
             raw=page.get_text("dict")
             for block in raw.get("blocks",[]):

@@ -35,7 +35,8 @@ def main():
             if not path.is_file():
                 fail.append(c["courseId"]+":"+role+": fichier absent")
                 continue
-            report=GATE.validate(path,kind,expect_pages=art.get("pageCount"))
+            review=c.get("templateConformance",{}).get("artifacts",{}).get(role,{})
+            report=GATE.validate(path,kind,expect_pages=art.get("pageCount"),hybrid=review.get("illustrations"))
             checked+=1
             if report["status"]=="FAIL":
                 fail.append(c["courseId"]+":"+role+": "+", ".join(report["errors"]))

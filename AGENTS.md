@@ -1,3 +1,5 @@
+> **Préparation hybride sur demande.** Pour une fiche illustrée, consulter la [charte hybride](docs/CHARTE_HYBRIDE_B1.md). Seul le profil explicite `hybrid_v1` permet les images matricielles déclarées dans les fiches. Conserver la trame écrite par défaut et toutes les validations de publication.
+
 # Publication audio standard — 03/11/2026
 
 Pour tout nouveau vocal réellement fourni et destiné à l’application, appliquer [le processus de publication audio](docs/AUDIO_PUBLICATION_STANDARD.md) : copie directe compatible avec la playlist, vérification des fichiers servis et de l’enchaînement, originaux et permissions Drive conservés. Intégrer cette étape à chaque publication audio. Les vocaux restent produits sur demande et le GO propre au lot doit couvrir ses fichiers et leur destination publique ; aucune autorisation future n’est déduite de la migration des 178 vocaux.

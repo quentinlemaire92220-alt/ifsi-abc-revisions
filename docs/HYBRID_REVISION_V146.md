@@ -1,3 +1,5 @@
+> **Préparation hybride sur demande.** Pour une fiche illustrée, consulter la [charte hybride](CHARTE_HYBRIDE_B1.md). Seul le profil explicite `hybrid_v1` permet les images matricielles déclarées dans les fiches. Conserver la trame écrite par défaut et toutes les validations de publication.
+
 ## AJOUT AU CONTRAT ACTUEL — SÉPARATION PRÉPUBLICATION ET PUBLICATION (24/10/2026)
 
 La charte écrite V5.3 demeure maîtresse. Les cours avec revue pédagogique non acquise (notamment transcription orale tronquée), même si le PDF est prêt, ne sont **pas** ajoutés aux catalogues étudiants. Voir `docs/COURSE_PREPARATION_V1.md` et `tests/course-preparation-stage.mjs` : données de préparation isolées, anciens TNR et contrats de livraison inchangés, passage en catalogue seulement après contrôle du pack et GO distinct de diffusion/fusion. Le retrait du dossier « À traiter » suit uniquement la publication réellement vérifiée.
