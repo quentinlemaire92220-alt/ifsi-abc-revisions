@@ -76,7 +76,8 @@ def question_errors(page,text,spans):
 
 def validate(path,role,spec=None,review=None,require_review=True):
     spec=spec or policy();kind={'sheet':'revision','qcm':'qcm'}[role];g=spec['geometry']
-    result=V2.validate(path,kind,min_body_pt=g['bodyMinimumPt']);errors=list(result['errors']);pages=[];qcount=0;corrections=False
+    hybrid=review.get('illustrations') if isinstance(review,dict) else None
+    result=V2.validate(path,kind,min_body_pt=g['bodyMinimumPt'],hybrid=hybrid);errors=list(result['errors']);pages=[];qcount=0;corrections=False
     with fitz.open(path) as doc:
         for ix,page in enumerate(doc):
             pe=[];spans=spans_of(page);w,h=page.rect.width,page.rect.height
@@ -119,6 +120,11 @@ def validate(path,role,spec=None,review=None,require_review=True):
             if not roots or 'définitions et mots-clés' not in roots[-1][1].lower():errors.append('TOC_GLOSSARY_LAST')
             if any(not 1<=row[2]<=count for row in toc):errors.append('TOC_DESTINATION')
     if role=='qcm' and (not corrections or not qcount):errors.append('QCM_SECTIONS')
+    if hybrid is not None and require_review:
+        checks=review.get('checks')
+        for key in ('FIGURE_SOURCE_AND_RIGHTS','FIGURE_LABELS_AND_ACCURACY','ESSENTIAL_CONTENT_IN_TEXT'):
+            if not isinstance(checks,dict) or checks.get(key)!='PASS':
+                errors.append('REVIEW_CHECK:'+key)
     if require_review:errors+=validate_review(review,role,sha(path),count,spec)
     return {'contract':spec['contract'],'role':role,'artifactSha256':sha(path),'pageCount':count,'status':'FAIL' if errors else 'PASS','errors':errors,'pages':pages,'technicalOnly':not require_review,'humanReviewRequired':True,'humanReviewProvenByCI':False}
 
@@ -126,7 +132,9 @@ def changed_roles(old,delivery,root=ROOT):
     roles=[]
     for role in ('sheet','qcm'):
         a=delivery.get('publicArtifacts',{}).get(role);b=old.get('publicArtifacts',{}).get(role)
-        if not old or a!=b:roles.append(role);continue
+        def illustrations(item):
+            return item.get('templateConformance',{}).get('artifacts',{}).get(role,{}).get('illustrations')
+        if not old or a!=b or illustrations(delivery)!=illustrations(old):roles.append(role);continue
         if a and (not (root/a['path']).is_file() or sha(root/a['path'])!=b['sha256']):roles.append(role)
     return roles
 

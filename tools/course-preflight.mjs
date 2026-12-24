@@ -31,6 +31,7 @@ const commands=[
  ['provided_audio_series',n,['tests/provided-audio-series.mjs']],
  ['graphic_contract',py,['tests/pdf-graphics-v2-test.py']],
  ['template_contract',py,['tests/pdf-template-v3-test.py']],
+ ['hybrid_contract',py,['tests/pdf-hybrid-test.py']],
  ['pedagogical_contract',n,['tests/qcm-autonomy-contract-test.mjs']],
  ['pedagogical_contract',n,['tests/qcm-bank-contract-test.mjs']],
  ['pdf_bank_bytes',py,['tests/boxed-qcm-rationales-test.py']],
