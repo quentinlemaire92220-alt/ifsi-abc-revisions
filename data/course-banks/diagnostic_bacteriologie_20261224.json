@@ -1,0 +1,1435 @@
+[
+  {
+    "id": "diagnostic_bacteriologie_b1_001",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Présence et infection",
+    "number": 1,
+    "question": "Quel est le rôle d’un résultat bactériologique dans le raisonnement clinique ?",
+    "choices": [
+      "Éclairer une hypothèse",
+      "Déterminer seul la gravité",
+      "Compléter l’examen clinique",
+      "Établir à lui seul toute prescription",
+      "Remplacer les observations"
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Le résultat répond à une question biologique. Son interprétation nécessite des informations sur la personne et ses symptômes.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_002",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Présence et infection",
+    "number": 2,
+    "question": "Que désigne le microbiote ?",
+    "choices": [
+      "Une infection généralisée",
+      "Une réaction allergique",
+      "Un marqueur de gravité",
+      "Un antibiotique",
+      "Une communauté de micro-organismes d’un milieu"
+    ],
+    "answers": [
+      4
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Un microbiote fait partie d’un environnement biologique. Sa présence ne définit pas une maladie.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_003",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Présence et infection",
+    "number": 3,
+    "question": "Une bactérie commensale est retrouvée sur la peau. Que peut-on en déduire ?",
+    "choices": [
+      "Elle impose un antibiotique",
+      "Sa présence ne suffit pas à prouver une maladie",
+      "Elle est nécessairement résistante",
+      "Elle peut appartenir au microbiote habituel",
+      "Elle provoque toujours une fièvre"
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Le commensalisme décrit une relation habituelle avec l’hôte. La résistance est une propriété distincte.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_004",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Présence et infection",
+    "number": 4,
+    "question": "Quelles données modifient la signification d’un résultat positif ?",
+    "choices": [
+      "La taille du compte rendu",
+      "La longueur du nom de la bactérie",
+      "Les manifestations cliniques",
+      "Le site concerné",
+      "La chronologie"
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Le même résultat n’a pas forcément la même portée selon le site et le moment où surviennent les symptômes.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_005",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Présence et infection",
+    "number": 5,
+    "question": "Qu’appelle-t-on une colonisation ?",
+    "choices": [
+      "La présence d’un micro-organisme sans manifestation infectieuse attribuable",
+      "Une prescription d’antibiotique",
+      "Une allergie",
+      "Une défaillance aiguë d’organe",
+      "Une erreur d’identité"
+    ],
+    "answers": [
+      0
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La colonisation concerne la présence d’un micro-organisme chez la personne. Elle se distingue d’une infection symptomatique.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_006",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Présence et infection",
+    "number": 6,
+    "question": "Le laboratoire évoque une contamination. Que signifie cette réserve ?",
+    "choices": [
+      "Il existe une allergie certaine",
+      "Une confrontation clinique est nécessaire",
+      "Toute sa prise en charge doit cesser",
+      "La personne est forcément infectée",
+      "La représentativité du résultat est incertaine"
+    ],
+    "answers": [
+      1,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "La réserve concerne la valeur de l’échantillon pour décrire le site exploré. Elle ne permet pas de trancher seule le diagnostic.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_007",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Présence et infection",
+    "number": 7,
+    "question": "Quels éléments peuvent accompagner une infection locale ?",
+    "choices": [
+      "Une rougeur",
+      "Une douleur",
+      "Un résultat biologique toujours négatif",
+      "Une augmentation locale de chaleur",
+      "Une disparition obligatoire de la sensibilité"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Les signes inflammatoires sont évocateurs sans être spécifiques. D’autres causes d’inflammation sont possibles.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_008",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Présence et infection",
+    "number": 8,
+    "question": "Que signifie le terme opportuniste en infectiologie ?",
+    "choices": [
+      "Un virus uniquement",
+      "Une bactérie toujours sans effet",
+      "Un agent qui peut provoquer une maladie lorsque le terrain le favorise",
+      "Une bactérie nécessairement multirésistante",
+      "Une complication exclusivement médicamenteuse"
+    ],
+    "answers": [
+      2
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Le risque dépend entre autres des défenses de l’hôte et du site concerné.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_009",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Présence et infection",
+    "number": 9,
+    "question": "Une personne fébrile a un résultat évoquant une contamination. Quelles actions sont pertinentes ?",
+    "choices": [
+      "Transmettre la fièvre",
+      "Supprimer la remarque du compte rendu",
+      "Signaler la réserve du laboratoire",
+      "Poursuivre la surveillance",
+      "Écarter toute infection"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Une réserve biologique et un signe clinique peuvent coexister. Les deux doivent être communiqués.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_010",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Présence et infection",
+    "number": 10,
+    "question": "Quels éléments distinguent colonisation et contamination ?",
+    "choices": [
+      "La contamination remet en cause la représentativité de l’échantillon",
+      "La colonisation décrit une présence chez la personne",
+      "Les deux termes signifient sepsis",
+      "Les deux imposent le même traitement",
+      "Les deux sont synonymes de résistance"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Il faut distinguer l’état de la personne de la qualité de l’information fournie par l’échantillon.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_011",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Comprendre les examens",
+    "number": 11,
+    "question": "Quelle information un examen direct peut-il apporter ?",
+    "choices": [
+      "La cause certaine de la fièvre",
+      "Une orientation morphologique",
+      "La durée définitive du traitement",
+      "Une guérison certaine",
+      "La preuve de toute résistance"
+    ],
+    "answers": [
+      1
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Une observation morphologique peut orienter le raisonnement. Elle ne détermine pas seule l’espèce ni le choix thérapeutique.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_012",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Comprendre les examens",
+    "number": 12,
+    "question": "Que signifie une identification bactérienne ?",
+    "choices": [
+      "Le patient est nécessairement malade",
+      "Tout antibiotique sera efficace",
+      "La prescription est automatiquement validée",
+      "Un nom est attribué au micro-organisme retrouvé",
+      "L’infection est guérie"
+    ],
+    "answers": [
+      3
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Nommer une bactérie et démontrer sa responsabilité dans les symptômes sont deux étapes de raisonnement différentes.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_013",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Comprendre les examens",
+    "number": 13,
+    "question": "Une identification est indiquée « en cours ». Que faire figurer dans la transmission ?",
+    "choices": [
+      "Une date de guérison",
+      "Une espèce supposée présentée comme certaine",
+      "Les informations déjà disponibles",
+      "La mention définitive",
+      "Le caractère provisoire"
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Un résultat évolutif doit être transmis avec son statut. On évite de transformer une hypothèse en fait établi.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_014",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Comprendre les examens",
+    "number": 14,
+    "question": "À quelle question répond principalement le MALDI-TOF dans ce contexte ?",
+    "choices": [
+      "Quel est le pronostic vital individuel ?",
+      "La douleur est-elle intense ?",
+      "Le patient est-il allergique ?",
+      "Quelle est la pression artérielle ?",
+      "Quelle est l’identité probable du micro-organisme ?"
+    ],
+    "answers": [
+      4
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La spectrométrie de masse contribue à l’identification par un profil moléculaire. Elle ne décrit pas l’état clinique.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_015",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Comprendre les examens",
+    "number": 15,
+    "question": "Que recherche une PCR ciblée ?",
+    "choices": [
+      "La réponse à tout antibiotique",
+      "Du matériel génétique correspondant à la cible",
+      "La douleur",
+      "La gravité globale",
+      "Le taux de globules rouges"
+    ],
+    "answers": [
+      1
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La cible recherchée délimite la portée du résultat. Une détection ne répond pas à toutes les questions cliniques.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_016",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Comprendre les examens",
+    "number": 16,
+    "question": "Quelles informations peuvent concerner une sérologie ?",
+    "choices": [
+      "Une réponse immunitaire",
+      "La mesure de la pression systolique",
+      "La valeur de la diurèse",
+      "La catégorie de sensibilité à chaque antibiotique",
+      "La présence d’anticorps spécifiques"
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Les anticorps témoignent d’une réponse immunitaire. Leur signification dépend notamment du contexte et de la chronologie.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_017",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Comprendre les examens",
+    "number": 17,
+    "question": "Une sérologie détecte des anticorps. Quelle prudence garder ?",
+    "choices": [
+      "Une hospitalisation est obligatoire",
+      "Une bactériémie est démontrée",
+      "Une exposition antérieure peut être en cause",
+      "Il faut tenir compte de la date des signes",
+      "Une maladie active est toujours prouvée"
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Des anticorps peuvent persister après une exposition. Leur présence seule ne date pas nécessairement l’épisode.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_018",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Comprendre les examens",
+    "number": 18,
+    "question": "Un examen ciblé revient négatif. Quelles conclusions sont justes ?",
+    "choices": [
+      "Toute surveillance doit cesser",
+      "Aucune infection n’est possible",
+      "La guérison est garantie",
+      "La situation clinique reste à évaluer",
+      "Le résultat concerne la cible étudiée"
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Un examen a un champ défini. Il ne couvre pas toutes les causes possibles d’un tableau clinique.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_019",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Comprendre les examens",
+    "number": 19,
+    "question": "Que peut indiquer une culture positive ?",
+    "choices": [
+      "Une indication systématique d’antibiothérapie",
+      "Un résultat à confronter au site exploré",
+      "Une présence viable dans les conditions de l’examen",
+      "Une durée de traitement imposée",
+      "Un sepsis certain"
+    ],
+    "answers": [
+      1,
+      2
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "La viabilité observée et la responsabilité clinique sont distinctes. Le site et les symptômes restent essentiels.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_020",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Comprendre les examens",
+    "number": 20,
+    "question": "Quelles associations sont exactes ?",
+    "choices": [
+      "Sérologie et réponse immunitaire",
+      "Examen direct et durée de traitement",
+      "PCR et pression artérielle",
+      "Antibiogramme et sensibilité",
+      "Identification et nom du micro-organisme"
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Chaque examen répond à une question spécifique. Les informations sont complémentaires.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_021",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Lire un antibiogramme",
+    "number": 21,
+    "question": "Quelle est la fonction d’un antibiogramme ?",
+    "choices": [
+      "Évaluer la sensibilité d’une bactérie à des antibiotiques",
+      "Calculer le risque de chute",
+      "Déterminer seul le lieu de soins",
+      "Mesurer une douleur",
+      "Diagnostiquer une allergie"
+    ],
+    "answers": [
+      0
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La sensibilité concerne une bactérie et un antibiotique. La tolérance du patient relève d’autres informations.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_022",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Lire un antibiogramme",
+    "number": 22,
+    "question": "Quel couple est évalué sur une ligne de l’antibiogramme ?",
+    "choices": [
+      "Deux symptômes",
+      "Deux patients",
+      "Une bactérie et un antibiotique",
+      "Une allergie et une température",
+      "Une douleur et une pression artérielle"
+    ],
+    "answers": [
+      2
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La catégorie ne peut être interprétée sans savoir à quelle bactérie et à quel antibiotique elle se rapporte.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_023",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Lire un antibiogramme",
+    "number": 23,
+    "question": "Que signifie S dans la classification EUCAST ?",
+    "choices": [
+      "Sepsis confirmé",
+      "Soin suspendu",
+      "Résultat sans valeur",
+      "Sensible à exposition standard",
+      "Résistance certaine"
+    ],
+    "answers": [
+      3
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La catégorie S correspond à une forte probabilité de succès à exposition standard. Elle ne garantit pas la guérison.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_024",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Lire un antibiogramme",
+    "number": 24,
+    "question": "Que signifie I selon EUCAST ?",
+    "choices": [
+      "Immunité complète",
+      "Sensible à exposition augmentée",
+      "Identité inconnue",
+      "Infection certaine",
+      "Inutilisable dans tous les cas"
+    ],
+    "answers": [
+      1
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La catégorie I fait partie des catégories sensibles. Elle implique une condition d’exposition à prendre en compte par le prescripteur.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_025",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Lire un antibiogramme",
+    "number": 25,
+    "question": "Que signifie R selon EUCAST ?",
+    "choices": [
+      "Risque élevé d’échec pour l’antibiotique évalué même à exposition augmentée",
+      "Résultat absent",
+      "Résistance du patient à tous les soins",
+      "Réussite garantie",
+      "Réaction allergique"
+    ],
+    "answers": [
+      0
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La résistance concerne la bactérie et l’antibiotique considéré. Elle ne désigne pas une allergie du patient.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_026",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Lire un antibiogramme",
+    "number": 26,
+    "question": "Quelles catégories EUCAST correspondent à une sensibilité ?",
+    "choices": [
+      "La mention non testé",
+      "Une rubrique vide",
+      "S",
+      "R",
+      "I"
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "S et I appartiennent aux catégories sensibles avec des exigences d’exposition différentes. Une absence de résultat ne se classe pas.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_027",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Lire un antibiogramme",
+    "number": 27,
+    "question": "Une ligne porte la mention R. Que peut-on en conclure ?",
+    "choices": [
+      "La conclusion porte sur la ligne considérée",
+      "Le patient est allergique",
+      "Le patient ne peut pas guérir",
+      "Les autres lignes doivent être lues séparément",
+      "Aucun traitement n’est envisageable"
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Une résistance n’est pas automatiquement généralisable à toutes les autres molécules.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_028",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Lire un antibiogramme",
+    "number": 28,
+    "question": "Une ligne porte la mention S. Quelles données restent importantes ?",
+    "choices": [
+      "La longueur du compte rendu",
+      "La localisation clinique",
+      "Les allergies",
+      "La seule mention d’une sensibilité antérieure",
+      "La prescription en vigueur"
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "La sensibilité biologique n’évalue ni les allergies ni l’ensemble des contraintes propres à la personne.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_029",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Lire un antibiogramme",
+    "number": 29,
+    "question": "Une catégorie I figure sur un résultat. Quel comportement infirmier est adapté ?",
+    "choices": [
+      "Supprimer seul le traitement",
+      "Faire clarifier un doute par le prescripteur",
+      "Doubler seul la dose",
+      "Vérifier la prescription",
+      "Remplacer I par R dans le dossier"
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "La légende éclaire le résultat. Toute modification de traitement doit respecter le cadre de prescription.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_030",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Lire un antibiogramme",
+    "number": 30,
+    "question": "Un antibiotique prescrit paraît discordant avec un nouveau résultat. Que faire ?",
+    "choices": [
+      "Signaler rapidement la discordance",
+      "Tracer la transmission",
+      "Vérifier l’identité et le médicament",
+      "Choisir seul un autre antibiotique",
+      "Effacer le résultat"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Il faut sécuriser les informations et permettre une réévaluation médicale sans inventer de nouvelle prescription.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_031",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Résistance et traitements",
+    "number": 31,
+    "question": "À qui s’applique l’expression « résistant à un antibiotique » ?",
+    "choices": [
+      "À sa douleur",
+      "Au patient lui-même",
+      "À son dossier médical",
+      "À son groupe sanguin",
+      "À la bactérie évaluée"
+    ],
+    "answers": [
+      4
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La résistance est une propriété bactérienne. Elle se distingue d’une intolérance ou d’une allergie.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_032",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Résistance et traitements",
+    "number": 32,
+    "question": "Que désigne le sigle BMR ?",
+    "choices": [
+      "Bilan moléculaire rénal",
+      "Besoin médical respiratoire",
+      "Bactérie multirésistante",
+      "Bactérie toujours mortelle",
+      "Bilan médical récent"
+    ],
+    "answers": [
+      2
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Une multirésistance concerne plusieurs antibiotiques. Le sigle ne décrit pas à lui seul la gravité clinique.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_033",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Résistance et traitements",
+    "number": 33,
+    "question": "Une personne porte une BMR sans signe infectieux. Que retenir ?",
+    "choices": [
+      "Une antibiothérapie est automatique",
+      "Les consignes d’hygiène restent pertinentes",
+      "La confidentialité disparaît",
+      "Le sepsis est certain",
+      "Une colonisation est possible"
+    ],
+    "answers": [
+      1,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Portage, maladie et prévention de la transmission sont trois questions différentes.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_034",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Résistance et traitements",
+    "number": 34,
+    "question": "Quelle est la cible d’un traitement antibactérien ?",
+    "choices": [
+      "Tous les virus",
+      "Toutes les causes de fièvre",
+      "Tous les parasites",
+      "Certaines bactéries",
+      "Toute inflammation non infectieuse"
+    ],
+    "answers": [
+      3
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Une infection purement virale ne justifie pas un antibiotique antibactérien.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_035",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Résistance et traitements",
+    "number": 35,
+    "question": "Quels risques accompagnent une antibiothérapie inutile ?",
+    "choices": [
+      "Une perturbation du microbiote",
+      "Des effets indésirables",
+      "Une protection définitive contre les récidives",
+      "Une immunité antivirale assurée",
+      "Une contribution à l’antibiorésistance"
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Une exposition sans bénéfice attendu conserve ses risques individuels et collectifs.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_036",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Résistance et traitements",
+    "number": 36,
+    "question": "Qu’est-ce qu’un traitement probabiliste ?",
+    "choices": [
+      "Un traitement choisi avant la documentation complète de la cause",
+      "Un traitement choisi au hasard",
+      "Une prescription sans surveillance",
+      "Une guérison assurée",
+      "Un traitement jamais réévalué"
+    ],
+    "answers": [
+      0
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Le choix initial repose sur une hypothèse clinique argumentée. Les nouvelles informations peuvent le modifier.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_037",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Résistance et traitements",
+    "number": 37,
+    "question": "Après réception d’un résultat définitif, quelles décisions médicales sont possibles ?",
+    "choices": [
+      "Remplacer systématiquement toute prescription",
+      "Maintenir le traitement",
+      "Adapter le traitement",
+      "Arrêter un traitement devenu injustifié",
+      "Ignorer obligatoirement le résultat"
+    ],
+    "answers": [
+      1,
+      2,
+      3
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "La décision dépend de l’évolution et des données disponibles. Un résultat définitif n’impose pas nécessairement un changement.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_038",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Résistance et traitements",
+    "number": 38,
+    "question": "Quelles données permettent de surveiller la tolérance d’un traitement ?",
+    "choices": [
+      "La chronologie des effets observés",
+      "La seule date d’admission",
+      "Le nombre de pages du dossier",
+      "Le seul nom du service",
+      "Un symptôme nouveau après administration"
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Un changement apparu après administration doit être décrit et daté. La succession temporelle ne prouve pas seule la causalité.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_039",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Résistance et traitements",
+    "number": 39,
+    "question": "Quelles précautions concernent tous les patients ?",
+    "choices": [
+      "La suppression de toute visite",
+      "Une antibiothérapie préventive systématique",
+      "L’hygiène des mains aux moments indiqués",
+      "Les précautions standard",
+      "Le port permanent de gants hors soins"
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Les mesures standard sont universelles. Les mesures complémentaires dépendent du contexte et des consignes.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_040",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Résistance et traitements",
+    "number": 40,
+    "question": "Comment expliquer un résultat positif à une personne inquiète ?",
+    "choices": [
+      "Donner le dossier d’un autre patient en exemple",
+      "Distinguer ce qui est connu de ce qui reste à interpréter",
+      "Proposer un échange avec l’équipe responsable",
+      "Promettre une guérison immédiate",
+      "Annoncer une maladie grave certaine"
+    ],
+    "answers": [
+      1,
+      2
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "L’explication doit être compréhensible, proportionnée aux informations disponibles et respectueuse de la confidentialité.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_041",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Surveillance infirmière",
+    "number": 41,
+    "question": "Que désigne une bactériémie ?",
+    "choices": [
+      "Un choc de toute origine",
+      "Une allergie",
+      "Une fièvre isolée",
+      "La présence de bactéries dans le sang",
+      "Une douleur de vessie"
+    ],
+    "answers": [
+      3
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Le terme décrit une localisation. Il ne suffit pas à évaluer le retentissement sur les organes.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_042",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Surveillance infirmière",
+    "number": 42,
+    "question": "Qu’est-ce qui caractérise le sepsis ?",
+    "choices": [
+      "Toute fièvre isolée",
+      "Une simple mention de résistance",
+      "Toute colonisation",
+      "Une culture positive sans retentissement obligatoire",
+      "Une infection associée à une dysfonction d’organe menaçant le pronostic vital"
+    ],
+    "answers": [
+      4
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La gravité tient notamment à la dysfonction d’organe. Un résultat positif isolé ne définit pas le sepsis.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_043",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Surveillance infirmière",
+    "number": 43,
+    "question": "Une infection est suspectée et la personne devient confuse et hypotendue. Que faire ?",
+    "choices": [
+      "Alerter immédiatement",
+      "Attendre le compte rendu final",
+      "Transmettre les constantes",
+      "Conclure à une fatigue banale sans évaluation",
+      "Préciser l’heure du changement"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Des modifications neurologiques et circulatoires imposent une évaluation urgente, même sans diagnostic biologique définitif.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_044",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Surveillance infirmière",
+    "number": 44,
+    "question": "Quelles données rendent une transmission plus précise ?",
+    "choices": [
+      "Une valeur inventée",
+      "La comparaison à l’état habituel",
+      "Une hypothèse présentée comme certaine",
+      "L’heure de mesure",
+      "Une valeur mesurée"
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Une donnée datée et comparée décrit une tendance. Elle est plus utile qu’une impression non précisée.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_045",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Surveillance infirmière",
+    "number": 45,
+    "question": "Un résultat porte un identifiant discordant. Quelle est la priorité ?",
+    "choices": [
+      "Vérifier l’identité selon la procédure",
+      "Changer soi-même le nom sans contrôle",
+      "Signaler la discordance",
+      "Attribuer le résultat au lit voisin",
+      "Considérer le numéro de chambre comme suffisant"
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "L’identification fiable évite une décision concernant la mauvaise personne.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_046",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Surveillance infirmière",
+    "number": 46,
+    "question": "Un résultat d’hier est visible avant celui de ce matin. Que vérifier ?",
+    "choices": [
+      "La date de l’examen",
+      "L’épisode clinique concerné",
+      "La position en haut de l’écran comme preuve de récence",
+      "Le statut provisoire ou définitif",
+      "Le rang alphabétique du résultat"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "L’ordre d’affichage ne garantit pas l’ordre chronologique. Les dates et le statut guident la lecture.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_047",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Surveillance infirmière",
+    "number": 47,
+    "question": "Quelle phrase rapporte une observation sans interprétation abusive ?",
+    "choices": [
+      "Le patient est guéri malgré la fièvre.",
+      "La fièvre prouve une résistance.",
+      "La température est passée de 37,2 à 38,5 °C en deux heures.",
+      "Le patient a forcément une bactériémie.",
+      "Le traitement est certainement inutile."
+    ],
+    "answers": [
+      2
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Les deux températures datées décrivent un changement. Les autres propositions attribuent une cause ou un résultat non démontré.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_048",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Surveillance infirmière",
+    "number": 48,
+    "question": "Comment préserver la confidentialité d’un résultat ?",
+    "choices": [
+      "Limiter le partage aux personnes habilitées concernées",
+      "Utiliser un canal autorisé",
+      "Publier une capture nominative",
+      "Transmettre le dossier à un ami",
+      "En discuter dans un ascenseur public"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Le partage d’informations de santé doit rester nécessaire à la prise en charge et sécurisé.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_049",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Surveillance infirmière",
+    "number": 49,
+    "question": "Un résultat rassurant est suivi d’une aggravation clinique. Quelles priorités retenir ?",
+    "choices": [
+      "Alerter selon la gravité",
+      "Attendre le prochain bilan programmé dans tous les cas",
+      "Écarter les nouveaux symptômes",
+      "Documenter l’évolution",
+      "Réévaluer l’état actuel"
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Un examen reflète une situation à un moment donné. Une dégradation ultérieure appelle une évaluation propre.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_050",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Surveillance infirmière",
+    "number": 50,
+    "question": "Quelles questions structurent une lecture infirmière du compte rendu ?",
+    "choices": [
+      "Comment supprimer toute incertitude par une seule donnée ?",
+      "Que faut-il transmettre et à qui ?",
+      "Que montre réellement le résultat ?",
+      "Comment remplacer le diagnostic médical ?",
+      "Concorde-t-il avec la clinique ?"
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Décrire, confronter et transmettre permet de rester précis sur les faits et prudent sur leurs conséquences.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_051",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Repères du cours",
+    "number": 51,
+    "question": "Que recherche en premier lieu le diagnostic étiologique ?",
+    "choices": [
+      "Le degré de fatigue isolé",
+      "La cause du tableau clinique",
+      "Le coût de la prise en charge",
+      "La seule intensité de la douleur",
+      "La durée du séjour"
+    ],
+    "answers": [
+      1
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "L’étiologie correspond à la cause. Un examen positif doit encore être rapproché de la situation clinique.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_052",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Repères du cours",
+    "number": 52,
+    "question": "Une CRP élevée permet-elle de nommer la bactérie responsable ?",
+    "choices": [
+      "Oui, elle indique la sensibilité aux antibiotiques",
+      "Oui, elle donne l’espèce",
+      "Non, car elle mesure uniquement la fonction rénale",
+      "Non, elle apporte un indice inflammatoire",
+      "Oui, si elle est associée à une fièvre"
+    ],
+    "answers": [
+      3
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La CRP participe à l’évaluation de l’inflammation. Elle n’est pas une identification microbiologique.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_053",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Repères du cours",
+    "number": 53,
+    "question": "Quelles associations entre examen prescrit et question clinique sont correctes ?",
+    "choices": [
+      "Hémoculture et recherche de bactéries dans le sang",
+      "Sérologie et mesure de la diurèse",
+      "Antibiogramme et mesure de la pression",
+      "ECBU et suspicion urinaire",
+      "CRP et identification certaine de l’espèce"
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "L’ECBU concerne les urines et l’hémoculture le sang. Les autres associations confondent des finalités différentes.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_054",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Repères du cours",
+    "number": 54,
+    "question": "Pourquoi le site indiqué sur le résultat est-il important ?",
+    "choices": [
+      "Une muqueuse est toujours stérile",
+      "Le site suffit à prouver la gravité",
+      "Tout site a le même microbiote",
+      "Un microbiote est attendu sur certaines muqueuses",
+      "Le sang est habituellement stérile"
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "La présence de bactéries n’a pas la même signification dans les deux situations. Une éventuelle contamination doit aussi être envisagée.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_055",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Repères du cours",
+    "number": 55,
+    "question": "Quelles informations peuvent figurer dans une description à l’état frais ?",
+    "choices": [
+      "Les cellules observées",
+      "La mobilité éventuelle",
+      "Une appréciation de l’abondance",
+      "Le choix définitif de tout traitement",
+      "La guérison certaine"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Ces observations orientent l’interprétation du compte rendu. Elles ne prédisent pas à elles seules la réponse clinique.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_056",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Repères du cours",
+    "number": 56,
+    "question": "Quelles informations une description après coloration de Gram peut-elle rapporter ?",
+    "choices": [
+      "Un regroupement des éléments observés",
+      "Une durée d’hospitalisation",
+      "Une catégorie de coloration",
+      "Une allergie du patient",
+      "Une morphologie"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Ces éléments descriptifs permettent une orientation préliminaire et ne désignent pas nécessairement une espèce unique.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_057",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Repères du cours",
+    "number": 57,
+    "question": "Qu’est-ce qui différencie un examen direct au microscope du diagnostic direct au sens large ?",
+    "choices": [
+      "Seuls les anticorps relèvent du diagnostic direct",
+      "Ce sont toujours des synonymes stricts",
+      "La détection ciblée du matériel génétique relève aussi du diagnostic direct",
+      "La microscopie est une sérologie",
+      "La microscopie est une modalité du diagnostic direct"
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Le diagnostic direct vise l’agent ou une de ses composantes. Il ne se limite pas à l’observation au microscope.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_058",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Repères du cours",
+    "number": 58,
+    "question": "Que signifie un premier compte rendu à J0 ?",
+    "choices": [
+      "La guérison est confirmée",
+      "Des compléments peuvent suivre",
+      "Tous les examens ont le même délai",
+      "Une orientation est disponible le jour de référence",
+      "Toute analyse est terminée"
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Le délai varie selon l’examen. Il faut vérifier si le biologiste signale encore des résultats en attente.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_059",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Repères du cours",
+    "number": 59,
+    "question": "Quels repères donner à une personne qui attend un ECBU ?",
+    "choices": [
+      "Il faut attendre deux jours avant de signaler une aggravation",
+      "Le résultat complet est immédiat",
+      "Tout résultat tardif indique une aggravation",
+      "Le bilan peut nécessiter environ 48 heures",
+      "Des éléments initiaux peuvent parvenir en quelques heures"
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Ces délais indicatifs concernent l’ECBU. Ils ne doivent pas retarder une alerte en cas de détérioration.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "diagnostic_bacteriologie_b1_060",
+    "courseId": "diagnostic_bacteriologie",
+    "course": "Diagnostic bactériologique",
+    "ue": "S1 B1",
+    "theme": "Repères du cours",
+    "number": 60,
+    "question": "À quoi correspond le sérotypage ?",
+    "choices": [
+      "Une distinction selon des caractères antigéniques",
+      "Un dosage d’antibiotique",
+      "Une mesure de fièvre",
+      "Une mesure directe de la gravité",
+      "Une mesure de la fréquence cardiaque"
+    ],
+    "answers": [
+      0
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Le sérotypage affine la classification de certains groupes et peut aider au suivi épidémiologique. Il ne mesure pas la gravité clinique.",
+    "difficulty": "easy",
+    "flashcards": []
+  }
+]

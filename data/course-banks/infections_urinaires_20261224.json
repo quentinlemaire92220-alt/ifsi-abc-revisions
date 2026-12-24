@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "infections_urinaires_b1_001",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Anatomie et mécanismes",
+    "number": 1,
+    "question": "Quel organe stocke l’urine avant la miction ?",
+    "choices": [
+      "Le rein",
+      "L’urètre",
+      "La vessie",
+      "L’uretère",
+      "La prostate"
+    ],
+    "answers": [
+      2
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Les reins produisent l’urine. La vessie sert de réservoir avant son évacuation par l’urètre.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_002",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Anatomie et mécanismes",
+    "number": 2,
+    "question": "Quels trajets anatomiques sont exacts ?",
+    "choices": [
+      "Urètre du rein à la vessie",
+      "Uretère du rein à la vessie",
+      "Uretère de la vessie à l’extérieur",
+      "Urètre entre les deux reins",
+      "Urètre de la vessie vers l’extérieur"
+    ],
+    "answers": [
+      1,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Chaque rein est relié à la vessie par un uretère. L’urètre est le conduit terminal.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_003",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Anatomie et mécanismes",
+    "number": 3,
+    "question": "Quels repères épidémiologiques caractérisent les infections urinaires ?",
+    "choices": [
+      "Fréquence plus élevée chez la femme",
+      "Absence de cas chez l’enfant",
+      "Prédominance masculine à tout âge",
+      "Fréquence croissante après 50 ans chez l’homme",
+      "Origine toujours hospitalière"
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "L’anatomie contribue à la fréquence féminine. Chez l’enfant, une anomalie des voies urinaires peut être recherchée.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_004",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Anatomie et mécanismes",
+    "number": 4,
+    "question": "Quelle bactérie prédomine dans les infections urinaires communautaires ?",
+    "choices": [
+      "Escherichia coli",
+      "Staphylococcus saprophyticus",
+      "Proteus mirabilis",
+      "Klebsiella pneumoniae",
+      "Enterococcus faecalis"
+    ],
+    "answers": [
+      0
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La bactérie E. coli prédomine (environ 60 à 80 % des cas). Les autres espèces peuvent aussi être en cause.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_005",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Anatomie et mécanismes",
+    "number": 5,
+    "question": "Quels termes décrivent une infection ascendante ?",
+    "choices": [
+      "Propagation exclusivement sanguine",
+      "Progression limitée à la peau",
+      "Progression depuis l’urètre vers la vessie",
+      "Trajet identique à celui de l’urine",
+      "Extension possible vers le rein"
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "L’infection ascendante progresse à contre-sens de l’écoulement habituel de l’urine.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_006",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Anatomie et mécanismes",
+    "number": 6,
+    "question": "Qu’est-ce qui aide à limiter la stagnation urinaire ?",
+    "choices": [
+      "Un obstacle à l’écoulement",
+      "La vidange régulière de la vessie",
+      "Le report systématique des mictions",
+      "Une rétention prolongée",
+      "Un résidu important après la miction"
+    ],
+    "answers": [
+      1
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La vidange élimine l’urine présente. L’obstacle et la rétention favorisent au contraire sa stagnation.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_007",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Anatomie et mécanismes",
+    "number": 7,
+    "question": "Quels éléments peuvent favoriser les infections chez la femme ?",
+    "choices": [
+      "L’absence physiologique d’uretères",
+      "Une vessie reliée directement au côlon",
+      "La proximité de l’urètre et de l’anus",
+      "Des modifications de la flore vaginale",
+      "Un urètre court"
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Le trajet anatomique court et les variations de la flore locale peuvent faciliter une infection ascendante.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_008",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Anatomie et mécanismes",
+    "number": 8,
+    "question": "Quels facteurs peuvent perturber la vidange vésicale ?",
+    "choices": [
+      "Une coloration isolée des urines",
+      "Un trouble neurologique de la vessie",
+      "La présence de nitrites seule",
+      "Un obstacle urinaire",
+      "Une analyse positive isolée"
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "L’obstacle gêne le passage de l’urine. Un trouble neurologique peut modifier la contraction vésicale.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_009",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Anatomie et mécanismes",
+    "number": 9,
+    "question": "Quels contextes peuvent modifier la flore vaginale ?",
+    "choices": [
+      "La ménopause",
+      "Une analyse sanguine",
+      "Un antécédent isolé de fracture",
+      "Une antibiothérapie",
+      "L’usage de spermicides"
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Le contexte hormonal, les antibiotiques et certains produits locaux peuvent modifier l’équilibre de la flore.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_010",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Anatomie et mécanismes",
+    "number": 10,
+    "question": "Une personne dit uriner souvent et très peu à chaque fois. Que peut-on affirmer ?",
+    "choices": [
+      "Le volume quotidien reste à préciser",
+      "Il s’agit d’une pollakiurie",
+      "Il existe une anurie",
+      "Une atteinte rénale est démontrée",
+      "Il existe une polyurie certaine"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "La fréquence des mictions et le volume total des urines sont deux mesures différentes.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_011",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Signes et gravité",
+    "number": 11,
+    "question": "Quels signes orientent vers une cystite simple chez une femme sans risque particulier ?",
+    "choices": [
+      "Urgenturie",
+      "Frissons intenses avec fièvre",
+      "Pollakiurie",
+      "Douleur lombaire fébrile",
+      "Brûlures à la miction"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Les signes bas dominent. Une fièvre avec douleur lombaire impose de rechercher une atteinte haute.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_012",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Signes et gravité",
+    "number": 12,
+    "question": "Qu’est-ce qu’une urgenturie ?",
+    "choices": [
+      "Une douleur du flanc",
+      "Du sang dans les urines",
+      "Un arrêt de la diurèse",
+      "Un besoin soudain difficile à différer",
+      "Un volume quotidien élevé"
+    ],
+    "answers": [
+      3
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "L’urgenturie décrit le caractère impérieux du besoin. Elle ne renseigne pas sur le volume total.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_013",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Signes et gravité",
+    "number": 13,
+    "question": "Brûlures puis douleur lombaire et fièvre. Quelles réactions sont adaptées ?",
+    "choices": [
+      "Rechercher des signes de gravité",
+      "Évoquer une atteinte rénale",
+      "Demander une évaluation rapide",
+      "Attendre la disparition spontanée de la fièvre",
+      "Conclure à une cystite simple"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "L’association douleur lombaire et fièvre modifie l’orientation. Une pyélonéphrite est possible.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_014",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Signes et gravité",
+    "number": 14,
+    "question": "Une personne âgée devient confuse avec une analyse urinaire positive. Que retenir ?",
+    "choices": [
+      "Attribuer automatiquement la confusion aux urines",
+      "Comparer à son état habituel",
+      "Rechercher d’autres causes de confusion",
+      "Attendre le lendemain sans examen",
+      "Évaluer les constantes"
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "La confusion est un signal clinique important mais peu spécifique. La bactériurie peut être concomitante sans être causale.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_015",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Signes et gravité",
+    "number": 15,
+    "question": "Quelles associations sont exactes ?",
+    "choices": [
+      "Cystite et vessie",
+      "Cystite et uretère seul",
+      "Pyélonéphrite et rein",
+      "Prostatite et prostate",
+      "Pyélonéphrite et urètre seul"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Les trois termes désignent des localisations différentes. L’urètre est le siège d’une urétrite.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_016",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Signes et gravité",
+    "number": 16,
+    "question": "Quelles données renseignent sur la gravité actuelle ?",
+    "choices": [
+      "Un antécédent isolé de cystite",
+      "L’âge seul",
+      "Le nombre de consultations anciennes",
+      "Une hypotension nouvelle",
+      "Une baisse de vigilance"
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Les modifications circulatoires et neurologiques sont des signes d’alerte actuels. Le terrain complète cette évaluation.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_017",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Signes et gravité",
+    "number": 17,
+    "question": "Quels terrains sont à risque de complication chez une femme présentant une cystite ?",
+    "choices": [
+      "Une grossesse",
+      "Une anomalie des voies urinaires",
+      "Une pollakiurie isolée",
+      "Une immunodépression grave",
+      "Des brûlures isolées"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Les symptômes urinaires bas orientent vers le diagnostic. Les facteurs de terrain modifient le risque de complication.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_018",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Signes et gravité",
+    "number": 18,
+    "question": "Une patiente infectée a une fréquence respiratoire de 24/min et une PAS de 96 mmHg. Elle est vigilante. Quel qSOFA ?",
+    "choices": [
+      "Un",
+      "Trois",
+      "Quatre",
+      "Zéro",
+      "Deux"
+    ],
+    "answers": [
+      4
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La fréquence respiratoire et la pression systolique remplissent chacune un critère. La vigilance est conservée. Le score ne suffit pas au diagnostic.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_019",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Signes et gravité",
+    "number": 19,
+    "question": "Quelles informations aident à apprécier le risque de résistance ?",
+    "choices": [
+      "Côté de la douleur seul",
+      "Hospitalisation récente",
+      "Antibiothérapie récente",
+      "Antécédent de bactérie résistante",
+      "Couleur du récipient"
+    ],
+    "answers": [
+      1,
+      2,
+      3
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Les expositions récentes et les antécédents microbiologiques sont utiles au prescripteur sans prédire le résultat individuel.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_020",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Signes et gravité",
+    "number": 20,
+    "question": "Quels tableaux distingue-t-on chez l’homme présentant une infection urinaire ?",
+    "choices": [
+      "Une infection urinaire fébrile",
+      "Un traitement unique indépendant de la gravité",
+      "Une cystite masculine",
+      "Une absence de forme grave",
+      "Une prostatite obligatoire dans tous les cas"
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "On distingue les formes localisées des formes fébriles. Le tableau clinique conditionne l’évaluation.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_021",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Formes cliniques",
+    "number": 21,
+    "question": "À partir de combien d’épisodes en douze mois parle-t-on de cystites récidivantes ?",
+    "choices": [
+      "Deux épisodes en dix ans",
+      "Au moins quatre épisodes en douze mois",
+      "Une bactériurie sans plainte",
+      "Un épisode fébrile",
+      "Quatre mictions par jour"
+    ],
+    "answers": [
+      1
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "On compte les épisodes de cystite sur douze mois, et non le nombre de mictions ou de résultats biologiques positifs.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_022",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Formes cliniques",
+    "number": 22,
+    "question": "Quels points explorer devant des récidives ?",
+    "choices": [
+      "Des boissons insuffisantes",
+      "Des mictions très espacées",
+      "Le groupe sanguin comme seul critère",
+      "Le côté du dernier prélèvement sanguin",
+      "Une constipation"
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Les apports hydriques, la fréquence des mictions et le transit sont des éléments modifiables selon la situation.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_023",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Formes cliniques",
+    "number": 23,
+    "question": "Quels signes orientent vers une pyélonéphrite aiguë ?",
+    "choices": [
+      "Une simple coloration foncée des urines",
+      "Pollakiurie isolée sans fièvre",
+      "Fièvre et frissons",
+      "Douleur lombaire unilatérale",
+      "Odeur des urines seule"
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Une douleur du flanc fébrile est évocatrice. Des signes digestifs et des symptômes urinaires bas peuvent s’y associer.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_024",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Formes cliniques",
+    "number": 24,
+    "question": "Quelles complications sont possibles au cours d’une pyélonéphrite ?",
+    "choices": [
+      "Une récidive obligatoire chaque mois",
+      "Un choc septique",
+      "Une disparition permanente du besoin d’uriner",
+      "Une bactériémie",
+      "Un abcès rénal"
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "L’infection peut se compliquer localement ou avoir un retentissement général avec défaillance circulatoire.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_025",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Formes cliniques",
+    "number": 25,
+    "question": "Quels signes peuvent accompagner une prostatite aiguë ?",
+    "choices": [
+      "Rétention urinaire",
+      "Absence obligatoire de trouble urinaire",
+      "Douleur pelvienne",
+      "Douleur isolée du poignet comme signe typique",
+      "Fièvre"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "La localisation prostatique peut gêner la vidange vésicale. Une forme aiguë peut être fébrile.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_026",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Formes cliniques",
+    "number": 26,
+    "question": "Que signifie une bactériurie asymptomatique ?",
+    "choices": [
+      "Absence de manifestation attribuable à une infection urinaire",
+      "Cystite symptomatique certaine",
+      "Choc septique obligatoire",
+      "Pyélonéphrite confirmée",
+      "Présence de bactéries dans les urines"
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Une présence bactérienne et une infection symptomatique ne sont pas synonymes.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_027",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Formes cliniques",
+    "number": 27,
+    "question": "Une urine est malodorante sans autre signe. Quelles conclusions sont justes ?",
+    "choices": [
+      "Une sonde est indispensable",
+      "L’odeur seule est insuffisante",
+      "Il faut rechercher d’autres manifestations",
+      "Une pyélonéphrite est prouvée",
+      "Un antibiotique est automatiquement indiqué"
+    ],
+    "answers": [
+      1,
+      2
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "L’odeur manque de spécificité. L’indication d’un examen repose sur le contexte et les signes associés.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_028",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Formes cliniques",
+    "number": 28,
+    "question": "Quels contextes peuvent justifier la prise en charge d’une colonisation urinaire selon la HAS ?",
+    "choices": [
+      "Certaines interventions urologiques programmées",
+      "La sonde seule",
+      "Le lieu de résidence seul",
+      "La grossesse",
+      "L’âge avancé seul"
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "La grossesse et la chirurgie urologique programmée constituent des exceptions à la règle générale de non-traitement.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_029",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Formes cliniques",
+    "number": 29,
+    "question": "Quels paramètres de la bandelette orientent vers une infection urinaire ?",
+    "choices": [
+      "La sensibilité à un antibiotique",
+      "L’espèce en cause",
+      "Le volume résiduel",
+      "Les leucocytes",
+      "Les nitrites"
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "La bandelette fournit des marqueurs indirects. Elle ne mesure pas l’anatomie et ne nomme pas une bactérie.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_030",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Formes cliniques",
+    "number": 30,
+    "question": "Des nitrites négatifs permettent-ils d’exclure une infection ?",
+    "choices": [
+      "Oui, même avec fièvre et lombalgie",
+      "Non, certaines bactéries ne produisent pas de nitrites",
+      "Non, des mictions rapprochées peuvent influencer le test",
+      "Oui, même sans autre donnée",
+      "Oui, quel que soit le terrain"
+    ],
+    "answers": [
+      1,
+      2
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Le marqueur dépend du contexte et de la bactérie. L’interprétation doit intégrer les autres paramètres.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_031",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Examens et interprétation",
+    "number": 31,
+    "question": "Chez une femme sans facteur de complication, la BU est négative pour les leucocytes et les nitrites. Que retenir ?",
+    "choices": [
+      "Il faut réévaluer si les signes persistent",
+      "Une infection rénale est certaine",
+      "Une cystite devient moins probable",
+      "La patiente est forcément guérie",
+      "Toute cause de douleur est exclue"
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "La valeur d’un test négatif dépend de la situation. La persistance des signes nécessite de reprendre l’évaluation.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_032",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Examens et interprétation",
+    "number": 32,
+    "question": "Qu’est-ce qui limite la portée d’une BU positive ?",
+    "choices": [
+      "Elle mesure la pression artérielle",
+      "Elle ne suffit pas à identifier l’espèce",
+      "Elle localise le rein atteint",
+      "Elle ne donne pas l’antibiogramme",
+      "Elle fournit directement le diagnostic de sepsis"
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "La BU est un test d’orientation. L’identification et la sensibilité relèvent d’autres examens.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_033",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Examens et interprétation",
+    "number": 33,
+    "question": "Que vérifier avant d’utiliser une bandelette ?",
+    "choices": [
+      "Seulement l’âge du soignant",
+      "Seulement la couleur de la boîte",
+      "La date de péremption",
+      "L’absence de toute consigne",
+      "Les consignes propres au produit"
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "La validité du dispositif et les indications du fabricant conditionnent la fiabilité du résultat.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_034",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Examens et interprétation",
+    "number": 34,
+    "question": "Quelle règle guide la lecture de la BU ?",
+    "choices": [
+      "Respecter le délai indiqué pour chaque paramètre",
+      "Choisir un délai au hasard",
+      "Lire toujours immédiatement",
+      "Attendre le lendemain",
+      "Attendre systématiquement 24 heures"
+    ],
+    "answers": [
+      0
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Les durées de lecture peuvent varier selon le dispositif et le paramètre. La notice fait référence.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_035",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Examens et interprétation",
+    "number": 35,
+    "question": "Quelles informations accompagneront utilement la demande d’ECBU ?",
+    "choices": [
+      "Identité du voisin de chambre",
+      "Antibiothérapie déjà reçue",
+      "Résultat attendu inventé",
+      "Horaire du recueil",
+      "Identité vérifiée"
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Ces données assurent la traçabilité et donnent au laboratoire un contexte pour l’interprétation.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_036",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Examens et interprétation",
+    "number": 36,
+    "question": "Pourquoi explique-t-on le recueil de milieu de jet ?",
+    "choices": [
+      "Pour mesurer la diurèse des 24 heures",
+      "Pour remplacer l’identification du patient",
+      "Pour limiter la contamination",
+      "Pour améliorer la représentativité de l’échantillon",
+      "Pour choisir un antibiotique sans analyse"
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Un recueil mal compris peut rendre l’interprétation difficile et conduire à répéter l’examen.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_037",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Examens et interprétation",
+    "number": 37,
+    "question": "Un ECBU est prescrit chez une personne sondée. Que retenir ?",
+    "choices": [
+      "Le sac collecteur ne convient pas",
+      "Le protocole du service doit être respecté",
+      "Le sac correspond toujours aux urines les plus récentes",
+      "La présence d’une sonde dispense de tracer l’examen",
+      "Il faut préserver le système clos"
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "L’urine accumulée dans le sac est peu représentative. La présence du dispositif est une information clinique utile.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_038",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Examens et interprétation",
+    "number": 38,
+    "question": "Que distingue-t-on sur le compte rendu d’ECBU ?",
+    "choices": [
+      "Les bactéries urinaires",
+      "La saturation en oxygène",
+      "Le débit respiratoire",
+      "La pression systolique",
+      "Les leucocytes urinaires"
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Leucocyturie et bactériurie désignent deux éléments différents. Les symptômes aident à interpréter leur association.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_039",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Examens et interprétation",
+    "number": 39,
+    "question": "Quels examens peuvent compléter le bilan d’une atteinte rénale selon le contexte ?",
+    "choices": [
+      "Une analyse de la vue pour localiser l’infection",
+      "Un bilan inflammatoire",
+      "Une imagerie rénale",
+      "Une créatininémie",
+      "Une sérologie virale systématique"
+    ],
+    "answers": [
+      1,
+      2,
+      3
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "La fonction rénale, la recherche d’un obstacle et l’inflammation répondent à des questions complémentaires.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_040",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Examens et interprétation",
+    "number": 40,
+    "question": "Qu’est-ce qui oriente le choix médical d’un antibiotique ?",
+    "choices": [
+      "La tolérance et les allergies",
+      "La sensibilité connue de la bactérie",
+      "Le site de l’infection",
+      "La seule couleur des urines",
+      "La préférence pour le spectre le plus large dans tous les cas"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "L’efficacité doit être conciliée avec la sécurité du patient et la limitation des expositions inutiles.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_041",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Traitements et soins",
+    "number": 41,
+    "question": "Quel traitement est cité en première intention pour une cystite aiguë simple chez la femme selon la HAS ?",
+    "choices": [
+      "Une bithérapie intraveineuse systématique",
+      "Un antiviral",
+      "Un antifongique",
+      "Le pivmécillinam avant toute autre option",
+      "La fosfomycine-trométamol"
+    ],
+    "answers": [
+      4
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La HAS situe le pivmécillinam en deuxième intention dans cette indication précise. Ce classement ne vaut pas pour une pyélonéphrite.",
+    "difficulty": "easy",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_042",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Traitements et soins",
+    "number": 42,
+    "question": "En cas de cystite à risque de complication, que prévoit la stratégie HAS ?",
+    "choices": [
+      "Aucun examen dans tous les cas",
+      "Un traitement adapté aux résultats si l’attente est possible",
+      "La même stratégie pour toutes les formes graves",
+      "L’absence de réévaluation",
+      "Un ECBU"
+    ],
+    "answers": [
+      1,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Le traitement différé est privilégié quand la situation le permet. Sinon, le traitement initial doit être réévalué.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_043",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Traitements et soins",
+    "number": 43,
+    "question": "Quelles mesures discuter lors de cystites récidivantes ?",
+    "choices": [
+      "Adapter les apports hydriques au terrain",
+      "Débuter seul un antibiotique continu",
+      "Éviter de retenir régulièrement les urines",
+      "Corriger une constipation",
+      "Réduire systématiquement toute boisson"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Les mesures sont individualisées. Une prophylaxie médicamenteuse nécessite une indication médicale.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_044",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Traitements et soins",
+    "number": 44,
+    "question": "Une pyélonéphrite s’accompagne d’une hypotension et de confusion. Que faire ?",
+    "choices": [
+      "Alerter immédiatement",
+      "Transmettre les constantes et leur évolution",
+      "Suivre uniquement l’odeur des urines",
+      "Écarter la gravité si les brûlures diminuent",
+      "Attendre les résultats définitifs"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Une défaillance circulatoire ou neurologique possible impose une réponse urgente, indépendamment de la gêne urinaire.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_045",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Traitements et soins",
+    "number": 45,
+    "question": "Quels éléments orientent vers une infection possiblement associée aux soins ?",
+    "choices": [
+      "La positivité isolée d’une bandelette",
+      "Un résultat ancien sans contexte",
+      "Une chronologie compatible avec les soins",
+      "Un dispositif urinaire invasif récent",
+      "La seule adresse du domicile"
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Le lien avec les soins s’évalue selon l’exposition et la chronologie. La seule présence d’une sonde ne prouve pas l’infection.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_046",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Traitements et soins",
+    "number": 46,
+    "question": "Comment interpréter une colonisation de sonde de 30 % à J3 et de 100 % à J30 dans une série de patients ?",
+    "choices": [
+      "Ils imposent une antibiothérapie à J3",
+      "Ils prédisent exactement chaque cas individuel",
+      "Tout patient sondé a une pyélonéphrite",
+      "Le risque de colonisation augmente avec la durée",
+      "Les chiffres ne sont pas des taux de cystite symptomatique"
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Ces observations concernent des groupes. Elles illustrent l’intérêt de limiter le temps de sondage.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_047",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Traitements et soins",
+    "number": 47,
+    "question": "Que réévaluer chaque jour chez un patient sondé ?",
+    "choices": [
+      "Le maintien par commodité",
+      "La persistance de l’indication",
+      "Le besoin automatique d’antibiotiques",
+      "La nécessité de supprimer toute surveillance",
+      "La possibilité de retirer la sonde avec l’équipe"
+    ],
+    "answers": [
+      1,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Une durée évitable de sondage expose inutilement le patient. Il faut documenter la justification du maintien.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_048",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Traitements et soins",
+    "number": 48,
+    "question": "Une infection liée à la sonde est suspectée. Quelles informations transmettre ?",
+    "choices": [
+      "La date de pose",
+      "L’indication initiale",
+      "Une date estimée présentée comme certaine",
+      "Les changements cliniques récents",
+      "Uniquement la couleur de la poche"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "La chronologie et les manifestations actuelles éclairent la décision médicale concernant le dispositif.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_049",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Traitements et soins",
+    "number": 49,
+    "question": "Quels éléments relèvent de la surveillance infirmière ?",
+    "choices": [
+      "La modification autonome de la prescription hors protocole",
+      "L’arrêt de la surveillance dès la première prise",
+      "La tolérance du traitement",
+      "L’évolution de la douleur",
+      "La diurèse"
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "La surveillance permet de repérer une réponse insuffisante, une aggravation ou un effet indésirable.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_050",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Traitements et soins",
+    "number": 50,
+    "question": "Une patiente traitée se sent moins bien malgré une diminution des brûlures. Que privilégier ?",
+    "choices": [
+      "Reprendre les constantes",
+      "Déclarer la guérison sur un seul signe",
+      "Ignorer la plainte jusqu’à la fin du traitement",
+      "Rechercher de nouveaux symptômes",
+      "Transmettre l’évolution"
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "La diminution d’un symptôme ne suffit pas à conclure. Il faut confronter la plainte actuelle aux observations objectives.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_051",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Interpréter et transmettre",
+    "number": 51,
+    "question": "Parmi 100 patients réellement atteints, 97 ont un test positif. Quelle grandeur vaut 97 % ?",
+    "choices": [
+      "La valeur prédictive positive",
+      "La spécificité",
+      "La sensibilité",
+      "La valeur prédictive négative",
+      "La prévalence"
+    ],
+    "answers": [
+      2
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Le groupe de départ est constitué de personnes atteintes. On mesure la part de vrais positifs parmi elles.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_052",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Interpréter et transmettre",
+    "number": 52,
+    "question": "Parmi 100 personnes indemnes, 33 ont un test négatif. Que peut-on affirmer ?",
+    "choices": [
+      "La spécificité observée est de 33 %",
+      "Il existe 67 faux négatifs",
+      "Il existe 67 faux positifs",
+      "La sensibilité est de 33 %",
+      "La valeur prédictive positive est de 33 %"
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Les personnes étudiées ne sont pas malades. Les 33 résultats négatifs sont corrects et les 67 autres sont des faux positifs.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_053",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Interpréter et transmettre",
+    "number": 53,
+    "question": "Un groupe comprend 97 vrais positifs et 67 faux positifs. Quelle fraction représente la valeur prédictive positive ?",
+    "choices": [
+      "67 / 97",
+      "97 / 100",
+      "33 / 100",
+      "97 / 164",
+      "67 / 164"
+    ],
+    "answers": [
+      3
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La question porte sur toutes les personnes ayant un test positif. Parmi elles, 97 sur 164 sont malades, soit environ 59 %.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_054",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Interpréter et transmettre",
+    "number": 54,
+    "question": "À sensibilité et spécificité identiques, quel élément modifie la valeur prédictive positive ?",
+    "choices": [
+      "Le seul effectif si les proportions restent fixes",
+      "La fréquence de la maladie dans le groupe étudié",
+      "Le nombre de colonnes du tableau",
+      "Le classement des résultats par date",
+      "L’ordre de présentation du tableau"
+    ],
+    "answers": [
+      1
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Plus la maladie est fréquente, plus les vrais positifs pèsent dans l’ensemble des tests positifs, à performances égales.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_055",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Interpréter et transmettre",
+    "number": 55,
+    "question": "Que permet de conclure une spécificité de 33 % à elle seule ?",
+    "choices": [
+      "Un tiers des sujets malades sont positifs",
+      "Le test élimine toute infection",
+      "Environ un tiers des sujets indemnes ont un test négatif",
+      "Un patient positif a 33 % de risque d’être malade",
+      "67 % des patients positifs sont malades"
+    ],
+    "answers": [
+      2
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La spécificité part du groupe indemne. Pour interpréter un résultat positif, il faut aussi connaître la sensibilité et la fréquence de la maladie.",
+    "difficulty": "hard",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_056",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Interpréter et transmettre",
+    "number": 56,
+    "question": "Quelle différence entre leucocyturie et bactériurie ?",
+    "choices": [
+      "La seconde concerne les bactéries",
+      "La première concerne les globules blancs",
+      "Les deux mesurent les globules rouges",
+      "La seconde mesure directement la fièvre",
+      "La première identifie l’espèce"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Ces mesures portent sur des éléments distincts. Aucune ne remplace la recherche de signes cliniques.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_057",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Interpréter et transmettre",
+    "number": 57,
+    "question": "Quels éléments évitent d’appliquer un seuil de bactériurie de manière automatique ?",
+    "choices": [
+      "L’ordre alphabétique des résultats",
+      "L’espèce identifiée",
+      "Le contexte clinique",
+      "Le nombre de pages du dossier",
+      "Le type de situation explorée"
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Les seuils sont des repères contextualisés. La HAS prévoit des différences selon l’espèce dans la cystite à risque de complication.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_058",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Interpréter et transmettre",
+    "number": 58,
+    "question": "Une personne présente des frissons, une lombalgie et une aggravation rapide. Quelle attitude privilégier ?",
+    "choices": [
+      "Transmettre les constantes et les symptômes",
+      "Attendre une confirmation avant toute alerte",
+      "Se limiter à une bandelette",
+      "Faire évaluer rapidement la gravité",
+      "S’en tenir au diagnostic de cystite simple"
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Une forme haute compliquée est possible. L’évaluation clinique et la transmission sont prioritaires.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_059",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Interpréter et transmettre",
+    "number": 59,
+    "question": "Une sonde est en place depuis deux semaines sans signe d’infection. Que faut-il éviter de déduire de sa seule ancienneté ?",
+    "choices": [
+      "La date de pose doit être connue",
+      "L’indication reste à réévaluer",
+      "Un changement systématique s’impose à J14",
+      "Une infection est certaine",
+      "Une antibiothérapie est obligatoire"
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Ce repère de quatorze jours concerne la prise en charge d’une infection. Il ne fixe pas une fréquence de remplacement pour toute sonde.",
+    "difficulty": "medium",
+    "flashcards": []
+  },
+  {
+    "id": "infections_urinaires_b1_060",
+    "courseId": "infections_urinaires",
+    "course": "Infections urinaires",
+    "ue": "S1 B1",
+    "theme": "Interpréter et transmettre",
+    "number": 60,
+    "question": "Quelles données permettent une transmission clinique exploitable ?",
+    "choices": [
+      "La chronologie des symptômes",
+      "Les constantes datées",
+      "Une température inventée pour compléter le dossier",
+      "Une hypothèse présentée comme une certitude",
+      "L’indication de la sonde en place"
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Les faits datés permettent d’apprécier l’évolution. Une hypothèse doit rester clairement identifiée comme telle.",
+    "difficulty": "medium",
+    "flashcards": []
+  }
+]

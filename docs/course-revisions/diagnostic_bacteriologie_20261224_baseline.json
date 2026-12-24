@@ -1,0 +1,167 @@
+{
+  "courseId": "diagnostic_bacteriologie",
+  "course": {
+    "id": "diagnostic_bacteriologie",
+    "label": "Diagnostic bactériologique",
+    "domain": "B",
+    "ue": "B1",
+    "aliases": [
+      "Diagnostic Bacteriologie",
+      "Diagnostic bactériologique"
+    ],
+    "audioStatus": "available",
+    "audioCount": 2,
+    "audioFolderUrl": "https://drive.google.com/drive/folders/1gq9VP_Z7OYwmQ_bvP9kmYQrbXLAe3Kbt"
+  },
+  "rows": {
+    "questions-5.json": []
+  },
+  "sheets": [],
+  "vocals": [
+    {
+      "id": "diagnostic_bacteriologie_p01_vocal_01",
+      "courseId": "diagnostic_bacteriologie",
+      "course": "Diagnostic bactériologique",
+      "number": 1,
+      "title": "Du prélèvement à l’identification bactérienne",
+      "driveId": "1KAlVrTEXONbphM2wypgqnYBqFxoe598L",
+      "mime": "audio/mpeg",
+      "durationSeconds": 392.282,
+      "localAudio": "./assets/audio/v8410/diagnostic_bacteriologie_p01_vocal_01.mp3",
+      "partId": "p01",
+      "partNumber": 1,
+      "release": "8.30.110"
+    },
+    {
+      "id": "diagnostic_bacteriologie_p01_vocal_02",
+      "courseId": "diagnostic_bacteriologie",
+      "course": "Diagnostic bactériologique",
+      "number": 2,
+      "title": "Antibiogramme, biologie moléculaire et sérologie",
+      "driveId": "1MOWUvuafqQIq0SA2FrNt5L5KSnsPxFNR",
+      "mime": "audio/mpeg",
+      "durationSeconds": 393.377,
+      "localAudio": "./assets/audio/v8410/diagnostic_bacteriologie_p01_vocal_02.mp3",
+      "partId": "p01",
+      "partNumber": 2,
+      "release": "8.30.110"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "bacteriemie",
+      "term": "Bactériémie",
+      "theme": "Infection, inflammation et hygiène",
+      "definition": "Présence de bactéries vivantes dans la circulation sanguine.",
+      "distinction": "Sepsis : dysfonction d'organe liée à la réponse à une infection.",
+      "etymologie": "-émie : dans le sang",
+      "courseIds": [
+        "diagnostic_bacteriologie",
+        "physiopathologie_infections",
+        "infections_neuro_meningees"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "bacterie",
+      "term": "Bactérie",
+      "theme": "Virologie et bactériologie",
+      "definition": "Micro-organisme cellulaire procaryote, généralement capable de se multiplier par division.",
+      "distinction": "Un virus ne possède pas de métabolisme cellulaire autonome.",
+      "etymologie": "Du grec baktêrion, « petit bâton » ; terme historique.",
+      "courseIds": [
+        "diagnostic_bacteriologie",
+        "physiopathologie_infections"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "procaryote",
+      "term": "Procaryote",
+      "theme": "Virologie et bactériologie",
+      "definition": "Cellule dépourvue de noyau délimité par une membrane, comme les bactéries.",
+      "distinction": "Une cellule eucaryote possède un noyau membranaire.",
+      "etymologie": "pro- (avant) + cary(o)- (noyau) + -ote (organisme/cellule) ; sans noyau membranaire.",
+      "courseIds": [
+        "diagnostic_bacteriologie",
+        "cellules_tissus"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "cocci",
+      "term": "Cocci",
+      "theme": "Virologie et bactériologie",
+      "definition": "Bactéries de forme globalement sphérique, pouvant être isolées ou regroupées en amas ou en chaînes.",
+      "distinction": "Les bacilles ont une forme allongée en bâtonnet.",
+      "etymologie": "Du grec kokkos, « grain » ; bactéries sphériques.",
+      "courseIds": [
+        "diagnostic_bacteriologie"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "bacille",
+      "term": "Bacille",
+      "theme": "Virologie et bactériologie",
+      "definition": "Bactérie de forme allongée, ressemblant à un bâtonnet.",
+      "distinction": "Un coccus est une bactérie de forme sphérique.",
+      "etymologie": "Du latin bacillus, « petit bâton » ; description de forme.",
+      "courseIds": [
+        "diagnostic_bacteriologie"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "coloration-de-gram",
+      "term": "Coloration de Gram",
+      "theme": "Virologie et bactériologie",
+      "definition": "Technique de coloration différenciant les bactéries selon les propriétés de leur enveloppe cellulaire.",
+      "distinction": "Une culture bactérienne vise à faire croître les micro-organismes.",
+      "etymologie": "Coloration (procédé) + Gram (nom du microbiologiste Hans Christian Gram).",
+      "courseIds": [
+        "diagnostic_bacteriologie"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "antibiogramme",
+      "term": "Antibiogramme",
+      "theme": "Virologie et bactériologie",
+      "definition": "Examen permettant d'évaluer in vitro la sensibilité d'une bactérie à différents antibiotiques.",
+      "distinction": "Une hémoculture recherche des micro-organismes dans un prélèvement sanguin.",
+      "etymologie": "anti- (contre) + bio- (vie) + -gramme (résultat enregistré) ; test de sensibilité.",
+      "courseIds": [
+        "diagnostic_bacteriologie",
+        "physiopathologie_infections"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "pcr",
+      "term": "PCR",
+      "theme": "Virologie et bactériologie",
+      "definition": "Réaction de polymérisation en chaîne amplifiant une séquence d'acide nucléique pour faciliter sa détection ou son analyse.",
+      "distinction": "Une sérologie détecte notamment des anticorps plutôt que de multiplier une séquence cible.",
+      "etymologie": "PCR = polymerase chain reaction, réaction en chaîne par polymérase ; sigle technique, non morphème.",
+      "courseIds": [
+        "diagnostic_virologie",
+        "diagnostic_bacteriologie"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "hemoculture",
+      "term": "Hémoculture",
+      "theme": "Virologie et bactériologie",
+      "definition": "Mise en culture d'un prélèvement sanguin pour rechercher des micro-organismes circulants.",
+      "distinction": "Une numération formule sanguine compte des cellules sanguines ; elle ne cultive pas d'agents infectieux.",
+      "etymologie": "hém(o)- (sang) + culture (mise en croissance).",
+      "courseIds": [
+        "diagnostic_bacteriologie",
+        "physiopathologie_infections"
+      ],
+      "sourceType": "reference_pedagogique"
+    }
+  ]
+}
