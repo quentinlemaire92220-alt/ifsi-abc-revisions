@@ -1,0 +1,66 @@
+{
+  "contract": "ifsi_pdf_template_v3",
+  "courseId": "diagnostic_bacteriologie",
+  "status": "partial",
+  "pedagogicalValidated": false,
+  "artifacts": {
+    "sheet": {
+      "path": "assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf",
+      "templateId": "communication_written_v5.3_2026-10-24",
+      "templateSha256": "223b163f243373c03d87b8e7b8ec8ffd60a06ab883c40dabfa7a7dbbfe4b30cf",
+      "artifactSha256": "3bb893aa693ee52d109850a8485d9eb2073a9ffd292e05e0c01a5e8e1796dab2",
+      "pageCount": 12,
+      "status": "owner_accepted",
+      "method": "agent_all_pages_inspected_owner_publication_accepted",
+      "decision": "explicit_publication_acceptance",
+      "reviewerRole": "agent",
+      "acceptanceBy": "owner",
+      "authorization": "explicit_go_publication",
+      "pagesChecked": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewedAt": "2026-12-24T20:05:47Z",
+      "checks": {
+        "MODEL_COMPARISON": "PASS",
+        "BANDS_AND_TYPOGRAPHY": "PASS",
+        "MARGINS_AND_HIERARCHY": "PASS",
+        "COLOR_AND_BOXES": "PASS",
+        "NO_CLIPPING_OR_OVERLAP": "PASS",
+        "ALL_PAGES_RENDERED_AND_INSPECTED": "PASS",
+        "STRUCTURE_AND_PAGINATION": "PASS"
+      },
+      "privateEvidenceSha256": "528b69656f60e917041c3a322db196e6f6ef5fb9b2dd7d26d50f2329ff89bd03",
+      "ownerApprovalEvidenceSha256": "c658ea16d48af661e7dd05cdc3c18ab7e48eaf5ad28fb4aed783208c5c5842eb"
+    }
+  },
+  "pedagogicalNonRegression": {
+    "contract": "ifsi_pedagogical_non_regression_v149",
+    "sourceInventory": "reviewed",
+    "sourceCoverage": "limited",
+    "inheritanceReview": "compared",
+    "depthReview": "reviewed",
+    "differencesReview": "reviewed",
+    "decision": "scoped_provisional_review_recorded",
+    "sheetSha256": "3bb893aa693ee52d109850a8485d9eb2073a9ffd292e05e0c01a5e8e1796dab2",
+    "privateEvidenceSha256": "528b69656f60e917041c3a322db196e6f6ef5fb9b2dd7d26d50f2329ff89bd03",
+    "reviewedAt": "2026-12-24T20:05:47Z"
+  },
+  "publicationApproval": {
+    "status": "approved",
+    "authorization": "explicit_go_publication",
+    "scope": "revision_sheet_only",
+    "conditionalOn": "tests_pass",
+    "sheetSha256": "3bb893aa693ee52d109850a8485d9eb2073a9ffd292e05e0c01a5e8e1796dab2"
+  }
+}

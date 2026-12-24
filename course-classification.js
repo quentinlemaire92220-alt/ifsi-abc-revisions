@@ -153,6 +153,24 @@
       ? {...r,title:'Recueil de concepts et définitions'} : r);
     return {...registry, courses, ueResources};
   }
+  // The earlier QCM deliveries seal the original sheet lists. Add the two
+  // independently reviewed PDFs to the live catalogue on each pack refresh.
+  function withPublishedSheets(sheets) {
+    const result = sheets.slice();
+    for (const [courseId, label, file, pageCount] of [
+      ['diagnostic_bacteriologie', 'Diagnostic bactériologique', 'B1_Diagnostic_bacteriologique_Fiche_V4.pdf', 12],
+      ['infections_urinaires', 'Infections urinaires', 'B1_Infections_urinaires_Fiche_V4.pdf', 14]
+    ]) {
+      const resourceId = courseId + '_fiche_8525';
+      const url = 'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8525/' + file;
+      if (result.some(s => s.resourceId === resourceId || s.url === url)) continue;
+      result.push({courseId, resourceId, url, title:file, label, ue:'S1 B1', pageCount,
+        displayTitle:label + ' — fiche de révision (' + pageCount + ' pages)',
+        sheetFormat:'hybrid_infographic', primaryRevision:true, sourceStatus:'active',
+        sourceBasis:'official_support', sourceNote:'Fiche personnelle fondée sur le diaporama et le cours oral.'});
+    }
+    return result;
+  }
   function studentSheet(sheet) {
     const id=sourceId(sheet.url);
     const updated=revisions8520[sheet.courseId];
@@ -215,5 +233,5 @@
   function label(code) {
     return titles[code] ? code + ' — ' + titles[code] : code;
   }
-  window.IFSI_COURSE_CLASSIFICATION = {courseCode, sourceCourseCode, sheetCode, label, isActive, courseTitle, studentRegistry, studentSheet};
+  window.IFSI_COURSE_CLASSIFICATION = {courseCode, sourceCourseCode, sheetCode, label, isActive, courseTitle, studentRegistry, studentSheet, withPublishedSheets};
 })();

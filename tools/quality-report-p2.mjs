@@ -202,7 +202,8 @@ async function main(){
  if(get('root'))process.chdir(path.resolve(get('root')));
  const {runtimeDeck}=await import('../tests/flashcards-runtime-fixture.mjs');
  const registry=readJson('course-registry-v741.json'),snapshot=readJson('resource-audit-v821.json');
- const sheets=[1,2,3].flatMap(i=>readJson('sheets-'+i+'.json'));
+ const baseSheets=[1,2,3].flatMap(i=>readJson('sheets-'+i+'.json'));
+ const sheets=presentation().IFSI_COURSE_CLASSIFICATION.withPublishedSheets?.(baseSheets) ?? baseSheets;
  const infographics=readJson('infographics.json'),vocals=readJson('vocals.json');
  const {questions,deck}=await runtimeDeck();
  const atlasCounts={};

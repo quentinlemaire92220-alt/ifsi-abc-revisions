@@ -1,6 +1,6 @@
 {
-  "version": "8.30.224",
-  "build": "8524",
+  "version": "8.30.225",
+  "build": "8525",
   "releasedAt": "2026-12-24",
-  "summary": "En B1, retrouve 60 questions sur le diagnostic bactériologique et 60 sur les infections urinaires. Chaque série est aussi disponible en PDF avec ses corrigés argumentés."
+  "summary": "Deux fiches illustrées en B1 pour réviser le diagnostic bactériologique et les infections urinaires. Retrouve les schémas, les pièges QCM et le lexique dans chaque PDF."
 }

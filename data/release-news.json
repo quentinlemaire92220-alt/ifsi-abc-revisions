@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8525Change",
+    "date": "2026-12-24",
+    "title": "V8.30.225 — Deux fiches illustrées en B1",
+    "copy": "Deux fiches illustrées en B1 pour réviser le diagnostic bactériologique et les infections urinaires. Retrouve les schémas, les pièges QCM et le lexique dans chaque PDF.",
+    "type": "resource",
+    "badges": [
+      "B1",
+      "Fiches"
+    ]
+  },
+  {
     "id": "v8524Change",
     "date": "2026-12-24",
     "title": "V8.30.224 — 120 QCM en B1",
