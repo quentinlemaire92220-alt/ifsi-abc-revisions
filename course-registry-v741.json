@@ -1,5 +1,5 @@
 {
-  "version": "8.30.223",
+  "version": "8.30.224",
   "courses": [
     {
       "id": "biomolecules",
@@ -944,7 +944,15 @@
       ],
       "audioStatus": "available",
       "audioCount": 2,
-      "audioFolderUrl": "https://drive.google.com/drive/folders/1gq9VP_Z7OYwmQ_bvP9kmYQrbXLAe3Kbt"
+      "audioFolderUrl": "https://drive.google.com/drive/folders/1gq9VP_Z7OYwmQ_bvP9kmYQrbXLAe3Kbt",
+      "additionalDocuments": [
+        {
+          "label": "60 QCM corrigés – Diagnostic bactériologique",
+          "type": "qcm",
+          "url": "https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf",
+          "questionCount": 60
+        }
+      ]
     },
     {
       "id": "infections_urinaires",
@@ -958,7 +966,15 @@
       "officialSupportUrl": "https://drive.google.com/file/d/1mbcVcVfbQxXTnp2soNM1pbsJk7HoJLPP/view",
       "audioCount": 3,
       "audioStatus": "available",
-      "audioFolderUrl": "https://drive.google.com/drive/folders/1QT8205cFTkVmz5DTCUrziLUnjM2hOPgX"
+      "audioFolderUrl": "https://drive.google.com/drive/folders/1QT8205cFTkVmz5DTCUrziLUnjM2hOPgX",
+      "additionalDocuments": [
+        {
+          "label": "60 QCM corrigés – Infections urinaires",
+          "type": "qcm",
+          "url": "https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/b1-8524/B1_infections_urinaires_QCM_60.pdf",
+          "questionCount": 60
+        }
+      ]
     },
     {
       "id": "arthrose",

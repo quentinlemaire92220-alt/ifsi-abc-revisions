@@ -17,6 +17,15 @@ for(const r of (manifest.scopedCourseRevisions||[]).filter(r=>!manifest.consolid
  assert.equal(cards.length,expected.flatMap(q=>q.flashcards).length,'Active cards lost or duplicated');
  assert.ok(cards.every(c=>expected.some(q=>q.id===c.qid)),'Historical reserved question leaked into active cards');
  assert.equal(runtime.window.IFSI_VOCAB.countForCourse(r.courseId),additive?baseline.vocabulary.length:r.vocabularyEntryIds.length);
+ if(additive&&r.verbatimCardQuestionIds){
+  for(const id of r.verbatimCardQuestionIds){
+   const q=bank.find(x=>x.id===id),matches=cards.filter(x=>x.qid===id);
+   assert.equal(matches.length,1);
+   assert.equal(matches[0].front,q.question);
+   assert.deepEqual(Array.from(matches[0].answers),[q.choices[q.answers[0]]]);
+   assert.equal(matches[0].explanation,q.explanation);
+  }
+ }
  if(additive){
   for(const [i,q] of expected.entries())for(const key of ['question','choices','answers','explanation','announcedCorrectCount'])
    assert.deepEqual(JSON.parse(JSON.stringify(resource.questions[i][key])),q[key]);

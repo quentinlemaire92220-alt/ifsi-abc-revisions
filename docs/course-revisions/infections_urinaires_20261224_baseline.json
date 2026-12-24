@@ -1,0 +1,159 @@
+{
+  "courseId": "infections_urinaires",
+  "course": {
+    "id": "infections_urinaires",
+    "label": "Infections urinaires",
+    "domain": "B",
+    "ue": "B1",
+    "aliases": [
+      "Infections Urinaires",
+      "Infections urinaires"
+    ],
+    "officialSupportUrl": "https://drive.google.com/file/d/1mbcVcVfbQxXTnp2soNM1pbsJk7HoJLPP/view",
+    "audioCount": 3,
+    "audioStatus": "available",
+    "audioFolderUrl": "https://drive.google.com/drive/folders/1QT8205cFTkVmz5DTCUrziLUnjM2hOPgX"
+  },
+  "rows": {
+    "questions-5.json": []
+  },
+  "sheets": [],
+  "vocals": [
+    {
+      "id": "infections_urinaires_2026_01",
+      "courseId": "infections_urinaires",
+      "course": "Infections urinaires",
+      "number": 1,
+      "title": "Agents, physiopathologie et facteurs de risque",
+      "driveId": "1FeVC3kCUcCbdAOX8HN4nMAMDWNEahpWY",
+      "mime": "audio/mpeg",
+      "durationSeconds": 417.12
+    },
+    {
+      "id": "infections_urinaires_2026_02",
+      "courseId": "infections_urinaires",
+      "course": "Infections urinaires",
+      "number": 2,
+      "title": "Signes cliniques, cystites, pyélonéphrites et diagnostic",
+      "driveId": "1kehTUXvrM7EoSJGpoBpjBKrozC-F4mfL",
+      "mime": "audio/mpeg",
+      "durationSeconds": 407.42
+    },
+    {
+      "id": "infections_urinaires_2026_03",
+      "courseId": "infections_urinaires",
+      "course": "Infections urinaires",
+      "number": 3,
+      "title": "Antibiothérapie, complications et infections sur sonde",
+      "driveId": "1Y0OllDPeFFuJPa7O7xI0rzLwXrvCfx8H",
+      "mime": "audio/mpeg",
+      "durationSeconds": 431.93
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "dysurie",
+      "term": "Dysurie",
+      "theme": "Système urinaire",
+      "definition": "Difficulté à uriner, notamment à déclencher ou maintenir le jet urinaire.",
+      "distinction": "Brûlures mictionnelles : douleur, qui peut exister sans dysurie.",
+      "etymologie": "dys- : difficulté ; -urie : urines",
+      "courseIds": [
+        "systeme_urinaire",
+        "infections_urinaires"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "hematurie",
+      "term": "Hématurie",
+      "theme": "Système urinaire",
+      "definition": "Présence de globules rouges dans les urines.",
+      "distinction": "Hémoglobinurie : présence d'hémoglobine libre dans les urines.",
+      "etymologie": "hémat- : sang ; -urie : urines",
+      "courseIds": [
+        "systeme_urinaire",
+        "infections_urinaires"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "cystite",
+      "term": "Cystite",
+      "theme": "Infections ciblées et dépistage",
+      "definition": "Inflammation de la vessie, souvent liée à une infection bactérienne.",
+      "distinction": "La pyélonéphrite touche le rein et les voies urinaires hautes.",
+      "etymologie": "cyst- : vessie ; -ite : inflammation",
+      "courseIds": [
+        "infections_urinaires"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "pyelonephrite",
+      "term": "Pyélonéphrite",
+      "theme": "Infections ciblées et dépistage",
+      "definition": "Infection bactérienne du rein et des voies excrétrices hautes, pouvant entraîner de la fièvre et une douleur lombaire.",
+      "distinction": "La cystite atteint principalement la vessie.",
+      "etymologie": "pyélo- : bassinet rénal ; néphr- : rein",
+      "courseIds": [
+        "infections_urinaires",
+        "systeme_urinaire"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "morph_nephro",
+      "term": "Néphr(o)-",
+      "theme": "Construction des mots médicaux",
+      "definition": "Élément de terminologie médicale indiquant rein. Exemple : Néphrologie : spécialité médicale consacrée aux reins.",
+      "distinction": "À distinguer de cyst(o)- ; interpréter le terme complet dans son contexte.",
+      "etymologie": "Élément préfixal ou radical : rein.",
+      "courseIds": [
+        "systeme_urinaire",
+        "infections_urinaires"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "morph_urie",
+      "term": "-urie",
+      "theme": "Construction des mots médicaux",
+      "definition": "Élément de terminologie médicale indiquant présence ou quantité d'une substance dans les urines. Exemple : Glycosurie : présence de glucose dans l'urine.",
+      "distinction": "À distinguer de -émie ; interpréter le terme complet dans son contexte.",
+      "etymologie": "Élément suffixal : présence ou quantité d'une substance dans les urines.",
+      "courseIds": [
+        "systeme_urinaire",
+        "infections_urinaires",
+        "homeostasie"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "enrich_anurie",
+      "term": "Anurie",
+      "theme": "Système urinaire",
+      "definition": "Production d'urine presque nulle, nécessitant une évaluation rapide et contextualisée.",
+      "distinction": "À distinguer de l'oligurie, qui correspond à une diminution importante de la diurèse.",
+      "etymologie": "an- (absence) + -urie (urine).",
+      "courseIds": [
+        "systeme_urinaire",
+        "infections_urinaires"
+      ],
+      "sourceType": "reference_pedagogique"
+    },
+    {
+      "id": "enrich_pollakiurie",
+      "term": "Pollakiurie",
+      "theme": "Système urinaire",
+      "definition": "Augmentation de la fréquence des mictions, généralement en petites quantités à chaque fois.",
+      "distinction": "À distinguer de la polyurie, qui concerne le volume total d'urine.",
+      "etymologie": "pollaki- (fréquent) + -urie (urine).",
+      "courseIds": [
+        "infections_urinaires",
+        "systeme_urinaire"
+      ],
+      "sourceType": "reference_pedagogique"
+    }
+  ]
+}
