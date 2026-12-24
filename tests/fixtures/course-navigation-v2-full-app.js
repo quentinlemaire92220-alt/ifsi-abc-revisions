@@ -146,6 +146,13 @@
      for(var activeUrl of course.activeDocumentUrls||[]){
        if(!linksAfter.includes(activeUrl))throw Error('PDF actif inaccessible : '+course.id);
      }
+     if(['diagnostic_bacteriologie','infections_urinaires'].includes(course.id)){
+       const resources=window.IFSI_V741.resourcesForCourse(course.id);
+       const published=resources.sheets.filter(x=>x.resourceId===course.id+'_fiche_8525');
+       if(published.length!==1||!linksAfter.includes(published[0].url))throw Error('Fiche illustrée B1 inaccessible : '+course.id);
+       if(resources.questions.length!==60||!linksAfter.some(url=>url.includes('/b1-8524/')))throw Error('QCM B1 perdus : '+course.id);
+       if(S.filter(x=>x.url===published[0].url).length!==1)throw Error('Doublon dans les fiches : '+course.id);
+     }
      if(course.primarySheetResourceId){
        var primary=window.IFSI_V741.resourcesForCourse(course.id).sheets;
        if(primary.length!==1||primary[0].resourceId!==course.primarySheetResourceId||!linksAfter.includes(primary[0].url))throw Error('Fiche principale inaccessible : '+course.id);

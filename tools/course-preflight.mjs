@@ -9,6 +9,7 @@ if(spawnSync('git',['cat-file','-e',base+'^{commit}']).status!==0)throw Error('B
 process.env.IFSI_BASE_SHA=base;
 const n=process.execPath,py=process.env.IFSI_PYTHON||'python';
 const commands=[
+ ['b1_sheets',n,['tests/b1-sheets-8525.mjs']],
  ['consolidated_course',n,['tests/consolidated-course.mjs']],
  ['consolidated_course_pdf',py,['tests/consolidated-course-pdf.py']],
  ['resource_access',n,['tests/course-resource-access.mjs']],

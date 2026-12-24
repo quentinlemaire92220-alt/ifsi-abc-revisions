@@ -1,6 +1,7 @@
 // Garde-fou public v1.49 : preuve STRUCTURELLE uniquement, sans matrice PLAUD privée.
 // La CI ne peut jamais attester la fidélité sémantique ni signer une approbation humaine.
 import fs from 'node:fs';
+import {pathToFileURL} from 'node:url';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
@@ -14,7 +15,7 @@ const RECEIPT_FIELDS=new Set([
  'sourceInventory','sourceCoverage','inheritanceReview','depthReview',
  'differencesReview','decision'
 ]);
-function verifyReceipt(receipt, delivery, expectedSha, hasHistoricalSheet) {
+export function verifyReceipt(receipt, delivery, expectedSha, hasHistoricalSheet) {
  assert.ok(receipt && typeof receipt==='object' && !Array.isArray(receipt),
   'v1.49 : reçu pédagogique absent (preuves privées interdites dans GitHub)');
  for(const key of Object.keys(receipt))
@@ -151,8 +152,11 @@ function selfTest(){
  assert.equal(verifyReceipt({...r,inheritanceReview:'not_applicable_new_course'},d,H,false),true);
  console.log('PASS v1.49 : tests de contrat (SHA, héritage, profondeur, limites, GO, confidentialité).');
 }
+if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
 if(process.argv.includes('--self-test'))selfTest();
 else {
  const ix=process.argv.indexOf('--base');
  runGate(ix>=0?process.argv[ix+1]:process.env.IFSI_BASE_SHA);
+}
+
 }
