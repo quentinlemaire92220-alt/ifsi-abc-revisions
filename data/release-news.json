@@ -1,5 +1,15 @@
 [
   {
+    "id": "v8528Change",
+    "date": "2026-12-27",
+    "title": "V8.30.228 — Mises à jour automatiques",
+    "copy": "Les mises à jour se téléchargent en arrière-plan. Elles s’appliquent sur l’accueil quand tu as terminé ta séance et fermé les autres onglets IFSI ABC.",
+    "type": "app",
+    "badges": [
+      "Application"
+    ]
+  },
+  {
     "id": "v8527Change",
     "date": "2026-12-27",
     "title": "V8.30.227 — Santé mentale et dictionnaire médical",

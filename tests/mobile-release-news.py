@@ -413,3 +413,7 @@ if __name__ == '__main__':
         if 'const MEDIA_DIGESTS' not in (args.baseline / 'sw.js').read_text():
             check_media_updates(browser, args.baseline.resolve(), candidate, site, damaged=True)
         browser.close()
+
+    # Exercise the new client against a simulated future deployment too.
+    import subprocess, sys
+    subprocess.run([sys.executable, 'tests/automatic-update.py'], check=True)
