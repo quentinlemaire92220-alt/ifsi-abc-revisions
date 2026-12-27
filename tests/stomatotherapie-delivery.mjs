@@ -55,6 +55,16 @@ for(const c of revisions){
 }
 const revisedIds=new Set(revisions.filter(c=>c.deliveryQuestionScope!=='declared_parts').map(c=>c.courseId));
 const newPartIds=new Set(revisions.filter(c=>c.deliveryQuestionScope==='declared_parts').flatMap(c=>c.partDeliveries.flatMap(p=>p.qcmQuestionIds))); 
+const tdApproval=read('docs/pssm-8527.json').publicationApproval;
+assert.equal(tdApproval.status,'approved');
+assert.equal(tdApproval.authorization,'explicit_go_publication');
+assert.equal(tdApproval.scope,'two_td_r2');
+for(const part of ['p01','p02']){
+ const td=questions.filter(q=>q.courseId==='pssm'&&q.partId===part);
+ const ids=Array.from({length:50},(_,i)=>'pssm_'+part+'_q'+String(i+1).padStart(3,'0'));
+ assert.deepEqual(td.map(q=>q.id).sort(),ids);
+ for(const id of ids)newPartIds.add(id);
+}
 const firstReleaseIds=new Set(read('docs/course-deliveries.json').courses.filter(c=>
  c.deliveryMode==='source_limited_first_release'||
  (['first_release','reviewed_written_bundle','official_reviewed_scoped_bundle'].includes(c.deliveryMode)&&c.publicationApproval?.status==='approved'&&c.publicationApproval?.authorization==='explicit_go_publication')||
