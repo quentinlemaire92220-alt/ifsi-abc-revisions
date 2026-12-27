@@ -17,7 +17,7 @@
    var grid=document.getElementById('v74CourseGrid');
    var ui=window.IFSI_COURSE_NAV_UI;
    report.attempts++;
-   if(!v74||!reg||reg.courses.length<55||!grid||grid.querySelectorAll('.v74-domain-group').length<5||!ui||!ui.status().active){
+   if(!v74||!reg||reg.courses.length<55||!grid||grid.querySelectorAll('.v74-domain-group').length<4||!ui||!ui.status().active){
      if(report.attempts<90)return next(checkBoot);
      return fail('Démarrage incomplet : '+JSON.stringify({hasV74:!!v74,courses:reg&&reg.courses.length,groups:grid&&grid.querySelectorAll('.v74-domain-group').length,ui:ui&&ui.status()}));
    }
@@ -322,7 +322,8 @@
      if(document.getElementById('vPlanningNav')||document.getElementById('planningPromo'))throw Error('Planning visible pendant sa mise en pause');
      if(!window.IFSI_PLANNING?.weeks.length)throw Error('Historique du planning indisponible');
      var infection=b.querySelector('[data-course74="Infections cutanées"]');
-     if(infection?.dataset.courseUe!=='B3'||b.querySelector('.v74-subgroup'))throw Error('Le domaine B doit présenter B1, B2, B3 et les infections sous B3');
+     if(infection?.dataset.courseUe!=='B1.3'||!b.querySelector('.v74-subgroup'))throw Error('Infections hors B1.3');
+     if(grid.querySelectorAll('.v74-domain-group').length!==4||!grid.querySelector('[data-outside74]'))throw Error('Catalogue A–D ou accès hors catalogue absent');
      if(b.querySelectorAll('.v74-course-card').length!==n)throw Error('Comptage du domaine B incorrect');
      grid.querySelectorAll('.v74-course-card').forEach(function(card){
        if(!card.querySelector('.mku-thumbnail img.ifsi-course-picture'))throw Error('Cours sans illustration : '+card.dataset.course74);

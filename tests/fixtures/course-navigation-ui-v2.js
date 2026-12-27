@@ -485,6 +485,7 @@
   }
   window.IFSI_COURSE_NAV_UI = {
     version: '2.0', refresh: refresh,
+    prepareDetail: function () { if (initialized && !disabled) applyDetail(); },
     status: function () { return {active: initialized && !disabled, passes: refreshCount}; },
     stop: function () { disabled = true; if (observer) observer.disconnect(); }
   };

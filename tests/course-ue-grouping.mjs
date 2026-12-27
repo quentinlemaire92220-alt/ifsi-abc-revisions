@@ -32,23 +32,26 @@ assert.ok(!courseById.has('pssm'));
 assert.ok(!publicCatalogue.courses.some(c=>/\bTD\s*\d*\b|provisoire|oral à confirmer/i.test(c.label)));
 for(const [id,label] of [
  ['theorie_gestion_symptomes_td','Théorie de gestion des symptômes'],
- ['d1_communication_td1','Communication'],
- ['d1_posture_professionnelle_td2','Posture professionnelle et contexte de soin']
+ ['d1_communication_td1','Communication soignante'],
+ ['d1_posture_professionnelle_td2','Posture professionnelle en situation de soin']
 ]){
  const c=courseById.get(id);
  assert.equal(c.label,label);
  assert.ok(c.aliases.includes(registry.find(item=>item.id===id).label));
 }
-assert.equal(context.window.IFSI_COURSE_CLASSIFICATION.courseCode(courseById.get('calculs_doses_mathematiques')),'B3');
+assert.equal(context.window.IFSI_COURSE_CLASSIFICATION.courseCode(courseById.get('calculs_doses_mathematiques')),'B3.1');
 context.renderCourses74();
 function domainB(){return grid.innerHTML.match(/<section class="v74-domain-group">[\s\S]*?DOMAINE B<\/span>([\s\S]*?)<\/section>/)?.[1];}
 assert.deepEqual([...domainB().matchAll(/class="v74-ue-code">UE ([^<]+)/g)].map(x=>x[1]),['B1','B2','B3']);
-assert.equal((grid.innerHTML.match(/data-course74=/g)||[]).length,registry.length,'Chaque cours une fois');
+assert.equal((grid.innerHTML.match(/data-course74=/g)||[]).length,registry.length-1,'Une ressource hors catalogue');
 const bCount=registry.filter(c=>context.courseMeta74(c.label).domain==='B').length;
-assert.match(domainB(),/data-course-ue="B3"[^>]*data-course74="Calculs de doses/);
-assert.doesNotMatch(domainB(),/v74-subgroup|data-course-ue="B[123]\./);
+assert.match(domainB(),/data-course-ue="B3.1"[^>]*data-course74="Calculs de doses/);
+assert.match(domainB(),/B1.2 — Appareil locomoteur/);
+assert.match(domainB(),/B3.2 — Santé mentale/);
+assert.doesNotMatch(grid.innerHTML,/DOMAINE E/);
+assert.match(grid.innerHTML,/data-outside74="Méthodes de travail/);
 term='infectieuses';context.renderCourses74();
-assert.match(domainB(),/data-course-ue="B3"[^>]*data-course74="Infections cutanées"/);
+assert.match(domainB(),/data-course-ue="B1.3"[^>]*data-course74="Infections cutanées"/);
 assert.doesNotMatch(domainB(),/data-course74="Stomathérapie"/);
 term='';context.renderCourses74();
 assert.match(domainB(),new RegExp(bCount+' cours • '+bCount+' QCM'));
@@ -94,3 +97,50 @@ for(const id of ['competences_psychosociales','methodes_travail_reussite','vacci
   if(c.reviewedDocuments8512==='sheet_qcm')assert.ok(c.qcmPdfUrl.endsWith('A2_Responsabilite_46_QCM.pdf')&&c.qcmPdfQuestionCount===46);
 }
 assert.equal(JSON.stringify(registry),untouched);
+
+// Une même UE principale dans les cours, les fiches et les infographies.
+term='';context.renderCourses74();
+assert.match(grid.innerHTML,/data-course-ue="A2.1"/);
+const classification=context.window.IFSI_COURSE_CLASSIFICATION;
+for(const course of publicCatalogue.courses){
+ const ue=classification.courseCode(course);
+ assert.match(ue,/^[A-E]\d+(?:\.\d+)*$/,course.id);
+ for(const sheet of studentSheets.filter(x=>x.courseId===course.id))
+  assert.equal(classification.sheetCode(sheet),ue,course.id);
+}
+for(const [query,title] of [['A2.1','Droits'],['D1.1','Entretien infirmier'],['C1.1','Offre de soins']]){
+ term=query.toLowerCase();context.renderCourses74();
+ assert.ok(grid.innerHTML.toLowerCase().includes(title.toLowerCase()),query);
+}
+const html=fs.readFileSync('index.html','utf8');
+vm.runInContext(html.slice(html.indexOf('function infoUe(x)'),html.indexOf('function renderInfographics()')),context);
+const infos=JSON.parse(fs.readFileSync('infographics.json'));
+const droit=infos.filter(x=>x.ue==='S1 A2');
+assert.ok(droit.length);
+for(const item of droit)assert.equal(context.catalogUe74(context.catalogueInfoUe(item)),'A2');
+for(const item of infos){
+ const course=courseById.get(item.courseId);
+ if(course)assert.equal(context.catalogueInfoUe(item),classification.courseCode(course),item.title);
+}
+console.log('PASS',publicCatalogue.courses.length,'cours actifs,',droit.length,'infographies A2, recherche détaillée A/C/D');
+
+// Les clés persistées et les titres historiques restent utilisables.
+assert.equal(new Set(publicCatalogue.courses.map(c=>c.label)).size,publicCatalogue.courses.length);
+for(const c of registry.filter(c=>courseById.has(c.id))){
+ const shown=courseById.get(c.id);
+ assert.ok([shown.label,...shown.aliases].includes(c.label),c.id);
+}
+for(const [id,expected] of Object.entries({
+ appareil_locomoteur:'B1.2',systeme_immunitaire:'B1.1',systeme_endocrinien:'B1.1',
+ gestion_stress_professionnel:'B3.2',plaies_pansements:'B3.3',psychometrie:'B2.1.1',
+ determinants_sante:'C1.1',d1_bientraitance:'D1.1',methodes_travail_reussite:'E3'
+}))assert.equal(classification.courseCode(courseById.get(id)),expected,id);
+for(const id of ['physiopathologie_infections','infections_urinaires','infections_neuro_meningees',
+ 'infections_cutanees','infections_pulmonaires_bacteriennes','infections_respiratoires_virales',
+ 'ist_hors_vih','vih_b13_20261027','fievre_retour_voyage_paludisme','diarrhees_infectieuses','hepatites_virales']){
+ assert.equal(classification.courseCode(courseById.get(id)),'B1.3',id);
+ assert.equal(classification.sheetCode({courseId:id,ue:'B3'}),'B1.3',id);
+}
+assert.equal(classification.matchesCode('B1.3','B1'),true);
+assert.equal(classification.matchesCode('B10.1','B1'),false);
+assert.deepEqual([...classification.filterCodes(['B1.3','B1.1','B3.2'])],['B1','B1.1','B1.3','B3','B3.2']);

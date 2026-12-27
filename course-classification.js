@@ -41,43 +41,150 @@
   window.IFSI_QCM_SERIES={distinct:distinctSeries,count:items=>distinctSeries(items,false).length};
 
   const byCourse = new Map();
+  // UE de rattachement et blocs du semestre 1. Les documents historiques conservent leurs codes.
   const groups = {
-    'B1.1': ['biomolecules', 'cellules_tissus', 'genetique', 'homeostasie',
-      'systeme_nerveux', 'systeme_digestif', 'systeme_urinaire', 'systeme_respiratoire',
-      'systeme_cardiovasculaire', 'systeme_reproducteur', 'pharmacologie',
-      'organes_des_sens_b11', 'etapes_de_la_vie'],
-    'B1.3': ['systeme_immunitaire', 'parasites_champignons', 'virus', 'physiopathologie_infections',
-      'diagnostic_bacteriologie', 'diagnostic_virologie', 'infections_urinaires',
-      'infections_pulmonaires_bacteriennes', 'infections_respiratoires_virales',
-      'ist_hors_vih', 'infections_neuro_meningees', 'infections_cutanees', 'prevention_ias_asepsie'],
-    'B2.1.1': ['psychologie_sante', 'psychopathologie', 'psychometrie', 'psychologie_developpement'],
-    'B3.1': ['calculs_doses_mathematiques'],
-    'B3.2.1': ['gestion_stress_professionnel'],
-    'B3.3': ['stomatotherapie', 'plaies_pansements', 'douleur'],
-    'A2.1': ['ethique_infirmiere', 'droits_patients', 'responsabilite_exercice_professionnel'],
-    'D1.1': ['d1_bientraitance', 'd1_relation_soignant_soigne_ecoute_active']
+    "A2.1": [
+      "ethique_infirmiere",
+      "droits_patients",
+      "responsabilite_exercice_professionnel"
+    ],
+    "B1.1": [
+      "niveaux_organisation",
+      "biomolecules",
+      "cellules_tissus",
+      "genetique",
+      "homeostasie",
+      "systeme_nerveux",
+      "systeme_digestif",
+      "systeme_urinaire",
+      "systeme_respiratoire",
+      "systeme_cardiovasculaire",
+      "pharmacologie",
+      "systeme_reproducteur",
+      "organes_des_sens_b11",
+      "etapes_de_la_vie",
+      "systeme_endocrinien",
+      "systeme_immunitaire"
+    ],
+    "B1.2": [
+      "appareil_locomoteur",
+      "traumatologie",
+      "arthrose",
+      "chirurgie_orthopedique",
+      "rhumatismes_inflammatoires",
+      "pathologies_microcristallines_osteoporose"
+    ],
+    "B1.3": [
+      "parasites_champignons",
+      "virus",
+      "physiopathologie_infections",
+      "diagnostic_bacteriologie",
+      "diagnostic_virologie",
+      "infections_urinaires",
+      "infections_pulmonaires_bacteriennes",
+      "infections_respiratoires_virales",
+      "ist_hors_vih",
+      "infections_neuro_meningees",
+      "infections_cutanees",
+      "fievre_retour_voyage_paludisme",
+      "vih_b13_20261027",
+      "hepatites_virales",
+      "diarrhees_infectieuses",
+      "prevention_ias_asepsie"
+    ],
+    "B2.1.1": [
+      "psychologie_sociale",
+      "psychopathologie",
+      "psychometrie",
+      "psychologie_developpement",
+      "psychologie_sante"
+    ],
+    "B3.1": [
+      "calculs_doses_mathematiques"
+    ],
+    "B3.2": [
+      "gestion_stress_professionnel"
+    ],
+    "B3.3": [
+      "douleur",
+      "plaies_pansements",
+      "stomatotherapie"
+    ],
+    "C1.1": [
+      "sante_mondiale_sante_france",
+      "offre_soins_systeme_sante",
+      "determinants_sante",
+      "prevention_promotion_sante"
+    ],
+    "D1.1": [
+      "d1_bientraitance",
+      "d1_relation_soignant_soigne_ecoute_active",
+      "entretien_infirmier"
+    ]
   };
   for (const [code, ids] of Object.entries(groups)) {
     for (const id of ids) byCourse.set(id, code);
   }
   const titles = {
-    'B1.1': 'Bases fondamentales et fonctionnement du corps humain',
-    'B1.3': 'Système immunitaire, pathologies inflammatoires et infectieuses (3i)',
-    'B2.1.1': 'Psychologie'
+    "A2.1": "Éthique, droits et responsabilité",
+    "B1.1": "Bases fondamentales et fonctionnement du corps humain",
+    "B1.2": "Appareil locomoteur",
+    "B1.3": "Système immunitaire, pathologies inflammatoires et infectieuses • 3i",
+    "B2.1.1": "Psychologie",
+    "B3.1": "Mise en œuvre d’une prescription avec calculs de doses",
+    "B3.2": "Santé mentale",
+    "B3.3": "Plaies et pansements",
+    "B3.4": "Prévention et contrôle des infections liées aux soins",
+    "C1.1": "Santé des populations et système de santé",
+    "D1.1": "Relation soignant-soigné"
   };
-  // Public catalogue names. Signed deliveries keep the spelling used at publication.
+  // Premier élément affiché, anciens titres conservés pour la recherche.
   const names = new Map(Object.entries({
-    d1_communication_td1: ['Communication', 'TD communication', 'TD 1 communication', 'Communication (TD 1)'],
-    d1_posture_professionnelle_td2: ['Posture professionnelle et contexte de soin', 'TD posture', 'TD2 posture', 'TD 2 posture', 'Posture professionnelle et contexte de soin (TD 2)'],
-    theorie_gestion_symptomes_td: ['Théorie de gestion des symptômes', 'A1 TD d’application', 'TD application', 'TD3 théorie de gestion des symptômes'],
-    vaccination_prs: ['Vaccination', 'TD vaccination'],
-    entretien_infirmier: ['Entretien infirmier'],
-    fievre_retour_voyage_paludisme: ['Fièvre au retour de voyage et paludisme'],
-    niveaux_organisation: ['Niveaux d’organisation du corps humain'],
-    calculs_doses_mathematiques: ['Calculs de doses et mathématiques'],
-    roles_missions_ide: ['Rôles et missions de l’infirmier', 'Rôles et missions de l’IDE'],
-    vih_b13_20261027: ['Infection par le VIH']
+    "administration_medicamenteuse": ["Administration des médicaments", "Initiation à l’administration médicamenteuse"],
+    "appareil_locomoteur": ["Appareil locomoteur", "Système locomoteur"],
+    "calculs_doses_mathematiques": ["Calculs de doses et mathématiques"],
+    "chirurgie_orthopedique": ["Chirurgie orthopédique et prothèses articulaires", "Chirurgie orthopédique"],
+    "d1_bientraitance": ["Bientraitance", "La bientraitance"],
+    "d1_communication_td1": ["Communication soignante", "Communication", "TD communication", "TD 1 communication", "Communication (TD 1)"],
+    "d1_posture_professionnelle_td2": ["Posture professionnelle en situation de soin", "Posture professionnelle et contexte de soin", "TD posture", "TD2 posture", "TD 2 posture", "Posture professionnelle et contexte de soin (TD 2)"],
+    "diagnostic_bacteriologie": ["Bases du diagnostic bactériologique", "Diagnostic bactériologique"],
+    "diagnostic_virologie": ["Bases du diagnostic virologique", "Diagnostic virologique"],
+    "entretien_infirmier": ["Entretien infirmier"],
+    "etapes_de_la_vie": ["Étapes de la vie", "Les étapes de la vie"],
+    "ethique_infirmiere": ["Éthique infirmière et éthiques du care", "Introduction à l’éthique infirmière"],
+    "fievre_retour_voyage_paludisme": ["Fièvre au retour de voyage et paludisme"],
+    "gestion_stress_professionnel": ["Stress et souffrance au travail", "Gestion du stress, souffrance au travail et analyse des émotions", "Santé mentale", "Gestion du stress et analyse des émotions", "B3.2.1"],
+    "grands_brules": ["Prise en charge des grands brûlés", "Grands brûlés"],
+    "introduction_droit": ["Introduction au droit et aux institutions judiciaires", "Institutions judiciaires et grands principes du droit"],
+    "ist_hors_vih": ["Infections sexuellement transmissibles hors VIH", "IST hors VIH"],
+    "niveaux_organisation": ["Niveaux d’organisation du corps humain"],
+    "offre_soins_systeme_sante": ["Offre de soins et parcours de santé", "Offre de soins et système de santé"],
+    "organes_des_sens_b11": ["Organes des sens", "Les organes des sens"],
+    "organisation_systeme_sante": ["Organisation et financement du système de santé", "Organisation du système de santé"],
+    "parasites_champignons": ["Parasites et champignons", "Parasites & champignons"],
+    "pathologies_microcristallines_osteoporose": ["Rhumatismes microcristallins et ostéoporose", "Pathologies microcristallines et ostéoporose"],
+    "physiopathologie_infections": ["Transmission et physiopathologie des infections", "Physiopathologie des infections"],
+    "plaies_pansements": ["Plaies et pansements", "Plaies et pansements — Partie 1/2"],
+    "prevention_ias_asepsie": ["Asepsie et prévention des infections associées aux soins", "Prévention des IAS et asepsie", "B3.4", "Prévention et contrôle des infections liées aux soins"],
+    "responsabilite_exercice_professionnel": ["Responsabilité infirmière et secret professionnel", "Responsabilité, exercice professionnel, confidentialité et secret professionnel"],
+    "roles_missions_ide": ["Rôles et missions de l’infirmier", "Rôles et missions de l’IDE"],
+    "systeme_immunitaire": ["Système immunitaire et mécanismes de défense", "Système immunitaire"],
+    "theorie_gestion_symptomes_td": ["Théorie de gestion des symptômes", "A1 TD d’application", "TD application", "TD3 théorie de gestion des symptômes"],
+    "vaccination_prs": ["Vaccination et projet régional de santé", "Vaccination", "TD vaccination"],
+    "vih_b13_20261027": ["Infection par le VIH"],
+    "virus": ["Virus et infections virales", "Virus"]
   }));
+  const subtitles = {
+    "administration_medicamenteuse": "Initiation et sécurité du circuit du médicament",
+    "d1_communication_td1": "TD 1",
+    "d1_posture_professionnelle_td2": "TD 2",
+    "gestion_stress_professionnel": "Gestion du stress et analyse des émotions",
+    "ist_hors_vih": "IST hors VIH",
+    "plaies_pansements": "Partie 1 sur 2",
+    "prevention_ias_asepsie": "IAS, hygiène des mains et exposition au sang",
+    "responsabilite_exercice_professionnel": "Exercice professionnel et confidentialité",
+    "vaccination_prs": "Travail PRS"
+  };
   const isActive = id => id !== 'pssm';
   const courseTitle = id => names.get(id)?.[0];
   // N’utiliser que les copies déjà publiées et de même empreinte.
@@ -205,33 +312,31 @@
       .trim().replace(/^([A-E])\.(?=\d)/, '$1');
     return /^[A-E][1-9]\d*(?:\.\d+)*$/.test(code) ? code : '';
   }
-  // Classement du catalogue étudiant. Les codes des supports restent disponibles à la recherche.
-  const infectiousPathologies = new Set([
-    'physiopathologie_infections', 'infections_urinaires', 'infections_neuro_meningees',
-    'infections_cutanees', 'infections_pulmonaires_bacteriennes', 'infections_respiratoires_virales',
-    'ist_hors_vih', 'vih_b13_20261027', 'fievre_retour_voyage_paludisme',
-    'diarrhees_infectieuses', 'hepatites_virales'
-  ]);
-  function catalogueCode(code, courseId) {
-    if (infectiousPathologies.has(courseId)) return 'B3';
-    return /^B[123](?:\.|$)/.test(code) ? code.split('.')[0] : code;
-  }
   function sourceCourseCode(course) {
-    return byCourse.get(course?.id) || normalize(course?.ue);
+    return normalize(course?.ue);
   }
   function courseCode(course) {
-    return catalogueCode(sourceCourseCode(course), course?.id);
+    return byCourse.get(course?.id) || sourceCourseCode(course);
+  }
+  function sourceSheetCode(sheet) {
+    return normalize(sheet.ue);
   }
   function sheetCode(sheet) {
-    const registry = window.IFSI_V741?.getRegistry?.();
-    const registered = registry?.courses?.find(c => c.id === sheet.courseId);
-    const code = byCourse.get(sheet.courseId) || sourceCourseCode(registered);
-    const source = normalize(sheet.ue);
-    const detail = source && code && source.startsWith(code + '.') ? source : code || source;
-    return catalogueCode(detail, sheet.courseId);
+    const registered = window.IFSI_V741?.getRegistry?.()?.courses?.find(c => c.id === sheet.courseId);
+    return byCourse.get(sheet.courseId) || courseCode(registered) || sourceSheetCode(sheet);
+  }
+  function courseSearch(id) {
+    return [...(names.get(id)||[]), subtitles[id], label(byCourse.get(id))].filter(Boolean).join(' ');
+  }
+  function filterCodes(codes) {
+    return [...new Set(codes.flatMap(code=>[code.split('.')[0],code]))]
+      .sort((a,b)=>a.localeCompare(b,'fr',{numeric:true}));
+  }
+  function matchesCode(code, selected) {
+    return code===selected || code.startsWith(selected+'.');
   }
   function label(code) {
     return titles[code] ? code + ' — ' + titles[code] : code;
   }
-  window.IFSI_COURSE_CLASSIFICATION = {courseCode, sourceCourseCode, sheetCode, label, isActive, courseTitle, studentRegistry, studentSheet, withPublishedSheets};
+  window.IFSI_COURSE_CLASSIFICATION = {filterCodes, matchesCode, courseSearch, subtitle:id=>subtitles[id], courseCode, sourceCourseCode, sourceSheetCode, sheetCode, label, isActive, courseTitle, studentRegistry, studentSheet, withPublishedSheets};
 })();
