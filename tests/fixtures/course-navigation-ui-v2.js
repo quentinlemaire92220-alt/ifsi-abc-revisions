@@ -489,6 +489,7 @@
       if (!initialized || disabled) return;
       applyDetail();
       applyIcons(document.getElementById("v74CourseDetail"));
+      window.IFSI_COURSE_COMPACT?.prepareDetail?.();
     },
     status: function () { return {active: initialized && !disabled, passes: refreshCount}; },
     stop: function () { disabled = true; if (observer) observer.disconnect(); }
@@ -669,7 +670,7 @@
     });
   }
   // Même passe que la V2, observateurs suspendus : aucun second cycle de mutations.
-  window.IFSI_COURSE_COMPACT = {apply: function () {
+  window.IFSI_COURSE_COMPACT = {prepareDetail: detail, apply: function () {
     if (!sheet.isConnected) document.head.appendChild(sheet);
     detail();
     catalog();
