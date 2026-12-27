@@ -1,6 +1,6 @@
 {
-  "version": "8.30.227",
-  "build": "8527",
+  "version": "8.30.228",
+  "build": "8528",
   "releasedAt": "2026-12-27",
-  "summary": "Deux TD de santé mentale en B3.2 avec fiches, QCM et flashcards. Le dictionnaire regroupe les termes par ordre alphabétique et conserve les définitions de chaque cours."
+  "summary": "Les mises à jour se téléchargent en arrière-plan. Elles s’appliquent sur l’accueil quand tu as terminé ta séance et fermé les autres onglets IFSI ABC."
 }

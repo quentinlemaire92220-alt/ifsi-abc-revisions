@@ -70,7 +70,7 @@ function addSection(){if($('settings87'))return;const app=document.querySelector
   <button id="v87Update" class="btn primary full" type="button">↻ Vérifier les mises à jour</button>
   <div id="v87UpdateStatus" class="v87-mini-status" role="status">Vérification de version à l’ouverture.</div>
   <details class="v87-expand"><summary>Maintenance et autres actions</summary>
-    <div class="v87-actions"><button id="v87ForceUpdate" class="btn outline" type="button">⚡ Forcer la mise à jour</button><button id="v87Reload" class="btn outline" type="button">⟳ Recharger l’application</button><button id="v87Improve" class="btn outline" type="button">💡 Proposer une amélioration</button></div>
+    <div class="v87-actions"><button id="v87ForceUpdate" class="btn outline" type="button">Relancer la vérification</button><button id="v87Reload" class="btn outline" type="button">⟳ Recharger l’application</button><button id="v87Improve" class="btn outline" type="button">💡 Proposer une amélioration</button></div>
   </details>
  </div>
  <div class="v87-card"><h3>🗂️ Gestion pédagogique</h3>
@@ -175,10 +175,8 @@ async function versionLog() {
    box.querySelector('button').onclick=versionLog;
  }
 }
-async function remoteMeta(){const r=await fetch('./build-meta.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('version');return r.json()}
-async function refreshVersionState(){try{const m=await remoteMeta();if($('v87Server'))$('v87Server').textContent='V'+(m.version||'?');if($('v87Build'))$('v87Build').textContent=m.build||'?';if($('v87Installed'))$('v87Installed').textContent='V'+(window.IFSI_APP_VERSION||V);if($('v87UpdateStatus'))$('v87UpdateStatus').textContent=(m.version===(window.IFSI_APP_VERSION||V))?'Application synchronisée avec le serveur.':'Une version plus récente est disponible.';return m}catch{if($('v87UpdateStatus'))$('v87UpdateStatus').textContent='Impossible de lire la version serveur.';return null}}
-async function updateWorker(){const reg=await navigator.serviceWorker?.getRegistration?.();if(reg)await reg.update();return reg}
-async function forceUpdate(){const b=$('v87ForceUpdate');if(b){b.disabled=true;b.textContent='Nettoyage…'}try{await updateWorker();if(window.caches){const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('ifsi-abc-')).map(k=>caches.delete(k)))}const reg=await navigator.serviceWorker?.getRegistration?.();if(reg?.waiting)reg.waiting.postMessage?.({type:'SKIP_WAITING'});if($('v87UpdateStatus'))$('v87UpdateStatus').textContent='Cache applicatif nettoyé • rechargement…';setTimeout(()=>location.replace(location.pathname+'?refresh='+Date.now()),350)}catch{if(b){b.disabled=false;b.textContent='⚡ Forcer la mise à jour'}if($('v87UpdateStatus'))$('v87UpdateStatus').textContent='Mise à jour forcée impossible.'}}
+function refreshVersionState(){window.IFSI_VERSION_UI?.restore()}
+function forceUpdate(){return window.IFSI_VERSION_UI.apply()}
 function latestResourceAnnouncement(){
  const x=window.IFSI_CHANGELOG?.latestResource;if(!x)return '';
  const label=String(x.title||'Nouvelle ressource').replace(/^V\d+\.\d+(?:\.\d+)?\s*[—-]\s*/,'').trim();
@@ -209,7 +207,7 @@ function bind(){
  $('v87Followup').onclick=()=>window.IFSI_COURSE_FOLLOWUP?.show?.();
  $('v87AuditOpen').onclick=()=>{const panel=$('v821AuditCard');if(!panel)return alert('Le contrôle qualité est indisponible.');panel.open=true;panel.scrollIntoView({block:'start',behavior:'smooth'})};
  $('v87LogDisclosure').addEventListener('toggle',e=>{if(e.target.open)versionLog()});
- $('v87Update').onclick=async()=>{const b=$('v87Update');b.textContent='Vérification…';try{const remote=await refreshVersionState();await updateWorker();const installed=window.IFSI_APP_VERSION||V;if(remote?.version&&remote.version!==installed){b.textContent=`V${remote.version} disponible`;if($('v87UpdateStatus'))$('v87UpdateStatus').textContent='Nouvelle version détectée. Utilise « Forcer la mise à jour » si le rechargement ne suffit pas.'}else b.textContent='À jour ✓'}catch{b.textContent='Réessayer'}setTimeout(()=>{if(b.textContent==='À jour ✓')b.textContent='↻ Vérifier les mises à jour'},1800)};
+ $('v87Update').onclick=()=>window.IFSI_VERSION_UI.checkUpdate({manual:true});
  $('v87ForceUpdate').onclick=forceUpdate;
  $('v87Reload').onclick=()=>location.reload();
  $('v87Improve').onclick=()=>{const b=$('v72SuggestBtn')||[...document.querySelectorAll('button')].find(x=>x.id!=='v87Improve'&&x.id!=='v86Improve'&&/Proposer une amélioration/i.test(x.textContent));if(b)b.click();else alert('Le formulaire d’amélioration est indisponible pour le moment.')};
