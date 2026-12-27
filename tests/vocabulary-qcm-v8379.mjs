@@ -18,20 +18,23 @@ assert.equal(qs.length,glossary.entries.filter(t=>!t.qcmQuestionId).reduce((n,t)
 assert.equal(new Set(qs.map(q=>q.id)).size,qs.length);
 for(const q of qs){
  assert.equal(q.theme,'Vocabulaire');assert.equal(q.difficulty,'easy');
- assert.equal(q.choices.length,4);assert.equal(new Set(q.choices).size,4);
+ const size=q.courseId==='appareil_locomoteur'?5:4;
+ assert.equal(q.choices.length,size);assert.equal(new Set(q.choices).size,size);
  assert.equal(q.answers.length,1);assert.ok(q.explanation.includes(q.choices[q.answers[0]]));
  assert.equal(q.course,registry.courses.find(c=>c.id===q.courseId).label);
 }
-const distributions=new Map(),totals=[0,0,0,0];
+const distributions=new Map(),totals=new Map();
 for(const q of qs){
- const slot=q.answers[0];totals[slot]++;
- if(!distributions.has(q.courseId))distributions.set(q.courseId,[0,0,0,0]);
+ const slot=q.answers[0],n=q.choices.length;
+ if(!totals.has(n))totals.set(n,Array(n).fill(0));
+ totals.get(n)[slot]++;
+ if(!distributions.has(q.courseId))distributions.set(q.courseId,Array(n).fill(0));
  distributions.get(q.courseId)[slot]++;
- const selected={[q.id]:[0,2]};
+ const selected={[q.id]:[0,2,n-1]};
  const stored=window.IFSI_VOCAB.examAnswerIndices(selected,[q],true);
  assert.deepEqual(Array.from(window.IFSI_VOCAB.examAnswerIndices(stored,[q],false)[q.id]),selected[q.id]);
 }
-for(const counts of [totals,...distributions.values()])assert.ok(Math.max(...counts)-Math.min(...counts)<=1);
+for(const counts of [...totals.values(),...distributions.values()])assert.ok(Math.max(...counts)-Math.min(...counts)<=1);
 // Both async arrival orders and retries must keep vocabulary and classic questions once.
 const source=read('index.html');
 vm.runInContext(source.slice(source.indexOf('function announceQcmLoad'),source.indexOf('async function loadQcmData')),context);

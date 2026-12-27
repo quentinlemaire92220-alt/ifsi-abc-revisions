@@ -484,6 +484,7 @@
     }
   }
   window.IFSI_COURSE_NAV_UI = {
+    domains: DOMAIN, units: UE,
     version: '2.0', refresh: refresh,
     prepareDetail: function () {
       if (!initialized || disabled) return;

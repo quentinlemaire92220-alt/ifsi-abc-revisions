@@ -45,6 +45,41 @@
         "scope": "qcm_supplement",
         "approvedAt": "2026-10-15T17:17:00Z"
       }
+    },
+    {
+      "id": "annales-2020-2023-b1-01",
+      "pack": "qextra-64.txt",
+      "sourceKind": "annales_2020_2023",
+      "sourceCaption": "Entraînement inspiré des annales 2020–2023",
+      "courseIds": [
+        "appareil_locomoteur",
+        "biomolecules",
+        "cellules_tissus",
+        "systeme_digestif",
+        "systeme_respiratoire",
+        "systeme_urinaire"
+      ],
+      "questionIds": [
+        "ann20_23_biomolecules_056",
+        "ann20_23_biomolecules_079",
+        "ann20_23_biomolecules_080",
+        "ann20_23_cellules_021",
+        "ann20_23_v820_digest1_007",
+        "ann20_23_urinaire_013",
+        "ann20_23_resp_014",
+        "ann20_23_v820_loco_033",
+        "ann20_23_v820_loco_008",
+        "ann20_23_v820_loco_035"
+      ],
+      "questionCount": 10,
+      "flashcardCount": 10,
+      "gitBlobSha": "a8e2ff882a97f597eceb33322288613139db5888",
+      "publicationApproval": {
+        "status": "approved",
+        "authorization": "explicit_go_publication",
+        "scope": "qcm_supplement",
+        "approvedAt": "2026-12-27"
+      }
     }
   ]
 }

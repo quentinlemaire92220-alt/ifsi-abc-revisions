@@ -166,6 +166,12 @@ function questions(){
  questionRegistry=currentRegistry;questionData=data;
  return questionCache=balanceAnswerPositions(data.filter(term=>!term.qcmQuestionId).flatMap(term=>term.courseIds.filter(courseId=>!term.qcmQuestionIdsByCourse?.[courseId]).map(courseId=>{
  const q=makeQuestion(term,forCourse(courseId));
+ // Append after mixing to preserve all four historical exam storage indices.
+ if(courseId==='appareil_locomoteur'&&q.options.length===4){
+  const used=new Set(q.options.map(x=>x.term.trim().toLocaleLowerCase('fr')));
+  const extra=mix(forCourse(courseId),term.id+':fifth').find(x=>!used.has(x.term.trim().toLocaleLowerCase('fr')));
+  if(extra)q.options.push(extra);
+ }
  return {id:'vocab_'+courseId+'_'+term.id,courseId,course:courseName(courseId),theme:'Vocabulaire',difficulty:'easy',kind:'Vocabulaire',vocabularyTermId:term.id,
  question:vocabPrompt(term,courseId),
  choices:q.options.map(x=>x.term),answers:[q.answer],explanation:term.term+' : '+term.definition+(term.distinction?' À distinguer : '+term.distinction:''),officialSupport:false,sourceType:term.sourceType};

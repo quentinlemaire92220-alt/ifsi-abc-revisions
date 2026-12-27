@@ -54,3 +54,22 @@ const previous=new Map(),prevId=new Set();
 for(const q of base){if(!q||!q.id)continue;prevId.add(q.id);const key=normalize(q.question);if(key)previous.set(key,q.id);}
 for(const q of pack){assert.ok(!prevId.has(q.id),'ID en conflit dans la banque actuelle : '+q.id);assert.ok(!previous.has(normalize(q.question)),'Question déjà présente : '+q.id)}
 console.log('✅ Annales 2025 : '+pack.length+' QCM, '+pack.reduce((n,q)=>n+q.flashcards.length,0)+' flashcards, 5 cours ; validations, cache, release et doublons exacts contrôlés.');
+
+// Le lot B1 de 2020–2023 a sa propre provenance et son propre accord.
+const b1=supplements.find(s=>s.pack==='qextra-64.txt');
+const payload=read(b1.pack),bankB1=JSON.parse(payload);
+assert.equal(b1.gitBlobSha,createHash('sha1').update('blob '+Buffer.byteLength(payload)+'\0'+payload).digest('hex'));
+assert.deepEqual(b1.questionIds,bankB1.map(q=>q.id));
+assert.deepEqual(b1.courseIds,[...new Set(bankB1.map(q=>q.courseId))].sort());
+assert.equal(b1.questionCount,10);
+assert.equal(bankB1.length,10);
+assert.equal(b1.publicationApproval.authorization,'explicit_go_publication');
+assert.equal(b1.publicationApproval.scope,'qcm_supplement');
+assert.equal(b1.publicationApproval.status,'approved');
+for(const q of bankB1){
+ assert.equal(q.sourceKind,'annales_2020_2023');
+ assert(q.sourceOriginalId&&q.editedFromOriginal&&q.releaseApproved&&q.distractorFeedbackVerified);
+ assert.equal(q.reviewState,'validated');
+ assert.equal(q.choiceFeedback.length,5);
+ assert(q.choiceFeedback.every((f,k)=>f[q.answers.includes(k)?'missed':'incorrect']?.length>15));
+}

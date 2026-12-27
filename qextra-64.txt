@@ -1,0 +1,575 @@
+[
+  {
+    "id": "ann20_23_biomolecules_056",
+    "courseId": "biomolecules",
+    "course": "Biomolécules",
+    "ue": "B1",
+    "subUE": "B1.1",
+    "theme": "Phospholipides",
+    "difficulty": "medium",
+    "question": "On assemble un glycérophospholipide membranaire. Quels éléments faut-il associer dans le modèle à deux chaînes ?",
+    "choices": [
+      "Deux acides gras",
+      "Deux molécules de glycérol",
+      "Un groupement phosphate chargé",
+      "Une chaîne d’acides aminés",
+      "Une molécule de glycérol"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Un seul glycérol porte les deux chaînes d’acides gras et le groupement contenant le phosphate. La chaîne d’acides aminés correspond à une structure peptidique.",
+    "flashcards": [
+      {
+        "front": "Quel élément porte les deux chaînes grasses ?",
+        "answers": [
+          "Le glycérol."
+        ],
+        "explanation": "Un seul glycérol porte les deux chaînes d’acides gras et le groupement contenant le phosphate. La chaîne d’acides aminés correspond à une structure peptidique."
+      }
+    ],
+    "sourceKind": "annales_2020_2023",
+    "sourceCaption": "Entraînement inspiré des annales 2020–2023",
+    "number": 1,
+    "sourceOriginalId": "2.1 · 2021 et 2022 · Q16",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "missed": "Les deux chaînes sont des acides gras."
+      },
+      {
+        "incorrect": "Un seul glycérol sert de support aux deux chaînes."
+      },
+      {
+        "missed": "Le phosphate est le groupement chargé du modèle."
+      },
+      {
+        "incorrect": "Une chaîne d’acides aminés caractérise un peptide."
+      },
+      {
+        "missed": "Le glycérol relie les constituants du modèle."
+      }
+    ]
+  },
+  {
+    "id": "ann20_23_biomolecules_079",
+    "courseId": "biomolecules",
+    "course": "Biomolécules",
+    "ue": "B1",
+    "subUE": "B1.1",
+    "theme": "Enzymes",
+    "difficulty": "medium",
+    "question": "Dans le modèle clé-serrure, quelles associations décrivent la reconnaissance du substrat ?",
+    "choices": [
+      "Clé et enzyme entière",
+      "Clé et substrat",
+      "Serrure et substrat",
+      "Trou de la serrure et site actif",
+      "Site actif et totalité de l’enzyme"
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Le substrat joue le rôle de la clé. Le site actif est la région complémentaire de l’enzyme où il se fixe, comme la clé dans le trou de la serrure.",
+    "flashcards": [
+      {
+        "front": "À quoi correspond le trou de la serrure ?",
+        "answers": [
+          "Au site actif de l’enzyme."
+        ],
+        "explanation": "Le substrat joue le rôle de la clé. Le site actif est la région complémentaire de l’enzyme où il se fixe, comme la clé dans le trou de la serrure."
+      }
+    ],
+    "sourceKind": "annales_2020_2023",
+    "sourceCaption": "Entraînement inspiré des annales 2020–2023",
+    "number": 2,
+    "sourceOriginalId": "2.1 · 2021 à 2023 · Q19",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "La clé représente le substrat, pas l’enzyme entière."
+      },
+      {
+        "missed": "La forme du substrat permet sa reconnaissance par le site actif."
+      },
+      {
+        "incorrect": "Le substrat entre dans la serrure comme une clé."
+      },
+      {
+        "missed": "Le site actif est la région complémentaire du substrat."
+      },
+      {
+        "incorrect": "Le site actif est une partie de l’enzyme."
+      }
+    ]
+  },
+  {
+    "id": "ann20_23_biomolecules_080",
+    "courseId": "biomolecules",
+    "course": "Biomolécules",
+    "ue": "B1",
+    "subUE": "B1.1",
+    "theme": "Enzymes",
+    "difficulty": "hard",
+    "question": "Dans une réaction catalysée par une enzyme, quelles observations sont compatibles avec la catalyse ?",
+    "choices": [
+      "La réaction atteint plus vite son équilibre.",
+      "L’enzyme déplace à elle seule l’équilibre.",
+      "Le pH ne peut pas modifier la vitesse.",
+      "La température est sans effet sur la vitesse.",
+      "La vitesse peut varier avec le pH."
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "L’enzyme accélère la réaction sans déplacer son équilibre. Une variation du pH ou de la température peut modifier la vitesse.",
+    "flashcards": [
+      {
+        "front": "La catalyse modifie-t-elle la position de l’équilibre ?",
+        "answers": [
+          "Non, elle modifie la vitesse de réaction."
+        ],
+        "explanation": "L’enzyme accélère la réaction sans déplacer son équilibre. Une variation du pH ou de la température peut modifier la vitesse."
+      }
+    ],
+    "sourceKind": "annales_2020_2023",
+    "sourceCaption": "Entraînement inspiré des annales 2020–2023",
+    "number": 3,
+    "sourceOriginalId": "2.1 · 2021 à 2023 · Q19",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "missed": "La catalyse accélère la réaction."
+      },
+      {
+        "incorrect": "L’équilibre reste le même en présence du catalyseur."
+      },
+      {
+        "incorrect": "Le pH peut modifier l’activité enzymatique."
+      },
+      {
+        "incorrect": "La température peut modifier la vitesse de réaction."
+      },
+      {
+        "missed": "Le pH fait partie des facteurs qui modifient la vitesse."
+      }
+    ]
+  },
+  {
+    "id": "ann20_23_cellules_021",
+    "courseId": "cellules_tissus",
+    "course": "Cellules et tissus",
+    "ue": "B1",
+    "subUE": "B1.1",
+    "theme": "Organites",
+    "difficulty": "medium",
+    "question": "Quelles observations permettent de distinguer la mitochondrie de l’appareil de Golgi ?",
+    "choices": [
+      "La mitochondrie est une pile de sacs aplatis.",
+      "Le Golgi est le siège de la respiration cellulaire.",
+      "La mitochondrie possède une double membrane.",
+      "La mitochondrie participe à la production d’ATP.",
+      "Le Golgi se présente comme un empilement de sacs aplatis."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "La respiration cellulaire et la production d’ATP sont associées à la mitochondrie, limitée par deux membranes. Les sacs aplatis caractérisent le Golgi.",
+    "flashcards": [
+      {
+        "front": "Quel organite associe double membrane et respiration cellulaire ?",
+        "answers": [
+          "La mitochondrie."
+        ],
+        "explanation": "La respiration cellulaire et la production d’ATP sont associées à la mitochondrie, limitée par deux membranes. Les sacs aplatis caractérisent le Golgi."
+      }
+    ],
+    "sourceKind": "annales_2020_2023",
+    "sourceCaption": "Entraînement inspiré des annales 2020–2023",
+    "number": 4,
+    "sourceOriginalId": "2.1 · 2021 et 2022 · Q31",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "Les sacs aplatis caractérisent le Golgi."
+      },
+      {
+        "incorrect": "La respiration cellulaire est associée à la mitochondrie."
+      },
+      {
+        "missed": "Deux membranes délimitent la mitochondrie."
+      },
+      {
+        "missed": "La production d’ATP accompagne la respiration cellulaire."
+      },
+      {
+        "missed": "Le Golgi est formé de sacs aplatis empilés."
+      }
+    ]
+  },
+  {
+    "id": "ann20_23_v820_digest1_007",
+    "courseId": "systeme_digestif",
+    "course": "Système digestif",
+    "ue": "B1",
+    "subUE": "B1.1",
+    "theme": "Pharynx",
+    "difficulty": "easy",
+    "question": "Dans quel ordre rencontre-t-on les étages du pharynx en allant du haut vers le bas ?",
+    "choices": [
+      "Oropharynx, nasopharynx, laryngopharynx",
+      "Laryngopharynx, oropharynx, nasopharynx",
+      "Nasopharynx, oropharynx, laryngopharynx",
+      "Nasopharynx, laryngopharynx, oropharynx",
+      "Oropharynx, laryngopharynx, nasopharynx"
+    ],
+    "answers": [
+      2
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "Le nasopharynx est supérieur. L’oropharynx est intermédiaire et le laryngopharynx est la partie inférieure qui communique avec l’œsophage.",
+    "flashcards": [
+      {
+        "front": "Quel étage du pharynx est intermédiaire ?",
+        "answers": [
+          "L’oropharynx."
+        ],
+        "explanation": "Le nasopharynx est supérieur. L’oropharynx est intermédiaire et le laryngopharynx est la partie inférieure qui communique avec l’œsophage."
+      }
+    ],
+    "sourceKind": "annales_2020_2023",
+    "sourceCaption": "Entraînement inspiré des annales 2020–2023",
+    "number": 5,
+    "sourceOriginalId": "2.2 · 2023 · Q32",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "Le nasopharynx se trouve au-dessus de l’oropharynx."
+      },
+      {
+        "incorrect": "Cet ordre va du bas vers le haut."
+      },
+      {
+        "missed": "L’oropharynx se situe entre les deux autres étages."
+      },
+      {
+        "incorrect": "Le laryngopharynx vient après l’oropharynx."
+      },
+      {
+        "incorrect": "Le nasopharynx occupe la position supérieure."
+      }
+    ]
+  },
+  {
+    "id": "ann20_23_urinaire_013",
+    "courseId": "systeme_urinaire",
+    "course": "Système urinaire",
+    "ue": "B1",
+    "subUE": "B1.1",
+    "theme": "Néphron",
+    "difficulty": "hard",
+    "question": "Quelles relations entre les structures du néphron sont exactes ?",
+    "choices": [
+      "Le glomérule appartient au corpuscule rénal.",
+      "Le tube distal précède le tube proximal.",
+      "La capsule de Bowman entoure le glomérule.",
+      "L’anse de Henlé est située après le tube distal.",
+      "Le tube proximal précède l’anse de Henlé."
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Le corpuscule comprend le glomérule et la capsule de Bowman. Le filtrat parcourt ensuite le tube proximal, l’anse de Henlé puis le tube distal.",
+    "flashcards": [
+      {
+        "front": "Quel segment relie les tubes proximal et distal ?",
+        "answers": [
+          "L’anse de Henlé."
+        ],
+        "explanation": "Le corpuscule comprend le glomérule et la capsule de Bowman. Le filtrat parcourt ensuite le tube proximal, l’anse de Henlé puis le tube distal."
+      }
+    ],
+    "sourceKind": "annales_2020_2023",
+    "sourceCaption": "Entraînement inspiré des annales 2020–2023",
+    "number": 6,
+    "sourceOriginalId": "2.2 · 2023 · Q42",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "missed": "Le corpuscule inclut le glomérule et sa capsule."
+      },
+      {
+        "incorrect": "Le tube proximal précède le tube distal."
+      },
+      {
+        "missed": "La capsule de Bowman entoure les capillaires du glomérule."
+      },
+      {
+        "incorrect": "L’anse précède le tube distal."
+      },
+      {
+        "missed": "Le filtrat quitte le tube proximal en direction de l’anse."
+      }
+    ]
+  },
+  {
+    "id": "ann20_23_resp_014",
+    "courseId": "systeme_respiratoire",
+    "course": "Système respiratoire",
+    "ue": "B1",
+    "subUE": "B1.1",
+    "theme": "Échanges gazeux",
+    "difficulty": "medium",
+    "question": "Quelles propositions permettent de situer les échanges gazeux pulmonaires ?",
+    "choices": [
+      "Ils se font à travers le cartilage bronchique.",
+      "Les alvéoles sont regroupées au sein des acini.",
+      "Les acini sont des éléments du cartilage bronchique.",
+      "La membrane alvéolo-capillaire sépare l’air alvéolaire du sang.",
+      "La paroi cartilagineuse des bronches est la membrane alvéolo-capillaire."
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "announcedCorrectCount": 2,
+    "explanation": "Les alvéoles regroupées en acini sont en rapport avec les capillaires. Les gaz franchissent la membrane alvéolo-capillaire. Le cartilage bronchique ne forme pas cette interface.",
+    "flashcards": [
+      {
+        "front": "Quelle interface franchissent les gaz entre l’alvéole et le sang ?",
+        "answers": [
+          "La membrane alvéolo-capillaire."
+        ],
+        "explanation": "Les alvéoles regroupées en acini sont en rapport avec les capillaires. Les gaz franchissent la membrane alvéolo-capillaire. Le cartilage bronchique ne forme pas cette interface."
+      }
+    ],
+    "sourceKind": "annales_2020_2023",
+    "sourceCaption": "Entraînement inspiré des annales 2020–2023",
+    "number": 7,
+    "sourceOriginalId": "2.2 · 2023 · Q68",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "Les gaz passent par la membrane alvéolo-capillaire."
+      },
+      {
+        "missed": "Un acinus regroupe des alvéoles."
+      },
+      {
+        "incorrect": "Les acini sont des unités respiratoires, distinctes du cartilage."
+      },
+      {
+        "missed": "Cette membrane forme l’interface entre air et sang."
+      },
+      {
+        "incorrect": "La paroi bronchique et la membrane d’échange sont deux structures différentes."
+      }
+    ]
+  },
+  {
+    "id": "ann20_23_v820_loco_033",
+    "courseId": "appareil_locomoteur",
+    "course": "Appareil locomoteur",
+    "ue": "B1",
+    "subUE": "B1.2",
+    "theme": "Poignet",
+    "difficulty": "medium",
+    "question": "Quelles associations situent correctement les pièces osseuses du poignet ?",
+    "choices": [
+      "Radius distal et carpe",
+      "Radius proximal et carpe",
+      "Huit os et carpe",
+      "Cinq métacarpiens et carpe",
+      "Articulations entre les os du carpe"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Le radius rejoint le carpe par son extrémité distale. Les huit os du carpe possèdent aussi des articulations entre eux. Les cinq métacarpiens composent le métacarpe.",
+    "flashcards": [
+      {
+        "front": "Quelle extrémité du radius se trouve au poignet ?",
+        "answers": [
+          "L’extrémité distale."
+        ],
+        "explanation": "Le radius rejoint le carpe par son extrémité distale. Les huit os du carpe possèdent aussi des articulations entre eux. Les cinq métacarpiens composent le métacarpe."
+      }
+    ],
+    "sourceKind": "annales_2020_2023",
+    "sourceCaption": "Entraînement inspiré des annales 2020–2023",
+    "number": 8,
+    "sourceOriginalId": "2.4 · 2020 · Q30",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "missed": "Le radius rejoint le poignet par son extrémité distale."
+      },
+      {
+        "incorrect": "L’extrémité proximale se situe au coude."
+      },
+      {
+        "missed": "Les huit os sont ceux du carpe."
+      },
+      {
+        "incorrect": "Les métacarpiens composent le métacarpe."
+      },
+      {
+        "missed": "Les os du carpe sont articulés entre eux."
+      }
+    ]
+  },
+  {
+    "id": "ann20_23_v820_loco_008",
+    "courseId": "appareil_locomoteur",
+    "course": "Appareil locomoteur",
+    "ue": "B1",
+    "subUE": "B1.2",
+    "theme": "Os longs",
+    "difficulty": "medium",
+    "question": "Une coupe d’os long montre une corticale épaisse autour de la cavité médullaire. Quelle région est la plus compatible avec cet aspect ?",
+    "choices": [
+      "L’épiphyse proximale",
+      "La diaphyse",
+      "L’épiphyse distale",
+      "Le cartilage articulaire",
+      "La surface articulaire"
+    ],
+    "answers": [
+      1
+    ],
+    "announcedCorrectCount": 1,
+    "explanation": "La diaphyse présente des corticales épaisses entourant la cavité médullaire. Les épiphyses ont des corticales plus fines et sont riches en os spongieux. Une surface articulaire ne correspond pas au corps de l’os.",
+    "flashcards": [
+      {
+        "front": "Comment se distinguent les corticales de la diaphyse ?",
+        "answers": [
+          "Elles sont épaisses autour de la cavité médullaire."
+        ],
+        "explanation": "La diaphyse présente des corticales épaisses entourant la cavité médullaire. Les épiphyses ont des corticales plus fines et sont riches en os spongieux. Une surface articulaire ne correspond pas au corps de l’os."
+      }
+    ],
+    "sourceKind": "annales_2020_2023",
+    "sourceCaption": "Entraînement inspiré des annales 2020–2023",
+    "number": 9,
+    "sourceOriginalId": "2.2 · 2023 · Q51 et Q52",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "L’épiphyse proximale a une corticale plus fine."
+      },
+      {
+        "missed": "La corticale épaisse entoure la cavité dans le corps de l’os."
+      },
+      {
+        "incorrect": "L’épiphyse distale contient surtout de l’os spongieux."
+      },
+      {
+        "incorrect": "Le cartilage recouvre une surface articulaire."
+      },
+      {
+        "incorrect": "La coupe décrit le corps de l’os, loin de sa surface articulaire."
+      }
+    ]
+  },
+  {
+    "id": "ann20_23_v820_loco_035",
+    "courseId": "appareil_locomoteur",
+    "course": "Appareil locomoteur",
+    "ue": "B1",
+    "subUE": "B1.2",
+    "theme": "Ménisques",
+    "difficulty": "hard",
+    "question": "Quels repères permettent d’orienter un ménisque du genou sur une coupe ?",
+    "choices": [
+      "Sa face inférieure regarde le fémur.",
+      "Sa face supérieure regarde les condyles fémoraux.",
+      "La coupe du ménisque est triangulaire.",
+      "Il repose sur la patella.",
+      "Sa face inférieure repose sur le plateau tibial."
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "announcedCorrectCount": 3,
+    "explanation": "Les ménisques sont des fibrocartilages triangulaires en coupe. Leur face inférieure repose sur le tibia et leur face supérieure regarde le fémur. La patella ne constitue pas leur support.",
+    "flashcards": [
+      {
+        "front": "Sur quelle structure repose la face inférieure du ménisque ?",
+        "answers": [
+          "Sur le plateau tibial."
+        ],
+        "explanation": "Les ménisques sont des fibrocartilages triangulaires en coupe. Leur face inférieure repose sur le tibia et leur face supérieure regarde le fémur. La patella ne constitue pas leur support."
+      }
+    ],
+    "sourceKind": "annales_2020_2023",
+    "sourceCaption": "Entraînement inspiré des annales 2020–2023",
+    "number": 10,
+    "sourceOriginalId": "2.2 · 2023 · Q56, prolongement sur les fibrocartilages",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "La face inférieure est orientée vers le tibia."
+      },
+      {
+        "missed": "Les condyles fémoraux se trouvent au-dessus du ménisque."
+      },
+      {
+        "missed": "Il faut distinguer la forme triangulaire en coupe de la vue supérieure."
+      },
+      {
+        "incorrect": "Le plateau tibial sert d’appui au ménisque."
+      },
+      {
+        "missed": "Le plateau tibial est sous le ménisque."
+      }
+    ]
+  }
+]
