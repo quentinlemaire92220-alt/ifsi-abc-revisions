@@ -73,7 +73,7 @@ async function loadBundled(){
 }
 function startCase(id){
  const entry=catalog.find(c=>c.id===id);if(!entry)throw Error('Exercice introuvable.');
- current=entry;reset();if($('ifsiMathBody'))render();return id;
+ current=entry;reset();if($('ifsiMathBody'))render();if(bundled.includes(entry))window.IFSI_V77?.activity?.('calculs','start',COURSE,{kind:'math_case'});return id;
 }
 function catalogue(){current=null;reset();if($('ifsiMathBody'))render();}
 function restore(){
@@ -83,7 +83,7 @@ function result(){const fields=current?.questions?.flatMap(q=>q.fields)||[];retu
 function save(){
  const s=result();
  try{const all=JSON.parse(localStorage.getItem(STORE)||'{}');const prior=all[current.id]||{attempts:0,best:0};all[current.id]={attempts:prior.attempts+1,best:Math.max(prior.best,s.correct),total:s.total};localStorage.setItem(STORE,JSON.stringify(all));}catch(_){}
- try{window.IFSI_V77?.track?.('math_case_complete',{resource_type:'math_case',resource_id:current.id,course_id:COURSE,metadata:{correct:s.correct,total:s.total,mode:state.mode}});}catch(_){}
+ if(bundled.includes(current))window.IFSI_V77?.activity?.('calculs','finish',COURSE,{kind:'math_case'});
 }
 function styles(){
  if($('ifsiMathCaseStyle'))return;

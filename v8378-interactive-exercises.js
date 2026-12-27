@@ -59,7 +59,7 @@ function open(){
  document.querySelectorAll('nav button').forEach(function(b){b.classList.remove('on');});
  render();window.scrollTo&&window.scrollTo(0,0);
 }
-function reset(kind){state={kind:kind||state.kind,chosen:{},left:null,locked:false};render();}
+function reset(kind){state={kind:kind||state.kind,chosen:{},left:null,locked:false};render();window.IFSI_V77?.activity?.('exercices','start','systeme_urinaire',{kind:state.kind});}
 function pair(left,right){if(state.locked)return;state.chosen[left]=right;state.left=null;render();}
 function render(){
  if(!$('ifsiExerciseBody'))return;
@@ -100,7 +100,7 @@ function validate(){
  if(state.locked)return;
  var items=state.kind==='diagram'?diagrams:associations;
  if(items.some(function(x){return !state.chosen[x.id];})){window.alert('Complète tous les repères ou toutes les associations avant de valider.');return;}
- state.locked=true;var r=score(state.kind,state.chosen);save(state.kind,r.correct,r.total);render();
+ state.locked=true;var r=score(state.kind,state.chosen);save(state.kind,r.correct,r.total);render();window.IFSI_V77?.activity?.('exercices','finish','systeme_urinaire',{kind:state.kind});
  try{window.dispatchEvent(new CustomEvent('ifsi:exercise-complete',{detail:{kind:state.kind,correct:r.correct,total:r.total,courseId:'systeme_urinaire'}}));}catch(e){}
 }
 function init(){

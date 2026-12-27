@@ -1,6 +1,6 @@
 {
-  "version": "8.30.229",
-  "build": "8529",
+  "version": "8.30.230",
+  "build": "8530",
   "releasedAt": "2026-12-27",
-  "summary": "Filtre tes QCM par UE et sous-UE. Retrouve 723 questions de nouveau accessibles, 10 entraînements B1 inspirés des annales et cinq propositions pour chaque question du cours Appareil locomoteur."
+  "summary": "Statistiques anonymes plus précises : les parcours publics et les UE sont mieux identifiés. Le réglage de confidentialité reste disponible."
 }

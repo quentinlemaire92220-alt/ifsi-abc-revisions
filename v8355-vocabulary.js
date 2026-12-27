@@ -187,7 +187,7 @@ function startQuiz(){
  begin(shuffle([...unique.values()]).slice(0,10));
 }
 function back(){view='fiche';if(originCourse)window.IFSI_V74?.openCourse?.(courseName(originCourse));else window.IFSI_V74?.showCourses?.()||window.show?.('courses74')}
-function open(courseId='all'){ensure();originCourse=courseId!=='all'?courseId:null;selectedCourse=originCourse||'all';selectedTheme='all';search='';document.querySelectorAll('.app > section').forEach(s=>s.classList.add('hidden'));$(ID).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('on'));showFiche();window.scrollTo?.({top:0,behavior:'smooth'})}
+function open(courseId='all'){ensure();originCourse=courseId!=='all'?courseId:null;selectedCourse=originCourse||'all';selectedTheme='all';search='';document.querySelectorAll('.app > section').forEach(s=>s.classList.add('hidden'));$(ID).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('on'));showFiche();window.IFSI_V77?.activity?.('vocabulaire','open',originCourse);window.scrollTo?.({top:0,behavior:'smooth'})}
 function openCourse(courseId){open(courseId)}
 function startCourseQuiz(courseId){selectedCourse=courseId;selectedTheme='all';search='';startQuiz()}
 function handleClick(e){const btn=e.target.closest('[data-vg]');if(!btn)return;switch(btn.dataset.vg){case 'back':back();break;case 'quit':showFiche();break;case 'fiche':showFiche();break;case 'start':case 'retry':startQuiz();break;case 'print':document.querySelectorAll('#vgTerms details').forEach(d=>{d.open=true;d.dispatchEvent(new Event("toggle"))});window.print();break;}}

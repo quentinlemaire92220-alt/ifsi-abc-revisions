@@ -455,6 +455,7 @@ function openCourse74(course){
   const detail=$74('v74CourseDetail');
   if(detail)detail.dataset.visit=String(Number(detail.dataset.visit||0)+1);
   renderCourse74();
+  window.IFSI_V77?.activity?.('cours','open',registryCourse74(selectedCourse)?.id);
 }
 window.openCourse74=openCourse74;
 

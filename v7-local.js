@@ -128,7 +128,7 @@ function saveExamResume(){
 function finishExam(){
   const oks=session.map(q=>same(examAnswers[q.id]||[],q.answers));
   oks.forEach((ok,j)=>recordExamResult(session[j],ok));res=oks;writeResume(null);
-  const c=oks.filter(Boolean).length;show('result');$('score').textContent=Math.round(c/session.length*100)+'%';$('detail').textContent=c+' / '+session.length+' bonnes réponses';
+  const c=oks.filter(Boolean).length;show('result');window.IFSI_V77?.qcmFinish?.();$('score').textContent=Math.round(c/session.length*100)+'%';$('detail').textContent=c+' / '+session.length+' bonnes réponses';
   renderExamReview();try{fill()}catch(e){}
 }
 
@@ -191,7 +191,7 @@ function resumeV7(){
   const r=resume();
   if(!r||r.mode!=='exam'){if(typeof prevResume==='function')return prevResume();return}
   const byId=new Map(Q.map(q=>[q.id,q])),rebuilt=(r.ids||[]).map(id=>byId.get(id)).filter(Boolean);if(!rebuilt.length){writeResume(null);return alert('Cette série n’est plus disponible.')}
-  activeMode='exam';setMode('exam');session=rebuilt;i=Math.min(r.index||0,session.length-1);res=[];done=false;examAnswers=window.IFSI_VOCAB?.examAnswerIndices?.(r.examAnswers,session,false)??r.examAnswers??{};examStartedAt=r.examStartedAt||Date.now();show('quiz');draw();saveExamResume();
+  activeMode='exam';setMode('exam');session=rebuilt;i=Math.min(r.index||0,session.length-1);res=[];done=false;examAnswers=window.IFSI_VOCAB?.examAnswerIndices?.(r.examAnswers,session,false)??r.examAnswers??{};examStartedAt=r.examStartedAt||Date.now();show('quiz');draw();saveExamResume();window.IFSI_V77?.qcmStart?.(session,{resume:true});
 }
 window.resumeSession=resumeV7;
 function hookResumeButton(){const b=document.getElementById('resumeBtn');if(b)b.onclick=()=>window.resumeSession()}
