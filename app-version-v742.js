@@ -1,6 +1,6 @@
 (()=>{
 'use strict';
-const VERSION='8.30.226';
+const VERSION='8.30.227';
 const BUILD_URL='./build-meta.json';
 const TITLE=`V${VERSION}`;
 const READY=`Application prête • V${VERSION} — Cours classés par UE et sous-UE.`;

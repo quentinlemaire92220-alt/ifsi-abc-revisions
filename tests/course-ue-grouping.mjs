@@ -28,7 +28,7 @@ for(const c of registry.filter(c=>c.domain==='B'))
   'Un nouveau cours B doit rejoindre B1, B2 ou B3 : '+c.id+' / '+c.ue);
 const publicCatalogue=context.window.IFSI_COURSE_CLASSIFICATION.studentRegistry(documentRegistry);
 const courseById=new Map(publicCatalogue.courses.map(c=>[c.id,c]));
-assert.ok(!courseById.has('pssm'));
+assert.equal(context.window.IFSI_COURSE_CLASSIFICATION.courseCode(courseById.get('pssm')),'B3.2');
 assert.ok(!publicCatalogue.courses.some(c=>/\bTD\s*\d*\b|provisoire|oral à confirmer/i.test(c.label)));
 for(const [id,label] of [
  ['theorie_gestion_symptomes_td','Théorie de gestion des symptômes'],

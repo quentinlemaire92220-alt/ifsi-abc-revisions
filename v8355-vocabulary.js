@@ -32,11 +32,69 @@ function css(){if($('v8355VocabCss'))return;const s=document.createElement('styl
 'body.v72-dark .vg-course-entry .vg-course-sample{background:#30293b;color:#f4efff;border-color:#544566}body.v72-dark .vg-course-entry .vg-course-sample .small{color:#cdc4de}',
 '@media(max-width:600px){.vg-course-entry .vg-course-samples{grid-template-columns:1fr}}'
 ].join('\n');document.head.appendChild(s)}
-function filtered(){const entries=selectedCourse==='all'?data:forCourse(selectedCourse);return entries.filter(x=>(selectedTheme==='all'||x.theme===selectedTheme)&&(!search||fold([x.term,x.definition,x.distinction,x.theme,...x.courseIds.map(courseName)].join(' ')).includes(fold(search))))}
-function grouped(list){const map=new Map();for(const x of list){if(!map.has(x.theme))map.set(x.theme,[]);map.get(x.theme).push(x)}return [...map.entries()]}
-function renderTerms(){const host=$('vgTerms');if(!host)return;const list=filtered();$('vgCount').textContent=list.length+' terme'+(list.length>1?'s':'');host.innerHTML=list.length?grouped(list).map(([theme,items],idx)=>'<details class="vg-theme"'+((search||selectedTheme!=='all'||selectedCourse!=='all'||idx===0)?' open':'')+'><summary>'+E(theme)+' <span class="small">('+items.length+')</span></summary><div class="vg-grid">'+items.map(x=>'<article class="vg-term"><h4>'+E(x.term)+'</h4><p>'+E(x.definition)+'</p>'+(x.distinction?'<small><span class="vg-label">À distinguer :</span> '+E(x.distinction)+'</small>':'')+(x.etymologie?'<small><span class="vg-label">Étymologie :</span> '+E(x.etymologie)+'</small>':'')+'<small style="margin-top:8px">Cours : '+E(x.courseIds.map(courseName).join(' · '))+'</small></article>').join('')+'</div></details>').join(''):'<div class="card">Aucun terme ne correspond aux filtres.</div>';const btn=$('vgStart');if(btn)btn.disabled=!list.length}
-function showFiche(){view='fiche';$('vgApp').innerHTML='<div class="vg-shell"><div class="vg-header"><button type="button" class="btn outline vg-back" data-vg="back" aria-label="Retour aux cours">←</button><div><h2>📘 '+(originCourse?'Vocabulaire — '+E(courseName(originCourse)):'Dictionnaire médical')+'</h2><div class="small">Glossaire IFSI • fiche et QCM par thème</div></div></div><div class="card"><div class="vg-summary"><div><b>'+filtered().length+' termes • '+new Set(filtered().map(x=>x.theme)).size+' thèmes</b><div class="small">Questions disponibles dans le thème Vocabulaire des QCM</div></div><span class="badge">Cours</span></div><div class="vg-actions"><button id="vgStart" type="button" class="btn primary" data-vg="start">▶ QCM vocabulaire</button><button type="button" class="btn outline" data-vg="print">▤ Imprimer la fiche / PDF</button></div></div><div class="card"><div class="vg-filters"><label>Rechercher un mot<input type="text" id="vgSearch" placeholder="Ex. hypoxie, dyspnée…" value="'+E(search)+'"></label><label>Thème<select id="vgTheme">'+['<option value="all">Tous les thèmes</option>',...[...new Set(data.map(x=>x.theme))].map(x=>'<option value="'+E(x)+'"'+(selectedTheme===x?' selected':'')+'>'+E(x)+'</option>')].join('')+'</select></label><label>Cours<select id="vgCourse">'+['<option value="all">Tous les cours</option>',...[...new Set(data.flatMap(x=>x.courseIds))].sort((a,b)=>courseName(a).localeCompare(courseName(b),'fr')).map(id=>'<option value="'+E(id)+'"'+(selectedCourse===id?' selected':'')+'>'+E(courseName(id))+'</option>')].join('')+'</select></label></div><div class="vg-summary"><b id="vgCount"></b><span class="small">Définition · distinction · étymologie</span></div><div class="vg-warning muted">Contenu pédagogique transversal. Les termes ne sont pas présentés comme des extraits des supports officiels.</div></div><div id="vgTerms"></div></div>';
-$('vgSearch').addEventListener('input',e=>{search=e.target.value;renderTerms()});$('vgTheme').addEventListener('change',e=>{selectedTheme=e.target.value;renderTerms()});$('vgCourse').addEventListener('change',e=>{selectedCourse=e.target.value;renderTerms()});renderTerms()}
+const lexicalKey=s=>fold(s).trim().replace(/’/g,"'").replace(/\s+/g,' ');
+const compareTerms=new Intl.Collator('fr',{sensitivity:'base',numeric:true}).compare;
+function filtered(){
+ const entries=selectedCourse==='all'?data:forCourse(selectedCourse);
+ const needle=lexicalKey(search);
+ return entries.filter(x=>(selectedTheme==='all'||x.theme===selectedTheme)&&(!needle||
+   lexicalKey([x.term,x.definition,x.distinction,x.etymologie,x.theme,...x.courseIds.map(courseName)].join(' ')).includes(needle)));
+}
+function grouped(list){
+ const groups=new Map();
+ for(const x of list){
+  const key=lexicalKey(x.term);
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(x);
+ }
+ return [...groups.values()].sort((a,b)=>compareTerms(a[0].term,b[0].term));
+}
+function termCard(items){
+ const variants=new Map();
+ for(const x of items){
+  const key=JSON.stringify([x.term,x.definition,x.distinction,x.etymologie]);
+  if(!variants.has(key))variants.set(key,{...x,courses:new Set()});
+  for(const id of x.courseIds)variants.get(key).courses.add(courseName(id));
+ }
+ const title=items[0].term;
+ return '<article class="vg-term"><h4>'+E(title)+'</h4>'+[...variants.values()].map(x=>
+  (x.term!==title?'<b>'+E(x.term)+'</b>':'')+'<p>'+E(x.definition)+'</p>'+
+  (x.distinction?'<small><span class="vg-label">À distinguer</span> '+E(x.distinction)+'</small>':'')+
+  (x.etymologie?'<small><span class="vg-label">Étymologie</span> '+E(x.etymologie)+'</small>':'')+
+  '<small>'+E([...x.courses].join(' · '))+'</small>').join('<hr>')+'</article>';
+}
+function renderTerms(){
+ const host=$('vgTerms');if(!host)return;
+ const list=filtered(),terms=grouped(list);
+ $('vgCount').textContent=terms.length+' terme'+(terms.length===1?'':'s')+' · '+list.length+' entrée'+(list.length===1?'':'s');
+ const letters=new Map();
+ for(const group of terms){
+  const key=lexicalKey(group[0].term)[0]?.toUpperCase();
+  const letter=/^[A-Z]$/.test(key)?key:'#';
+  if(!letters.has(letter))letters.set(letter,[]);
+  letters.get(letter).push(group);
+ }
+ host.innerHTML=terms.length?'':'<div class="card">Aucun terme ne correspond aux filtres.</div>';
+ for(const [letter,groups] of letters){
+  host.insertAdjacentHTML('beforeend','<details class="vg-theme"></details>');
+  const section=host.lastElementChild;
+  section.innerHTML='<summary>'+E(letter)+' ('+groups.length+')</summary>';
+  const fill=()=>{if(section.open&&!section.querySelector('.vg-grid'))section.insertAdjacentHTML('beforeend','<div class="vg-grid">'+groups.map(termCard).join('')+'</div>')};
+  section.addEventListener('toggle',fill);section.open=terms.length<=80||host.childElementCount===1;
+  fill();
+ }
+ $('vgStart').disabled=!list.length;
+}
+function updateThemes(){
+ const themes=[...new Set((selectedCourse==='all'?data:forCourse(selectedCourse)).map(x=>x.theme))].sort(compareTerms);
+ if(!themes.includes(selectedTheme))selectedTheme='all';
+ $('vgTheme').innerHTML='<option value="all">Tous les thèmes</option>'+themes.map(t=>'<option value="'+E(t)+'">'+E(t)+'</option>').join('');
+ $('vgTheme').value=selectedTheme;
+}
+function showFiche(){view='fiche';$('vgApp').innerHTML='<div class="vg-shell"><div class="vg-header"><button type="button" class="btn outline vg-back" data-vg="back" aria-label="Retour aux cours">←</button><div><h2>📘 '+(originCourse?'Vocabulaire — '+E(courseName(originCourse)):'Dictionnaire médical')+'</h2><div class="small">Glossaire IFSI • fiche et QCM par thème</div></div></div><div class="card"><div class="vg-actions"><button id="vgStart" type="button" class="btn primary" data-vg="start">▶ QCM vocabulaire</button><button type="button" class="btn outline" data-vg="print">▤ Imprimer la fiche / PDF</button></div></div><div class="card"><div class="vg-filters"><label>Rechercher un mot<input type="text" id="vgSearch" placeholder="Ex. hypoxie, dyspnée…" value="'+E(search)+'"></label><label>Thème<select id="vgTheme"></select></label><label>Cours<select id="vgCourse">'+['<option value="all">Tous les cours</option>',...[...new Set(data.flatMap(x=>x.courseIds))].sort((a,b)=>courseName(a).localeCompare(courseName(b),'fr')).map(id=>'<option value="'+E(id)+'"'+(selectedCourse===id?' selected':'')+'>'+E(courseName(id))+'</option>')].join('')+'</select></label></div><div class="vg-summary"><b id="vgCount"></b><button type="button" class="btn outline" id="vgReset">Réinitialiser</button></div><div class="vg-warning muted">Contenu pédagogique transversal. Les termes ne sont pas présentés comme des extraits des supports officiels.</div></div><div id="vgTerms"></div></div>';
+$('vgSearch').addEventListener('input',e=>{search=e.target.value;renderTerms()});$('vgTheme').addEventListener('change',e=>{selectedTheme=e.target.value;renderTerms()});$('vgCourse').addEventListener('change',e=>{selectedCourse=e.target.value;updateThemes();renderTerms()});
+ $('vgReset').onclick=()=>{selectedCourse=originCourse||'all';selectedTheme='all';search='';showFiche()};
+ updateThemes();renderTerms()}
 function hash(s){let h=0;for(const c of String(s)){h=(h*31+c.charCodeAt(0))>>>0}return h}
 function mix(list,seed){
  return list.map(term=>({term,rank:hash(seed+':'+term.id)}))
@@ -126,11 +184,11 @@ function back(){view='fiche';if(originCourse)window.IFSI_V74?.openCourse?.(cours
 function open(courseId='all'){ensure();originCourse=courseId!=='all'?courseId:null;selectedCourse=originCourse||'all';selectedTheme='all';search='';document.querySelectorAll('.app > section').forEach(s=>s.classList.add('hidden'));$(ID).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('on'));showFiche();window.scrollTo?.({top:0,behavior:'smooth'})}
 function openCourse(courseId){open(courseId)}
 function startCourseQuiz(courseId){selectedCourse=courseId;selectedTheme='all';search='';startQuiz()}
-function handleClick(e){const btn=e.target.closest('[data-vg]');if(!btn)return;switch(btn.dataset.vg){case 'back':back();break;case 'quit':showFiche();break;case 'fiche':showFiche();break;case 'start':case 'retry':startQuiz();break;case 'print':document.querySelectorAll('#vgTerms details').forEach(d=>{d.open=true});window.print();break;}}
+function handleClick(e){const btn=e.target.closest('[data-vg]');if(!btn)return;switch(btn.dataset.vg){case 'back':back();break;case 'quit':showFiche();break;case 'fiche':showFiche();break;case 'start':case 'retry':startQuiz();break;case 'print':document.querySelectorAll('#vgTerms details').forEach(d=>{d.open=true;d.dispatchEvent(new Event("toggle"))});window.print();break;}}
 function mountCatalog(){
  const head=$('courses74')?.querySelector(':scope > .card');if(!head||!data.length)return;
  let card=$('vgCatalogEntry');if(!card){card=document.createElement('div');card.id='vgCatalogEntry';card.className='card vg-catalog-entry';head.insertAdjacentElement('afterend',card)}
- card.innerHTML='<div class="row"><div><b>📘 Dictionnaire médical</b><div class="small">'+data.length+' termes · '+new Set(data.map(x=>x.theme)).size+' thèmes · '+new Set(data.flatMap(x=>x.courseIds)).size+' cours associés</div></div><button type="button" class="btn primary" id="vgCatalogOpen">Consulter →</button></div>';
+ card.innerHTML='<div class="row"><div><b>📘 Dictionnaire médical</b><div class="small">'+grouped(data).length+' termes · '+new Set(data.map(x=>x.theme)).size+' thèmes · '+new Set(data.flatMap(x=>x.courseIds)).size+' cours associés</div></div><button type="button" class="btn primary" id="vgCatalogOpen">Consulter →</button></div>';
  $('vgCatalogOpen').onclick=()=>open('all');
 }
 function mountCourse(courseId){
@@ -142,7 +200,9 @@ function mountCourse(courseId){
  $('vgCourseSheet').onclick=()=>openCourse(courseId);
  $('vgCourseQuiz').onclick=()=>startCourseQuiz(courseId);
 }
-async function load(){try{const response=await fetch('./vocabulaire-v1.json',{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);const doc=await response.json();data=validate(doc.entries||[]).flatMap(entry=>{
+async function load(){try{const response=await fetch('./vocabulaire-v1.json',{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);const doc=await response.json();data=validate([...(doc.entries||[]),...(window.IFSI_PSSM_TERMS||[])]).flatMap(entry=>{
+ const replacement=entry.id.startsWith('pssm_v8393_')&&window.IFSI_PSSM_TERMS?.find(x=>x.qcmQuestionId.startsWith('pssm_p01_')&&x.term===entry.term);
+ if(replacement)entry={...entry,qcmQuestionId:replacement.qcmQuestionId};
  const courseIds=entry.courseIds.filter(id=>window.IFSI_COURSE_CLASSIFICATION?.isActive?.(id)!==false);
  return courseIds.length?[{...entry,courseIds}]:[];
 });if(!data.length)throw Error('Glossaire vide');window.IFSI_QCM_HYDRATE?.();window.dispatchEvent(new Event('ifsi:vocabulary-ready'));window.IFSI_V8338_FLASHCARDS?.invalidate?.();window.IFSI_V74?.refreshCourses?.();window.IFSI_V74?.refreshCourse?.();mountCatalog();if(!$(ID).classList.contains('hidden')&&view==='fiche')showFiche()}catch(err){loadError=String(err);console.warn('Vocabulaire indisponible',err)}}

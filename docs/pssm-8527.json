@@ -1,0 +1,27 @@
+{
+  "courseId": "pssm",
+  "publicationApproval": {
+    "status": "approved",
+    "authorization": "explicit_go_publication",
+    "scope": "two_td_r2",
+    "date": "2026-12-27"
+  },
+  "sha256": {
+    "B32_TD1_Fiche.pdf": "392b18cea1270a09ad5fa4cd3f2567e5cab57a7e9a07a25648bf630a71f698cd",
+    "B32_TD1_Flashcards.pdf": "47ea60ae15eeacd1874f56f24114318e42c385d950ff08369204b64d560603c8",
+    "B32_TD1_QCM.pdf": "8ab32447417136ae1319439a573555c2244575c10a9a5b7d19785dec3085cae4",
+    "B32_TD2_Fiche.pdf": "a9491d9659fb16c22a1a5a62233d883502b59e5c9153744432dbdfecd162670b",
+    "B32_TD2_Flashcards.pdf": "3f2063dec8dd5545f428dc5e1b1fc4f136ec51c0329ed2e8e3afd26ff7bd0325",
+    "B32_TD2_QCM.pdf": "60c39e50dc49005bed3390ace40ce7a31b493dab912a47a1c96681a8a89a3bbc"
+  },
+  "illustrations": {
+    "profile": "hybrid_v1",
+    "figures": [
+      {
+        "page": 2,
+        "sha256": "54cd9317e1b965ea873be27c9c3941133bc0f6d21224d2989734daed08c5d978",
+        "caption": "Des états qui peuvent évoluer au fil de la vie"
+      }
+    ]
+  }
+}

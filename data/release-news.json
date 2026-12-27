@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8527Change",
+    "date": "2026-12-27",
+    "title": "V8.30.227 — Santé mentale et dictionnaire médical",
+    "copy": "Deux TD de santé mentale en B3.2 avec fiches, QCM et flashcards. Le dictionnaire regroupe les termes par ordre alphabétique et conserve les définitions de chaque cours.",
+    "type": "resource",
+    "badges": [
+      "B3.2",
+      "Vocabulaire"
+    ]
+  },
+  {
     "id": "v8526Change",
     "date": "2026-12-27",
     "title": "V8.30.226 — Cours par UE et sous-UE",

@@ -1,6 +1,6 @@
 {
-  "version": "8.30.226",
-  "build": "8526",
+  "version": "8.30.227",
+  "build": "8527",
   "releasedAt": "2026-12-27",
-  "summary": "Retrouve les infections en B1.3 et le stress en B3.2. Les anciens noms de cours restent utilisables dans la recherche. Méthodes de travail est accessible en bas du catalogue."
+  "summary": "Deux TD de santé mentale en B3.2 avec fiches, QCM et flashcards. Le dictionnaire regroupe les termes par ordre alphabétique et conserve les définitions de chaque cours."
 }
