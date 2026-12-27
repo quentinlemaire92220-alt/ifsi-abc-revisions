@@ -33,7 +33,29 @@
     ],
     "sourceKind": "annales_2020_2023",
     "sourceCaption": "Entraînement inspiré des annales 2020–2023",
-    "number": 1
+    "number": 1,
+    "sourceOriginalId": "2.1 · 2021 et 2022 · Q16",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "missed": "Les deux chaînes sont des acides gras."
+      },
+      {
+        "incorrect": "Un seul glycérol sert de support aux deux chaînes."
+      },
+      {
+        "missed": "Le phosphate est le groupement chargé du modèle."
+      },
+      {
+        "incorrect": "Une chaîne d’acides aminés caractérise un peptide."
+      },
+      {
+        "missed": "Le glycérol relie les constituants du modèle."
+      }
+    ]
   },
   {
     "id": "ann20_23_biomolecules_079",
@@ -68,7 +90,29 @@
     ],
     "sourceKind": "annales_2020_2023",
     "sourceCaption": "Entraînement inspiré des annales 2020–2023",
-    "number": 2
+    "number": 2,
+    "sourceOriginalId": "2.1 · 2021 à 2023 · Q19",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "La clé représente le substrat, pas l’enzyme entière."
+      },
+      {
+        "missed": "La forme du substrat permet sa reconnaissance par le site actif."
+      },
+      {
+        "incorrect": "Le substrat entre dans la serrure comme une clé."
+      },
+      {
+        "missed": "Le site actif est la région complémentaire du substrat."
+      },
+      {
+        "incorrect": "Le site actif est une partie de l’enzyme."
+      }
+    ]
   },
   {
     "id": "ann20_23_biomolecules_080",
@@ -103,7 +147,29 @@
     ],
     "sourceKind": "annales_2020_2023",
     "sourceCaption": "Entraînement inspiré des annales 2020–2023",
-    "number": 3
+    "number": 3,
+    "sourceOriginalId": "2.1 · 2021 à 2023 · Q19",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "missed": "La catalyse accélère la réaction."
+      },
+      {
+        "incorrect": "L’équilibre reste le même en présence du catalyseur."
+      },
+      {
+        "incorrect": "Le pH peut modifier l’activité enzymatique."
+      },
+      {
+        "incorrect": "La température peut modifier la vitesse de réaction."
+      },
+      {
+        "missed": "Le pH fait partie des facteurs qui modifient la vitesse."
+      }
+    ]
   },
   {
     "id": "ann20_23_cellules_021",
@@ -139,7 +205,29 @@
     ],
     "sourceKind": "annales_2020_2023",
     "sourceCaption": "Entraînement inspiré des annales 2020–2023",
-    "number": 4
+    "number": 4,
+    "sourceOriginalId": "2.1 · 2021 et 2022 · Q31",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "Les sacs aplatis caractérisent le Golgi."
+      },
+      {
+        "incorrect": "La respiration cellulaire est associée à la mitochondrie."
+      },
+      {
+        "missed": "Deux membranes délimitent la mitochondrie."
+      },
+      {
+        "missed": "La production d’ATP accompagne la respiration cellulaire."
+      },
+      {
+        "missed": "Le Golgi est formé de sacs aplatis empilés."
+      }
+    ]
   },
   {
     "id": "ann20_23_v820_digest1_007",
@@ -173,7 +261,29 @@
     ],
     "sourceKind": "annales_2020_2023",
     "sourceCaption": "Entraînement inspiré des annales 2020–2023",
-    "number": 5
+    "number": 5,
+    "sourceOriginalId": "2.2 · 2023 · Q32",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "Le nasopharynx se trouve au-dessus de l’oropharynx."
+      },
+      {
+        "incorrect": "Cet ordre va du bas vers le haut."
+      },
+      {
+        "missed": "L’oropharynx se situe entre les deux autres étages."
+      },
+      {
+        "incorrect": "Le laryngopharynx vient après l’oropharynx."
+      },
+      {
+        "incorrect": "Le nasopharynx occupe la position supérieure."
+      }
+    ]
   },
   {
     "id": "ann20_23_urinaire_013",
@@ -209,7 +319,29 @@
     ],
     "sourceKind": "annales_2020_2023",
     "sourceCaption": "Entraînement inspiré des annales 2020–2023",
-    "number": 6
+    "number": 6,
+    "sourceOriginalId": "2.2 · 2023 · Q42",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "missed": "Le corpuscule inclut le glomérule et sa capsule."
+      },
+      {
+        "incorrect": "Le tube proximal précède le tube distal."
+      },
+      {
+        "missed": "La capsule de Bowman entoure les capillaires du glomérule."
+      },
+      {
+        "incorrect": "L’anse précède le tube distal."
+      },
+      {
+        "missed": "Le filtrat quitte le tube proximal en direction de l’anse."
+      }
+    ]
   },
   {
     "id": "ann20_23_resp_014",
@@ -244,7 +376,29 @@
     ],
     "sourceKind": "annales_2020_2023",
     "sourceCaption": "Entraînement inspiré des annales 2020–2023",
-    "number": 7
+    "number": 7,
+    "sourceOriginalId": "2.2 · 2023 · Q68",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "Les gaz passent par la membrane alvéolo-capillaire."
+      },
+      {
+        "missed": "Un acinus regroupe des alvéoles."
+      },
+      {
+        "incorrect": "Les acini sont des unités respiratoires, distinctes du cartilage."
+      },
+      {
+        "missed": "Cette membrane forme l’interface entre air et sang."
+      },
+      {
+        "incorrect": "La paroi bronchique et la membrane d’échange sont deux structures différentes."
+      }
+    ]
   },
   {
     "id": "ann20_23_v820_loco_033",
@@ -280,7 +434,29 @@
     ],
     "sourceKind": "annales_2020_2023",
     "sourceCaption": "Entraînement inspiré des annales 2020–2023",
-    "number": 8
+    "number": 8,
+    "sourceOriginalId": "2.4 · 2020 · Q30",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "missed": "Le radius rejoint le poignet par son extrémité distale."
+      },
+      {
+        "incorrect": "L’extrémité proximale se situe au coude."
+      },
+      {
+        "missed": "Les huit os sont ceux du carpe."
+      },
+      {
+        "incorrect": "Les métacarpiens composent le métacarpe."
+      },
+      {
+        "missed": "Les os du carpe sont articulés entre eux."
+      }
+    ]
   },
   {
     "id": "ann20_23_v820_loco_008",
@@ -314,7 +490,29 @@
     ],
     "sourceKind": "annales_2020_2023",
     "sourceCaption": "Entraînement inspiré des annales 2020–2023",
-    "number": 9
+    "number": 9,
+    "sourceOriginalId": "2.2 · 2023 · Q51 et Q52",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "L’épiphyse proximale a une corticale plus fine."
+      },
+      {
+        "missed": "La corticale épaisse entoure la cavité dans le corps de l’os."
+      },
+      {
+        "incorrect": "L’épiphyse distale contient surtout de l’os spongieux."
+      },
+      {
+        "incorrect": "Le cartilage recouvre une surface articulaire."
+      },
+      {
+        "incorrect": "La coupe décrit le corps de l’os, loin de sa surface articulaire."
+      }
+    ]
   },
   {
     "id": "ann20_23_v820_loco_035",
@@ -350,6 +548,28 @@
     ],
     "sourceKind": "annales_2020_2023",
     "sourceCaption": "Entraînement inspiré des annales 2020–2023",
-    "number": 10
+    "number": 10,
+    "sourceOriginalId": "2.2 · 2023 · Q56, prolongement sur les fibrocartilages",
+    "editedFromOriginal": true,
+    "reviewState": "validated",
+    "releaseApproved": true,
+    "distractorFeedbackVerified": true,
+    "choiceFeedback": [
+      {
+        "incorrect": "La face inférieure est orientée vers le tibia."
+      },
+      {
+        "missed": "Les condyles fémoraux se trouvent au-dessus du ménisque."
+      },
+      {
+        "missed": "Il faut distinguer la forme triangulaire en coupe de la vue supérieure."
+      },
+      {
+        "incorrect": "Le plateau tibial sert d’appui au ménisque."
+      },
+      {
+        "missed": "Le plateau tibial est sous le ménisque."
+      }
+    ]
   }
 ]

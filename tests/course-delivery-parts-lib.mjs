@@ -118,7 +118,13 @@ export function validatePartChanges(before, after, previousManifest, currentMani
     assert.ok((sup.courseIds||[]).includes(item.courseId),
       'Cours non autorisé pour la question annales : '+item.id);
     const q=after.questions.find(x=>x.id===item.id&&x.courseId===item.courseId);
-    assert.ok(q && q.sourceKind==='annales_privees_2025' &&
+    const historical=sup.pack==='qextra-64.txt'&&sup.sourceKind==='annales_2020_2023';
+    if(historical){
+      assert.equal(q?.choiceFeedback?.length,5);
+      assert.ok(q.choiceFeedback.every((entry,i)=>entry[q.answers.includes(i)?'missed':'incorrect']?.length>15));
+      assert.ok(q.sourceOriginalId&&q.editedFromOriginal&&q.id.startsWith('ann20_23_'));
+    }
+    assert.ok(q && q.sourceKind===(historical?'annales_2020_2023':'annales_privees_2025') &&
       q.reviewState==='validated' && q.releaseApproved===true &&
       q.distractorFeedbackVerified===true,
       'Complément pédagogique non vérifié : '+item.id);
