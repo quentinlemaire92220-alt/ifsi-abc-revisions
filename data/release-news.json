@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8530Change",
+    "date": "2026-12-27",
+    "title": "V8.30.230 — Statistiques anonymes fiabilisées",
+    "copy": "Statistiques anonymes plus précises : les parcours publics et les UE sont mieux identifiés. Le réglage de confidentialité reste disponible.",
+    "type": "app",
+    "badges": [
+      "Application",
+      "Confidentialité"
+    ]
+  },
+  {
     "id": "v8529Change",
     "date": "2026-12-27",
     "title": "V8.30.229 — QCM par UE et sous-UE",

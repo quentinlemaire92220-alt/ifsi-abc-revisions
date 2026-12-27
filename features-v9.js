@@ -203,6 +203,7 @@ function resumeSession(){
   show('quiz');
   draw();
   saveResume(i);
+  window.IFSI_V77?.qcmStart?.(session,{resume:true});
 }
 window.resumeSession=resumeSession;
 
