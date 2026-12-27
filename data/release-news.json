@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8526Change",
+    "date": "2026-12-27",
+    "title": "V8.30.226 — Cours par UE et sous-UE",
+    "copy": "Retrouve les infections en B1.3 et le stress en B3.2. Les anciens noms de cours restent utilisables dans la recherche. Méthodes de travail est accessible en bas du catalogue.",
+    "type": "app",
+    "badges": [
+      "Cours",
+      "Recherche"
+    ]
+  },
+  {
     "id": "v8525Change",
     "date": "2026-12-24",
     "title": "V8.30.225 — Deux fiches illustrées en B1",

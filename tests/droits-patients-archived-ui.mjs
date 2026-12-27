@@ -65,11 +65,17 @@ for(const a of fromCatalog.filter(x=>x.sourceStatus==='archived'))
 console.log('PASS UI: archives historiques invisibles, V8 active réelle, recherche sûre et autres cours conservés.');
 
 const sheets=[1,2,3].flatMap(n=>JSON.parse(fs.readFileSync('sheets-'+n+'.json','utf8')));
-const infectious=render(sheets,'','B3');
+const nursing=render(sheets,'','B3');
+assert.doesNotMatch(nursing.sheetList.innerHTML,/Infections cutanées|Hépatites virales/);
+assert.match(nursing.sheetList.innerHTML,/Douleur aiguë/);
+const infectious=render(sheets,'','B1.3');
 assert.match(infectious.sheetList.innerHTML,/Infections cutanées/);
 assert.match(infectious.sheetList.innerHTML,/Hépatites virales/);
 assert.doesNotMatch(infectious.sheetList.innerHTML,/Biomolécules/);
-assert.doesNotMatch(infectious.ue.innerHTML,/value="B[123]\./);
+assert.match(infectious.ue.innerHTML,/value="B1\.3"/);
+const parent=render(sheets,'','B1');
+assert.match(parent.sheetList.innerHTML,/Infections cutanées/);
+assert.match(parent.sheetList.innerHTML,/Biomolécules/);
 const psych=render(sheets,'','B2');
 assert.match(psych.sheetList.innerHTML,/Psychométrie/);
 assert.match(psych.sheetList.innerHTML,/Psychopathologie/);
