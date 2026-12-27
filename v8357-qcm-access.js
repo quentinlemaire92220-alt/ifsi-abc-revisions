@@ -1,39 +1,56 @@
 (()=>{'use strict';
 const progressStorage=window.IFSI_PROGRESS_STORAGE||globalThis.localStorage;
 const VERSION='8.30.57', $=id=>document.getElementById(id);
-const DOMAIN_LABELS={A:'Sciences humaines et droit',B:'Sciences biomédicales',C:'Sciences et techniques infirmières',D:'Communication et relation de soins',E:'Méthodes et outils',Autres:'Autres cours'};
-const state={open:false,domain:'all',course:'all',theme:'all',difficulty:'all',source:'all',count:'10',mode:'train'};
+const state={open:false,ue:'all',sub:'all',domain:'all',course:'all',theme:'all',difficulty:'all',source:'all',count:'10',mode:'train'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const questions=()=>typeof Q!=='undefined'&&Array.isArray(Q)?Q:[];
 const registry=()=>window.IFSI_V741?.getRegistry?.()?.courses||[];
 const themeOf=q=>window.IFSI_V79?.themeOf?.(q)||q.theme||'Général';
 const difficultyOf=q=>window.IFSI_V79?.difficultyOf?.(q)||q.difficulty||'medium';
 const courseIdOf=q=>String(q.courseId||window.IFSI_V741?.courseIdForLabel?.(q.course||q.theme)||q.course||q.theme||'Autres');
-const sourceOf=q=>q?.sourceKind==='annales_privees_2025'?'annales2025':'cours';
+const sourceOf=q=>q?.sourceKind==='annales_privees_2025'?'annales2025':q?.sourceKind==='annales_2020_2023'?'annales2023':'cours';
 function catalog(){
   const byId=new Map(registry().map(c=>[String(c.id),c])),groups=new Map();
   questions().forEach(q=>{
-    const id=courseIdOf(q),ref=byId.get(id),item=groups.get(id)||{id,label:ref?.label||q.course||q.theme||'Autres',domain:ref?.domain||'Autres',count:0};
+    const id=courseIdOf(q),ref=byId.get(id);
+    let item=groups.get(id);
+    if(!item){
+      const code=window.IFSI_COURSE_CLASSIFICATION?.courseCode(ref||{id,ue:q.ue})||ref?.ue||'';
+      const ue=code.startsWith('E')?'':code.split('.')[0];
+      const domain=code.startsWith('E')?'':/^[A-D]\d+$/.test(ue)?ue[0]:ref?.domain||'Autres';
+      item={id,label:ref?.label||q.course||q.theme||'Autres',domain,ue,sub:ue&&code.includes('.')?code:'',count:0};
+    }
     item.count++;groups.set(id,item);
   });
   return [...groups.values()].sort((a,b)=>a.label.localeCompare(b.label,'fr'));
 }
 const options=(rows,selected)=>rows.map(([id,label])=>'<option value="'+esc(id)+'"'+(id===selected?' selected':'')+'>'+esc(label)+'</option>').join('');
-function pool(){return questions().filter(q=>(state.course==='all'||courseIdOf(q)===state.course)&&(state.theme==='all'||themeOf(q)===state.theme)&&(state.difficulty==='all'||difficultyOf(q)===state.difficulty)&&(state.domain==='all'||domainOf(q)===state.domain)&&(state.source==='all'||sourceOf(q)===state.source))}
-function domainOf(q){const c=catalogCache.find(c=>c.id===courseIdOf(q));return c?.domain||'Autres'}
-let catalogCache=[];
+function inScope(q){
+  return (state.course==='all'||courseIdOf(q)===state.course)&&(!scope||scope.has(courseIdOf(q)));
+}
+function pool(){return questions().filter(q=>inScope(q)&&(state.theme==='all'||themeOf(q)===state.theme)&&(state.difficulty==='all'||difficultyOf(q)===state.difficulty)&&(state.source==='all'||sourceOf(q)===state.source))}
+let scope=null;
+function choices(key,id,label,rows,name){
+  const values=[...new Set(rows.map(c=>c[key]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr',{numeric:true}));
+  if(!values.includes(state[key]))state[key]='all';
+  const select=$(id);
+  if(select){
+    select.innerHTML=options([['all',label],...values.map(code=>[code,name(code)])],state[key]);
+    select.disabled=!values.length;
+  }
+  return state[key]==='all'?rows:rows.filter(c=>c[key]===state[key]);
+}
 function populate(){
   const card=$('v8357QcmCard');if(!card)return;
-  catalogCache=catalog();
-  const domains=[...new Set(catalogCache.map(c=>c.domain))].sort((a,b)=>a.localeCompare(b));
-  if(state.domain!=='all'&&!domains.includes(state.domain)){state.domain='all';state.course='all';state.theme='all'}
-  const domain=$('v8357Domain');
-  domain.innerHTML=options([['all','Tous les domaines'],...domains.map(x=>[x,'Domaine '+x+' — '+(DOMAIN_LABELS[x]||x)])],state.domain);
-  const courses=catalogCache.filter(c=>state.domain==='all'||c.domain===state.domain);
+  const nav=window.IFSI_COURSE_NAV_UI;
+  const byDomain=choices('domain','v8357Domain','Tous les domaines',catalog(),d=>nav?.domains?.[d]?'Domaine '+d+' — '+nav.domains[d]:d);
+  const byUnit=choices('ue','v8357UE','Toutes les UE',byDomain,u=>nav?.units?.[u]?u+' — '+nav.units[u]:u);
+  const courses=choices('sub','v8357SubUE','Toutes les sous-UE',byUnit,u=>window.IFSI_COURSE_CLASSIFICATION?.label(u)||u);
+  scope=state.domain==='all'&&state.ue==='all'&&state.sub==='all'?null:new Set(courses.map(c=>c.id));
   if(state.course!=='all'&&!courses.some(c=>c.id===state.course)){state.course='all';state.theme='all'}
   const course=$('v8357Course');
   course.innerHTML=options([['all','Tous les cours'],...courses.map(c=>[c.id,c.label+' ('+c.count+')'])],state.course);
-  const themes=[...new Set(questions().filter(q=>(state.domain==='all'||domainOf(q)===state.domain)&&(state.course==='all'||courseIdOf(q)===state.course)).map(themeOf))].sort((a,b)=>a.localeCompare(b,'fr'));
+  const themes=[...new Set(questions().filter(inScope).map(themeOf))].sort((a,b)=>a.localeCompare(b,'fr'));
   if(state.theme!=='all'&&!themes.includes(state.theme))state.theme='all';
   $('v8357Theme').innerHTML=options([['all','Tous les thèmes'],...themes.map(t=>[t,t])],state.theme);
   $('v8357Difficulty').value=state.difficulty;
@@ -89,21 +106,25 @@ function inject(){
   const body=$('v81Body'),dash=$('v8312MyRevision');if(!body||!dash||dash.parentElement!==body)return false;
   if($('v8357QcmCard'))return true;
   const card=document.createElement('div');card.id='v8357QcmCard';card.className='card v8357-qcm-card';
-  card.innerHTML='<h3>📋 QCM par cours</h3><div class="small v8357-intro">Retrouve tous les QCM classiques. Choisis ton domaine, ton cours, ton thème, l’origine des QCM et ta difficulté.</div>'+
+  card.innerHTML='<h3>📋 QCM par cours</h3><div class="small v8357-intro">Choisis une UE pour voir ses sous-UE, ses cours et ses thèmes.</div>'+
    '<button id="v8357Toggle" type="button" class="btn primary v8357-qcm-toggle" aria-controls="v8357Builder" aria-expanded="false">Choisir mes QCM →</button>'+
    '<div id="v8357Builder" hidden><div class="v8357-qcm-fields">'+
    '<label for="v8357Domain">Domaine<select id="v8357Domain"></select></label>'+
+   '<label for="v8357UE">UE<select id="v8357UE"></select></label>'+
+   '<label for="v8357SubUE">Sous-UE<select id="v8357SubUE"></select></label>'+
    '<label for="v8357Course">Cours<select id="v8357Course"></select></label>'+
    '<label for="v8357Theme">Thème<select id="v8357Theme"></select></label>'+
    '<label for="v8357Difficulty">Difficulté<select id="v8357Difficulty"><option value="all">Toutes les difficultés</option><option value="easy">Facile</option><option value="medium">Moyen</option><option value="hard">Difficile</option></select></label>'+
-   '<label for="v8357Source">Origine<select id="v8357Source"><option value="all">Tous les QCM</option><option value="annales2025">Annales Paris-Saclay 2025</option><option value="cours">Autres QCM</option></select></label>'+ 
+   '<label for="v8357Source">Origine<select id="v8357Source"><option value="all">Tous les QCM</option><option value="annales2023">Inspirés des annales 2020–2023</option><option value="annales2025">Annales Paris-Saclay 2025</option><option value="cours">Autres QCM</option></select></label>'+
    '<label for="v8357Count">Nombre de questions<select id="v8357Count"><option value="10">10 questions</option><option value="20">20 questions</option><option value="30">30 questions</option><option value="50">50 questions</option><option value="all">Toutes les questions</option></select></label>'+
    '<label for="v8357Mode">Mode<select id="v8357Mode"><option value="train">Entraînement (correction immédiate)</option><option value="exam">Examen (correction à la fin)</option></select></label>'+
    '</div><div class="v8357-qcm-footer"><span id="v8357Available" class="small" role="status"></span><button type="button" id="v8357Retry" class="btn secondary" hidden>↻ Compléter la banque QCM</button><button type="button" id="v8357Launch" class="btn primary">▶ Lancer mes QCM</button></div></div>';
   dash.insertAdjacentElement('afterend',card);
   const toggle=$('v8357Toggle'),builder=$('v8357Builder');
   toggle.onclick=()=>{state.open=!state.open;builder.hidden=!state.open;toggle.setAttribute('aria-expanded',String(state.open));toggle.textContent=state.open?'Masquer les filtres ↑':'Choisir mes QCM →';if(state.open)populate()};
-  $('v8357Domain').onchange=e=>{state.domain=e.target.value;state.course='all';state.theme='all';populate()};
+  $('v8357Domain').onchange=e=>{state.domain=e.target.value;state.ue=state.sub='all';state.course='all';state.theme='all';populate()};
+  if($('v8357UE'))$('v8357UE').onchange=e=>{state.ue=e.target.value;state.sub=state.course=state.theme='all';populate()};
+  if($('v8357SubUE'))$('v8357SubUE').onchange=e=>{state.sub=e.target.value;state.course=state.theme='all';populate()};
   $('v8357Course').onchange=e=>{state.course=e.target.value;state.theme='all';populate()};
   $('v8357Theme').onchange=e=>{state.theme=e.target.value;populate()};
   $('v8357Difficulty').onchange=e=>{state.difficulty=e.target.value;populate()};
