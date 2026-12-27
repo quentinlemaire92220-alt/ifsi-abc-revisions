@@ -10,7 +10,7 @@ const $=id=>document.getElementById(id);
 const production=()=>location.hostname==='quentinlemaire92220-alt.github.io'&&location.pathname.startsWith('/ifsi-abc-revisions/');
 const enabled=()=>{try{return localStorage.getItem(OPTOUT)!=='1'}catch{return false}};
 const courses=()=>window.IFSI_V741?.getRegistry?.()?.courses||[];
-const course=id=>typeof id==='string'?courses().find(c=>c.id===id):null;
+const course=id=>typeof id==='string'?courses().find(c=>c.id===id&&(window.IFSI_COURSE_CLASSIFICATION?.isActive?.(c)??true)):null;
 const code=c=>{const x=window.IFSI_COURSE_CLASSIFICATION?.courseCode?.(c)||c?.ue||'';return /^[A-E][1-9]\d*(?:\.\d+)*$/.test(x)?x:null};
 const ref=id=>course(id)||null;
 const fromLabel=label=>ref(window.IFSI_V741?.courseIdForLabel?.(label));
@@ -80,6 +80,7 @@ function selection(items){
     themes:c?uniq(themed.map(x=>x.theme)):[],theme_ues:c?[]:themed}};
 }
 function qcmStart(items,{resume=false}={}){
+  activeQcm=null;
   if(!Array.isArray(items)||!items.length)return;
   // Do not instrument an unpublished review or private-source workflow.
   if(items.some(q=>q?.reviewOnly===true||q?.private===true||q?.publicationPermitted===false))return;
@@ -91,10 +92,11 @@ function qcmFinish(){
   const a=activeQcm;activeQcm=null;if(a)emit('qcm_finish','qcm','qcm','finish',a.c,a.extra);
 }
 function flashStart(cards,courseId=null,vocabulary=false){
-  if(!cards?.length)return;
-  const resolved=cards.map(q=>ref(courseId)||ref(q.courseId));
-  const ids=uniq(resolved.filter(Boolean).map(c=>c.id)),c=resolved.every(Boolean)&&ids.length===1?ref(ids[0]):null;
-  const ues=resolved.every(Boolean)?uniq(resolved.map(code).filter(Boolean)):[];
+  activeFlash=null;
+  if(!cards?.length||cards.some(q=>q?.reviewOnly===true||q?.private===true||q?.publicationPermitted===false))return;
+  const resolved=cards.map(q=>{const ids=uniq([q.courseId,...(Array.isArray(q.courseIds)?q.courseIds:[])].filter(Boolean));return ids.includes(courseId)&&ref(courseId)?[ref(courseId)]:ids.map(ref).filter(Boolean)});
+  const allResolved=resolved.every(a=>a.length>0),all=resolved.flat(),ids=uniq(all.map(c=>c.id)),c=allResolved&&ids.length===1?ref(ids[0]):null;
+  const ues=allResolved?uniq(all.map(code).filter(Boolean)):[];
   activeFlash={c,feature:vocabulary?'vocabulaire':'flashcards',extra:{count:cards.length,ues,mixed:!c}};
   emit('resource_open','app',activeFlash.feature,'start',c,activeFlash.extra);
 }

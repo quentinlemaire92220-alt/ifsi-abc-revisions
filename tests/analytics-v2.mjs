@@ -28,6 +28,9 @@ api.qcmFinish();api.qcmStart([q('systeme_urinaire','Filtration')],{resume:true})
 api.qcmStart([q('id-unknown','PRIVATE_TEXT')]);assert.equal(events.at(-1).course_id,null);assert.equal(events.at(-1).metadata.themes,undefined);api.qcmFinish();
 const beforePrivate=events.length;api.qcmStart([{...q('systeme_urinaire','Not public'),reviewOnly:true}]);assert.equal(events.length,beforePrivate);
 api.flashStart([q('systeme_urinaire','Rein')],'systeme_urinaire');api.flashFinish();api.flashFinish();assert.equal(events.at(-1).metadata.feature,'flashcards');assert.equal(events.at(-1).metadata.action,'finish');
+api.flashStart([{courseIds:['systeme_urinaire','droits_patients']}]);assert.deepEqual(events.at(-1).metadata.ues,['B1.1','A2.1']);assert.equal(events.at(-1).course_id,null);api.flashFinish();
+api.flashStart([{courseIds:['systeme_urinaire','droits_patients']}],'droits_patients',true);assert.equal(events.at(-1).metadata.ue,'A2.1');assert.equal(events.at(-1).metadata.feature,'vocabulaire');api.flashFinish();
+api.qcmStart([q('systeme_urinaire','Rein')]);const beforeBlocked=events.length;api.qcmStart([{...q('systeme_urinaire','Privé'),reviewOnly:true}]);api.qcmFinish();assert.equal(events.length,beforeBlocked);
 api.activity('vocabulaire','open','systeme_urinaire',{correct:14,email:'SECRET'});
 api.activity('exercices','finish','systeme_urinaire',{kind:'diagram',correct:5});api.activity('calculs','start','calculs_doses_mathematiques',{kind:'math_case'});
 api.activity('calendrier');api.activity('progression');api.activity('atlas','open','appareil_locomoteur');
