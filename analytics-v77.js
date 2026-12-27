@@ -31,6 +31,13 @@ function setEnabled(v){
 }
 const FEATURES=new Set(['home','catalogue','cours','revision','qcm','fiche_pdf','qcm_pdf','flashcards_pdf','support_officiel','document','infographie','vocaux','flashcards','vocabulaire','exercices','calculs','atlas','calendrier','progression','favoris','parametres','suivi_cours']);
 const ACTIONS=new Set(['open','start','finish','resume','play','fallback','download']);
+// JSONB serializes separators with spaces; estimate the database's text length
+// conservatively (UTF-16 length may overcount Unicode code points).
+function jsonbLength(x){
+  if(Array.isArray(x))return 2+Math.max(0,2*(x.length-1))+x.reduce((n,v)=>n+jsonbLength(v),0);
+  if(x&&typeof x==='object'){const entries=Object.entries(x);return 2+Math.max(0,2*(entries.length-1))+entries.reduce((n,[k,v])=>n+JSON.stringify(k).length+2+jsonbLength(v),0)}
+  return JSON.stringify(x).length;
+}
 function emit(event_type,resource_type,feature,action,c=null,extra={}){
   if(!production()||!enabled()||navigator.onLine===false||!FEATURES.has(feature)||!ACTIONS.has(action))return false;
   const version=validVersion(),sid=sessionId();if(!version||!sid)return false;
@@ -47,10 +54,10 @@ function emit(event_type,resource_type,feature,action,c=null,extra={}){
   if(extra.themes?.length)metadata.themes=[];
   if(extra.theme_ues?.length)metadata.theme_ues=[];
   for(const t of extra.themes||[]){
-    metadata.themes.push(t);if(JSON.stringify(metadata).length>950){metadata.themes.pop();break}
+    metadata.themes.push(t);if(jsonbLength(metadata)>1000){metadata.themes.pop();break}
   }
   for(const t of extra.theme_ues||[]){
-    metadata.theme_ues.push(t);if(JSON.stringify(metadata).length>950){metadata.theme_ues.pop();break}
+    metadata.theme_ues.push(t);if(jsonbLength(metadata)>1000){metadata.theme_ues.pop();break}
   }
   const body={event_type,resource_type,resource_id:feature,course_id:c?.id||null,session_id:sid,app_version:version,metadata};
   try{Promise.resolve(fetch(ENDPOINT,{method:'POST',headers:{apikey:API_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(body),keepalive:true})).catch(()=>{});return true}catch{return false}

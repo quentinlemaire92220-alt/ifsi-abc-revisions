@@ -41,6 +41,9 @@ click('https://drive.google.com/file/d/FIXTURE_ID/view?foo=secret');assert.equal
 click('https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/fake.pdf');assert.equal(events.at(-1).resource_type,'app');assert.equal(events.at(-1).metadata.feature,'fiche_pdf');assert.equal(events.at(-1).course_id,'biomolecules');
 const before=events.length;click('https://drive.google.com/file/d/PRIVATE_UNKNOWN/view');click('https://drive.google.com/file/d/FIXTURE_ID/view',false);assert.equal(events.length,before);
 api.qcmStart(Array.from({length:60},(_,i)=>q('systeme_urinaire','Thème '+i+' '+ 'a'.repeat(100))));assert.ok(JSON.stringify(events.at(-1).metadata).length<=1000);
+api.qcmStart(Array.from({length:100},(_,i)=>q(i%2?'systeme_urinaire':'droits_patients','T'+i)));
+const pgText=x=>Array.isArray(x)?'['+x.map(pgText).join(', ')+']':x&&typeof x==='object'?'{'+Object.entries(x).map(([k,v])=>JSON.stringify(k)+': '+pgText(v)).join(', ')+'}':JSON.stringify(x);
+assert.ok(pgText(events.at(-1).metadata).length<=1000);
 api.setEnabled(false);const after=events.length;api.activity('home');api.qcmFinish();api.vocal('test-vocal');assert.equal(events.length,after);
 assert.equal(boot({host:'localhost'}).events.length,0);assert.equal(boot({online:false}).events.length,0);assert.equal(boot({optout:true}).events.length,0);assert.equal(boot({denied:true}).events.length,0);
 for(const ev of events){assert.ok(['app_open','qcm_start','qcm_finish','resource_open','vocal_start'].includes(ev.event_type));assert.ok(['app','qcm','sheet','infographic','vocal'].includes(ev.resource_type));assert.ok(JSON.stringify(ev.metadata).length<=1000);assert.equal(ev.app_version,'8.30.230');assert.equal(ev.metadata.schema,2);assert.ok(!/SECRET|FIXTURE_ID|PRIVATE_UNKNOWN|not-sent|correct|answer|email|https?:/i.test(JSON.stringify(ev)));assert.ok(ev.course_id===null||registry.some(c=>c.id===ev.course_id));}
