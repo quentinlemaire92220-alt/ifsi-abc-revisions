@@ -42,7 +42,14 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
     atlas = {str(f.relative_to(candidate)) for f in (candidate / 'assets/anatomy/atlas').glob('*.webp')}
     assert len(atlas) == 52 and atlas <= media
     plates.update(atlas)
-    precached = media - plates
+    # Large PDFs must not load during installation. Check their first use
+    # and offline integrity alongside the atlas instead.
+    deferred = json.loads(re.search(r'const DEFERRED_PDFS = (.*?);', current_worker)[1])
+    deferred_paths = {name.removeprefix('./') for name in deferred}
+    assert deferred_paths <= media
+    for name in deferred_paths:
+        assert name.endswith('.pdf') and (candidate / name).stat().st_size == deferred['./' + name] > 500000
+    precached = media - plates - deferred_paths
     old_build = json.loads((baseline / 'build-meta.json').read_text())['build']
     build = json.loads((candidate / 'build-meta.json').read_text())['build']
     if old_build == build:
@@ -62,6 +69,8 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
         old_assets = set(context.service_workers[0].evaluate('BASE_ASSETS'))
         changed = {name for name in precached if './' + name not in old_assets or
                    fingerprint((baseline / name).read_bytes()) != hashes['./' + name]}
+        on_demand = plates | {name for name in deferred_paths if './' + name not in old_assets or
+                              fingerprint((baseline / name).read_bytes()) != hashes['./' + name]}
         if damaged:
             # Reproduce a 503 cached by a legacy worker and a PDF evicted by the browser.
             page.evaluate("""async ([thumbnail,pdf]) => {
@@ -100,8 +109,8 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
         print(f'Upgrade {old_build} -> {build}: {len(precached)-len(changed)}/{len(precached)} media reused; '
               f'{len(requests)} media requests', flush=True)
 
-        # Opening a plate must make exactly one request and cache the approved bytes.
-        def check_plates():
+        # Opening an on-demand asset must make exactly one request and cache the approved bytes.
+        def check_on_demand():
             actual = page.evaluate("""async paths => {
                 const results = [];
                 for (const path of paths) {
@@ -111,13 +120,13 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
                     results.push(btoa(String.fromCharCode(...new Uint8Array(sum))));
                 }
                 return results;
-            }""", sorted(plates))
-            assert actual == [hashes['./'+name] for name in sorted(plates)]
+            }""", sorted(on_demand))
+            assert actual == [hashes['./'+name] for name in sorted(on_demand)]
 
         requests.clear()
         blocked = precached
-        check_plates()
-        assert sorted(requests) == sorted(plates), requests
+        check_on_demand()
+        assert sorted(requests) == sorted(on_demand), requests
 
         def check_thumbnail(expected):
             digest = page.evaluate("""async path => {
@@ -135,7 +144,7 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
         requests.clear()
         check_thumbnail(hashes['./' + THUMBNAIL])
         context.set_offline(True)
-        check_plates()
+        check_on_demand()
         check_thumbnail(hashes['./' + THUMBNAIL])
         assert page.evaluate("""async path => {
             const r=await fetch('/'+path,{headers:{Range:'bytes=0-4'}});

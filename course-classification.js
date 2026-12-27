@@ -103,7 +103,7 @@
       "calculs_doses_mathematiques"
     ],
     "B3.2": [
-      "gestion_stress_professionnel"
+      "gestion_stress_professionnel", "pssm"
     ],
     "B3.3": [
       "douleur",
@@ -185,7 +185,8 @@
     "responsabilite_exercice_professionnel": "Exercice professionnel et confidentialité",
     "vaccination_prs": "Travail PRS"
   };
-  const isActive = id => id !== 'pssm';
+  const isActive = id => Boolean(id);
+  const tdPdf = (td,type) => 'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/b3-8527/B32_TD'+td+'_'+type+'.pdf';
   const courseTitle = id => names.get(id)?.[0];
   // N’utiliser que les copies déjà publiées et de même empreinte.
   const publishedCopies=new Map(Object.entries({
@@ -219,6 +220,15 @@
     const courses = registry.courses.filter(c => isActive(c.id)).map(c => {
       // La réserve figure dans le registre historique de première livraison.
       // L’approbation du lot de 11 vocaux ne modifie que la présentation étudiante.
+      if(c.id==='pssm'){
+        c={...c,officialSupport:true,nativeSupportAvailable:true,officialSupportCoverage:'received',
+          sourceStatus:'official',provisional:false,flashcardTarget:100,vocabularyCoveredByAuthoredCards:true,
+          sourceNote:'Supports des deux TD consultés. Les vidéos et les jeux de rôle originaux ne sont pas reproduits.',
+          additionalDocuments:[1,2].flatMap(td=>[
+            {type:'qcm',label:'QCM corrigés — TD '+td,url:tdPdf(td,'QCM')},
+            {type:'flashcards',label:'Flashcards — TD '+td,url:tdPdf(td,'Flashcards')}
+          ])};
+      }
       if(c.id==='psychometrie'){
         c={...c,sourceNote:String(c.sourceNote||'').replace(' Les vocaux sont vérifiés techniquement ; leur contenu parlé reste à vérifier à l’écoute.','')};
       }
@@ -275,6 +285,13 @@
         displayTitle:label + ' — fiche de révision (' + pageCount + ' pages)',
         sheetFormat:'hybrid_infographic', primaryRevision:true, sourceStatus:'active',
         sourceBasis:'official_support', sourceNote:'Fiche personnelle fondée sur le diaporama et le cours oral.'});
+    }
+    for(const [td,label,pageCount] of [[1,'TD 1 — Repérage précoce de la souffrance psychique',15],[2,'TD 2 — Premiers secours en santé mentale',11]]){
+      const resourceId='pssm_td'+td+'_8527',url=tdPdf(td,'Fiche');
+      if(!result.some(s=>s.resourceId===resourceId||s.url===url))
+        result.push({courseId:'pssm',resourceId,url,title:url.split('/').pop(),label,ue:'S1 B3',pageCount,
+          displayTitle:label+' ('+pageCount+' pages)',sheetFormat:td===1?'hybrid_infographic':'written',
+          sourceStatus:'active',sourceBasis:'official_support'});
     }
     return result;
   }

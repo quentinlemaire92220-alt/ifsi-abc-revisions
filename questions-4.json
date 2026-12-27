@@ -1,1 +1,4174 @@
-[{"id":"resp_031","ue":"S1 B1","course":"Système respiratoire","theme":"Volumes et ventilation","number":31,"question":"Parmi les volumes mobilisables lors des manœuvres respiratoires :","choices":["Le volume mort anatomique est présenté comme une réserve mobilisable.","Le volume de réserve inspiratoire.","Le volume résiduel.","Le volume de réserve expiratoire.","Le volume courant."],"answers":[1,3,4],"explanation":"VC, VRI et VRE sont mobilisables. Le VR reste dans les poumons après expiration forcée."},{"id":"resp_032","ue":"S1 B1","course":"Système respiratoire","theme":"Volumes et ventilation","number":32,"question":"La capacité vitale (CV) :","choices":["Inclut obligatoirement le volume résiduel.","Correspond uniquement au volume courant.","Est inférieure à 500 mL chez l’adulte dans le support.","Est d’environ 5000 mL dans le schéma du cours.","Correspond à VRI + VC + VRE."],"answers":[3,4],"explanation":"La CV est la totalité des volumes mobilisables : VRI + VC + VRE, environ 5 L sur le schéma."},{"id":"resp_033","ue":"S1 B1","course":"Système respiratoire","theme":"Volumes et ventilation","number":33,"question":"La capacité résiduelle fonctionnelle (CRF) :","choices":["Est donnée à environ 8 L.","Est le volume présent à la fin d’une expiration normale.","Correspond à VRE + VR.","Est égale à VRI + VC.","Est uniquement composée d’air mobilisable."],"answers":[1,2],"explanation":"CRF = VRE + VR, environ 2,5 L, présente à la fin de l’expiration normale."},{"id":"resp_034","ue":"S1 B1","course":"Système respiratoire","theme":"Volumes et ventilation","number":34,"question":"La capacité pulmonaire totale (CPT) :","choices":["Est d’environ 6 L avec les valeurs du support.","Est calculée par VC - VRE.","Est identique au volume courant.","Exclut le volume résiduel.","Correspond à la capacité vitale + le volume résiduel."],"answers":[0,4],"explanation":"CPT = CV + VR ; avec environ 5 L + 1 L, on obtient environ 6 L."},{"id":"resp_035","ue":"S1 B1","course":"Système respiratoire","theme":"Volumes et ventilation","number":35,"question":"Concernant le volume résiduel (VR) :","choices":["Il reste dans les poumons après une expiration forcée.","Il est totalement expulsé lors d’une expiration forcée.","Il vaut environ 5 L selon le schéma.","Le transcript cite la pléthysmographie comme mesure indirecte.","Il est directement mesuré par la spirométrie parce qu’il est mobilisable."],"answers":[0,3],"explanation":"Le VR est non mobilisable et persiste après expiration forcée. Le transcript cite une mesure indirecte par pléthysmographie."},{"id":"resp_036","ue":"S1 B1","course":"Système respiratoire","theme":"Volumes et ventilation","number":36,"question":"Le volume mort physiologique :","choices":["Chez le sujet sain, il est approximativement égal au volume mort anatomique.","Correspond au volume d’air ne participant pas aux échanges gazeux.","Il correspond à tout le volume résiduel.","Le volume mort anatomique est d’environ 150 mL.","Le volume mort alvéolaire est obligatoirement important chez tout sujet sain."],"answers":[0,1,3],"explanation":"Le support définit le volume mort physiologique = anatomique + alvéolaire. Chez le sujet normal, l’alvéolaire est négligeable et le total est ≈ 150 mL."},{"id":"resp_037","ue":"S1 B1","course":"Système respiratoire","theme":"Volumes et ventilation","number":37,"question":"Pour une ventilation calme avec VC = 500 mL et FR = 15/min :","choices":["Il faut soustraire le volume mort pour calculer la ventilation minute totale.","La ventilation minute est d’environ 7,5 L/min.","La formule est VC × fréquence respiratoire.","La ventilation minute est d’environ 0,5 L/min.","La fréquence respiratoire n’intervient pas dans le calcul."],"answers":[1,2],"explanation":"V̇E = 500 mL × 15/min = 7500 mL/min = 7,5 L/min. Le volume mort intervient ensuite pour la ventilation alvéolaire."},{"id":"resp_038","ue":"S1 B1","course":"Système respiratoire","theme":"Volumes et ventilation","number":38,"question":"Pour VC = 500 mL, volume mort = 150 mL et FR = 15/min :","choices":["La ventilation alvéolaire est d’environ 5250 mL/min.","Le volume mort doit être ajouté au volume courant.","Le volume d’air alvéolaire par cycle est d’environ 350 mL.","La ventilation alvéolaire vaut 7500 mL/min dans ce calcul.","La formule de ventilation alvéolaire est (VC - VD) × FR."],"answers":[0,2,4],"explanation":"500 - 150 = 350 mL d’air frais alvéolaire par cycle ; 350 × 15 = 5250 mL/min."},{"id":"resp_039","ue":"S1 B1","course":"Système respiratoire","theme":"Volumes et ventilation","number":39,"question":"Parmi les ordres de grandeur cités pour les débits :","choices":["Le débit sanguin pulmonaire au repos est de 240 L/min.","La ventilation minute au repos est de 150 mL/min.","La ventilation minute peut atteindre environ 240 L/min lors d’un exercice intense.","Le débit sanguin pulmonaire est nul au repos.","Le débit sanguin pulmonaire est d’environ 5 L/min."],"answers":[2,4],"explanation":"Le support met en regard une ventilation alvéolaire autour de 5,25 L/min et un débit sanguin pulmonaire autour de 5 L/min ; la ventilation minute peut fortement augmenter à l’effort."},{"id":"resp_040","ue":"S1 B1","course":"Système respiratoire","theme":"Échanges et transport des gaz","number":40,"question":"La diffusion des gaz à travers la membrane alvéolo-capillaire est favorisée par :","choices":["La disparition de toute différence de pression entre les deux côtés.","Une augmentation importante de l’épaisseur de la membrane.","Un gradient élevé de pression partielle.","Une grande surface d’échange.","Une barrière très fine."],"answers":[2,3,4],"explanation":"La diffusion augmente avec la surface et le gradient, et diminue lorsque l’épaisseur augmente."}]
+[
+  {
+    "id": "resp_031",
+    "ue": "S1 B1",
+    "course": "Système respiratoire",
+    "theme": "Volumes et ventilation",
+    "number": 31,
+    "question": "Parmi les volumes mobilisables lors des manœuvres respiratoires :",
+    "choices": [
+      "Le volume mort anatomique est présenté comme une réserve mobilisable.",
+      "Le volume de réserve inspiratoire.",
+      "Le volume résiduel.",
+      "Le volume de réserve expiratoire.",
+      "Le volume courant."
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "VC, VRI et VRE sont mobilisables. Le VR reste dans les poumons après expiration forcée."
+  },
+  {
+    "id": "resp_032",
+    "ue": "S1 B1",
+    "course": "Système respiratoire",
+    "theme": "Volumes et ventilation",
+    "number": 32,
+    "question": "La capacité vitale (CV) :",
+    "choices": [
+      "Inclut obligatoirement le volume résiduel.",
+      "Correspond uniquement au volume courant.",
+      "Est inférieure à 500 mL chez l’adulte dans le support.",
+      "Est d’environ 5000 mL dans le schéma du cours.",
+      "Correspond à VRI + VC + VRE."
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "explanation": "La CV est la totalité des volumes mobilisables : VRI + VC + VRE, environ 5 L sur le schéma."
+  },
+  {
+    "id": "resp_033",
+    "ue": "S1 B1",
+    "course": "Système respiratoire",
+    "theme": "Volumes et ventilation",
+    "number": 33,
+    "question": "La capacité résiduelle fonctionnelle (CRF) :",
+    "choices": [
+      "Est donnée à environ 8 L.",
+      "Est le volume présent à la fin d’une expiration normale.",
+      "Correspond à VRE + VR.",
+      "Est égale à VRI + VC.",
+      "Est uniquement composée d’air mobilisable."
+    ],
+    "answers": [
+      1,
+      2
+    ],
+    "explanation": "CRF = VRE + VR, environ 2,5 L, présente à la fin de l’expiration normale."
+  },
+  {
+    "id": "resp_034",
+    "ue": "S1 B1",
+    "course": "Système respiratoire",
+    "theme": "Volumes et ventilation",
+    "number": 34,
+    "question": "La capacité pulmonaire totale (CPT) :",
+    "choices": [
+      "Est d’environ 6 L avec les valeurs du support.",
+      "Est calculée par VC - VRE.",
+      "Est identique au volume courant.",
+      "Exclut le volume résiduel.",
+      "Correspond à la capacité vitale + le volume résiduel."
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "explanation": "CPT = CV + VR ; avec environ 5 L + 1 L, on obtient environ 6 L."
+  },
+  {
+    "id": "resp_035",
+    "ue": "S1 B1",
+    "course": "Système respiratoire",
+    "theme": "Volumes et ventilation",
+    "number": 35,
+    "question": "Concernant le volume résiduel (VR) :",
+    "choices": [
+      "Il reste dans les poumons après une expiration forcée.",
+      "Il est totalement expulsé lors d’une expiration forcée.",
+      "Il vaut environ 5 L selon le schéma.",
+      "Le transcript cite la pléthysmographie comme mesure indirecte.",
+      "Il est directement mesuré par la spirométrie parce qu’il est mobilisable."
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "explanation": "Le VR est non mobilisable et persiste après expiration forcée. Le transcript cite une mesure indirecte par pléthysmographie."
+  },
+  {
+    "id": "resp_036",
+    "ue": "S1 B1",
+    "course": "Système respiratoire",
+    "theme": "Volumes et ventilation",
+    "number": 36,
+    "question": "Le volume mort physiologique :",
+    "choices": [
+      "Chez le sujet sain, il est approximativement égal au volume mort anatomique.",
+      "Correspond au volume d’air ne participant pas aux échanges gazeux.",
+      "Il correspond à tout le volume résiduel.",
+      "Le volume mort anatomique est d’environ 150 mL.",
+      "Le volume mort alvéolaire est obligatoirement important chez tout sujet sain."
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Le support définit le volume mort physiologique = anatomique + alvéolaire. Chez le sujet normal, l’alvéolaire est négligeable et le total est ≈ 150 mL."
+  },
+  {
+    "id": "resp_037",
+    "ue": "S1 B1",
+    "course": "Système respiratoire",
+    "theme": "Volumes et ventilation",
+    "number": 37,
+    "question": "Pour une ventilation calme avec VC = 500 mL et FR = 15/min :",
+    "choices": [
+      "Il faut soustraire le volume mort pour calculer la ventilation minute totale.",
+      "La ventilation minute est d’environ 7,5 L/min.",
+      "La formule est VC × fréquence respiratoire.",
+      "La ventilation minute est d’environ 0,5 L/min.",
+      "La fréquence respiratoire n’intervient pas dans le calcul."
+    ],
+    "answers": [
+      1,
+      2
+    ],
+    "explanation": "V̇E = 500 mL × 15/min = 7500 mL/min = 7,5 L/min. Le volume mort intervient ensuite pour la ventilation alvéolaire."
+  },
+  {
+    "id": "resp_038",
+    "ue": "S1 B1",
+    "course": "Système respiratoire",
+    "theme": "Volumes et ventilation",
+    "number": 38,
+    "question": "Pour VC = 500 mL, volume mort = 150 mL et FR = 15/min :",
+    "choices": [
+      "La ventilation alvéolaire est d’environ 5250 mL/min.",
+      "Le volume mort doit être ajouté au volume courant.",
+      "Le volume d’air alvéolaire par cycle est d’environ 350 mL.",
+      "La ventilation alvéolaire vaut 7500 mL/min dans ce calcul.",
+      "La formule de ventilation alvéolaire est (VC - VD) × FR."
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "500 - 150 = 350 mL d’air frais alvéolaire par cycle ; 350 × 15 = 5250 mL/min."
+  },
+  {
+    "id": "resp_039",
+    "ue": "S1 B1",
+    "course": "Système respiratoire",
+    "theme": "Volumes et ventilation",
+    "number": 39,
+    "question": "Parmi les ordres de grandeur cités pour les débits :",
+    "choices": [
+      "Le débit sanguin pulmonaire au repos est de 240 L/min.",
+      "La ventilation minute au repos est de 150 mL/min.",
+      "La ventilation minute peut atteindre environ 240 L/min lors d’un exercice intense.",
+      "Le débit sanguin pulmonaire est nul au repos.",
+      "Le débit sanguin pulmonaire est d’environ 5 L/min."
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "explanation": "Le support met en regard une ventilation alvéolaire autour de 5,25 L/min et un débit sanguin pulmonaire autour de 5 L/min ; la ventilation minute peut fortement augmenter à l’effort."
+  },
+  {
+    "id": "resp_040",
+    "ue": "S1 B1",
+    "course": "Système respiratoire",
+    "theme": "Échanges et transport des gaz",
+    "number": 40,
+    "question": "La diffusion des gaz à travers la membrane alvéolo-capillaire est favorisée par :",
+    "choices": [
+      "La disparition de toute différence de pression entre les deux côtés.",
+      "Une augmentation importante de l’épaisseur de la membrane.",
+      "Un gradient élevé de pression partielle.",
+      "Une grande surface d’échange.",
+      "Une barrière très fine."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "La diffusion augmente avec la surface et le gradient, et diminue lorsque l’épaisseur augmente."
+  },
+  {
+    "id": "pssm_p01_q001",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Cadre et définitions",
+    "difficulty": "easy",
+    "question": "Que signifie PSSM ?",
+    "choices": [
+      "Prise en soins somatiques médicalisée.",
+      "Premiers secours en santé mentale.",
+      "Programme de surveillance des symptômes moteurs.",
+      "Protocole de sevrage sous surveillance médicale.",
+      "Prévention systématique des syndromes métaboliques."
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "PSSM désigne les premiers secours en santé mentale. Le premier soutien aide à repérer les difficultés et à orienter vers une aide adaptée.",
+    "flashcards": [
+      {
+        "front": "Que signifie l’acronyme PSSM ?",
+        "answers": [
+          "Premiers secours en santé mentale."
+        ],
+        "explanation": "PSSM désigne les premiers secours en santé mentale. Le premier soutien aide à repérer les difficultés et à orienter vers une aide adaptée.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Santé mentale et contexte",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 1
+  },
+  {
+    "id": "pssm_p01_q002",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Cadre et définitions",
+    "difficulty": "easy",
+    "question": "Quelles capacités sont incluses dans la définition de santé mentale de l’OMS ?",
+    "choices": [
+      "Contribuer à la vie de la communauté.",
+      "N’éprouver aucune émotion désagréable.",
+      "N’avoir jamais besoin d’aide.",
+      "Faire face aux sources de stress de la vie.",
+      "Apprendre et travailler."
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "La définition comprend ces capacités et la réalisation du potentiel. Elle ne promet ni absence d’émotions désagréables ni autonomie sans aide.",
+    "flashcards": [
+      {
+        "front": "Quelles dimensions retenir de la définition OMS de santé mentale ?",
+        "answers": [
+          "Faire face au stress, réaliser son potentiel, apprendre et travailler, contribuer à la communauté."
+        ],
+        "explanation": "La définition comprend ces capacités et la réalisation du potentiel. Elle ne promet ni absence d’émotions désagréables ni autonomie sans aide.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Santé mentale et contexte",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 2
+  },
+  {
+    "id": "pssm_p01_q003",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Continuum",
+    "difficulty": "medium",
+    "question": "Quelles interprétations du continuum de santé mentale sont exactes ?",
+    "choices": [
+      "Un trouble mental interdit tout bien-être.",
+      "Toute détresse progresse obligatoirement vers une psychose.",
+      "Les difficultés de la vie sont sans effet sur la santé mentale.",
+      "Une personne sans maladie identifiée peut être en détresse.",
+      "La santé mentale peut évoluer au cours du temps."
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "explanation": "Le continuum décrit des variations possibles. Il exclut une progression systématique et distingue bien-être, détresse et diagnostic.",
+    "flashcards": [
+      {
+        "front": "Le continuum de santé mentale impose-t-il une progression inévitable vers une maladie mentale ?",
+        "answers": [
+          "Non ; il représente des variations possibles, avec des situations de bien-être ou de détresse indépendantes du seul diagnostic."
+        ],
+        "explanation": "Le continuum décrit des variations possibles. Il exclut une progression systématique et distingue bien-être, détresse et diagnostic.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Santé mentale et contexte",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 3
+  },
+  {
+    "id": "pssm_p01_q004",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Détresse psychique",
+    "difficulty": "medium",
+    "question": "Quels éléments caractérisent la détresse psychique selon la définition étudiée ?",
+    "choices": [
+      "Une maladie psychiatrique obligatoirement diagnostiquée.",
+      "Une souffrance affectant pensées, émotions et comportements.",
+      "Une durée et une altération du fonctionnement quotidien.",
+      "Une plainte nécessairement exprimée à voix haute.",
+      "Une réaction sans conséquence sur les relations."
+    ],
+    "answers": [
+      1,
+      2
+    ],
+    "explanation": "La définition associe souffrance, durée et retentissement. Ni un diagnostic préalable ni une verbalisation bruyante ne sont exigés ; les relations peuvent être altérées.",
+    "flashcards": [
+      {
+        "front": "Comment caractériser une détresse psychique durable et son impact fonctionnel ?",
+        "answers": [
+          "Souffrance émotionnelle, durée et retentissement sur le fonctionnement."
+        ],
+        "explanation": "La définition associe souffrance, durée et retentissement. Ni un diagnostic préalable ni une verbalisation bruyante ne sont exigés ; les relations peuvent être altérées.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Santé mentale et contexte",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 4
+  },
+  {
+    "id": "pssm_p01_q005",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Détresse psychique",
+    "difficulty": "easy",
+    "question": "Que peut-on affirmer sur la détresse psychique et le recours aux soins spécialisés ?",
+    "choices": [
+      "L’absence de diagnostic permet d’ignorer la souffrance.",
+      "La détresse n’a jamais de conséquence sociale.",
+      "La phrase « majorité des cas sans soins spécialisés » ne supprime pas la nécessité d’évaluer une souffrance intense ou une crise.",
+      "Toute détresse impose une hospitalisation.",
+      "Une crise doit attendre au moins deux semaines avant une aide."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Le TD distingue détresse et maladie, tout en soulignant le risque d’aggravation. Une crise ne doit pas attendre ; les conséquences sociales et les besoins d’aide sont à évaluer.",
+    "flashcards": [
+      {
+        "front": "Pourquoi intervenir précocement dans une détresse psychique ?",
+        "answers": [
+          "Pour limiter l’installation ou l’aggravation de la souffrance et de ses conséquences quotidiennes et sociales."
+        ],
+        "explanation": "Le TD distingue détresse et maladie, tout en soulignant le risque d’aggravation. Une crise ne doit pas attendre ; les conséquences sociales et les besoins d’aide sont à évaluer.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Santé mentale et contexte",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 5
+  },
+  {
+    "id": "pssm_p01_q006",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Épidémiologie",
+    "difficulty": "medium",
+    "question": "Selon Enabee 2022, quelle proposition est correcte ?",
+    "choices": [
+      "13 % des enfants en élémentaire présentent un trouble probable de santé mentale.",
+      "13 % concerne uniquement des enfants déjà hospitalisés.",
+      "13 % confirme un diagnostic médical individuel chez chaque enfant repéré.",
+      "13 % est une proportion de décès chez les lycéens.",
+      "13 % de tous les adultes européens ont une dépression diagnostiquée."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "La population est celle des enfants en élémentaire et l’indicateur un trouble probable. Les autres propositions changent la population, l’indicateur ou transforment le dépistage en diagnostic.",
+    "flashcards": [
+      {
+        "front": "Quelle part des élèves en élémentaire présentait un trouble probable de santé mentale dans l’enquête Enabee 2022 ?",
+        "answers": [
+          "13 % présentent un trouble probable de santé mentale."
+        ],
+        "explanation": "La population est celle des enfants en élémentaire et l’indicateur un trouble probable. Les autres propositions changent la population, l’indicateur ou transforment le dépistage en diagnostic.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Santé mentale et contexte",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 6
+  },
+  {
+    "id": "pssm_p01_q007",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Épidémiologie",
+    "difficulty": "hard",
+    "question": "Comment interpréter les deux indicateurs EnCLASS 2024 ?",
+    "choices": [
+      "20 % est une proportion de tentatives de suicide avec hospitalisation.",
+      "19 % signifie que tous ces élèves ont un diagnostic médical confirmé.",
+      "Environ 20 % des lycéens ont déjà eu des idées suicidaires.",
+      "Les deux pourcentages portent sur deux groupes nécessairement distincts à additionner.",
+      "Environ 19 % des lycéens présentent un risque important de dépression."
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "explanation": "Le TD distingue un risque important de dépression chez 19 % des lycéens et des idées suicidaires chez 20 %. Ces deux groupes peuvent se recouper. Une pensée ne signifie pas une tentative.",
+    "flashcards": [
+      {
+        "front": "Que mesurent les 19 % et 20 % du repère EnCLASS 2024 ?",
+        "answers": [
+          "Un risque important de dépression et des pensées suicidaires, deux indicateurs distincts chez les lycéens."
+        ],
+        "explanation": "Le TD distingue un risque important de dépression chez 19 % des lycéens et des idées suicidaires chez 20 %. Ces deux groupes peuvent se recouper. Une pensée ne signifie pas une tentative.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Santé mentale et contexte",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 7
+  },
+  {
+    "id": "pssm_p01_q008",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Épidémiologie",
+    "difficulty": "easy",
+    "question": "Dans les données européennes sur la santé mentale, que représente le chiffre de 27,1 % ?",
+    "choices": [
+      "Le pourcentage de lycéens ayant une tentative de suicide.",
+      "Un repère concernant des troubles psychiques courants sur douze mois chez les 16-85 ans en Europe.",
+      "Une proportion de personnes ne nécessitant aucune aide.",
+      "Une mesure annuelle établie exclusivement en 2026.",
+      "La prévalence à vie d’un seul trouble chez les moins de 11 ans."
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Ce chiffre concerne les personnes de 16 à 85 ans en Europe sur douze mois, sans année de référence précisée. Ce repère ne doit pas être présenté comme actualisé en 2026 ni confondu avec une tentative de suicide.",
+    "flashcards": [
+      {
+        "front": "Sur quelle période a été mesurée la proportion de 27,1 % de troubles psychiques courants chez les 16–85 ans en Europe ?",
+        "answers": [
+          "Les douze derniers mois ; la date de référence n’est pas précisée pour cet indicateur."
+        ],
+        "explanation": "Ce chiffre concerne les personnes de 16 à 85 ans en Europe sur douze mois, sans année de référence précisée. Ce repère ne doit pas être présenté comme actualisé en 2026 ni confondu avec une tentative de suicide.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Santé mentale et contexte",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 8
+  },
+  {
+    "id": "pssm_p01_q009",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Risques et ressources",
+    "difficulty": "medium",
+    "question": "Quels facteurs peuvent fragiliser la santé mentale des jeunes adultes ?",
+    "choices": [
+      "Toute responsabilité familiale exclut la possibilité d’un soutien.",
+      "Le fait d’être adulte protège automatiquement contre la détresse.",
+      "Difficultés financières et incertitudes concernant l’avenir.",
+      "Tout choix d’études constitue un diagnostic de trouble anxieux.",
+      "Départ du domicile familial et isolement."
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "explanation": "Le support liste ces contextes parmi neuf facteurs possibles. Un facteur de risque n’est pas un diagnostic ; ressources et responsabilités peuvent coexister.",
+    "flashcards": [
+      {
+        "front": "Pourquoi le passage à l’âge adulte peut-il être une période de vulnérabilité ?",
+        "answers": [
+          "Il cumule changements, responsabilités et adaptations, parfois avec moins de soutien ou davantage d’isolement."
+        ],
+        "explanation": "Le support liste ces contextes parmi neuf facteurs possibles. Un facteur de risque n’est pas un diagnostic ; ressources et responsabilités peuvent coexister.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Santé mentale et contexte",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 9
+  },
+  {
+    "id": "pssm_p01_q010",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Risques et ressources",
+    "difficulty": "easy",
+    "question": "Quelles ressources peuvent protéger la santé mentale des jeunes adultes ?",
+    "choices": [
+      "Sommeil suffisant et activités plaisantes.",
+      "Soutien social et échanges avec des proches.",
+      "S’isoler systématiquement de tout entourage.",
+      "Capacité à poser des limites et à écouter ses besoins.",
+      "Consommer de l’alcool pour remplacer une évaluation."
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Les ressources citées soutiennent la santé mentale sans garantir l’absence de trouble. L’alcool ne constitue pas un traitement et le retrait systématique peut aggraver l’isolement.",
+    "flashcards": [
+      {
+        "front": "Quelles ressources protectrices rechercher auprès d’une personne en souffrance ?",
+        "answers": [
+          "Soutien social, sommeil, activités plaisantes et capacité à respecter ses besoins et ses limites."
+        ],
+        "explanation": "Les ressources citées soutiennent la santé mentale sans garantir l’absence de trouble. L’alcool ne constitue pas un traitement et le retrait systématique peut aggraver l’isolement.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Santé mentale et contexte",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 10
+  },
+  {
+    "id": "pssm_p01_q011",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Repérage",
+    "difficulty": "medium",
+    "question": "Quels éléments sont classés parmi les signes comportementaux ?",
+    "choices": [
+      "Un diagnostic confirmé par un seul retard.",
+      "Une fréquence cardiaque accélérée comme seul comportement.",
+      "Isolement ou retrait social.",
+      "Pleurs, ralentissement ou colère.",
+      "L’absence obligatoire de toute émotion."
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "explanation": "On classe retrait, pleurs, ralentissement, concentration et colère dans cette catégorie. La tachycardie est physique et un retard isolé ne suffit pas à diagnostiquer.",
+    "flashcards": [
+      {
+        "front": "Quels exemples comportementaux de détresse peut-on observer ?",
+        "answers": [
+          "Retrait social, pleurs, ralentissement, difficultés de concentration et colère."
+        ],
+        "explanation": "On classe retrait, pleurs, ralentissement, concentration et colère dans cette catégorie. La tachycardie est physique et un retard isolé ne suffit pas à diagnostiquer.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Repérage et situations",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 11
+  },
+  {
+    "id": "pssm_p01_q012",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Repérage",
+    "difficulty": "easy",
+    "question": "Quels signes physiques sont cités dans le repérage précoce ?",
+    "choices": [
+      "Perte ou prise de poids, maux de tête et troubles digestifs.",
+      "Une douleur thoracique prouvant automatiquement une anxiété.",
+      "L’obligation d’une perte de poids dans toute détresse.",
+      "Fatigue et troubles du sommeil.",
+      "Une croyance délirante comme unique signe physique."
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "explanation": "Le retentissement physique peut varier dans les deux sens pour le poids. Ces manifestations sont non spécifiques et ne suffisent pas à attribuer une cause psychique.",
+    "flashcards": [
+      {
+        "front": "La détresse psychique peut-elle s’accompagner d’une prise de poids ?",
+        "answers": [
+          "Oui ; une perte ou une prise de poids est possible, selon la personne."
+        ],
+        "explanation": "Le retentissement physique peut varier dans les deux sens pour le poids. Ces manifestations sont non spécifiques et ne suffisent pas à attribuer une cause psychique.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Repérage et situations",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 12
+  },
+  {
+    "id": "pssm_p01_q013",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Repérage",
+    "difficulty": "medium",
+    "question": "Quels repères renforcent l’inquiétude devant plusieurs manifestations ?",
+    "choices": [
+      "Un nombre de jours identique pour toutes les familles de troubles.",
+      "Une plainte verbale obligatoire pour reconnaître une souffrance.",
+      "La nécessité de toutes les manifestations de la liste avant toute aide.",
+      "Un changement par rapport au fonctionnement habituel.",
+      "Une persistance et un retentissement sur la vie quotidienne."
+    ],
+    "answers": [
+      3,
+      4
+    ],
+    "explanation": "Changement, durée, accumulation et retentissement organisent le repérage. La souffrance peut ne pas être verbalisée ; une crise ne nécessite pas toutes les cases ni un délai fixe.",
+    "flashcards": [
+      {
+        "front": "Quels repères d’alerte retenir pour une souffrance psychique ?",
+        "answers": [
+          "Changement, persistance, accumulation et retentissement, avec ou sans verbalisation."
+        ],
+        "explanation": "Changement, durée, accumulation et retentissement organisent le repérage. La souffrance peut ne pas être verbalisée ; une crise ne nécessite pas toutes les cases ni un délai fixe.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Repérage et situations",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 13
+  },
+  {
+    "id": "pssm_p01_q014",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Situations",
+    "difficulty": "medium",
+    "question": "Lina abandonne la danse, s’isole, dort mal et prend du retard depuis plusieurs semaines. Que peut-on conclure ?",
+    "choices": [
+      "La phrase « ça va » exclut une souffrance.",
+      "L’absence de comportement bruyant exclut la détresse.",
+      "Il faut ignorer ces éléments car elle a des colocataires.",
+      "Le diagnostic de dépression est confirmé par la danse seule.",
+      "L’ensemble témoigne d’un changement avec retentissement, justifiant une évaluation."
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Les faits, leur durée et leur retentissement sont des indices. Ils ne confirment pas seuls un diagnostic ; la minimisation et l’existence de proches n’annulent pas la souffrance.",
+    "flashcards": [
+      {
+        "front": "Depuis plusieurs semaines, Lina s’isole, abandonne la danse et prend du retard dans ses études. Quels signes doivent alerter ?",
+        "answers": [
+          "Changement durable, retrait, abandon d’une activité aimée et retentissement sur les études et les liens."
+        ],
+        "explanation": "Les faits, leur durée et leur retentissement sont des indices. Ils ne confirment pas seuls un diagnostic ; la minimisation et l’existence de proches n’annulent pas la souffrance.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Repérage et situations",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 14
+  },
+  {
+    "id": "pssm_p01_q015",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Situations",
+    "difficulty": "easy",
+    "question": "Depuis un mois, Adam dort mal, vérifie souvent son agenda et peine à se concentrer. Il évite un oral, ne parvient pas à se détendre et en parle à un ami. Quels faits alertent ?",
+    "choices": [
+      "Les boissons énergisantes annulent la fatigue sans risque.",
+      "Évitement d’une présentation orale et incapacité à se détendre.",
+      "Verbaliser auprès d’un ami empêche toute souffrance.",
+      "Vérifications répétées, sommeil modifié et difficultés de concentration.",
+      "Les examens confirment à eux seuls un trouble anxieux."
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "La durée, les vérifications et l’évitement ont des conséquences sur les études. La présence d’un ami est une ressource. Le contexte des examens ne suffit pas à conclure à un trouble.",
+    "flashcards": [
+      {
+        "front": "Depuis un mois, Adam dort mal, vérifie constamment son agenda et évite un oral. Pourquoi dépasser l’hypothèse d’un stress passager ?",
+        "answers": [
+          "Ses manifestations persistent, s’accumulent et entraînent évitement et retentissement."
+        ],
+        "explanation": "La durée, les vérifications et l’évitement ont des conséquences sur les études. La présence d’un ami est une ressource. Le contexte des examens ne suffit pas à conclure à un trouble.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Repérage et situations",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 15
+  },
+  {
+    "id": "pssm_p01_q016",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Situations",
+    "difficulty": "hard",
+    "question": "Sophie continue son travail mais dort mal, s’isole et se dévalorise depuis des mois. Quelle analyse est juste ?",
+    "choices": [
+      "Ses pleurs confirment à eux seuls un trouble psychotique.",
+      "Elle ne peut pas souffrir puisqu’elle assume ses responsabilités.",
+      "L’épuisement est une hypothèse discutée, à distinguer d’un diagnostic établi.",
+      "La présence du conjoint élimine les difficultés familiales.",
+      "La poursuite du travail n’exclut pas une souffrance."
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "explanation": "Le fonctionnement peut se dégrader malgré une apparente continuité au travail. L’épuisement est une hypothèse ; pleurs et appuis familiaux ne suffisent ni à diagnostiquer ni à exclure la souffrance.",
+    "flashcards": [
+      {
+        "front": "Sophie dort mal, se dévalorise et s’isole depuis plusieurs mois. Continuer à travailler exclut-il une détresse ?",
+        "answers": [
+          "Non ; sommeil, retrait, fatigue, dévalorisation et retentissement familial doivent être considérés."
+        ],
+        "explanation": "Le fonctionnement peut se dégrader malgré une apparente continuité au travail. L’épuisement est une hypothèse ; pleurs et appuis familiaux ne suffisent ni à diagnostiquer ni à exclure la souffrance.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Repérage et situations",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 16
+  },
+  {
+    "id": "pssm_p01_q017",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Situations",
+    "difficulty": "medium",
+    "question": "Thomas rentre tard, devient irritable, dort mal et boit davantage pour décompresser. Les disputes se multiplient à la maison. Quels éléments doivent alerter ?",
+    "choices": [
+      "Les troubles du sommeil, l’irritabilité et les conflits.",
+      "Toute consommation identifie automatiquement une addiction confirmée.",
+      "L’évolution de la consommation et ses répercussions.",
+      "Seule la quantité compte et le contexte doit être ignoré.",
+      "La phrase « je gère » suffit à exclure un problème."
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "explanation": "L’évolution et les conséquences sont centrales. La minimisation ne rassure pas à elle seule ; quantité, contexte et effets s’évaluent ensemble, sans diagnostic automatique.",
+    "flashcards": [
+      {
+        "front": "Après une surcharge professionnelle, Thomas boit davantage et se dispute avec ses proches. Quels éléments supplémentaires doivent alerter ?",
+        "answers": [
+          "L’escalade de la consommation d’alcool et son retentissement relationnel."
+        ],
+        "explanation": "L’évolution et les conséquences sont centrales. La minimisation ne rassure pas à elle seule ; quantité, contexte et effets s’évaluent ensemble, sans diagnostic automatique.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Repérage et situations",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 17
+  },
+  {
+    "id": "pssm_p01_q018",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Situations",
+    "difficulty": "easy",
+    "question": "Maya craint les critiques après un changement de poste et s’isole. Quelle proposition est correcte ?",
+    "choices": [
+      "Un changement de poste supprime l’intérêt d’évaluer le sommeil.",
+      "Le désordre dans le logement confirme un syndrome psychiatrique précis.",
+      "La peur du jugement ne suffit pas à conclure à un délire ; rechercher les faits et leur retentissement.",
+      "Le soutien de sa sœur n’est jamais une ressource.",
+      "Le télétravail provoque nécessairement une psychose."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "La peur du jugement, le retrait et les modifications du quotidien sont à évaluer. Aucun indice isolé ne permet de confirmer une psychose ou un syndrome ; la sœur peut être une ressource.",
+    "flashcards": [
+      {
+        "front": "Pourquoi ne pas diagnostiquer une psychose à partir de la crainte de Maya d’être critiquée ?",
+        "answers": [
+          "Parce qu’une crainte isolée ne suffit pas à établir une perte de contact avec la réalité."
+        ],
+        "explanation": "La peur du jugement, le retrait et les modifications du quotidien sont à évaluer. Aucun indice isolé ne permet de confirmer une psychose ou un syndrome ; la sœur peut être une ressource.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Repérage et situations",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 18
+  },
+  {
+    "id": "pssm_p01_q019",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Troubles dépressifs",
+    "difficulty": "medium",
+    "question": "Quel repère temporel et quantitatif est associé aux troubles dépressifs ?",
+    "choices": [
+      "Cinq symptômes obligatoirement observés par cinq personnes.",
+      "Une absence de plainte pendant un mois.",
+      "Deux semaines d’attente obligatoire devant une crise suicidaire.",
+      "Un seul symptôme pendant quelques minutes.",
+      "Au moins cinq symptômes presque quotidiennement pendant au moins deux semaines."
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Le repère étudié est cinq symptômes, fréquence presque quotidienne et durée d’au moins deux semaines. Il ne transforme pas l’observation en diagnostic autonome et ne fixe pas un délai devant une crise.",
+    "flashcards": [
+      {
+        "front": "Quels repères de durée et de fréquence évoquent un tableau dépressif ?",
+        "answers": [
+          "Au moins deux semaines de symptômes presque quotidiens, avec au moins cinq symptômes dans le repère présenté."
+        ],
+        "explanation": "Le repère étudié est cinq symptômes, fréquence presque quotidienne et durée d’au moins deux semaines. Il ne transforme pas l’observation en diagnostic autonome et ne fixe pas un délai devant une crise.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 19
+  },
+  {
+    "id": "pssm_p01_q020",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Troubles dépressifs",
+    "difficulty": "hard",
+    "question": "Quelles manifestations sont compatibles avec un trouble dépressif ?",
+    "choices": [
+      "La perte de plaisir et d’intérêt peut concerner des activités auparavant aimées.",
+      "Un appétit obligatoirement augmenté définit la dépression.",
+      "Seule l’agitation est possible.",
+      "Compter les signes sans évaluer leur contexte suffit à poser un diagnostic.",
+      "Le ralentissement ou l’agitation psychomotrice sont possibles."
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "explanation": "Anhédonie, ralentissement ou agitation et modifications du sommeil ou de l’appétit sont cités. Les lignes regroupent parfois des symptômes ; leur comptage mécanique ne confirme pas un diagnostic.",
+    "flashcards": [
+      {
+        "front": "Quels deux pôles moteurs peuvent apparaître dans le tableau dépressif ?",
+        "answers": [
+          "Un ralentissement des mouvements ou une agitation psychomotrice."
+        ],
+        "explanation": "Anhédonie, ralentissement ou agitation et modifications du sommeil ou de l’appétit sont cités. Les lignes regroupent parfois des symptômes ; leur comptage mécanique ne confirme pas un diagnostic.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 20
+  },
+  {
+    "id": "pssm_p01_q021",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Troubles dépressifs",
+    "difficulty": "medium",
+    "question": "Quelles situations aiguës sont associées aux troubles dépressifs ?",
+    "choices": [
+      "L’absence de tout risque lorsqu’une automutilation est dite non suicidaire.",
+      "Automutilation non suicidaire.",
+      "Idées et comportements suicidaires.",
+      "Une obligation d’attendre la fin des deux semaines avant l’aide.",
+      "Une simple réussite scolaire."
+    ],
+    "answers": [
+      1,
+      2
+    ],
+    "explanation": "Les idées ou comportements suicidaires et les automutilations non suicidaires sont à repérer. Le terme non suicidaire ne supprime ni la gravité ni un risque associé ; une situation aiguë nécessite une aide adaptée.",
+    "flashcards": [
+      {
+        "front": "Quelles situations aiguës peuvent accompagner une dépression ?",
+        "answers": [
+          "Idées ou comportements suicidaires et automutilation non suicidaire."
+        ],
+        "explanation": "Les idées ou comportements suicidaires et les automutilations non suicidaires sont à repérer. Le terme non suicidaire ne supprime ni la gravité ni un risque associé ; une situation aiguë nécessite une aide adaptée.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 21
+  },
+  {
+    "id": "pssm_p01_q022",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Troubles anxieux",
+    "difficulty": "medium",
+    "question": "Quels éléments distinguent un trouble anxieux de l’anxiété habituelle ?",
+    "choices": [
+      "Par le retentissement sur le travail et les relations.",
+      "Par toute inquiétude transitoire isolée.",
+      "Par la durabilité.",
+      "Par la gravité.",
+      "Par l’absence obligatoire de signes physiques."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Le support retient gravité, durabilité et impact fonctionnel. Les signes physiques sont possibles et toute inquiétude passagère ne constitue pas un trouble.",
+    "flashcards": [
+      {
+        "front": "Comment distinguer un trouble anxieux d’une anxiété habituelle ?",
+        "answers": [
+          "Gravité, durabilité et retentissement."
+        ],
+        "explanation": "Le support retient gravité, durabilité et impact fonctionnel. Les signes physiques sont possibles et toute inquiétude passagère ne constitue pas un trouble.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 22
+  },
+  {
+    "id": "pssm_p01_q023",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Troubles anxieux",
+    "difficulty": "easy",
+    "question": "Parmi ces manifestations, lesquelles figurent dans le tableau anxieux ?",
+    "choices": [
+      "Un risque somatique systématiquement exclu par la peur.",
+      "Tachycardie, essoufflement et sensation d’étouffement.",
+      "Un coma identifié comme signe banal d’anxiété habituelle.",
+      "Pensées obsédantes, troubles du sommeil et évitement.",
+      "L’absence obligatoire de toute peur."
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "Les signes physiques, cognitifs et comportementaux se combinent. Une altération de conscience n’est pas un signe banal et la peur n’exclut pas une cause somatique.",
+    "flashcards": [
+      {
+        "front": "L’anxiété peut-elle avoir un retentissement physique ?",
+        "answers": [
+          "Oui : fatigue, manifestations cardiorespiratoires, tensions, douleurs ou troubles digestifs sont cités."
+        ],
+        "explanation": "Les signes physiques, cognitifs et comportementaux se combinent. Une altération de conscience n’est pas un signe banal et la peur n’exclut pas une cause somatique.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 23
+  },
+  {
+    "id": "pssm_p01_q024",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Troubles anxieux",
+    "difficulty": "hard",
+    "question": "Une personne éprouve une douleur thoracique et se dit très anxieuse. Quelle conclusion est justifiée ?",
+    "choices": [
+      "Ne pas attribuer automatiquement la douleur à l’anxiété ; une évaluation somatique adaptée est nécessaire.",
+      "Une douleur thoracique confirme toujours une attaque de panique.",
+      "La famille peut confirmer le diagnostic sans évaluation.",
+      "Une bonne concentration exclut une affection somatique.",
+      "La peur exclut un problème cardiaque."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Il faut distinguer le tableau anxieux d’une cause somatique. Ni la peur ni les observations de l’entourage ne permettent de conclure seuls à une attaque de panique.",
+    "flashcards": [
+      {
+        "front": "Pourquoi une douleur thoracique ne doit-elle pas être automatiquement classée comme anxieuse ?",
+        "answers": [
+          "Parce qu’une cause somatique peut produire un tableau proche et nécessite une évaluation."
+        ],
+        "explanation": "Il faut distinguer le tableau anxieux d’une cause somatique. Ni la peur ni les observations de l’entourage ne permettent de conclure seuls à une attaque de panique.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 24
+  },
+  {
+    "id": "pssm_p01_q025",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Troubles psychotiques",
+    "difficulty": "medium",
+    "question": "Quel élément caractérise les troubles psychotiques ?",
+    "choices": [
+      "Un manque de sommeil sans autre évaluation confirmant le diagnostic.",
+      "Une difficulté financière isolée.",
+      "Une perte de contact avec la réalité.",
+      "Toute émotion triste ponctuelle.",
+      "Une violence obligatoire chez toute personne concernée."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "La perte de contact avec la réalité est la caractéristique étudiée. Tristesse, finances et sommeil ne sont pas spécifiques ; la violence n’est pas une conséquence obligatoire d’une psychose.",
+    "flashcards": [
+      {
+        "front": "Quelle est la caractéristique centrale du trouble psychotique ?",
+        "answers": [
+          "La perte de contact avec la réalité."
+        ],
+        "explanation": "La perte de contact avec la réalité est la caractéristique étudiée. Tristesse, finances et sommeil ne sont pas spécifiques ; la violence n’est pas une conséquence obligatoire d’une psychose.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 25
+  },
+  {
+    "id": "pssm_p01_q026",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Troubles psychotiques",
+    "difficulty": "hard",
+    "question": "Quelles manifestations peuvent accompagner une crise psychotique ?",
+    "choices": [
+      "Une simple peur de critique confirmant toujours un délire.",
+      "Une association alcool-agressivité prouvant automatiquement une causalité.",
+      "Idées délirantes, hallucinations et pensées désorganisées.",
+      "Idées et comportements suicidaires.",
+      "Une absence obligatoire de changement social."
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "explanation": "Une désorganisation des pensées et des comportements perturbateurs peuvent accompagner une crise. Une peur de critique ne suffit pas ; corrélation et causalité diffèrent, et les rôles sociaux peuvent être affectés.",
+    "flashcards": [
+      {
+        "front": "Quels signes de désorganisation ou de perturbation des perceptions peuvent apparaître lors d’une crise psychotique ?",
+        "answers": [
+          "Idées délirantes, hallucinations et pensées désorganisées, avec possibles comportements perturbateurs."
+        ],
+        "explanation": "Une désorganisation des pensées et des comportements perturbateurs peuvent accompagner une crise. Une peur de critique ne suffit pas ; corrélation et causalité diffèrent, et les rôles sociaux peuvent être affectés.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 26
+  },
+  {
+    "id": "pssm_p01_q027",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Substances",
+    "difficulty": "hard",
+    "question": "Comment évaluer les troubles liés à l’utilisation de substances ?",
+    "choices": [
+      "En prescrivant à tout entourage un sevrage brutal sans évaluation.",
+      "En concluant qu’un soulagement ressenti rend l’alcool thérapeutique.",
+      "En considérant le retentissement sur la personne et ses proches.",
+      "En ignorant complètement la quantité et le mode de consommation.",
+      "En observant l’évolution de l’usage et le contexte."
+    ],
+    "answers": [
+      2,
+      4
+    ],
+    "explanation": "Observer les répercussions sur la personne et ses proches, le contexte et l’évolution de l’usage. Un soulagement recherché ne fait pas de l’alcool un traitement. Le premier soutien ne comporte pas de protocole de sevrage.",
+    "flashcards": [
+      {
+        "front": "Quel aspect est central dans l’usage problématique de substances ?",
+        "answers": [
+          "Le retentissement sur la vie de la personne et celle de ses proches."
+        ],
+        "explanation": "Observer les répercussions sur la personne et ses proches, le contexte et l’évolution de l’usage. Un soulagement recherché ne fait pas de l’alcool un traitement. Le premier soutien ne comporte pas de protocole de sevrage.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 27
+  },
+  {
+    "id": "pssm_p01_q028",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Substances",
+    "difficulty": "medium",
+    "question": "Quels états de crise sont associés à l’utilisation de substances ?",
+    "choices": [
+      "Overdose ou mort subite.",
+      "Altération de la conscience ou coma.",
+      "Une absence de tout risque en présence d’hallucinations.",
+      "Mise en danger de soi ou d’autrui.",
+      "Une simple nécessité de dormir sans autre évaluation devant un coma."
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Une agressivité, des idées suicidaires ou des hallucinations sont également possibles. Coma et hallucinations ne doivent pas être banalisés.",
+    "flashcards": [
+      {
+        "front": "Pourquoi une altération de conscience après usage de substances est-elle un signe de crise ?",
+        "answers": [
+          "Elle figure parmi les situations aiguës et peut correspondre à une intoxication grave."
+        ],
+        "explanation": "Une agressivité, des idées suicidaires ou des hallucinations sont également possibles. Coma et hallucinations ne doivent pas être banalisés.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 28
+  },
+  {
+    "id": "pssm_p01_q029",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Troubles et crises",
+    "difficulty": "hard",
+    "question": "Quelle comparaison entre les familles de troubles psychiques est exacte ?",
+    "choices": [
+      "Fatigue, sommeil perturbé et retrait social ne sont pas spécifiques d’une seule famille.",
+      "L’automutilation non suicidaire garantit l’absence de risque associé.",
+      "L’attaque de panique est la seule crise possible dans tous les troubles.",
+      "Les idées suicidaires peuvent apparaître dans plusieurs familles.",
+      "Un signe commun suffit à distinguer sûrement les diagnostics."
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "explanation": "Les familles partagent des signes et plusieurs crises. L’attaque de panique est citée pour les troubles anxieux, mais n’épuise pas les crises ; aucun signe commun ne confirme seul un diagnostic.",
+    "flashcards": [
+      {
+        "front": "Les idées suicidaires sont-elles spécifiques des troubles dépressifs ?",
+        "answers": [
+          "Non ; elles sont aussi citées dans les troubles anxieux, psychotiques et liés à l’usage de substances."
+        ],
+        "explanation": "Les familles partagent des signes et plusieurs crises. L’attaque de panique est citée pour les troubles anxieux, mais n’épuise pas les crises ; aucun signe commun ne confirme seul un diagnostic.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 29
+  },
+  {
+    "id": "pssm_p01_q030",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Cadre et limites",
+    "difficulty": "medium",
+    "question": "Quel est le but du repérage précoce de la souffrance psychique ?",
+    "choices": [
+      "Il remplace une évaluation diagnostique professionnelle.",
+      "Identifier des changements préoccupants et des signes de crise.",
+      "Il confère automatiquement une attestation PSSM.",
+      "Il comprend tous les protocoles de sevrage.",
+      "Il autorise à conclure à un trouble à partir d’un signe isolé."
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Apprendre à observer les changements et le danger facilite une aide précoce. Ce repérage ne permet ni de poser un diagnostic ni de traiter la personne.",
+    "flashcards": [
+      {
+        "front": "Comment distinguer repérage et premier soutien en santé mentale ?",
+        "answers": [
+          "Le repérage identifie les changements et le danger. Le premier soutien organise la réponse avec la méthode AERER."
+        ],
+        "explanation": "Apprendre à observer les changements et le danger facilite une aide précoce. Ce repérage ne permet ni de poser un diagnostic ni de traiter la personne.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "group": "Troubles et crises",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 30
+  },
+  {
+    "id": "pssm_p01_q031",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "easy",
+    "question": "Quelle définition correspond à « Continuum » ?",
+    "choices": [
+      "Ensemble continu d’états pouvant varier au cours du temps.",
+      "Une absence définitive de toute maladie.",
+      "Une catégorie figée qui ne peut évoluer.",
+      "Une obligation de devenir malade.",
+      "Un diagnostic de psychose."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Ensemble continu d’états pouvant varier au cours du temps. Le continuum de santé mentale ne décrit pas une progression inévitable vers la maladie. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Continuum » ?",
+        "answers": [
+          "Ensemble continu d’états pouvant varier au cours du temps."
+        ],
+        "explanation": "Ensemble continu d’états pouvant varier au cours du temps. Le continuum de santé mentale ne décrit pas une progression inévitable vers la maladie. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_01",
+      "pssm_v8393_01"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 31
+  },
+  {
+    "id": "pssm_p01_q032",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "easy",
+    "question": "Quelle définition correspond à « Détresse psychique » ?",
+    "choices": [
+      "Un diagnostic psychiatrique obligatoire.",
+      "Une plainte toujours très bruyante.",
+      "Un signe uniquement physique.",
+      "Une émotion sans effet sur la vie.",
+      "Souffrance émotionnelle durable affectant pensées, émotions, comportements et fonctionnement quotidien."
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Souffrance émotionnelle durable affectant pensées, émotions, comportements et fonctionnement quotidien. Détresse et maladie mentale ne sont pas synonymes. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Détresse psychique » ?",
+        "answers": [
+          "Souffrance émotionnelle durable affectant pensées, émotions, comportements et fonctionnement quotidien."
+        ],
+        "explanation": "Souffrance émotionnelle durable affectant pensées, émotions, comportements et fonctionnement quotidien. Détresse et maladie mentale ne sont pas synonymes. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_02",
+      "pssm_v8393_02"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 32
+  },
+  {
+    "id": "pssm_p01_q033",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "medium",
+    "question": "Quelle définition correspond à « Retentissement » ?",
+    "choices": [
+      "Un pourcentage de population.",
+      "Une mesure du pouls.",
+      "Conséquences d’une difficulté sur les études, le travail, les relations ou les activités quotidiennes.",
+      "Une preuve diagnostique isolée.",
+      "Un acte compulsif."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Conséquences d’une difficulté sur les études, le travail, les relations ou les activités quotidiennes. Un symptôme et ses conséquences sont deux dimensions distinctes. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Retentissement » ?",
+        "answers": [
+          "Conséquences d’une difficulté sur les études, le travail, les relations ou les activités quotidiennes."
+        ],
+        "explanation": "Conséquences d’une difficulté sur les études, le travail, les relations ou les activités quotidiennes. Un symptôme et ses conséquences sont deux dimensions distinctes. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_03",
+      "pssm_v8393_03"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 33
+  },
+  {
+    "id": "pssm_p01_q034",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "medium",
+    "question": "Quelle définition correspond à « Rumination » ?",
+    "choices": [
+      "Un surdosage de substance.",
+      "Une perception sans objet extérieur.",
+      "Une accélération du cœur.",
+      "Retour répétitif de pensées préoccupantes, difficile à interrompre.",
+      "Une perte de conscience."
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "Retour répétitif de pensées préoccupantes, difficile à interrompre. Se préoccuper ponctuellement ne suffit pas à caractériser une rumination persistante. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Rumination » ?",
+        "answers": [
+          "Retour répétitif de pensées préoccupantes, difficile à interrompre."
+        ],
+        "explanation": "Retour répétitif de pensées préoccupantes, difficile à interrompre. Se préoccuper ponctuellement ne suffit pas à caractériser une rumination persistante. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_04",
+      "pssm_v8393_05"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 34
+  },
+  {
+    "id": "pssm_p01_q035",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "easy",
+    "question": "Quelle définition correspond à « Anhédonie » ?",
+    "choices": [
+      "Un surdosage.",
+      "Diminution ou perte du plaisir et de l’intérêt pour des activités auparavant appréciées.",
+      "Une association statistique.",
+      "Une perception sans objet.",
+      "Une augmentation de la fréquence cardiaque."
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Diminution ou perte du plaisir et de l’intérêt pour des activités auparavant appréciées. La fatigue et l’anhédonie peuvent coexister mais ne sont pas synonymes. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Anhédonie » ?",
+        "answers": [
+          "Diminution ou perte du plaisir et de l’intérêt pour des activités auparavant appréciées."
+        ],
+        "explanation": "Diminution ou perte du plaisir et de l’intérêt pour des activités auparavant appréciées. La fatigue et l’anhédonie peuvent coexister mais ne sont pas synonymes. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_05",
+      "pssm_v8393_04"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 35
+  },
+  {
+    "id": "pssm_p01_q036",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "medium",
+    "question": "Quelle définition correspond à « Apathie » ?",
+    "choices": [
+      "Une aptitude à comprendre les émotions d’autrui.",
+      "Une humeur nécessairement joyeuse.",
+      "Une croyance délirante obligatoire.",
+      "Une accélération du pouls.",
+      "Diminution de l’initiative et de l’engagement se traduisant par une passivité."
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Diminution de l’initiative et de l’engagement se traduisant par une passivité. Apathie, fatigue et empathie désignent des notions différentes. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Apathie » ?",
+        "answers": [
+          "Diminution de l’initiative et de l’engagement se traduisant par une passivité."
+        ],
+        "explanation": "Diminution de l’initiative et de l’engagement se traduisant par une passivité. Apathie, fatigue et empathie désignent des notions différentes. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_06"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 36
+  },
+  {
+    "id": "pssm_p01_q037",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "medium",
+    "question": "Quelle définition correspond à « Tachycardie » ?",
+    "choices": [
+      "Accélération de la fréquence cardiaque.",
+      "Une baisse de la fréquence cardiaque.",
+      "Un mal de tête.",
+      "Une perte de contact avec la réalité.",
+      "Une absence de sommeil."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Accélération de la fréquence cardiaque. Elle ne prouve pas une origine anxieuse ; interprétation selon le contexte clinique. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Tachycardie » ?",
+        "answers": [
+          "Accélération de la fréquence cardiaque."
+        ],
+        "explanation": "Accélération de la fréquence cardiaque. Elle ne prouve pas une origine anxieuse ; interprétation selon le contexte clinique. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_07"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 37
+  },
+  {
+    "id": "pssm_p01_q038",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "easy",
+    "question": "Quelle définition correspond à « Céphalée » ?",
+    "choices": [
+      "Une douleur abdominale.",
+      "Une accélération cardiaque.",
+      "Une difficulté à décider.",
+      "Une idée délirante.",
+      "Douleur ou mal de tête."
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Douleur ou mal de tête. Une céphalée ne désigne pas un trouble de la mémoire. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Céphalée » ?",
+        "answers": [
+          "Douleur ou mal de tête."
+        ],
+        "explanation": "Douleur ou mal de tête. Une céphalée ne désigne pas un trouble de la mémoire. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_08"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 38
+  },
+  {
+    "id": "pssm_p01_q039",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "medium",
+    "question": "Quelle définition correspond à « Dyspnée » ?",
+    "choices": [
+      "Une difficulté de mémoire.",
+      "Une croyance persistante.",
+      "Une baisse du plaisir.",
+      "Une augmentation de l’appétit.",
+      "Difficulté respiratoire ressentie, pouvant correspondre à un essoufflement."
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Difficulté respiratoire ressentie, pouvant correspondre à un essoufflement. Ce signe n’est pas spécifique d’une attaque de panique. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Dyspnée » ?",
+        "answers": [
+          "Difficulté respiratoire ressentie, pouvant correspondre à un essoufflement."
+        ],
+        "explanation": "Difficulté respiratoire ressentie, pouvant correspondre à un essoufflement. Ce signe n’est pas spécifique d’une attaque de panique. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_09"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 39
+  },
+  {
+    "id": "pssm_p01_q040",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "hard",
+    "question": "Une personne décrit une pensée qui revient sans cesse et vérifie son agenda pour se rassurer. Quelles distinctions de vocabulaire sont correctes ?",
+    "choices": [
+      "Une pensée persistante et un acte répété désignent nécessairement la même notion.",
+      "Une pensée obsédante est une pensée qui revient ou s’impose de façon persistante.",
+      "Un acte de vérification suffit à confirmer un trouble psychotique.",
+      "Une compulsion désigne un acte ressenti comme difficile à empêcher.",
+      "La rumination est toujours une perception sans objet."
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "La pensée obsédante porte sur le contenu mental ; la compulsion porte sur un acte ressenti comme difficile à empêcher. Rumination et hallucination ne sont pas synonymes. Ces observations ne confirment pas une psychose et ne permettent pas seules de poser un diagnostic.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Pensée obsédante » ?",
+        "answers": [
+          "Pensée qui s’impose ou revient de manière persistante."
+        ],
+        "explanation": "La pensée obsédante porte sur le contenu mental ; la compulsion porte sur un acte ressenti comme difficile à empêcher. Rumination et hallucination ne sont pas synonymes. Ces observations ne confirment pas une psychose et ne permettent pas seules de poser un diagnostic.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_10"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 40
+  },
+  {
+    "id": "pssm_p01_q041",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "medium",
+    "question": "Quelle définition correspond à « Compulsion » ?",
+    "choices": [
+      "Une croyance délirante.",
+      "Acte ou comportement ressenti comme difficile à empêcher.",
+      "Une activité nécessairement libre de toute contrainte ressentie.",
+      "Une fatigue passagère uniquement.",
+      "Une simple céphalée."
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Acte ou comportement ressenti comme difficile à empêcher. Elle ne se définit pas simplement par une préférence ou une habitude. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Compulsion » ?",
+        "answers": [
+          "Acte ou comportement ressenti comme difficile à empêcher."
+        ],
+        "explanation": "Acte ou comportement ressenti comme difficile à empêcher. Elle ne se définit pas simplement par une préférence ou une habitude. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_11",
+      "pssm_v8393_07"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 41
+  },
+  {
+    "id": "pssm_p01_q042",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "easy",
+    "question": "Quelle définition correspond à « Évitement » ?",
+    "choices": [
+      "Un diagnostic de psychose confirmé.",
+      "Fait de se soustraire à une situation redoutée.",
+      "Une amélioration systématique des relations.",
+      "Une perte de conscience.",
+      "Une disparition obligatoire de la peur."
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Fait de se soustraire à une situation redoutée. Éviter une situation ne suffit pas, seul, à confirmer un trouble anxieux. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Évitement » ?",
+        "answers": [
+          "Fait de se soustraire à une situation redoutée."
+        ],
+        "explanation": "Fait de se soustraire à une situation redoutée. Éviter une situation ne suffit pas, seul, à confirmer un trouble anxieux. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_12",
+      "pssm_v8393_08"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 42
+  },
+  {
+    "id": "pssm_p01_q043",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "medium",
+    "question": "Quelle définition correspond à « Trouble psychotique » ?",
+    "choices": [
+      "Un manque d’empathie.",
+      "Trouble caractérisé par une perte de contact avec la réalité.",
+      "Un simple mal de tête.",
+      "Toute fatigue isolée.",
+      "Toute tristesse momentanée."
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Trouble caractérisé par une perte de contact avec la réalité. Il ne se confond pas avec toute détresse, ni avec l’anxiété. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Trouble psychotique » ?",
+        "answers": [
+          "Trouble caractérisé par une perte de contact avec la réalité."
+        ],
+        "explanation": "Trouble caractérisé par une perte de contact avec la réalité. Il ne se confond pas avec toute détresse, ni avec l’anxiété. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_13"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 43
+  },
+  {
+    "id": "pssm_p01_q044",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "medium",
+    "question": "Quelle définition correspond à « Hallucination » ?",
+    "choices": [
+      "Une activité motrice ralentie.",
+      "Une accélération du cœur.",
+      "Perception sans objet extérieur correspondant.",
+      "Une diminution du plaisir.",
+      "Une croyance ou conviction en rupture avec la réalité."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Perception sans objet extérieur correspondant. Elle se distingue d’une croyance délirante et d’une simple intensification d’une perception. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Hallucination » ?",
+        "answers": [
+          "Perception sans objet extérieur correspondant."
+        ],
+        "explanation": "Perception sans objet extérieur correspondant. Elle se distingue d’une croyance délirante et d’une simple intensification d’une perception. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_14",
+      "pssm_v8393_06"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 44
+  },
+  {
+    "id": "pssm_p01_q045",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "hard",
+    "question": "Une personne redoute que ses collègues la critiquent. Quelles propositions distinguent correctement la crainte du jugement et l’idée délirante ?",
+    "choices": [
+      "L’idée délirante renvoie à une croyance ou conviction en rupture avec la réalité, évaluée dans son contexte clinique.",
+      "Toute peur du jugement est un diagnostic confirmé de délire.",
+      "Une idée délirante est uniquement un acte moteur répété.",
+      "La crainte des critiques permet d’exclure tout besoin d’évaluation.",
+      "La peur du jugement, isolée, ne suffit pas à identifier une idée délirante."
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "explanation": "Une idée délirante est une conviction en rupture avec la réalité, à apprécier dans son contexte. Une crainte isolée de critiques ne suffit pas à la diagnostiquer ni à exclure une souffrance. Une compulsion est un acte et ne définit pas à elle seule le délire.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Idée délirante » ?",
+        "answers": [
+          "Croyance ou conviction en rupture avec la réalité, évaluée dans son contexte clinique."
+        ],
+        "explanation": "Une idée délirante est une conviction en rupture avec la réalité, à apprécier dans son contexte. Une crainte isolée de critiques ne suffit pas à la diagnostiquer ni à exclure une souffrance. Une compulsion est un acte et ne définit pas à elle seule le délire.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_15"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 45
+  },
+  {
+    "id": "pssm_p01_q046",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "medium",
+    "question": "Quelle définition correspond à « Agitation psychomotrice » ?",
+    "choices": [
+      "Une capacité à comprendre autrui.",
+      "Une difficulté respiratoire.",
+      "Une diminution de tout mouvement.",
+      "Augmentation de l’activité motrice associée à l’état psychique.",
+      "Une dose excessive."
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "Augmentation de l’activité motrice associée à l’état psychique. Elle est opposée au ralentissement psychomoteur ; aucun des deux n’est spécifique d’un seul trouble. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Agitation psychomotrice » ?",
+        "answers": [
+          "Augmentation de l’activité motrice associée à l’état psychique."
+        ],
+        "explanation": "Augmentation de l’activité motrice associée à l’état psychique. Elle est opposée au ralentissement psychomoteur ; aucun des deux n’est spécifique d’un seul trouble. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_16"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 46
+  },
+  {
+    "id": "pssm_p01_q047",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "medium",
+    "question": "Quelle définition correspond à « Automutilation non suicidaire » ?",
+    "choices": [
+      "Lésion infligée à soi-même sans intention suicidaire dans la définition de ce comportement.",
+      "Une baisse du plaisir seule.",
+      "Une ressource protectrice.",
+      "Une tentative de suicide par définition obligatoire.",
+      "Un comportement garantissant l’absence de toute gravité."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Lésion infligée à soi-même sans intention suicidaire dans la définition de ce comportement. Absence d’intention suicidaire ne signifie pas absence de gravité ou de risque suicidaire associé. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Automutilation non suicidaire » ?",
+        "answers": [
+          "Lésion infligée à soi-même sans intention suicidaire dans la définition de ce comportement."
+        ],
+        "explanation": "Lésion infligée à soi-même sans intention suicidaire dans la définition de ce comportement. Absence d’intention suicidaire ne signifie pas absence de gravité ou de risque suicidaire associé. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_17"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 47
+  },
+  {
+    "id": "pssm_p01_q048",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "easy",
+    "question": "Quelle définition correspond à « Overdose » ?",
+    "choices": [
+      "Surdosage d’une substance pouvant entraîner une intoxication grave.",
+      "Un trouble de la mémoire seul.",
+      "Un retrait social sans consommation par définition.",
+      "Un état garantissant l’absence de danger.",
+      "Une communauté de soutien."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Surdosage d’une substance pouvant entraîner une intoxication grave. Elle est une situation aiguë ; elle ne se réduit pas à la dépendance. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Overdose » ?",
+        "answers": [
+          "Surdosage d’une substance pouvant entraîner une intoxication grave."
+        ],
+        "explanation": "Surdosage d’une substance pouvant entraîner une intoxication grave. Elle est une situation aiguë ; elle ne se réduit pas à la dépendance. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_18",
+      "pssm_v8393_10"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 48
+  },
+  {
+    "id": "pssm_p01_q049",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "medium",
+    "question": "Quelle définition correspond à « Corrélation » ?",
+    "choices": [
+      "Une dose de substance.",
+      "Une preuve automatique de causalité.",
+      "Association observée entre deux phénomènes.",
+      "Un diagnostic individuel certain.",
+      "Une perception sans objet."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Association observée entre deux phénomènes. Une corrélation ne démontre pas à elle seule une causalité. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Corrélation » ?",
+        "answers": [
+          "Association observée entre deux phénomènes."
+        ],
+        "explanation": "Association observée entre deux phénomènes. Une corrélation ne démontre pas à elle seule une causalité. Les autres propositions décrivent des notions différentes ou posent un diagnostic abusif.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_19"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 49
+  },
+  {
+    "id": "pssm_p01_q050",
+    "courseId": "pssm",
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "partId": "p01",
+    "theme": "Vocabulaire",
+    "difficulty": "hard",
+    "question": "Une étudiante reçoit du soutien, conserve une activité plaisante mais présente une souffrance persistante. Quelles propositions interprètent correctement les facteurs protecteurs ?",
+    "choices": [
+      "La présence d’un soutien prouve qu’aucune évaluation n’est utile.",
+      "Un facteur protecteur est une ressource contribuant à soutenir la santé mentale.",
+      "Un facteur protecteur ne garantit pas l’absence de souffrance ou de trouble.",
+      "Les changements et leur retentissement restent à évaluer malgré les ressources.",
+      "Une activité plaisante confirme automatiquement un diagnostic de dépression."
+    ],
+    "answers": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Le soutien et les activités plaisantes peuvent être des ressources. Ils ne garantissent pas l’absence de souffrance et n’annulent pas la nécessité d’évaluer durée, évolution et retentissement. Ni soutien ni activité ne confirment ou n’excluent un diagnostic à eux seuls.",
+    "flashcards": [
+      {
+        "front": "Que signifie « Facteur protecteur » ?",
+        "answers": [
+          "Ressource ou condition contribuant à soutenir la santé mentale."
+        ],
+        "explanation": "Le soutien et les activités plaisantes peuvent être des ressources. Ils ne garantissent pas l’absence de souffrance et n’annulent pas la nécessité d’évaluer durée, évolution et retentissement. Ni soutien ni activité ne confirment ou n’excluent un diagnostic à eux seuls.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "vocabularyTermIds": [
+      "pssm_20",
+      "pssm_v8393_09"
+    ],
+    "group": "Lexique et applications",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 50
+  },
+  {
+    "id": "pssm_p02_q001",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Aider sans imposer",
+    "group": "Aider sans imposer",
+    "question": "Une amie déprimée refuse de consulter. Aucun danger immédiat n’est repéré. Que faire ?",
+    "choices": [
+      "Explorer ses craintes",
+      "Prendre rendez-vous à son insu",
+      "Respecter son choix",
+      "Rester disponible",
+      "Rompre le contact"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "La peur d’une hospitalisation ou le coût peuvent freiner la démarche. Comprendre cet obstacle permet de maintenir une ouverture.",
+    "difficulty": "medium",
+    "page": 4,
+    "flashcards": [
+      {
+        "front": "Une amie déprimée refuse de consulter. Aucun danger immédiat n’est repéré. Que faire ?",
+        "answers": [
+          "Explorer ses craintes.",
+          "Respecter son choix.",
+          "Rester disponible."
+        ],
+        "explanation": "La peur d’une hospitalisation ou le coût peuvent freiner la démarche. Comprendre cet obstacle permet de maintenir une ouverture.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 1
+  },
+  {
+    "id": "pssm_p02_q002",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Aider sans imposer",
+    "group": "Aider sans imposer",
+    "question": "Quelle situation remet en cause une simple attente face au refus de soins ?",
+    "choices": [
+      "Un doute sur le prix",
+      "Un risque de mise en danger de soi ou des autres",
+      "Un désaccord avec l’entourage",
+      "La peur de consulter",
+      "Une préférence pour un autre professionnel"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Le refus mérite écoute et respect. Un risque d’auto-agressivité ou d’hétéro-agressivité impose d’évaluer la sécurité et de mobiliser les secours si le danger est grave et immédiat.",
+    "difficulty": "hard",
+    "page": 4,
+    "flashcards": [
+      {
+        "front": "Quelle situation remet en cause une simple attente face au refus de soins ?",
+        "answers": [
+          "Un risque de mise en danger de soi ou des autres."
+        ],
+        "explanation": "Le refus mérite écoute et respect. Un risque d’auto-agressivité ou d’hétéro-agressivité impose d’évaluer la sécurité et de mobiliser les secours si le danger est grave et immédiat.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 2
+  },
+  {
+    "id": "pssm_p02_q003",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Aider sans imposer",
+    "group": "Aider sans imposer",
+    "question": "Quel repère d’activité physique sur huit semaines est proposé pour aider à réduire les symptômes dépressifs ?",
+    "choices": [
+      "Huit heures en une séance",
+      "Une semaine de pratique intensive",
+      "Au moins trois fois trente minutes par semaine pendant huit semaines",
+      "Trente minutes par mois",
+      "Une séance unique de trois heures"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Le repère proposé décrit une activité régulière comme une aide possible sur les symptômes. Cette indication du quiz ne constitue pas une prescription individuelle.",
+    "difficulty": "easy",
+    "page": 5,
+    "flashcards": [
+      {
+        "front": "Quel repère d’activité physique sur huit semaines est proposé pour aider à réduire les symptômes dépressifs ?",
+        "answers": [
+          "Au moins trois fois trente minutes par semaine pendant huit semaines."
+        ],
+        "explanation": "Le repère proposé décrit une activité régulière comme une aide possible sur les symptômes. Cette indication du quiz ne constitue pas une prescription individuelle.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 3
+  },
+  {
+    "id": "pssm_p02_q004",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Aider sans imposer",
+    "group": "Aider sans imposer",
+    "question": "Comment aborder une situation anxiogène en thérapie comportementale ?",
+    "choices": [
+      "L’exposition doit être immédiate et maximale",
+      "La fuite systématique favorise le rétablissement",
+      "Une exposition progressive peut être travaillée en thérapie",
+      "L’évitement entretient la difficulté à faire face",
+      "L’entourage doit provoquer une surprise"
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "explanation": "La progressivité distingue une démarche thérapeutique encadrée d’une confrontation imposée par un proche.",
+    "difficulty": "medium",
+    "page": 6,
+    "flashcards": [
+      {
+        "front": "Comment aborder une situation anxiogène en thérapie comportementale ?",
+        "answers": [
+          "Une exposition progressive peut être travaillée en thérapie.",
+          "L’évitement entretient la difficulté à faire face."
+        ],
+        "explanation": "La progressivité distingue une démarche thérapeutique encadrée d’une confrontation imposée par un proche.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 4
+  },
+  {
+    "id": "pssm_p02_q005",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Aider sans imposer",
+    "group": "Aider sans imposer",
+    "question": "Que retenir des antidépresseurs et des troubles anxieux ?",
+    "choices": [
+      "Ils peuvent être efficaces dans la plupart des troubles anxieux",
+      "Ils sont indiqués pour chaque inquiétude",
+      "Ils sont exclus en cas d’anxiété",
+      "L’aidant choisit la dose",
+      "Le premier secours consiste à en proposer"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Le quiz décrit une possibilité thérapeutique. Le premier soutien reste relationnel et ne donne aucun rôle de prescription.",
+    "difficulty": "medium",
+    "page": 7,
+    "flashcards": [
+      {
+        "front": "Que retenir des antidépresseurs et des troubles anxieux ?",
+        "answers": [
+          "Ils peuvent être efficaces dans la plupart des troubles anxieux."
+        ],
+        "explanation": "Le quiz décrit une possibilité thérapeutique. Le premier soutien reste relationnel et ne donne aucun rôle de prescription.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 5
+  },
+  {
+    "id": "pssm_p02_q006",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Aider sans imposer",
+    "group": "Aider sans imposer",
+    "question": "Une personne paraît désorientée et effrayée. Comment préserver son autonomie ?",
+    "choices": [
+      "Décider à sa place par principe",
+      "Lui demander ce qui l’aiderait",
+      "Écarter sa parole",
+      "Lui laisser un choix lorsque la situation le permet",
+      "Exiger une décision complexe immédiate"
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "Quand les repères deviennent incertains, un choix possible redonne une part de contrôle.",
+    "difficulty": "medium",
+    "page": 8,
+    "flashcards": [
+      {
+        "front": "Une personne paraît désorientée et effrayée. Comment préserver son autonomie ?",
+        "answers": [
+          "Lui demander ce qui l’aiderait.",
+          "Lui laisser un choix lorsque la situation le permet."
+        ],
+        "explanation": "Quand les repères deviennent incertains, un choix possible redonne une part de contrôle.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 6
+  },
+  {
+    "id": "pssm_p02_q007",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Aider sans imposer",
+    "group": "Aider sans imposer",
+    "question": "Un proche consomme davantage d’alcool. Quelles attitudes préservent le dialogue ?",
+    "choices": [
+      "Exiger un aveu de faute",
+      "Évoquer son inquiétude sans culpabiliser",
+      "Faire la morale",
+      "Préserver le lien",
+      "Exprimer son dégoût"
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "La culpabilisation risque de fermer l’échange. Une relation préservée facilite la discussion sur l’aide.",
+    "difficulty": "medium",
+    "page": 9,
+    "flashcards": [
+      {
+        "front": "Un proche consomme davantage d’alcool. Quelles attitudes préservent le dialogue ?",
+        "answers": [
+          "Évoquer son inquiétude sans culpabiliser.",
+          "Préserver le lien."
+        ],
+        "explanation": "La culpabilisation risque de fermer l’échange. Une relation préservée facilite la discussion sur l’aide.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 7
+  },
+  {
+    "id": "pssm_p02_q008",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Aider sans imposer",
+    "group": "Aider sans imposer",
+    "question": "Quel élément est associé à un moindre risque de rechute dans les troubles psychotiques ?",
+    "choices": [
+      "Un environnement familial soutenant",
+      "L’isolement imposé",
+      "La critique répétée",
+      "La suppression des choix",
+      "La confrontation aux croyances"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Le soutien familial peut être protecteur. Il ne garantit pas l’absence de rechute.",
+    "difficulty": "easy",
+    "page": 10,
+    "flashcards": [
+      {
+        "front": "Quel élément est associé à un moindre risque de rechute dans les troubles psychotiques ?",
+        "answers": [
+          "Un environnement familial soutenant."
+        ],
+        "explanation": "Le soutien familial peut être protecteur. Il ne garantit pas l’absence de rechute.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 8
+  },
+  {
+    "id": "pssm_p02_q009",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Aider sans imposer",
+    "group": "Aider sans imposer",
+    "question": "Quels liens entre tabac et santé psychique sont abordés ?",
+    "choices": [
+      "Certaines personnes recherchent un effet sur leur humeur",
+      "La consommation suffit au diagnostic",
+      "Le tabac est présenté comme un traitement",
+      "Fumer protège des troubles psychiques",
+      "Une association est observée entre tabagisme et troubles psychiques"
+    ],
+    "answers": [
+      0,
+      4
+    ],
+    "explanation": "Il faut distinguer l’effet recherché par une personne d’un bénéfice thérapeutique établi.",
+    "difficulty": "medium",
+    "page": 11,
+    "flashcards": [
+      {
+        "front": "Quels liens entre tabac et santé psychique sont abordés ?",
+        "answers": [
+          "Certaines personnes recherchent un effet sur leur humeur.",
+          "Une association est observée entre tabagisme et troubles psychiques."
+        ],
+        "explanation": "Il faut distinguer l’effet recherché par une personne d’un bénéfice thérapeutique établi.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 9
+  },
+  {
+    "id": "pssm_p02_q010",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Détresse et crise",
+    "group": "Détresse et crise",
+    "question": "Une personne évoque son désespoir. Quelles propositions sont adaptées ?",
+    "choices": [
+      "Aborder clairement les idées suicidaires",
+      "Attendre une demande formelle",
+      "Lui permettre d’exprimer sa détresse",
+      "Évaluer la présence d’un danger",
+      "Changer de sujet pour éviter de lui donner l’idée"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "En parler peut diminuer l’isolement et l’anxiété. La question ne provoque pas l’idée et la réponse aide à apprécier l’urgence.",
+    "difficulty": "hard",
+    "page": 12,
+    "flashcards": [
+      {
+        "front": "Une personne évoque son désespoir. Quelles propositions sont adaptées ?",
+        "answers": [
+          "Aborder clairement les idées suicidaires.",
+          "Lui permettre d’exprimer sa détresse.",
+          "Évaluer la présence d’un danger."
+        ],
+        "explanation": "En parler peut diminuer l’isolement et l’anxiété. La question ne provoque pas l’idée et la réponse aide à apprécier l’urgence.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 10
+  },
+  {
+    "id": "pssm_p02_q011",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Détresse et crise",
+    "group": "Détresse et crise",
+    "question": "Face à des scarifications évoquées par un proche, que privilégier ?",
+    "choices": [
+      "Banaliser le geste",
+      "Proposer son aide",
+      "Conclure immédiatement sur l’intention",
+      "Accueillir la parole sans réaction de rejet",
+      "Exprimer de la honte"
+    ],
+    "answers": [
+      1,
+      3
+    ],
+    "explanation": "La détresse émotionnelle mérite une écoute sans jugement. Le geste seul ne permet pas de trancher la question du danger.",
+    "difficulty": "medium",
+    "page": 13,
+    "flashcards": [
+      {
+        "front": "Face à des scarifications évoquées par un proche, que privilégier ?",
+        "answers": [
+          "Accueillir la parole sans réaction de rejet.",
+          "Proposer son aide."
+        ],
+        "explanation": "La détresse émotionnelle mérite une écoute sans jugement. Le geste seul ne permet pas de trancher la question du danger.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 11
+  },
+  {
+    "id": "pssm_p02_q012",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Détresse et crise",
+    "group": "Détresse et crise",
+    "question": "Après un événement traumatique, une personne ne souhaite pas raconter. Quelle réponse convient ?",
+    "choices": [
+      "Interpréter son silence comme une absence de souffrance",
+      "Imposer un récit chronologique",
+      "Respecter son rythme et rester disponible",
+      "Faire répéter les faits",
+      "Insister pour obtenir les détails"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Forcer le récit peut augmenter la détresse. Être disponible permet à la personne de parler quand elle se sent prête.",
+    "difficulty": "medium",
+    "page": 14,
+    "flashcards": [
+      {
+        "front": "Après un événement traumatique, une personne ne souhaite pas raconter. Quelle réponse convient ?",
+        "answers": [
+          "Respecter son rythme et rester disponible."
+        ],
+        "explanation": "Forcer le récit peut augmenter la détresse. Être disponible permet à la personne de parler quand elle se sent prête.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 12
+  },
+  {
+    "id": "pssm_p02_q013",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Détresse et crise",
+    "group": "Détresse et crise",
+    "question": "Une personne est très inquiète à cause d’une conviction délirante. Comment dialoguer ?",
+    "choices": [
+      "Éviter le débat pour lui prouver qu’elle a tort",
+      "Reconnaître son inquiétude",
+      "Se moquer de sa conviction",
+      "Confirmer le contenu comme un fait",
+      "Exiger une démonstration"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "explanation": "La conviction est vécue comme réelle. On peut accueillir la peur sans confirmer le contenu ni tenter de convaincre par la logique.",
+    "difficulty": "hard",
+    "page": 15,
+    "flashcards": [
+      {
+        "front": "Une personne est très inquiète à cause d’une conviction délirante. Comment dialoguer ?",
+        "answers": [
+          "Reconnaître son inquiétude.",
+          "Éviter le débat pour lui prouver qu’elle a tort."
+        ],
+        "explanation": "La conviction est vécue comme réelle. On peut accueillir la peur sans confirmer le contenu ni tenter de convaincre par la logique.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 13
+  },
+  {
+    "id": "pssm_p02_q014",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Détresse et crise",
+    "group": "Détresse et crise",
+    "question": "Le ton monte pendant un échange. Quels réflexes sont adaptés ?",
+    "choices": [
+      "Chercher à désamorcer",
+      "Parler de plus en plus fort",
+      "Réévaluer la sécurité",
+      "Garder une voix calme",
+      "Imposer un rapport de force"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Une réponse ferme et menaçante peut accentuer les tensions. La recherche d’apaisement vaut quel que soit le trouble supposé.",
+    "difficulty": "medium",
+    "page": 16,
+    "flashcards": [
+      {
+        "front": "Le ton monte pendant un échange. Quels réflexes sont adaptés ?",
+        "answers": [
+          "Garder une voix calme.",
+          "Chercher à désamorcer.",
+          "Réévaluer la sécurité."
+        ],
+        "explanation": "Une réponse ferme et menaçante peut accentuer les tensions. La recherche d’apaisement vaut quel que soit le trouble supposé.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 14
+  },
+  {
+    "id": "pssm_p02_q015",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Approcher et écouter",
+    "group": "Approcher et écouter",
+    "question": "Quel enchaînement correspond à la méthode AERER ?",
+    "choices": [
+      "Analyser, examiner, rassurer, exiger, renvoyer",
+      "Alerter, examiner, réprimander, évaluer, rassurer",
+      "Approcher, expliquer, rectifier, examiner, retenir",
+      "Approcher et évaluer, écouter, réconforter, encourager, renseigner",
+      "Attendre, écouter, recueillir, étiqueter, raisonner"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "Les deux E distinguent écoute et encouragement vers les professionnels. Les deux R distinguent réconfort et ressources.",
+    "difficulty": "easy",
+    "page": 17,
+    "flashcards": [
+      {
+        "front": "Quel enchaînement correspond à la méthode AERER ?",
+        "answers": [
+          "Approcher et évaluer, écouter, réconforter, encourager, renseigner."
+        ],
+        "explanation": "Les deux E distinguent écoute et encouragement vers les professionnels. Les deux R distinguent réconfort et ressources.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 15
+  },
+  {
+    "id": "pssm_p02_q016",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Approcher et écouter",
+    "group": "Approcher et écouter",
+    "question": "Comment préparer un échange hors situation urgente ?",
+    "choices": [
+      "Prévoir un temps sans interruption",
+      "Improviser une confrontation publique",
+      "Attendre une réunion collective",
+      "Choisir un cadre privé et calme",
+      "Organiser ses idées"
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "La confidentialité et la disponibilité facilitent l’expression. Préparer les faits permet de faire part de son inquiétude sans accuser.",
+    "difficulty": "medium",
+    "page": 18,
+    "flashcards": [
+      {
+        "front": "Comment préparer un échange hors situation urgente ?",
+        "answers": [
+          "Organiser ses idées.",
+          "Choisir un cadre privé et calme.",
+          "Prévoir un temps sans interruption."
+        ],
+        "explanation": "La confidentialité et la disponibilité facilitent l’expression. Préparer les faits permet de faire part de son inquiétude sans accuser.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 16
+  },
+  {
+    "id": "pssm_p02_q017",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Approcher et écouter",
+    "group": "Approcher et écouter",
+    "question": "Quelle phrase ouvre le mieux un dialogue sans jugement ?",
+    "choices": [
+      "Tu exagères encore.",
+      "Je m’inquiète de te voir plus souvent seul. Comment vas-tu ?",
+      "Je sais exactement ce que tu as.",
+      "Tu es incapable de faire un effort.",
+      "Tu dois te reprendre."
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Une observation exprimée à la première personne et une question ouverte permettent à l’autre de donner son point de vue.",
+    "difficulty": "medium",
+    "page": 18,
+    "flashcards": [
+      {
+        "front": "Quelle phrase ouvre le mieux un dialogue sans jugement ?",
+        "answers": [
+          "Je m’inquiète de te voir plus souvent seul. Comment vas-tu ?."
+        ],
+        "explanation": "Une observation exprimée à la première personne et une question ouverte permettent à l’autre de donner son point de vue.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 17
+  },
+  {
+    "id": "pssm_p02_q018",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Approcher et écouter",
+    "group": "Approcher et écouter",
+    "question": "Un danger grave et immédiat apparaît. Quelles associations entre numéros français et services sont exactes ?",
+    "choices": [
+      "17 et SAMU",
+      "15 et SAMU",
+      "18 et sapeurs-pompiers",
+      "18 et police",
+      "17 et police"
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "La nature du danger guide le choix des secours. L’alerte ne doit pas attendre la fin d’un entretien.",
+    "difficulty": "hard",
+    "page": 19,
+    "flashcards": [
+      {
+        "front": "En France, quels services joindre au 15, au 18 et au 17 en cas de danger grave et immédiat ?",
+        "answers": [
+          "15 et SAMU.",
+          "18 et sapeurs-pompiers.",
+          "17 et police."
+        ],
+        "explanation": "La nature du danger guide le choix des secours. L’alerte ne doit pas attendre la fin d’un entretien.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 18
+  },
+  {
+    "id": "pssm_p02_q019",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Approcher et écouter",
+    "group": "Approcher et écouter",
+    "question": "Quel numéro utiliser en France pour contacter les secours en cas de difficulté à parler ou à entendre, notamment par SMS ?",
+    "choices": [
+      "18 pour un SMS aux pompiers",
+      "17 pour un SMS à la police",
+      "15 pour un SMS au SAMU",
+      "Le numéro du secrétariat de l’école",
+      "114"
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Le 114 est le dispositif d’urgence accessible en France. L’objectif est de pouvoir donner l’alerte malgré une difficulté de communication.",
+    "difficulty": "easy",
+    "page": 19,
+    "flashcards": [
+      {
+        "front": "Quel numéro utiliser en France pour contacter les secours en cas de difficulté à parler ou à entendre, notamment par SMS ?",
+        "answers": [
+          "114."
+        ],
+        "explanation": "Le 114 est le dispositif d’urgence accessible en France. L’objectif est de pouvoir donner l’alerte malgré une difficulté de communication.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 19
+  },
+  {
+    "id": "pssm_p02_q020",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Approcher et écouter",
+    "group": "Approcher et écouter",
+    "question": "Pendant l’écoute, quels comportements risquent de fermer l’échange ?",
+    "choices": [
+      "Laisser éclater sa frustration",
+      "Lui montrer son attention",
+      "La défier",
+      "Coller une étiquette à la personne",
+      "Laisser une place à sa parole"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Les jugements et les menaces déplacent la discussion vers la défense de soi. L’écoute active reste attentive et respectueuse.",
+    "difficulty": "medium",
+    "page": 20,
+    "flashcards": [
+      {
+        "front": "Pendant l’écoute, quels comportements risquent de fermer l’échange ?",
+        "answers": [
+          "Coller une étiquette à la personne.",
+          "La défier.",
+          "Laisser éclater sa frustration."
+        ],
+        "explanation": "Les jugements et les menaces déplacent la discussion vers la défense de soi. L’écoute active reste attentive et respectueuse.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 20
+  },
+  {
+    "id": "pssm_p02_q021",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Réconfort et relais",
+    "group": "Réconfort et relais",
+    "question": "Que peut-on dire pour réconforter sans minimiser ?",
+    "choices": [
+      "Je te garantis que tout sera réglé demain.",
+      "Je peux t’écouter maintenant.",
+      "Ce n’est rien.",
+      "Il suffit de vouloir aller mieux.",
+      "On peut chercher ensemble à qui t’adresser."
+    ],
+    "answers": [
+      1,
+      4
+    ],
+    "explanation": "Le soutien peut prendre la forme d’une présence ou d’une aide concrète. Une fausse garantie empêche de reconnaître la difficulté.",
+    "difficulty": "medium",
+    "page": 21,
+    "flashcards": [
+      {
+        "front": "Que peut-on dire pour réconforter sans minimiser ?",
+        "answers": [
+          "Je peux t’écouter maintenant.",
+          "On peut chercher ensemble à qui t’adresser."
+        ],
+        "explanation": "Le soutien peut prendre la forme d’une présence ou d’une aide concrète. Une fausse garantie empêche de reconnaître la difficulté.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 21
+  },
+  {
+    "id": "pssm_p02_q022",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Réconfort et relais",
+    "group": "Réconfort et relais",
+    "question": "Dans la méthode AERER, une personne souhaite consulter mais ignore comment commencer. Quelles initiatives correspondent au second E ?",
+    "choices": [
+      "Assurer seul le suivi spécialisé",
+      "Choisir un traitement",
+      "Proposer une aide pour les contacter",
+      "Explorer les professionnels compétents",
+      "Encourager la poursuite des démarches"
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Encourager consiste à faciliter l’accès à une aide professionnelle en laissant une place aux choix de la personne.",
+    "difficulty": "medium",
+    "page": 22,
+    "flashcards": [
+      {
+        "front": "Dans la méthode AERER, une personne souhaite consulter mais ignore comment commencer. Quelles initiatives correspondent au second E ?",
+        "answers": [
+          "Explorer les professionnels compétents.",
+          "Proposer une aide pour les contacter.",
+          "Encourager la poursuite des démarches."
+        ],
+        "explanation": "Encourager consiste à faciliter l’accès à une aide professionnelle en laissant une place aux choix de la personne.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 22
+  },
+  {
+    "id": "pssm_p02_q023",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Réconfort et relais",
+    "group": "Réconfort et relais",
+    "question": "Dans la méthode AERER, quelle action correspond au dernier R ?",
+    "choices": [
+      "Réfuter sa parole",
+      "Rechercher une faute",
+      "Répéter une injonction",
+      "Remplacer le professionnel",
+      "Identifier avec la personne les proches sur qui elle peut compter"
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Renseigner élargit les appuis au réseau social et aux ressources adaptées à la situation.",
+    "difficulty": "medium",
+    "page": 23,
+    "flashcards": [
+      {
+        "front": "Dans la méthode AERER, quelle action correspond au dernier R ?",
+        "answers": [
+          "Identifier avec la personne les proches sur qui elle peut compter."
+        ],
+        "explanation": "Renseigner élargit les appuis au réseau social et aux ressources adaptées à la situation.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 23
+  },
+  {
+    "id": "pssm_p02_q024",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Réconfort et relais",
+    "group": "Réconfort et relais",
+    "question": "Une personne décrit des liens familiaux conflictuels. Comment explorer les ressources ?",
+    "choices": [
+      "Présumer que les proches sont disponibles",
+      "Écarter toute autre aide",
+      "Demander qui lui apporte réellement du soutien",
+      "Envisager un ami de confiance",
+      "Prévenir toute sa famille systématiquement"
+    ],
+    "answers": [
+      2,
+      3
+    ],
+    "explanation": "La qualité du réseau se vérifie avec la personne. Le simple fait d’avoir une famille ne renseigne pas sur le soutien disponible.",
+    "difficulty": "hard",
+    "page": 23,
+    "flashcards": [
+      {
+        "front": "Une personne décrit des liens familiaux conflictuels. Comment explorer les ressources ?",
+        "answers": [
+          "Demander qui lui apporte réellement du soutien.",
+          "Envisager un ami de confiance."
+        ],
+        "explanation": "La qualité du réseau se vérifie avec la personne. Le simple fait d’avoir une famille ne renseigne pas sur le soutien disponible.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 2,
+    "sourceKind": "official_support",
+    "number": 24
+  },
+  {
+    "id": "pssm_p02_q025",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Mises en situation",
+    "group": "Mises en situation",
+    "question": "Hors contexte de soins, quels objectifs relèvent du premier soutien ?",
+    "choices": [
+      "Identifier ses propres limites",
+      "Confirmer un diagnostic",
+      "Créer un climat de confiance",
+      "Prescrire un traitement",
+      "Repérer les signes de détresse"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "L’aidant identifie la difficulté et la nécessité d’un relais. Il n’assure pas le traitement.",
+    "difficulty": "medium",
+    "page": 24,
+    "flashcards": [
+      {
+        "front": "Hors contexte de soins, quels objectifs relèvent du premier soutien ?",
+        "answers": [
+          "Créer un climat de confiance.",
+          "Repérer les signes de détresse.",
+          "Identifier ses propres limites."
+        ],
+        "explanation": "L’aidant identifie la difficulté et la nécessité d’un relais. Il n’assure pas le traitement.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 25
+  },
+  {
+    "id": "pssm_p02_q026",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Mises en situation",
+    "group": "Mises en situation",
+    "question": "Une étudiante dit gérer la situation mais s’isole et dort mal. Que faut-il explorer ?",
+    "choices": [
+      "Un diagnostic imposé sur la seule fatigue",
+      "Les répercussions quotidiennes",
+      "Sa faute personnelle",
+      "Les changements par rapport à ses habitudes",
+      "Un éventuel caractère urgent"
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "Les faits et leurs effets guident l’échange. La minimisation n’exclut pas une souffrance.",
+    "difficulty": "hard",
+    "page": 24,
+    "flashcards": [
+      {
+        "front": "Une étudiante dit gérer la situation mais s’isole et dort mal. Que faut-il explorer ?",
+        "answers": [
+          "Les changements par rapport à ses habitudes.",
+          "Les répercussions quotidiennes.",
+          "Un éventuel caractère urgent."
+        ],
+        "explanation": "Les faits et leurs effets guident l’échange. La minimisation n’exclut pas une souffrance.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 26
+  },
+  {
+    "id": "pssm_p02_q027",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Mises en situation",
+    "group": "Mises en situation",
+    "question": "Un ami veut vous confier seul toute sa prise en charge. Quelle réponse respecte le rôle d’aidant ?",
+    "choices": [
+      "Promettre une disponibilité sans limite",
+      "Accepter de garantir son rétablissement",
+      "Préciser ce que l’on peut faire et proposer un relais adapté",
+      "Se substituer aux professionnels",
+      "Rompre tout contact"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Poser une limite claire permet de soutenir la personne sans devenir son unique recours.",
+    "difficulty": "hard",
+    "page": 24,
+    "flashcards": [
+      {
+        "front": "Un ami veut vous confier seul toute sa prise en charge. Quelle réponse respecte le rôle d’aidant ?",
+        "answers": [
+          "Préciser ce que l’on peut faire et proposer un relais adapté."
+        ],
+        "explanation": "Poser une limite claire permet de soutenir la personne sans devenir son unique recours.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 27
+  },
+  {
+    "id": "pssm_p02_q028",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Mises en situation",
+    "group": "Mises en situation",
+    "question": "Que doivent analyser les observateurs d’une mise en situation ?",
+    "choices": [
+      "Les stratégies d’approche",
+      "La manière d’évaluer la crise",
+      "La qualité théâtrale",
+      "Les arguments qui justifient les choix",
+      "La mémorisation exacte des répliques"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Le TD vise la répétition de la méthode et la capacité à relier les décisions à des éléments observés.",
+    "difficulty": "medium",
+    "page": 25,
+    "flashcards": [
+      {
+        "front": "Que doivent analyser les observateurs d’une mise en situation ?",
+        "answers": [
+          "Les stratégies d’approche.",
+          "La manière d’évaluer la crise.",
+          "Les arguments qui justifient les choix."
+        ],
+        "explanation": "Le TD vise la répétition de la méthode et la capacité à relier les décisions à des éléments observés.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 28
+  },
+  {
+    "id": "pssm_p02_q029",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Mises en situation",
+    "group": "Mises en situation",
+    "question": "Quelles catégories peuvent traduire une détresse psychique ?",
+    "choices": [
+      "Des manifestations physiques",
+      "Une orientation scolaire choisie en elle-même",
+      "Des changements comportementaux",
+      "Une certification de secouriste",
+      "Des modifications émotionnelles"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Les manifestations se lisent dans leur contexte. Elles peuvent concerner toute personne et survenir après un événement difficile.",
+    "difficulty": "medium",
+    "page": 27,
+    "flashcards": [
+      {
+        "front": "Quelles catégories peuvent traduire une détresse psychique ?",
+        "answers": [
+          "Des changements comportementaux.",
+          "Des manifestations physiques.",
+          "Des modifications émotionnelles."
+        ],
+        "explanation": "Les manifestations se lisent dans leur contexte. Elles peuvent concerner toute personne et survenir après un événement difficile.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 3,
+    "sourceKind": "official_support",
+    "number": 29
+  },
+  {
+    "id": "pssm_p02_q030",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Mises en situation",
+    "group": "Mises en situation",
+    "question": "Quel principe relie le repérage et l’intervention ?",
+    "choices": [
+      "Exiger cinq symptômes avant d’aider",
+      "Utiliser les observations pour ouvrir un dialogue et apprécier l’urgence",
+      "Attendre un diagnostic pour écouter",
+      "Appliquer les étapes sans tenir compte du danger",
+      "Conclure que la détresse est toujours une maladie"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Le repérage attire l’attention sur un changement. AERER aide à passer de cette observation à un soutien adapté.",
+    "difficulty": "hard",
+    "page": 27,
+    "flashcards": [
+      {
+        "front": "Quel principe relie le repérage et l’intervention ?",
+        "answers": [
+          "Utiliser les observations pour ouvrir un dialogue et apprécier l’urgence."
+        ],
+        "explanation": "Le repérage attire l’attention sur un changement. AERER aide à passer de cette observation à un soutien adapté.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 30
+  },
+  {
+    "id": "pssm_p02_q031",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « premier soutien » ?",
+    "choices": [
+      "Aide apportée pour que la personne puisse solliciter un professionnel et poursuivre ses démarches.",
+      "Prise de contact réfléchie dans un cadre adapté à la parole.",
+      "Confrontation graduelle à une situation redoutée dans une démarche thérapeutique encadrée.",
+      "Aide initiale qui vise à établir le contact, apprécier l’urgence et faciliter un relais.",
+      "Recherche des éléments de crise et du caractère urgent de la situation."
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "L’aidant identifie la difficulté et la nécessité d’un relais. Il n’assure pas le traitement.",
+    "difficulty": "easy",
+    "page": 24,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « premier soutien » ?",
+        "answers": [
+          "Aide initiale qui vise à établir le contact, apprécier l’urgence et faciliter un relais."
+        ],
+        "explanation": "L’aidant identifie la difficulté et la nécessité d’un relais. Il n’assure pas le traitement.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 31,
+    "vocabularyTermIds": [
+      "pssm_02_01"
+    ]
+  },
+  {
+    "id": "pssm_p02_q032",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « approche » ?",
+    "choices": [
+      "Prise de contact réfléchie dans un cadre adapté à la parole.",
+      "Possibilité d’aller mieux après des difficultés psychiques, à évoquer sans garantir de résultat.",
+      "Risque ou comportement agressif dirigé vers autrui.",
+      "Fait de réduire la portée d’une difficulté exprimée.",
+      "Conviction en rupture avec la réalité, vécue comme vraie par la personne."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "La confidentialité et la disponibilité facilitent l’expression. Préparer les faits permet de faire part de son inquiétude sans accuser.",
+    "difficulty": "easy",
+    "page": 18,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « approche » ?",
+        "answers": [
+          "Prise de contact réfléchie dans un cadre adapté à la parole."
+        ],
+        "explanation": "La confidentialité et la disponibilité facilitent l’expression. Préparer les faits permet de faire part de son inquiétude sans accuser.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 32,
+    "vocabularyTermIds": [
+      "pssm_02_02"
+    ]
+  },
+  {
+    "id": "pssm_p02_q033",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « évaluation » ?",
+    "choices": [
+      "Aide initiale qui vise à établir le contact, apprécier l’urgence et faciliter un relais.",
+      "Exercice qui consiste à jouer une scène, observer les choix relationnels et les justifier.",
+      "Attitude qui évite reproches, leçons de morale et étiquettes.",
+      "Recherche des éléments de crise et du caractère urgent de la situation.",
+      "Aide apportée pour que la personne puisse solliciter un professionnel et poursuivre ses démarches."
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "La nature du danger guide le choix des secours. L’alerte ne doit pas attendre la fin d’un entretien.",
+    "difficulty": "easy",
+    "page": 19,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « évaluation » ?",
+        "answers": [
+          "Recherche des éléments de crise et du caractère urgent de la situation."
+        ],
+        "explanation": "La nature du danger guide le choix des secours. L’alerte ne doit pas attendre la fin d’un entretien.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 33,
+    "vocabularyTermIds": [
+      "pssm_02_03"
+    ]
+  },
+  {
+    "id": "pssm_p02_q034",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « écoute active » ?",
+    "choices": [
+      "Attitude qui fait peser un reproche sur la personne au lieu d’ouvrir le dialogue.",
+      "Fait de se soustraire à une situation qui suscite de l’anxiété.",
+      "Attention portée à la parole de la personne en lui laissant la possibilité de s’exprimer.",
+      "Attitude qui évite reproches, leçons de morale et étiquettes.",
+      "Ensemble des proches et relations susceptibles d’apporter un soutien."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Les jugements et les menaces déplacent la discussion vers la défense de soi. L’écoute active reste attentive et respectueuse.",
+    "difficulty": "easy",
+    "page": 20,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « écoute active » ?",
+        "answers": [
+          "Attention portée à la parole de la personne en lui laissant la possibilité de s’exprimer."
+        ],
+        "explanation": "Les jugements et les menaces déplacent la discussion vers la défense de soi. L’écoute active reste attentive et respectueuse.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 34,
+    "vocabularyTermIds": [
+      "pssm_02_04"
+    ]
+  },
+  {
+    "id": "pssm_p02_q035",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « non-jugement » ?",
+    "choices": [
+      "Fait de se soustraire à une situation qui suscite de l’anxiété.",
+      "Possibilité d’aller mieux après des difficultés psychiques, à évoquer sans garantir de résultat.",
+      "Effort pour comprendre le vécu de l’autre et lui manifester cette compréhension.",
+      "Attitude qui fait peser un reproche sur la personne au lieu d’ouvrir le dialogue.",
+      "Attitude qui évite reproches, leçons de morale et étiquettes."
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Les jugements et les menaces déplacent la discussion vers la défense de soi. L’écoute active reste attentive et respectueuse.",
+    "difficulty": "easy",
+    "page": 20,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « non-jugement » ?",
+        "answers": [
+          "Attitude qui évite reproches, leçons de morale et étiquettes."
+        ],
+        "explanation": "Les jugements et les menaces déplacent la discussion vers la défense de soi. L’écoute active reste attentive et respectueuse.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 35,
+    "vocabularyTermIds": [
+      "pssm_02_05"
+    ]
+  },
+  {
+    "id": "pssm_p02_q036",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « empathie » ?",
+    "choices": [
+      "Recherche des éléments de crise et du caractère urgent de la situation.",
+      "Prise de contact réfléchie dans un cadre adapté à la parole.",
+      "Aide initiale qui vise à établir le contact, apprécier l’urgence et faciliter un relais.",
+      "Effort pour comprendre le vécu de l’autre et lui manifester cette compréhension.",
+      "Interlocuteur compétent vers qui orienter la personne pour une aide adaptée."
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "L’aidant identifie la difficulté et la nécessité d’un relais. Il n’assure pas le traitement.",
+    "difficulty": "easy",
+    "page": 24,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « empathie » ?",
+        "answers": [
+          "Effort pour comprendre le vécu de l’autre et lui manifester cette compréhension."
+        ],
+        "explanation": "L’aidant identifie la difficulté et la nécessité d’un relais. Il n’assure pas le traitement.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 36,
+    "vocabularyTermIds": [
+      "pssm_02_06"
+    ]
+  },
+  {
+    "id": "pssm_p02_q037",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « réconfort » ?",
+    "choices": [
+      "Aide initiale qui vise à établir le contact, apprécier l’urgence et faciliter un relais.",
+      "Interlocuteur compétent vers qui orienter la personne pour une aide adaptée.",
+      "Aide apportée pour que la personne puisse solliciter un professionnel et poursuivre ses démarches.",
+      "Soutien émotionnel qui reconnaît la difficulté et laisse entrevoir un rétablissement possible.",
+      "Prise de contact réfléchie dans un cadre adapté à la parole."
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "Le soutien peut prendre la forme d’une présence ou d’une aide concrète. Une fausse garantie empêche de reconnaître la difficulté.",
+    "difficulty": "easy",
+    "page": 21,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « réconfort » ?",
+        "answers": [
+          "Soutien émotionnel qui reconnaît la difficulté et laisse entrevoir un rétablissement possible."
+        ],
+        "explanation": "Le soutien peut prendre la forme d’une présence ou d’une aide concrète. Une fausse garantie empêche de reconnaître la difficulté.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 37,
+    "vocabularyTermIds": [
+      "pssm_02_07"
+    ]
+  },
+  {
+    "id": "pssm_p02_q038",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « encouragement » ?",
+    "choices": [
+      "Prise de contact réfléchie dans un cadre adapté à la parole.",
+      "Risque ou comportement agressif dirigé contre soi.",
+      "Aide apportée pour que la personne puisse solliciter un professionnel et poursuivre ses démarches.",
+      "Recherche d’une diminution de la tension par une attitude calme et non conflictuelle.",
+      "Risque ou comportement agressif dirigé vers autrui."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Encourager consiste à faciliter l’accès à une aide professionnelle en laissant une place aux choix de la personne.",
+    "difficulty": "easy",
+    "page": 22,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « encouragement » ?",
+        "answers": [
+          "Aide apportée pour que la personne puisse solliciter un professionnel et poursuivre ses démarches."
+        ],
+        "explanation": "Encourager consiste à faciliter l’accès à une aide professionnelle en laissant une place aux choix de la personne.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 38,
+    "vocabularyTermIds": [
+      "pssm_02_08"
+    ]
+  },
+  {
+    "id": "pssm_p02_q039",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « réseau social » ?",
+    "choices": [
+      "Soutien émotionnel qui reconnaît la difficulté et laisse entrevoir un rétablissement possible.",
+      "Aide apportée pour que la personne puisse solliciter un professionnel et poursuivre ses démarches.",
+      "Interlocuteur compétent vers qui orienter la personne pour une aide adaptée.",
+      "Attitude qui évite reproches, leçons de morale et étiquettes.",
+      "Ensemble des proches et relations susceptibles d’apporter un soutien."
+    ],
+    "answers": [
+      4
+    ],
+    "explanation": "Renseigner élargit les appuis au réseau social et aux ressources adaptées à la situation.",
+    "difficulty": "easy",
+    "page": 23,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « réseau social » ?",
+        "answers": [
+          "Ensemble des proches et relations susceptibles d’apporter un soutien."
+        ],
+        "explanation": "Renseigner élargit les appuis au réseau social et aux ressources adaptées à la situation.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 39,
+    "vocabularyTermIds": [
+      "pssm_02_09"
+    ]
+  },
+  {
+    "id": "pssm_p02_q040",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « relais professionnel » ?",
+    "choices": [
+      "Interlocuteur compétent vers qui orienter la personne pour une aide adaptée.",
+      "Aide apportée pour que la personne puisse solliciter un professionnel et poursuivre ses démarches.",
+      "Prise de contact réfléchie dans un cadre adapté à la parole.",
+      "Ensemble des proches et relations susceptibles d’apporter un soutien.",
+      "Confrontation graduelle à une situation redoutée dans une démarche thérapeutique encadrée."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Encourager consiste à faciliter l’accès à une aide professionnelle en laissant une place aux choix de la personne.",
+    "difficulty": "easy",
+    "page": 22,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « relais professionnel » ?",
+        "answers": [
+          "Interlocuteur compétent vers qui orienter la personne pour une aide adaptée."
+        ],
+        "explanation": "Encourager consiste à faciliter l’accès à une aide professionnelle en laissant une place aux choix de la personne.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 40,
+    "vocabularyTermIds": [
+      "pssm_02_10"
+    ]
+  },
+  {
+    "id": "pssm_p02_q041",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « auto-agressivité » ?",
+    "choices": [
+      "Risque ou comportement agressif dirigé contre soi.",
+      "Exercice qui consiste à jouer une scène, observer les choix relationnels et les justifier.",
+      "Fait de se soustraire à une situation qui suscite de l’anxiété.",
+      "Conviction en rupture avec la réalité, vécue comme vraie par la personne.",
+      "Soutien émotionnel qui reconnaît la difficulté et laisse entrevoir un rétablissement possible."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Le refus mérite écoute et respect. Un risque d’auto-agressivité ou d’hétéro-agressivité impose d’évaluer la sécurité et de mobiliser les secours si le danger est grave et immédiat.",
+    "difficulty": "easy",
+    "page": 4,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « auto-agressivité » ?",
+        "answers": [
+          "Risque ou comportement agressif dirigé contre soi."
+        ],
+        "explanation": "Le refus mérite écoute et respect. Un risque d’auto-agressivité ou d’hétéro-agressivité impose d’évaluer la sécurité et de mobiliser les secours si le danger est grave et immédiat.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 41,
+    "vocabularyTermIds": [
+      "pssm_02_11"
+    ]
+  },
+  {
+    "id": "pssm_p02_q042",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « hétéro-agressivité » ?",
+    "choices": [
+      "Aide apportée pour que la personne puisse solliciter un professionnel et poursuivre ses démarches.",
+      "Effort pour comprendre le vécu de l’autre et lui manifester cette compréhension.",
+      "Risque ou comportement agressif dirigé vers autrui.",
+      "Fait de se soustraire à une situation qui suscite de l’anxiété.",
+      "Soutien émotionnel qui reconnaît la difficulté et laisse entrevoir un rétablissement possible."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Le refus mérite écoute et respect. Un risque d’auto-agressivité ou d’hétéro-agressivité impose d’évaluer la sécurité et de mobiliser les secours si le danger est grave et immédiat.",
+    "difficulty": "easy",
+    "page": 4,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « hétéro-agressivité » ?",
+        "answers": [
+          "Risque ou comportement agressif dirigé vers autrui."
+        ],
+        "explanation": "Le refus mérite écoute et respect. Un risque d’auto-agressivité ou d’hétéro-agressivité impose d’évaluer la sécurité et de mobiliser les secours si le danger est grave et immédiat.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 42,
+    "vocabularyTermIds": [
+      "pssm_02_12"
+    ]
+  },
+  {
+    "id": "pssm_p02_q043",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « désamorçage » ?",
+    "choices": [
+      "Confrontation graduelle à une situation redoutée dans une démarche thérapeutique encadrée.",
+      "Fait de réduire la portée d’une difficulté exprimée.",
+      "Aide initiale qui vise à établir le contact, apprécier l’urgence et faciliter un relais.",
+      "Recherche d’une diminution de la tension par une attitude calme et non conflictuelle.",
+      "Conviction en rupture avec la réalité, vécue comme vraie par la personne."
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "Une réponse ferme et menaçante peut accentuer les tensions. La recherche d’apaisement vaut quel que soit le trouble supposé.",
+    "difficulty": "easy",
+    "page": 16,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « désamorçage » ?",
+        "answers": [
+          "Recherche d’une diminution de la tension par une attitude calme et non conflictuelle."
+        ],
+        "explanation": "Une réponse ferme et menaçante peut accentuer les tensions. La recherche d’apaisement vaut quel que soit le trouble supposé.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 43,
+    "vocabularyTermIds": [
+      "pssm_02_13"
+    ]
+  },
+  {
+    "id": "pssm_p02_q044",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « évitement » ?",
+    "choices": [
+      "Ensemble des proches et relations susceptibles d’apporter un soutien.",
+      "Fait de se soustraire à une situation qui suscite de l’anxiété.",
+      "Attitude qui évite reproches, leçons de morale et étiquettes.",
+      "Recherche d’une diminution de la tension par une attitude calme et non conflictuelle.",
+      "Aide apportée pour que la personne puisse solliciter un professionnel et poursuivre ses démarches."
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "La progressivité distingue une démarche thérapeutique encadrée d’une confrontation imposée par un proche.",
+    "difficulty": "easy",
+    "page": 6,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « évitement » ?",
+        "answers": [
+          "Fait de se soustraire à une situation qui suscite de l’anxiété."
+        ],
+        "explanation": "La progressivité distingue une démarche thérapeutique encadrée d’une confrontation imposée par un proche.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 44,
+    "vocabularyTermIds": [
+      "pssm_02_14"
+    ]
+  },
+  {
+    "id": "pssm_p02_q045",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « exposition progressive » ?",
+    "choices": [
+      "Risque ou comportement agressif dirigé contre soi.",
+      "Recherche des éléments de crise et du caractère urgent de la situation.",
+      "Confrontation graduelle à une situation redoutée dans une démarche thérapeutique encadrée.",
+      "Attention portée à la parole de la personne en lui laissant la possibilité de s’exprimer.",
+      "Ensemble des proches et relations susceptibles d’apporter un soutien."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "La progressivité distingue une démarche thérapeutique encadrée d’une confrontation imposée par un proche.",
+    "difficulty": "easy",
+    "page": 6,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « exposition progressive » ?",
+        "answers": [
+          "Confrontation graduelle à une situation redoutée dans une démarche thérapeutique encadrée."
+        ],
+        "explanation": "La progressivité distingue une démarche thérapeutique encadrée d’une confrontation imposée par un proche.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 45,
+    "vocabularyTermIds": [
+      "pssm_02_15"
+    ]
+  },
+  {
+    "id": "pssm_p02_q046",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « idée délirante » ?",
+    "choices": [
+      "Conviction en rupture avec la réalité, vécue comme vraie par la personne.",
+      "Risque ou comportement agressif dirigé contre soi.",
+      "Fait de réduire la portée d’une difficulté exprimée.",
+      "Recherche des éléments de crise et du caractère urgent de la situation.",
+      "Risque ou comportement agressif dirigé vers autrui."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "La conviction est vécue comme réelle. On peut accueillir la peur sans confirmer le contenu ni tenter de convaincre par la logique.",
+    "difficulty": "easy",
+    "page": 15,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « idée délirante » ?",
+        "answers": [
+          "Conviction en rupture avec la réalité, vécue comme vraie par la personne."
+        ],
+        "explanation": "La conviction est vécue comme réelle. On peut accueillir la peur sans confirmer le contenu ni tenter de convaincre par la logique.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 46,
+    "vocabularyTermIds": [
+      "pssm_02_16"
+    ]
+  },
+  {
+    "id": "pssm_p02_q047",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « minimisation » ?",
+    "choices": [
+      "Fait de réduire la portée d’une difficulté exprimée.",
+      "Soutien émotionnel qui reconnaît la difficulté et laisse entrevoir un rétablissement possible.",
+      "Aide apportée pour que la personne puisse solliciter un professionnel et poursuivre ses démarches.",
+      "Risque ou comportement agressif dirigé contre soi.",
+      "Effort pour comprendre le vécu de l’autre et lui manifester cette compréhension."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Le soutien peut prendre la forme d’une présence ou d’une aide concrète. Une fausse garantie empêche de reconnaître la difficulté.",
+    "difficulty": "easy",
+    "page": 21,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « minimisation » ?",
+        "answers": [
+          "Fait de réduire la portée d’une difficulté exprimée."
+        ],
+        "explanation": "Le soutien peut prendre la forme d’une présence ou d’une aide concrète. Une fausse garantie empêche de reconnaître la difficulté.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 47,
+    "vocabularyTermIds": [
+      "pssm_02_17"
+    ]
+  },
+  {
+    "id": "pssm_p02_q048",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « culpabilisation » ?",
+    "choices": [
+      "Attitude qui fait peser un reproche sur la personne au lieu d’ouvrir le dialogue.",
+      "Ensemble des proches et relations susceptibles d’apporter un soutien.",
+      "Risque ou comportement agressif dirigé vers autrui.",
+      "Fait de se soustraire à une situation qui suscite de l’anxiété.",
+      "Interlocuteur compétent vers qui orienter la personne pour une aide adaptée."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "La culpabilisation risque de fermer l’échange. Une relation préservée facilite la discussion sur l’aide.",
+    "difficulty": "easy",
+    "page": 9,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « culpabilisation » ?",
+        "answers": [
+          "Attitude qui fait peser un reproche sur la personne au lieu d’ouvrir le dialogue."
+        ],
+        "explanation": "La culpabilisation risque de fermer l’échange. Une relation préservée facilite la discussion sur l’aide.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 48,
+    "vocabularyTermIds": [
+      "pssm_02_18"
+    ]
+  },
+  {
+    "id": "pssm_p02_q049",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « rétablissement » ?",
+    "choices": [
+      "Possibilité d’aller mieux après des difficultés psychiques, à évoquer sans garantir de résultat.",
+      "Attention portée à la parole de la personne en lui laissant la possibilité de s’exprimer.",
+      "Recherche des éléments de crise et du caractère urgent de la situation.",
+      "Confrontation graduelle à une situation redoutée dans une démarche thérapeutique encadrée.",
+      "Soutien émotionnel qui reconnaît la difficulté et laisse entrevoir un rétablissement possible."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Le soutien peut prendre la forme d’une présence ou d’une aide concrète. Une fausse garantie empêche de reconnaître la difficulté.",
+    "difficulty": "easy",
+    "page": 21,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « rétablissement » ?",
+        "answers": [
+          "Possibilité d’aller mieux après des difficultés psychiques, à évoquer sans garantir de résultat."
+        ],
+        "explanation": "Le soutien peut prendre la forme d’une présence ou d’une aide concrète. Une fausse garantie empêche de reconnaître la difficulté.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 49,
+    "vocabularyTermIds": [
+      "pssm_02_19"
+    ]
+  },
+  {
+    "id": "pssm_p02_q050",
+    "courseId": "pssm",
+    "partId": "p02",
+    "theme": "Vocabulaire",
+    "group": "Définitions et distinctions",
+    "question": "Comment définir le terme « mise en situation » ?",
+    "choices": [
+      "Attitude qui fait peser un reproche sur la personne au lieu d’ouvrir le dialogue.",
+      "Attitude qui évite reproches, leçons de morale et étiquettes.",
+      "Exercice qui consiste à jouer une scène, observer les choix relationnels et les justifier.",
+      "Attention portée à la parole de la personne en lui laissant la possibilité de s’exprimer.",
+      "Conviction en rupture avec la réalité, vécue comme vraie par la personne."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Le TD vise la répétition de la méthode et la capacité à relier les décisions à des éléments observés.",
+    "difficulty": "easy",
+    "page": 25,
+    "flashcards": [
+      {
+        "front": "Comment définir le terme « mise en situation » ?",
+        "answers": [
+          "Exercice qui consiste à jouer une scène, observer les choix relationnels et les justifier."
+        ],
+        "explanation": "Le TD vise la répétition de la méthode et la capacité à relier les décisions à des éléments observés.",
+        "atomic": true,
+        "preserveFront": true
+      }
+    ],
+    "course": "Premiers secours en santé mentale (PSSM)",
+    "ue": "B3",
+    "subUE": "B3.2",
+    "announcedCorrectCount": 1,
+    "sourceKind": "official_support",
+    "number": 50,
+    "vocabularyTermIds": [
+      "pssm_02_20"
+    ]
+  }
+]
