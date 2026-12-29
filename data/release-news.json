@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8533Change",
+    "date": "2026-12-29",
+    "title": "V8.30.233 — Infections respiratoires virales",
+    "copy": "25 QCM sur les infections respiratoires virales proposent désormais une explication pour chacun des cinq choix.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8532Change",
     "date": "2026-12-29",
     "title": "V8.30.232 — 332 QCM avec corrigés détaillés",
