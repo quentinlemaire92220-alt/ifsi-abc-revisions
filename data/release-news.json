@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8532Change",
+    "date": "2026-12-29",
+    "title": "V8.30.232 — 332 QCM avec corrigés détaillés",
+    "copy": "332 QCM retravaillés en entraînement. Chaque proposition est expliquée, que tu l’aies cochée ou non.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8531Change",
     "date": "2026-12-29",
     "title": "V8.30.231 — Correction détaillée des QCM",

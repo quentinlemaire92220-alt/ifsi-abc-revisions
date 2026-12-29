@@ -1,7 +1,7 @@
-// V8.30.231 build 8531 — Catalogue étudiant et révisions
-const BUILD='8531';
-const CACHE='ifsi-abc-v8-30-231-local-revisions';
-const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8531-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
+// V8.30.232 build 8532 — Catalogue étudiant et révisions
+const BUILD='8532';
+const CACHE='ifsi-abc-v8-30-232-local-revisions';
+const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8532-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
 let extraPromise=null,calculsResourcesPromise=null;
 const LEGACY_EXTRA_NAMES=[...Array.from({length:7},(_,i)=>'./qextra-'+String(i+1).padStart(2,'0')+'.txt'),'./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-46.txt','./qextra-50.txt','./qextra-51.txt','./qextra-53.txt','./qextra-54.txt','./qextra-55.txt','./qextra-60.txt'];
 const OVERRIDE_EXTRA_NAMES=['./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-52.txt','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./qextra-61.txt','./qextra-62.txt','./qextra-63.txt','./qextra-64.txt'];
@@ -30040,6 +30040,5984 @@ function withPracticeVersion(q){
  const practiceVersion=practiceVersions.get(q);
  return practiceVersion?{...q,practiceVersion}:q;
 }
+const practiceExplanationsR27 = {
+ "cdm_005": {
+  "question": "Quelle durée en heures et minutes correspond à 425 minutes ?",
+  "choices": [
+   "6 h 35",
+   "7 h 05",
+   "6 h 55",
+   "7 h 15",
+   "7 h 25"
+  ],
+  "rationales": [
+   "6 × 60 + 35 = 395 min, soit 30 min de moins que prévu.",
+   "7 × 60 + 5 = 425 min, ce qui restitue bien la durée initiale.",
+   "6 × 60 + 55 = 415 min, soit 10 min de moins que prévu.",
+   "7 × 60 + 15 = 435 min, soit 10 min de trop.",
+   "7 × 60 + 25 = 445 min, soit 20 min de trop."
+  ],
+  "explanation": "7 h = 420 min. Il reste 5 min. Donc 425 min = 7 h 05."
+ },
+ "cdm2_127": {
+  "question": "Quelle durée en heures et minutes correspond à 185 minutes ?",
+  "choices": [
+   "2 h 35",
+   "3 h 05",
+   "2 h 55",
+   "3 h 15",
+   "3 h 25"
+  ],
+  "rationales": [
+   "2 × 60 + 35 = 155 min, soit 30 min de moins que prévu.",
+   "3 × 60 + 5 = 185 min, ce qui restitue bien la durée initiale.",
+   "2 × 60 + 55 = 175 min, soit 10 min de moins que prévu.",
+   "3 × 60 + 15 = 195 min, soit 10 min de trop.",
+   "3 × 60 + 25 = 205 min, soit 20 min de trop."
+  ],
+  "explanation": "On divise 185 par 60 : quotient 3 h, reste 5 min."
+ },
+ "cdm2_128": {
+  "question": "Quelle durée en heures et minutes correspond à 365 minutes ?",
+  "choices": [
+   "5 h 35",
+   "5 h 55",
+   "6 h 15",
+   "6 h 05",
+   "6 h 25"
+  ],
+  "rationales": [
+   "5 × 60 + 35 = 335 min, soit 30 min de moins que prévu.",
+   "5 × 60 + 55 = 355 min, soit 10 min de moins que prévu.",
+   "6 × 60 + 15 = 375 min, soit 10 min de trop.",
+   "6 × 60 + 5 = 365 min, ce qui restitue bien la durée initiale.",
+   "6 × 60 + 25 = 385 min, soit 20 min de trop."
+  ],
+  "explanation": "On divise 365 par 60 : quotient 6 h, reste 5 min."
+ },
+ "cdm2_129": {
+  "question": "Quelle durée en heures et minutes correspond à 510 minutes ?",
+  "choices": [
+   "8 h 30",
+   "8 h 00",
+   "8 h 20",
+   "8 h 40",
+   "8 h 50"
+  ],
+  "rationales": [
+   "8 × 60 + 30 = 510 min, ce qui restitue bien la durée initiale.",
+   "8 × 60 + 0 = 480 min, soit 30 min de moins que prévu.",
+   "8 × 60 + 20 = 500 min, soit 10 min de moins que prévu.",
+   "8 × 60 + 40 = 520 min, soit 10 min de trop.",
+   "8 × 60 + 50 = 530 min, soit 20 min de trop."
+  ],
+  "explanation": "On divise 510 par 60 : quotient 8 h, reste 30 min."
+ },
+ "cdm2_130": {
+  "question": "Quelle durée en heures et minutes correspond à 95 minutes ?",
+  "choices": [
+   "1 h 05",
+   "1 h 25",
+   "1 h 45",
+   "1 h 35",
+   "1 h 55"
+  ],
+  "rationales": [
+   "1 × 60 + 5 = 65 min, soit 30 min de moins que prévu.",
+   "1 × 60 + 25 = 85 min, soit 10 min de moins que prévu.",
+   "1 × 60 + 45 = 105 min, soit 10 min de trop.",
+   "1 × 60 + 35 = 95 min, ce qui restitue bien la durée initiale.",
+   "1 × 60 + 55 = 115 min, soit 20 min de trop."
+  ],
+  "explanation": "On divise 95 par 60 : quotient 1 h, reste 35 min."
+ },
+ "cdm2_131": {
+  "question": "Quelle durée en heures et minutes correspond à 745 minutes ?",
+  "choices": [
+   "11 h 55",
+   "12 h 15",
+   "12 h 25",
+   "12 h 35",
+   "12 h 45"
+  ],
+  "rationales": [
+   "11 × 60 + 55 = 715 min, soit 30 min de moins que prévu.",
+   "12 × 60 + 15 = 735 min, soit 10 min de moins que prévu.",
+   "12 × 60 + 25 = 745 min, ce qui restitue bien la durée initiale.",
+   "12 × 60 + 35 = 755 min, soit 10 min de trop.",
+   "12 × 60 + 45 = 765 min, soit 20 min de trop."
+  ],
+  "explanation": "On divise 745 par 60 : quotient 12 h, reste 25 min."
+ },
+ "cdm_025": {
+  "question": "Quelle est la somme de 1 h 26 min 50 s et 2 h 12 min 25 s ?",
+  "choices": [
+   "3 h 38 min 15 s",
+   "3 h 39 min 35 s",
+   "3 h 38 min 55 s",
+   "3 h 39 min 15 s",
+   "3 h 40 min 15 s"
+  ],
+  "rationales": [
+   "Cette durée vaut 13095 s. La somme vaut 13155 s, soit un écart de -60 s pour ce choix.",
+   "Cette durée vaut 13175 s. La somme vaut 13155 s, soit un écart de +20 s pour ce choix.",
+   "Cette durée vaut 13135 s. La somme vaut 13155 s, soit un écart de -20 s pour ce choix.",
+   "Cette durée vaut 13155 s. Les 75 secondes apportent une minute aux 38 minutes de départ.",
+   "Cette durée vaut 13215 s. La somme vaut 13155 s, soit un écart de +60 s pour ce choix."
+  ],
+  "explanation": "3 h 39 min 15 s Calcul : Secondes : 50 + 25 = 75 s = 1 min 15 s ; minutes : 26 + 12 + 1 = 39 ; heures : 1 + 2 = 3."
+ },
+ "cdm_026": {
+  "question": "Quelle est la somme de 3 h 41 min 23 s et 5 h 12 min 54 s ?",
+  "choices": [
+   "8 h 54 min 17 s",
+   "8 h 53 min 17 s",
+   "8 h 54 min 37 s",
+   "8 h 53 min 57 s",
+   "8 h 55 min 17 s"
+  ],
+  "rationales": [
+   "Cette durée vaut 32057 s. Les 77 secondes apportent une minute aux 53 minutes de départ.",
+   "Cette durée vaut 31997 s. La somme vaut 32057 s, soit un écart de -60 s pour ce choix.",
+   "Cette durée vaut 32077 s. La somme vaut 32057 s, soit un écart de +20 s pour ce choix.",
+   "Cette durée vaut 32037 s. La somme vaut 32057 s, soit un écart de -20 s pour ce choix.",
+   "Cette durée vaut 32117 s. La somme vaut 32057 s, soit un écart de +60 s pour ce choix."
+  ],
+  "explanation": "8 h 54 min 17 s Calcul : 23 + 54 = 77 s = 1 min 17 s ; 41 + 12 + 1 = 54 min ; 3 + 5 = 8 h."
+ },
+ "cdm_027": {
+  "question": "Quelle est la somme de 4 h 39 min 51 s et 7 h 42 min 27 s ?",
+  "choices": [
+   "12 h 21 min 18 s",
+   "12 h 22 min 38 s",
+   "12 h 22 min 18 s",
+   "12 h 21 min 58 s",
+   "12 h 23 min 18 s"
+  ],
+  "rationales": [
+   "Cette durée vaut 44478 s. La somme vaut 44538 s, soit un écart de -60 s pour ce choix.",
+   "Cette durée vaut 44558 s. La somme vaut 44538 s, soit un écart de +20 s pour ce choix.",
+   "Cette durée vaut 44538 s. Les 78 secondes apportent une minute aux 81 minutes de départ.",
+   "Cette durée vaut 44518 s. La somme vaut 44538 s, soit un écart de -20 s pour ce choix.",
+   "Cette durée vaut 44598 s. La somme vaut 44538 s, soit un écart de +60 s pour ce choix."
+  ],
+  "explanation": "12 h 22 min 18 s Calcul : 51 + 27 = 78 s = 1 min 18 s ; 39 + 42 + 1 = 82 min = 1 h 22 ; 4 + 7 + 1 = 12 h."
+ },
+ "cdm_028": {
+  "question": "Une perfusion débute à 21 h 35 et dure 4 h 50. À quelle heure théorique se termine-t-elle ?",
+  "choices": [
+   "2 h 05 le lendemain",
+   "2 h 15 le lendemain",
+   "2 h 25 le lendemain",
+   "2 h 35 le lendemain",
+   "2 h 55 le lendemain"
+  ],
+  "rationales": [
+   "Depuis 21 h 35, il se serait écoulé 4 h 30, soit 20 min de moins que prévu.",
+   "Depuis 21 h 35, il se serait écoulé 4 h 40, soit 10 min de moins que prévu.",
+   "Depuis 21 h 35, il se serait écoulé 4 h 50. Les 85 minutes de la somme donnent 1 h et 25 min.",
+   "Depuis 21 h 35, il se serait écoulé 5 h 00, soit 10 min de trop.",
+   "Depuis 21 h 35, il se serait écoulé 5 h 20, soit 30 min de trop."
+  ],
+  "explanation": "02 h 25 le lendemain Calcul : 21 h 35 + 4 h = 01 h 35 le lendemain ; + 50 min = 02 h 25. Autre méthode / vérification : 21 h 35 + 4 h 50 = 26 h 25 ; on retire 24 h : 02 h 25 le lendemain."
+ },
+ "cdm2_132": {
+  "question": "Une administration débute à 21 h 35 et dure 4 h 50. Heure de fin ?",
+  "choices": [
+   "2 h 05 le lendemain",
+   "2 h 15 le lendemain",
+   "2 h 25 le lendemain",
+   "2 h 35 le lendemain",
+   "2 h 55 le lendemain"
+  ],
+  "rationales": [
+   "Depuis 21 h 35, il se serait écoulé 4 h 30, soit 20 min de moins que prévu.",
+   "Depuis 21 h 35, il se serait écoulé 4 h 40, soit 10 min de moins que prévu.",
+   "Depuis 21 h 35, il se serait écoulé 4 h 50. Les 85 minutes de la somme donnent 1 h et 25 min.",
+   "Depuis 21 h 35, il se serait écoulé 5 h 00, soit 10 min de trop.",
+   "Depuis 21 h 35, il se serait écoulé 5 h 20, soit 30 min de trop."
+  ],
+  "explanation": "On additionne la durée à l'heure de départ. Résultat : 02 h 25 le lendemain."
+ },
+ "cdm2_133": {
+  "question": "Une administration débute à 22 h 10 et dure 8 h 00. Heure de fin ?",
+  "choices": [
+   "5 h 50 le lendemain",
+   "6 h 00 le lendemain",
+   "6 h 10 le lendemain",
+   "6 h 20 le lendemain",
+   "6 h 40 le lendemain"
+  ],
+  "rationales": [
+   "Depuis 22 h 10, il se serait écoulé 7 h 40, soit 20 min de moins que prévu.",
+   "Depuis 22 h 10, il se serait écoulé 7 h 50, soit 10 min de moins que prévu.",
+   "Depuis 22 h 10, il se serait écoulé 8 h 00. Les 10 minutes de la somme donnent 0 h et 10 min.",
+   "Depuis 22 h 10, il se serait écoulé 8 h 10, soit 10 min de trop.",
+   "Depuis 22 h 10, il se serait écoulé 8 h 30, soit 30 min de trop."
+  ],
+  "explanation": "On additionne la durée à l'heure de départ. Résultat : 06 h 10 le lendemain."
+ },
+ "cdm2_134": {
+  "question": "Une administration débute à 14 h 45 et dure 0 h 30. Heure de fin ?",
+  "choices": [
+   "14 h 55",
+   "15 h 15",
+   "15 h 05",
+   "15 h 25",
+   "15 h 45"
+  ],
+  "rationales": [
+   "Depuis 14 h 45, il se serait écoulé 0 h 10, soit 20 min de moins que prévu.",
+   "Depuis 14 h 45, il se serait écoulé 0 h 30. Les 75 minutes de la somme donnent 1 h et 15 min.",
+   "Depuis 14 h 45, il se serait écoulé 0 h 20, soit 10 min de moins que prévu.",
+   "Depuis 14 h 45, il se serait écoulé 0 h 40, soit 10 min de trop.",
+   "Depuis 14 h 45, il se serait écoulé 1 h 00, soit 30 min de trop."
+  ],
+  "explanation": "On additionne la durée à l'heure de départ. Résultat : 15 h 15."
+ },
+ "cdm2_135": {
+  "question": "Une administration débute à 23 h 20 et dure 2 h 55. Heure de fin ?",
+  "choices": [
+   "1 h 55 le lendemain",
+   "2 h 05 le lendemain",
+   "2 h 25 le lendemain",
+   "2 h 45 le lendemain",
+   "2 h 15 le lendemain"
+  ],
+  "rationales": [
+   "Depuis 23 h 20, il se serait écoulé 2 h 35, soit 20 min de moins que prévu.",
+   "Depuis 23 h 20, il se serait écoulé 2 h 45, soit 10 min de moins que prévu.",
+   "Depuis 23 h 20, il se serait écoulé 3 h 05, soit 10 min de trop.",
+   "Depuis 23 h 20, il se serait écoulé 3 h 25, soit 30 min de trop.",
+   "Depuis 23 h 20, il se serait écoulé 2 h 55. Les 75 minutes de la somme donnent 1 h et 15 min."
+  ],
+  "explanation": "On additionne la durée à l'heure de départ. Résultat : 02 h 15 le lendemain."
+ },
+ "cdm2_136": {
+  "question": "Une administration débute à 07 h 25 et dure 5 h 40. Heure de fin ?",
+  "choices": [
+   "12 h 45",
+   "12 h 55",
+   "13 h 15",
+   "13 h 35",
+   "13 h 05"
+  ],
+  "rationales": [
+   "Depuis 7 h 25, il se serait écoulé 5 h 20, soit 20 min de moins que prévu.",
+   "Depuis 7 h 25, il se serait écoulé 5 h 30, soit 10 min de moins que prévu.",
+   "Depuis 7 h 25, il se serait écoulé 5 h 50, soit 10 min de trop.",
+   "Depuis 7 h 25, il se serait écoulé 6 h 10, soit 30 min de trop.",
+   "Depuis 7 h 25, il se serait écoulé 5 h 40. Les 65 minutes de la somme donnent 1 h et 5 min."
+  ],
+  "explanation": "On additionne la durée à l'heure de départ. Résultat : 13 h 05."
+ },
+ "cdm_029": {
+  "question": "Une administration fictive débute à 9 h et se répète toutes les 8 h. Quels sont les quatre horaires suivants ?",
+  "choices": [
+   "15 h · 21 h · 03 h · 09 h",
+   "16 h · 23 h · 06 h · 13 h",
+   "17 h · 01 h · 09 h · 17 h",
+   "18 h · 03 h · 12 h · 21 h",
+   "19 h · 05 h · 15 h · 01 h"
+  ],
+  "rationales": [
+   "Le premier intervalle est de 6 h. Il faut 8 h entre deux prises, ce qui décale déjà le deuxième horaire de 2 h.",
+   "Le premier intervalle est de 7 h. Il faut 8 h entre deux prises, ce qui décale déjà le deuxième horaire de 1 h.",
+   "Le premier intervalle est de 8 h. Chaque prise suit bien la précédente de 8 h.",
+   "Le premier intervalle est de 9 h. Il faut 8 h entre deux prises, ce qui décale déjà le deuxième horaire de 1 h.",
+   "Le premier intervalle est de 10 h. Il faut 8 h entre deux prises, ce qui décale déjà le deuxième horaire de 2 h."
+  ],
+  "explanation": "17 h ; 01 h ; 09 h ; 17 h (jours suivants selon progression) Calcul : 9 h + 8 = 17 h ; 17 h + 8 = 01 h le lendemain ; puis 09 h et 17 h. Attention : Pour une prescription « 3 fois par 24 h », ne supposer des intervalles de 8 h que si l’énoncé demande une répartition régulière."
+ },
+ "cdm2_137": {
+  "question": "3 prises également espacées sur 24 h débutent à 09 h. Quels sont les horaires du premier cycle ?",
+  "choices": [
+   "09 h · 15 h · 21 h",
+   "09 h · 17 h · 01 h",
+   "09 h · 16 h · 23 h",
+   "09 h · 18 h · 03 h",
+   "09 h · 19 h · 05 h"
+  ],
+  "rationales": [
+   "Le premier intervalle est de 6 h. Il faut 8 h entre deux prises, ce qui décale déjà le deuxième horaire de 2 h.",
+   "Le premier intervalle est de 8 h. Chaque prise suit bien la précédente de 8 h.",
+   "Le premier intervalle est de 7 h. Il faut 8 h entre deux prises, ce qui décale déjà le deuxième horaire de 1 h.",
+   "Le premier intervalle est de 9 h. Il faut 8 h entre deux prises, ce qui décale déjà le deuxième horaire de 1 h.",
+   "Le premier intervalle est de 10 h. Il faut 8 h entre deux prises, ce qui décale déjà le deuxième horaire de 2 h."
+  ],
+  "explanation": "Intervalle = 24 ÷ 3 = 8 h. On ajoute successivement 8 h."
+ },
+ "cdm2_138": {
+  "question": "4 prises également espacées sur 24 h débutent à 22 h. Quels sont les horaires du premier cycle ?",
+  "choices": [
+   "22 h · 02 h · 06 h · 10 h",
+   "22 h · 03 h · 08 h · 13 h",
+   "22 h · 05 h · 12 h · 19 h",
+   "22 h · 06 h · 14 h · 22 h",
+   "22 h · 04 h · 10 h · 16 h"
+  ],
+  "rationales": [
+   "Le premier intervalle est de 4 h. Il faut 6 h entre deux prises, ce qui décale déjà le deuxième horaire de 2 h.",
+   "Le premier intervalle est de 5 h. Il faut 6 h entre deux prises, ce qui décale déjà le deuxième horaire de 1 h.",
+   "Le premier intervalle est de 7 h. Il faut 6 h entre deux prises, ce qui décale déjà le deuxième horaire de 1 h.",
+   "Le premier intervalle est de 8 h. Il faut 6 h entre deux prises, ce qui décale déjà le deuxième horaire de 2 h.",
+   "Le premier intervalle est de 6 h. Chaque prise suit bien la précédente de 6 h."
+  ],
+  "explanation": "Intervalle = 24 ÷ 4 = 6 h. On ajoute successivement 6 h."
+ },
+ "cdm2_139": {
+  "question": "2 prises également espacées sur 24 h débutent à 07 h. Quels sont les horaires du premier cycle ?",
+  "choices": [
+   "07 h · 17 h",
+   "07 h · 18 h",
+   "07 h · 20 h",
+   "07 h · 21 h",
+   "07 h · 19 h"
+  ],
+  "rationales": [
+   "Le premier intervalle est de 10 h. Il faut 12 h entre deux prises, ce qui décale déjà le deuxième horaire de 2 h.",
+   "Le premier intervalle est de 11 h. Il faut 12 h entre deux prises, ce qui décale déjà le deuxième horaire de 1 h.",
+   "Le premier intervalle est de 13 h. Il faut 12 h entre deux prises, ce qui décale déjà le deuxième horaire de 1 h.",
+   "Le premier intervalle est de 14 h. Il faut 12 h entre deux prises, ce qui décale déjà le deuxième horaire de 2 h.",
+   "Le premier intervalle est de 12 h. Chaque prise suit bien la précédente de 12 h."
+  ],
+  "explanation": "Intervalle = 24 ÷ 2 = 12 h. On ajoute successivement 12 h."
+ },
+ "cdm_015": {
+  "question": "Une seringue électrique fictive délivre 150 mL à 75 mL/h. Quelle est la durée ?",
+  "choices": [
+   "1 h 30",
+   "1 h 45",
+   "2 h 15",
+   "2 h 00",
+   "2 h 30"
+  ],
+  "rationales": [
+   "À 75 mL/h pendant 90 min, le volume calculé est de 112,5 mL, soit 37,5 mL de moins que prévu.",
+   "À 75 mL/h pendant 105 min, le volume calculé est de 131,25 mL, soit 18,75 mL de moins que prévu.",
+   "À 75 mL/h pendant 135 min, le volume calculé est de 168,75 mL, soit 18,75 mL de trop.",
+   "À 75 mL/h pendant 120 min, le volume calculé est de 150 mL. Le volume initial est retrouvé.",
+   "À 75 mL/h pendant 150 min, le volume calculé est de 187,5 mL, soit 37,5 mL de trop."
+  ],
+  "explanation": "Durée = volume ÷ débit = 150 mL ÷ 75 mL/h = 2 h."
+ },
+ "cdm_016": {
+  "question": "Une poche de 600 mL est réglée à 30 gouttes/min avec un facteur de 20 gouttes/mL. Quelle est sa durée théorique ?",
+  "choices": [
+   "6 h 10",
+   "6 h 25",
+   "6 h 55",
+   "6 h 40",
+   "7 h 10"
+  ],
+  "rationales": [
+   "30 × 60 ÷ 20 = 90 mL/h. À 90 mL/h pendant 370 min, le volume calculé est de 555 mL, soit 45 mL de moins que prévu.",
+   "30 × 60 ÷ 20 = 90 mL/h. À 90 mL/h pendant 385 min, le volume calculé est de 577,5 mL, soit 22,5 mL de moins que prévu.",
+   "30 × 60 ÷ 20 = 90 mL/h. À 90 mL/h pendant 415 min, le volume calculé est de 622,5 mL, soit 22,5 mL de trop.",
+   "30 × 60 ÷ 20 = 90 mL/h. À 90 mL/h pendant 400 min, le volume calculé est de 600 mL. Le volume initial est retrouvé.",
+   "30 × 60 ÷ 20 = 90 mL/h. À 90 mL/h pendant 430 min, le volume calculé est de 645 mL, soit 45 mL de trop."
+  ],
+  "explanation": "Nombre total de gouttes = 600 × 20 = 12 000. Durée = 12 000 ÷ 30 = 400 min, soit 6 h 40."
+ },
+ "cdm_086": {
+  "question": "Une perfusion aqueuse de 500 mL est programmée à 80 mL/h. Combien de temps durera-t-elle en heures et minutes ?",
+  "choices": [
+   "5 h 45",
+   "6 h 00",
+   "6 h 30",
+   "6 h 45",
+   "6 h 15"
+  ],
+  "rationales": [
+   "À 80 mL/h pendant 345 min, le volume calculé est de 460 mL, soit 40 mL de moins que prévu.",
+   "À 80 mL/h pendant 360 min, le volume calculé est de 480 mL, soit 20 mL de moins que prévu.",
+   "À 80 mL/h pendant 390 min, le volume calculé est de 520 mL, soit 20 mL de trop.",
+   "À 80 mL/h pendant 405 min, le volume calculé est de 540 mL, soit 40 mL de trop.",
+   "À 80 mL/h pendant 375 min, le volume calculé est de 500 mL. Le volume initial est retrouvé."
+  ],
+  "explanation": "6 h 15 min Calcul : T = 500 ÷ 80 = 6,25 h ; 0,25 h × 60 = 15 min. Autre méthode / vérification : 80 mL en 60 min ; 500 × 60/80 = 375 min = 6 h 15."
+ },
+ "cdm2_213": {
+  "question": "Une perfusion de 500 mL est réglée à 80 mL/h. Quelle est sa durée ?",
+  "choices": [
+   "5 h 45",
+   "6 h 00",
+   "6 h 30",
+   "6 h 15",
+   "6 h 45"
+  ],
+  "rationales": [
+   "À 80 mL/h pendant 345 min, le volume calculé est de 460 mL, soit 40 mL de moins que prévu.",
+   "À 80 mL/h pendant 360 min, le volume calculé est de 480 mL, soit 20 mL de moins que prévu.",
+   "À 80 mL/h pendant 390 min, le volume calculé est de 520 mL, soit 20 mL de trop.",
+   "À 80 mL/h pendant 375 min, le volume calculé est de 500 mL. Le volume initial est retrouvé.",
+   "À 80 mL/h pendant 405 min, le volume calculé est de 540 mL, soit 40 mL de trop."
+  ],
+  "explanation": "Durée = volume ÷ débit = 500 ÷ 80 = 6,25 h, soit 6 h 15 min."
+ },
+ "cdm2_214": {
+  "question": "Une perfusion de 150 mL est réglée à 75 mL/h. Quelle est sa durée ?",
+  "choices": [
+   "1 h 30",
+   "1 h 45",
+   "2 h 15",
+   "2 h 00",
+   "2 h 30"
+  ],
+  "rationales": [
+   "À 75 mL/h pendant 90 min, le volume calculé est de 112,5 mL, soit 37,5 mL de moins que prévu.",
+   "À 75 mL/h pendant 105 min, le volume calculé est de 131,25 mL, soit 18,75 mL de moins que prévu.",
+   "À 75 mL/h pendant 135 min, le volume calculé est de 168,75 mL, soit 18,75 mL de trop.",
+   "À 75 mL/h pendant 120 min, le volume calculé est de 150 mL. Le volume initial est retrouvé.",
+   "À 75 mL/h pendant 150 min, le volume calculé est de 187,5 mL, soit 37,5 mL de trop."
+  ],
+  "explanation": "Durée = volume ÷ débit = 150 ÷ 75 = 2 h, soit 2 h."
+ },
+ "cdm2_215": {
+  "question": "Une perfusion de 600 mL est réglée à 90 mL/h. Quelle est sa durée ?",
+  "choices": [
+   "6 h 10",
+   "6 h 25",
+   "6 h 40",
+   "6 h 55",
+   "7 h 10"
+  ],
+  "rationales": [
+   "À 90 mL/h pendant 370 min, le volume calculé est de 555 mL, soit 45 mL de moins que prévu.",
+   "À 90 mL/h pendant 385 min, le volume calculé est de 577,5 mL, soit 22,5 mL de moins que prévu.",
+   "À 90 mL/h pendant 400 min, le volume calculé est de 600 mL. Le volume initial est retrouvé.",
+   "À 90 mL/h pendant 415 min, le volume calculé est de 622,5 mL, soit 22,5 mL de trop.",
+   "À 90 mL/h pendant 430 min, le volume calculé est de 645 mL, soit 45 mL de trop."
+  ],
+  "explanation": "Durée = volume ÷ débit = 600 ÷ 90 = 6,67 h, soit 6 h 40 min."
+ },
+ "cdm2_216": {
+  "question": "Une perfusion de 360 mL est réglée à 120 mL/h. Quelle est sa durée ?",
+  "choices": [
+   "2 h 30",
+   "3 h 00",
+   "2 h 45",
+   "3 h 15",
+   "3 h 30"
+  ],
+  "rationales": [
+   "À 120 mL/h pendant 150 min, le volume calculé est de 300 mL, soit 60 mL de moins que prévu.",
+   "À 120 mL/h pendant 180 min, le volume calculé est de 360 mL. Le volume initial est retrouvé.",
+   "À 120 mL/h pendant 165 min, le volume calculé est de 330 mL, soit 30 mL de moins que prévu.",
+   "À 120 mL/h pendant 195 min, le volume calculé est de 390 mL, soit 30 mL de trop.",
+   "À 120 mL/h pendant 210 min, le volume calculé est de 420 mL, soit 60 mL de trop."
+  ],
+  "explanation": "Durée = volume ÷ débit = 360 ÷ 120 = 3 h, soit 3 h."
+ },
+ "cdm2_219": {
+  "question": "Une seringue électrique fictive délivre 187,5 mL à 75 mL/h. Quelle est la durée ?",
+  "choices": [
+   "2 h 00",
+   "2 h 15",
+   "2 h 45",
+   "2 h 30",
+   "3 h 00"
+  ],
+  "rationales": [
+   "À 75 mL/h pendant 120 min, le volume calculé est de 150 mL, soit 37,5 mL de moins que prévu.",
+   "À 75 mL/h pendant 135 min, le volume calculé est de 168,75 mL, soit 18,75 mL de moins que prévu.",
+   "À 75 mL/h pendant 165 min, le volume calculé est de 206,25 mL, soit 18,75 mL de trop.",
+   "À 75 mL/h pendant 150 min, le volume calculé est de 187,5 mL. Le volume initial est retrouvé.",
+   "À 75 mL/h pendant 180 min, le volume calculé est de 225 mL, soit 37,5 mL de trop."
+  ],
+  "explanation": "Durée = volume ÷ débit = 187,5 ÷ 75 = 2,5 h, soit 2 h 30. La conversion de 0,5 heure en 30 minutes est indispensable pour obtenir la durée correcte."
+ },
+ "cdm_012": {
+  "question": "Une prescription totale de 1,5 g est répartie en 3 prises égales. Les comprimés sont dosés à 500 mg. Combien de comprimés correspondent à une prise ?",
+  "choices": [
+   "2 comprimés",
+   "1 comprimé",
+   "3 comprimés",
+   "4 comprimés",
+   "5 comprimés"
+  ],
+  "rationales": [
+   "1 500 ÷ 3 = 500 mg par prise. 2 × 500 = 1000 mg, soit 500 mg de trop.",
+   "1 500 ÷ 3 = 500 mg par prise. 1 × 500 = 500 mg. La masse calculée correspond à la dose demandée.",
+   "1 500 ÷ 3 = 500 mg par prise. 3 × 500 = 1500 mg, soit 1000 mg de trop.",
+   "1 500 ÷ 3 = 500 mg par prise. 4 × 500 = 2000 mg, soit 1500 mg de trop.",
+   "1 500 ÷ 3 = 500 mg par prise. 5 × 500 = 2500 mg, soit 2000 mg de trop."
+  ],
+  "explanation": "1,5 g = 1 500 mg. Par prise : 1 500 ÷ 3 = 500 mg. Un comprimé apporte 500 mg : il faut donc 1 comprimé par prise."
+ },
+ "cdm_042": {
+  "question": "Dose prescrite fictive : 500 mg ; gélules non divisibles de 250 mg. Combien de gélules entières ?",
+  "choices": [
+   "1 gélule",
+   "3 gélules",
+   "2 gélules",
+   "4 gélules",
+   "5 gélules"
+  ],
+  "rationales": [
+   "1 × 250 = 250 mg, soit 250 mg de moins que prévu.",
+   "3 × 250 = 750 mg, soit 250 mg de trop.",
+   "2 × 250 = 500 mg. La masse calculée correspond à la dose demandée.",
+   "4 × 250 = 1000 mg, soit 500 mg de trop.",
+   "5 × 250 = 1250 mg, soit 750 mg de trop."
+  ],
+  "explanation": "2 gélules Calcul : 500 ÷ 250 = 2 ; il s’agit de deux unités entières."
+ },
+ "cdm_043": {
+  "question": "Une ordonnance d’exercice indique 1 g ; boîtes de comprimés de 250 mg. Combien de comprimés entiers ?",
+  "choices": [
+   "1 comprimé",
+   "2 comprimés",
+   "3 comprimés",
+   "5 comprimés",
+   "4 comprimés"
+  ],
+  "rationales": [
+   "1 × 250 = 250 mg, soit 750 mg de moins que prévu.",
+   "2 × 250 = 500 mg, soit 500 mg de moins que prévu.",
+   "3 × 250 = 750 mg, soit 250 mg de moins que prévu.",
+   "5 × 250 = 1250 mg, soit 250 mg de trop.",
+   "4 × 250 = 1000 mg. La masse calculée correspond à la dose demandée."
+  ],
+  "explanation": "4 comprimés Calcul : 1 g = 1 000 mg ; 1 000 ÷ 250 = 4. Autre méthode / vérification : 4 × 250 mg = 1 000 mg = 1 g."
+ },
+ "cdm_044": {
+  "question": "Prescription fictive : 375 mg ; comprimés de 250 mg, sécables en deux. Combien de comprimés ?",
+  "choices": [
+   "0,5 comprimé",
+   "1,5 comprimé",
+   "1 comprimé",
+   "2 comprimés",
+   "2,5 comprimés"
+  ],
+  "rationales": [
+   "0,5 × 250 = 125 mg, soit 250 mg de moins que prévu.",
+   "1,5 × 250 = 375 mg. La masse calculée correspond à la dose demandée.",
+   "1 × 250 = 250 mg, soit 125 mg de moins que prévu.",
+   "2 × 250 = 500 mg, soit 125 mg de trop.",
+   "2,5 × 250 = 625 mg, soit 250 mg de trop."
+  ],
+  "explanation": "1,5 comprimé Calcul : 375 ÷ 250 = 1,5 comprimé ; 1 comprimé (250 mg) + 1/2 (125 mg) = 375 mg."
+ },
+ "cdm2_161": {
+  "question": "Dose prescrite fictive : 500 mg. Présentation : 250 mg par unité. Combien d'unités mathématiques ?",
+  "choices": [
+   "1 unité",
+   "3 unités",
+   "2 unités",
+   "4 unités",
+   "5 unités"
+  ],
+  "rationales": [
+   "1 × 250 = 250 mg, soit 250 mg de moins que prévu.",
+   "3 × 250 = 750 mg, soit 250 mg de trop.",
+   "2 × 250 = 500 mg. La masse calculée correspond à la dose demandée.",
+   "4 × 250 = 1000 mg, soit 500 mg de trop.",
+   "5 × 250 = 1250 mg, soit 750 mg de trop."
+  ],
+  "explanation": "Nombre d'unités = dose prescrite ÷ dose par unité = 500 ÷ 250 = 2."
+ },
+ "cdm2_162": {
+  "question": "Dose prescrite fictive : 1000 mg. Présentation : 250 mg par unité. Combien d'unités mathématiques ?",
+  "choices": [
+   "4 unités",
+   "1 unité",
+   "2 unités",
+   "3 unités",
+   "5 unités"
+  ],
+  "rationales": [
+   "4 × 250 = 1000 mg. La masse calculée correspond à la dose demandée.",
+   "1 × 250 = 250 mg, soit 750 mg de moins que prévu.",
+   "2 × 250 = 500 mg, soit 500 mg de moins que prévu.",
+   "3 × 250 = 750 mg, soit 250 mg de moins que prévu.",
+   "5 × 250 = 1250 mg, soit 250 mg de trop."
+  ],
+  "explanation": "Nombre d'unités = dose prescrite ÷ dose par unité = 1000 ÷ 250 = 4."
+ },
+ "cdm2_163": {
+  "question": "Dose prescrite fictive : 750 mg. Présentation : 500 mg par unité. Combien d'unités mathématiques ?",
+  "choices": [
+   "1,5 unité",
+   "0,5 unité",
+   "1 unité",
+   "2 unités",
+   "2,5 unités"
+  ],
+  "rationales": [
+   "1,5 × 500 = 750 mg. La masse calculée correspond à la dose demandée.",
+   "0,5 × 500 = 250 mg, soit 500 mg de moins que prévu.",
+   "1 × 500 = 500 mg, soit 250 mg de moins que prévu.",
+   "2 × 500 = 1000 mg, soit 250 mg de trop.",
+   "2,5 × 500 = 1250 mg, soit 500 mg de trop."
+  ],
+  "explanation": "Nombre d'unités = dose prescrite ÷ dose par unité = 750 ÷ 500 = 1,5."
+ },
+ "cdm2_164": {
+  "question": "Dose prescrite fictive : 400 mg. Présentation : 200 mg par unité. Combien d'unités mathématiques ?",
+  "choices": [
+   "2 unités",
+   "1 unité",
+   "3 unités",
+   "4 unités",
+   "5 unités"
+  ],
+  "rationales": [
+   "2 × 200 = 400 mg. La masse calculée correspond à la dose demandée.",
+   "1 × 200 = 200 mg, soit 200 mg de moins que prévu.",
+   "3 × 200 = 600 mg, soit 200 mg de trop.",
+   "4 × 200 = 800 mg, soit 400 mg de trop.",
+   "5 × 200 = 1000 mg, soit 600 mg de trop."
+  ],
+  "explanation": "Nombre d'unités = dose prescrite ÷ dose par unité = 400 ÷ 200 = 2."
+ },
+ "cdm2_165": {
+  "question": "Dose prescrite fictive : 600 mg. Présentation : 300 mg par unité. Combien d'unités mathématiques ?",
+  "choices": [
+   "1 unité",
+   "3 unités",
+   "2 unités",
+   "4 unités",
+   "5 unités"
+  ],
+  "rationales": [
+   "1 × 300 = 300 mg, soit 300 mg de moins que prévu.",
+   "3 × 300 = 900 mg, soit 300 mg de trop.",
+   "2 × 300 = 600 mg. La masse calculée correspond à la dose demandée.",
+   "4 × 300 = 1200 mg, soit 600 mg de trop.",
+   "5 × 300 = 1500 mg, soit 900 mg de trop."
+  ],
+  "explanation": "Nombre d'unités = dose prescrite ÷ dose par unité = 600 ÷ 300 = 2."
+ },
+ "cdm2_166": {
+  "question": "Dose prescrite fictive : 250 mg. Présentation : 125 mg par unité. Combien d'unités mathématiques ?",
+  "choices": [
+   "1 unité",
+   "3 unités",
+   "4 unités",
+   "2 unités",
+   "5 unités"
+  ],
+  "rationales": [
+   "1 × 125 = 125 mg, soit 125 mg de moins que prévu.",
+   "3 × 125 = 375 mg, soit 125 mg de trop.",
+   "4 × 125 = 500 mg, soit 250 mg de trop.",
+   "2 × 125 = 250 mg. La masse calculée correspond à la dose demandée.",
+   "5 × 125 = 625 mg, soit 375 mg de trop."
+  ],
+  "explanation": "Nombre d'unités = dose prescrite ÷ dose par unité = 250 ÷ 125 = 2."
+ },
+ "cdm2_111": {
+  "question": "Quel volume en litres correspond à 350 mL ?",
+  "choices": [
+   "0,35 L",
+   "0,035 L",
+   "0,28 L",
+   "0,7 L",
+   "3,5 L"
+  ],
+  "rationales": [
+   "0,35 × 1 000 = 350 mL. La conversion inverse redonne le volume demandé.",
+   "0,035 × 1 000 = 35 mL, soit 315 mL de moins que prévu.",
+   "0,28 × 1 000 = 280 mL, soit 70 mL de moins que prévu.",
+   "0,7 × 1 000 = 700 mL, soit 350 mL de trop.",
+   "3,5 × 1 000 = 3500 mL, soit 3150 mL de trop."
+  ],
+  "explanation": "1 L = 1 000 mL. Donc 350 ÷ 1 000 = 0,35 L. Pour sécuriser le calcul, il faut repérer le sens de conversion et vérifier que l’unité finale demandée est bien celle du résultat."
+ },
+ "cdm2_112": {
+  "question": "Quel volume en litres correspond à 75 mL ?",
+  "choices": [
+   "0,0075 L",
+   "0,06 L",
+   "0,15 L",
+   "0,075 L",
+   "0,75 L"
+  ],
+  "rationales": [
+   "0,0075 × 1 000 = 7,5 mL, soit 67,5 mL de moins que prévu.",
+   "0,06 × 1 000 = 60 mL, soit 15 mL de moins que prévu.",
+   "0,15 × 1 000 = 150 mL, soit 75 mL de trop.",
+   "0,075 × 1 000 = 75 mL. La conversion inverse redonne le volume demandé.",
+   "0,75 × 1 000 = 750 mL, soit 675 mL de trop."
+  ],
+  "explanation": "1 L = 1 000 mL. Pour passer de mL à L, on divise par 1 000 : 75 ÷ 1 000 = 0,075 L. Cette valeur est exacte ; 0,07 L ne représente que 70 mL."
+ },
+ "cdm_081": {
+  "question": "Mme A. a une prescription d’exercice de 1 000 mL de G5 % sur 16 h. Quels sont les débits en mL/h et en gouttes/min (20 gouttes/mL) ?",
+  "choices": [
+   "50 mL/h · ≈ 17 gouttes/min",
+   "62,5 mL/h · ≈ 21 gouttes/min",
+   "56,25 mL/h · ≈ 19 gouttes/min",
+   "68,75 mL/h · ≈ 23 gouttes/min",
+   "75 mL/h · ≈ 25 gouttes/min"
+  ],
+  "rationales": [
+   "50 × 16 = 800 mL sur la durée indiquée. Le volume attendu étant de 1000 mL, cela représente 200 mL de moins que prévu.",
+   "62,5 × 16 = 1000 mL sur la durée indiquée. Le calcul 62,5 × 20 ÷ 60 donne environ 21 gouttes/min.",
+   "56,25 × 16 = 900 mL sur la durée indiquée. Le volume attendu étant de 1000 mL, cela représente 100 mL de moins que prévu.",
+   "68,75 × 16 = 1100 mL sur la durée indiquée. Le volume attendu étant de 1000 mL, cela représente 100 mL de trop.",
+   "75 × 16 = 1200 mL sur la durée indiquée. Le volume attendu étant de 1000 mL, cela représente 200 mL de trop."
+  ],
+  "explanation": "62,5 mL/h ; ≈ 21 gouttes/min Calcul : Durée = 16 h = 960 min. Débit = 1000 ÷ 16 = 62,5 mL/h ; gouttes/min = 1000 × 20 ÷ 960 = 20,833 ≈ 21. Autre méthode / vérification : À partir des mL/h : 62,5 × 20 ÷ 60 = 20,833, soit ≈ 21 gouttes/min."
+ },
+ "cdm_082": {
+  "question": "Une solution prête à l’emploi de 100 mL passe sur 30 min. Quels sont les débits en mL/h et en gouttes/min (20 gouttes/mL) ?",
+  "choices": [
+   "160 mL/h · ≈ 53 gouttes/min",
+   "180 mL/h · ≈ 60 gouttes/min",
+   "220 mL/h · ≈ 73 gouttes/min",
+   "240 mL/h · ≈ 80 gouttes/min",
+   "200 mL/h · ≈ 67 gouttes/min"
+  ],
+  "rationales": [
+   "160 × 0,5 = 80 mL sur la durée indiquée. Le volume attendu étant de 100 mL, cela représente 20 mL de moins que prévu.",
+   "180 × 0,5 = 90 mL sur la durée indiquée. Le volume attendu étant de 100 mL, cela représente 10 mL de moins que prévu.",
+   "220 × 0,5 = 110 mL sur la durée indiquée. Le volume attendu étant de 100 mL, cela représente 10 mL de trop.",
+   "240 × 0,5 = 120 mL sur la durée indiquée. Le volume attendu étant de 100 mL, cela représente 20 mL de trop.",
+   "200 × 0,5 = 100 mL sur la durée indiquée. Le calcul 200 × 20 ÷ 60 donne environ 67 gouttes/min."
+  ],
+  "explanation": "200 mL/h ; ≈ 67 gouttes/min Calcul : Durée = 0,5 h = 30 min. Débit = 100 ÷ 0,5 = 200 mL/h ; gouttes/min = 100 × 20 ÷ 30 = 66,667 ≈ 67. Autre méthode / vérification : À partir des mL/h : 200 × 20 ÷ 60 = 66,667, soit ≈ 67 gouttes/min."
+ },
+ "cdm_083": {
+  "question": "Une prescription de 1 200 mL sur 24 h est répartie en trois poches identiques de 8 h. Volume d’une poche et débits par poche (20 gouttes/mL) ?",
+  "choices": [
+   "400 mL · 50 mL/h · ≈ 17 gouttes/min",
+   "320 mL · 40 mL/h · ≈ 13 gouttes/min",
+   "360 mL · 45 mL/h · ≈ 15 gouttes/min",
+   "440 mL · 55 mL/h · ≈ 18 gouttes/min",
+   "480 mL · 60 mL/h · ≈ 20 gouttes/min"
+  ],
+  "rationales": [
+   "50 × 8 = 400 mL sur la durée indiquée. Le calcul 50 × 20 ÷ 60 donne environ 17 gouttes/min.",
+   "40 × 8 = 320 mL sur la durée indiquée. Le volume attendu étant de 400 mL, cela représente 80 mL de moins que prévu.",
+   "45 × 8 = 360 mL sur la durée indiquée. Le volume attendu étant de 400 mL, cela représente 40 mL de moins que prévu.",
+   "55 × 8 = 440 mL sur la durée indiquée. Le volume attendu étant de 400 mL, cela représente 40 mL de trop.",
+   "60 × 8 = 480 mL sur la durée indiquée. Le volume attendu étant de 400 mL, cela représente 80 mL de trop."
+  ],
+  "explanation": "400 mL/poche ; 50 mL/h ; ≈ 17 gouttes/min Calcul : Volume = 1 200/3 = 400 mL ; 400/8 = 50 mL/h ; 400 × 20/480 = 16,67 ≈ 17 gouttes/min. Autre méthode / vérification : Débit global = 1 200/24 = 50 mL/h ; 50 × 20/60 = 16,67 ≈ 17 gouttes/min."
+ },
+ "cdm_085": {
+  "question": "Un antibiotique fictif est présenté en 200 mg/100 mL, solution prête à l’emploi à perfuser sur 30 min. Quel est le débit en mL/h et en gouttes/min (20 gouttes/mL) ?",
+  "choices": [
+   "160 mL/h · ≈ 53 gouttes/min",
+   "180 mL/h · ≈ 60 gouttes/min",
+   "200 mL/h · ≈ 67 gouttes/min",
+   "220 mL/h · ≈ 73 gouttes/min",
+   "240 mL/h · ≈ 80 gouttes/min"
+  ],
+  "rationales": [
+   "160 × 0,5 = 80 mL sur la durée indiquée. Le volume attendu étant de 100 mL, cela représente 20 mL de moins que prévu.",
+   "180 × 0,5 = 90 mL sur la durée indiquée. Le volume attendu étant de 100 mL, cela représente 10 mL de moins que prévu.",
+   "200 × 0,5 = 100 mL sur la durée indiquée. Le calcul 200 × 20 ÷ 60 donne environ 67 gouttes/min.",
+   "220 × 0,5 = 110 mL sur la durée indiquée. Le volume attendu étant de 100 mL, cela représente 10 mL de trop.",
+   "240 × 0,5 = 120 mL sur la durée indiquée. Le volume attendu étant de 100 mL, cela représente 20 mL de trop."
+  ],
+  "explanation": "200 mL/h ; ≈ 67 gouttes/min Calcul : Durée = 0,5 h = 30 min. Débit = 100 ÷ 0,5 = 200 mL/h ; gouttes/min = 100 × 20 ÷ 30 = 66,667 ≈ 67. Autre méthode / vérification : À partir des mL/h : 200 × 20 ÷ 60 = 66,667, soit ≈ 67 gouttes/min."
+ },
+ "cdm_088": {
+  "question": "Une poche aqueuse de 240 mL passe en 2 h avec un perfuseur précisé à 15 gouttes/mL. Quels sont les débits en mL/h et en gouttes/min ?",
+  "choices": [
+   "96 mL/h · ≈ 24 gouttes/min",
+   "108 mL/h · ≈ 27 gouttes/min",
+   "132 mL/h · ≈ 33 gouttes/min",
+   "144 mL/h · ≈ 36 gouttes/min",
+   "120 mL/h · ≈ 30 gouttes/min"
+  ],
+  "rationales": [
+   "96 × 2 = 192 mL sur la durée indiquée. Le volume attendu étant de 240 mL, cela représente 48 mL de moins que prévu.",
+   "108 × 2 = 216 mL sur la durée indiquée. Le volume attendu étant de 240 mL, cela représente 24 mL de moins que prévu.",
+   "132 × 2 = 264 mL sur la durée indiquée. Le volume attendu étant de 240 mL, cela représente 24 mL de trop.",
+   "144 × 2 = 288 mL sur la durée indiquée. Le volume attendu étant de 240 mL, cela représente 48 mL de trop.",
+   "120 × 2 = 240 mL sur la durée indiquée. Le calcul 120 × 15 ÷ 60 donne environ 30 gouttes/min."
+  ],
+  "explanation": "120 mL/h ; 30 gouttes/min Calcul : 240/2 = 120 mL/h ; 240 × 15/(2 × 60) = 30 gouttes/min. Autre méthode / vérification : 120 mL/h × 15 gouttes/mL ÷ 60 = 30 gouttes/min. Attention : Utiliser le facteur indiqué dans l’énoncé : ici 15 gouttes/mL."
+ },
+ "cdm_063": {
+  "question": "Exercice théorique : une poche de base de 500 mL reçoit 5 mL de solution de KCl et 5 mL de solution de NaCl, sans retrait et avec des volumes supposés additifs. Quels sont le volume final et les débits sur 24 h (facteur de perfusion : 20 gouttes/mL) ?",
+  "choices": [
+   "490 mL · 20,4167 mL/h · ≈ 7 gouttes/min",
+   "510 mL · 21,25 mL/h · ≈ 7 gouttes/min",
+   "500 mL · 20,8333 mL/h · ≈ 7 gouttes/min",
+   "520 mL · 21,6667 mL/h · ≈ 7 gouttes/min",
+   "530 mL · 22,0833 mL/h · ≈ 7 gouttes/min"
+  ],
+  "rationales": [
+   "20,4167 × 24 = 490 mL sur la durée indiquée. Le volume attendu étant de 510 mL, cela représente 20 mL de moins que prévu.",
+   "21,25 × 24 = 510 mL sur la durée indiquée. Le calcul 21,25 × 20 ÷ 60 donne environ 7 gouttes/min.",
+   "20,8333 × 24 = 500 mL sur la durée indiquée. Le volume attendu étant de 510 mL, cela représente 10 mL de moins que prévu.",
+   "21,6667 × 24 = 520 mL sur la durée indiquée. Le volume attendu étant de 510 mL, cela représente 10 mL de trop.",
+   "22,0833 × 24 = 530 mL sur la durée indiquée. Le volume attendu étant de 510 mL, cela représente 20 mL de trop."
+  ],
+  "explanation": "510 mL ; 21,25 mL/h ; ≈ 7 gouttes/min Calcul : Volume final = 500 + 5 + 5 = 510 mL ; 510/24 = 21,25 mL/h ; 510 × 20/1 440 = 7,083 ≈ 7 gouttes/min. Autre méthode / vérification : 21,25 mL/h × 20/60 = 7,083 ≈ 7 gouttes/min."
+ },
+ "cdm_013": {
+  "question": "Une poche de 500 mL passe en 8 h avec un facteur de 20 gouttes/mL. Quels résultats sont corrects ?",
+  "choices": [
+   "62,5 mL/h",
+   "80 mL/h",
+   "Environ 21 gouttes/min",
+   "Environ 42 gouttes/min",
+   "Environ 25 gouttes/min"
+  ],
+  "rationales": [
+   "62,5 × 8 = 500 mL, ce qui restitue le volume initial.",
+   "80 × 8 = 640 mL, soit 140 mL de trop.",
+   "500 × 20 ÷ 480 = 20,8333 gouttes/min environ. La valeur arrondie est bien 21.",
+   "500 × 20 ÷ 480 = 20,8333 gouttes/min environ. 42 dépasse le résultat arrondi de 21 gouttes/min.",
+   "500 × 20 ÷ 480 = 20,8333 gouttes/min environ. 25 dépasse le résultat arrondi de 4 gouttes/min."
+  ],
+  "explanation": "Débit volumique : 500 ÷ 8 = 62,5 mL/h. En gouttes/min : 500 × 20 ÷ 480 = 20,83, soit environ 21 gouttes/min."
+ },
+ "cdm_014": {
+  "question": "Une poche de 250 mL passe en 2 h 30 avec un facteur de 20 gouttes/mL. Quels résultats sont corrects ?",
+  "choices": [
+   "50 mL/h",
+   "100 mL/h",
+   "125 mL/h",
+   "Environ 33 gouttes/min",
+   "Environ 67 gouttes/min"
+  ],
+  "rationales": [
+   "50 × 2,5 = 125 mL, soit 125 mL de moins que prévu.",
+   "100 × 2,5 = 250 mL, ce qui restitue le volume initial.",
+   "125 × 2,5 = 312,5 mL, soit 62,5 mL de trop.",
+   "250 × 20 ÷ 150 = 33,3333 gouttes/min environ. La valeur arrondie est bien 33.",
+   "250 × 20 ÷ 150 = 33,3333 gouttes/min environ. 67 dépasse le résultat arrondi de 34 gouttes/min."
+  ],
+  "explanation": "2 h 30 = 2,5 h = 150 min. Débit = 250 ÷ 2,5 = 100 mL/h. En gouttes/min : 250 × 20 ÷ 150 = 33,33, soit environ 33 gouttes/min."
+ },
+ "cdm_084": {
+  "question": "Un soluté de 1,5 L doit passer sur 24 h. Calcule les deux débits (20 gouttes/mL). Quels sont les deux résultats exacts ?",
+  "choices": [
+   "≈ 24 gouttes/min",
+   "65 mL/h",
+   "≈ 21 gouttes/min",
+   "62,5 mL/h",
+   "72,5 mL/h"
+  ],
+  "rationales": [
+   "1500 × 20 ÷ 1440 = 20,8333 gouttes/min environ. 24 dépasse le résultat arrondi de 3 gouttes/min.",
+   "65 × 24 = 1560 mL, soit 60 mL de trop.",
+   "1500 × 20 ÷ 1440 = 20,8333 gouttes/min environ. La valeur arrondie est bien 21.",
+   "62,5 × 24 = 1500 mL, ce qui restitue le volume initial.",
+   "72,5 × 24 = 1740 mL, soit 240 mL de trop."
+  ],
+  "explanation": "62,5 mL/h ; ≈ 21 gouttes/min Calcul : Durée = 24 h = 1440 min. Débit = 1500 ÷ 24 = 62,5 mL/h ; gouttes/min = 1500 × 20 ÷ 1440 = 20,833 ≈ 21. Autre méthode / vérification : À partir des mL/h : 62,5 × 20 ÷ 60 = 20,833, soit ≈ 21 gouttes/min."
+ },
+ "cdm2_218": {
+  "question": "Pour 500 mL sur 8 h avec 20 gouttes/mL, quelles valeurs sont correctes ?",
+  "choices": [
+   "80 mL/h",
+   "≈ 42 gouttes/min",
+   "≈ 21 gouttes/min",
+   "480 min de durée",
+   "62,5 mL/h"
+  ],
+  "rationales": [
+   "80 × 8 = 640 mL, soit 140 mL de trop.",
+   "500 × 20 ÷ 480 = 20,8333 gouttes/min environ. 42 dépasse le résultat arrondi de 21 gouttes/min.",
+   "500 × 20 ÷ 480 = 20,8333 gouttes/min environ. La valeur arrondie est bien 21.",
+   "Une heure compte 60 minutes. Huit heures représentent donc 8 × 60 = 480 minutes.",
+   "62,5 × 8 = 500 mL, ce qui restitue le volume initial."
+  ],
+  "explanation": "500/8 = 62,5 mL/h ; 8 h = 480 min ; 500×20/480 = 20,83 ≈ 21 gouttes/min."
+ },
+ "cdm_001": {
+  "question": "Concernant les conversions de masse, quelles équivalences sont exactes ?",
+  "choices": [
+   "1 g = 100 mg",
+   "1 g = 1 000 mg",
+   "1 mg = 1 000 µg",
+   "1 kg = 100 g",
+   "1 µg = 0,01 mg"
+  ],
+  "rationales": [
+   "100 mg représentent un dixième de gramme.",
+   "Le préfixe milli divise le gramme par mille.",
+   "Un microgramme vaut un millième de milligramme.",
+   "100 g représentent 0,1 kg, et non le kilogramme entier.",
+   "Pour passer des microgrammes aux milligrammes, il faut diviser par mille."
+  ],
+  "explanation": "Deux équivalences sont à retenir : 1 g = 1 000 mg et 1 mg = 1 000 µg. On change donc d'un facteur 1 000 entre g et mg, puis entre mg et µg."
+ },
+ "cdm_004": {
+  "question": "À propos de 2 h 30, quelles écritures sont équivalentes ?",
+  "choices": [
+   "2,30 h",
+   "2,5 h",
+   "150 min",
+   "230 min",
+   "180 min"
+  ],
+  "rationales": [
+   "0,30 h équivaut à 18 minutes, donc à 2 h 18 au total.",
+   "30 ÷ 60 = 0,5 heure, à ajouter aux deux heures entières.",
+   "Les deux heures apportent 120 minutes, auxquelles on ajoute 30 minutes.",
+   "En divisant 230 par 60, on obtient 3 h 50.",
+   "180 minutes équivalent à trois heures entières."
+  ],
+  "explanation": "30 minutes représentent une demi-heure, donc 2 h 30 = 2,5 h. En minutes : 2 × 60 + 30 = 150 min. L'écriture 2,30 h est incorrecte."
+ },
+ "cdm_008": {
+  "question": "Une concentration de 20 % en masse par volume correspond à quelles écritures ?",
+  "choices": [
+   "0,02 g/mL",
+   "0,2 g/mL",
+   "20 mg/mL",
+   "200 mg/mL",
+   "2 000 mg/mL"
+  ],
+  "rationales": [
+   "En multipliant par 100 mL, on obtient 2 g, soit 2 %.",
+   "20 g divisés par 100 mL donnent 0,2 g/mL.",
+   "20 mg par mL apporteraient 2 000 mg, soit 2 g pour 100 mL.",
+   "Les 0,2 g contenus dans 1 mL correspondent à 200 mg.",
+   "Cette valeur donnerait 200 g pour 100 mL, dix fois la masse attendue."
+  ],
+  "explanation": "20 % = 20 g pour 100 mL, soit 0,2 g/mL. Comme 0,2 g = 200 mg, cela correspond aussi à 200 mg/mL."
+ },
+ "cdm_018": {
+  "question": "Lors d’une dilution sans perte de soluté, avec des volumes additifs et des unités compatibles, quelles relations sont exactes ?",
+  "choices": [
+   "C₁ × V₁ = C₂ × V₂",
+   "V diluant = V final − V initial",
+   "C₁ + V₁ = C₂ + V₂",
+   "V diluant = V initial − V final",
+   "C₁ ÷ C₂ = V₁ ÷ V₂"
+  ],
+  "rationales": [
+   "Chaque produit concentration × volume représente la même masse de soluté.",
+   "Le volume ajouté comble la différence entre le volume final et le volume de départ.",
+   "Une concentration et un volume sont de dimensions différentes et ne peuvent pas être additionnés.",
+   "Cette soustraction donnerait un volume négatif pour une dilution avec ajout de liquide.",
+   "Pour une même masse, le rapport des concentrations est l’inverse du rapport des volumes."
+  ],
+  "explanation": "Le cahier utilise la conservation de la masse de soluté : C₁ × V₁ = C₂ × V₂. Si les volumes sont supposés additifs, le volume de diluant vaut V final - V initial."
+ },
+ "cdm_020": {
+  "question": "Quelles précautions permettent de contrôler un calcul de dose théorique ?",
+  "choices": [
+   "Harmoniser les unités des grandeurs comparées.",
+   "Arrondir chaque résultat intermédiaire à la précision finale.",
+   "Conserver les valeurs intermédiaires non arrondies.",
+   "Estimer l’ordre de grandeur attendu.",
+   "Comparer les valeurs numériques indépendamment de leurs unités."
+  ],
+  "rationales": [
+   "Comparer des masses en grammes et milligrammes sans conversion introduirait un facteur mille.",
+   "Les erreurs d’arrondi intermédiaires peuvent se cumuler et modifier le résultat final.",
+   "La précision est préservée en réservant l’arrondi à la fin du calcul.",
+   "Une estimation indépendante permet de repérer une erreur de puissance de dix.",
+   "Deux valeurs numériques identiques peuvent désigner une masse et un volume différents."
+  ],
+  "explanation": "La méthode demande d'harmoniser les unités, de calculer sans arrondi intermédiaire puis d'arrondir seulement à la fin, et de vérifier l'ordre de grandeur. La réponse finale doit conserver son unité."
+ },
+ "cdm_036": {
+  "question": "Quel couple de valeurs exprime 0,75 L en millilitres puis en centilitres ?",
+  "choices": [
+   "75 mL · 7,5 cL",
+   "750 mL · 75 cL",
+   "750 mL · 7,5 cL",
+   "7500 mL · 750 cL",
+   "75 mL · 75 cL"
+  ],
+  "rationales": [
+   "75 mL représente un écart de 675 mL. Un litre contient 1 000 mL, donc 0,75 L en contient 750. 7,5 cL représente un écart de 67,5 cL. En centilitres, on multiplie le nombre de litres par 100.",
+   "Un litre contient 1 000 mL, donc 0,75 L en contient 750. En centilitres, on multiplie le nombre de litres par 100.",
+   "7,5 cL représente un écart de 67,5 cL. En centilitres, on multiplie le nombre de litres par 100.",
+   "7500 mL représente un écart de 6750 mL. Un litre contient 1 000 mL, donc 0,75 L en contient 750. 750 cL représente un écart de 675 cL. En centilitres, on multiplie le nombre de litres par 100.",
+   "75 mL représente un écart de 675 mL. Un litre contient 1 000 mL, donc 0,75 L en contient 750."
+  ],
+  "explanation": "750 mL ; 75 cL Calcul : 0,75 × 1 000 = 750 mL ; 750 ÷ 10 = 75 cL."
+ },
+ "cdm_038": {
+  "question": "Quel couple de valeurs exprime 125 cL en litres puis en millilitres ?",
+  "choices": [
+   "0,125 L · 125 mL",
+   "1,25 L · 125 mL",
+   "12,5 L · 12500 mL",
+   "0,125 L · 1250 mL",
+   "1,25 L · 1250 mL"
+  ],
+  "rationales": [
+   "0,125 L représente un écart de 1,125 L. 125 cL divisés par 100 donnent 1,25 L. 125 mL représente un écart de 1125 mL. Chaque centilitre représente 10 mL, soit 1 250 mL au total.",
+   "125 mL représente un écart de 1125 mL. Chaque centilitre représente 10 mL, soit 1 250 mL au total.",
+   "12,5 L représente un écart de 11,25 L. 125 cL divisés par 100 donnent 1,25 L. 12500 mL représente un écart de 11250 mL. Chaque centilitre représente 10 mL, soit 1 250 mL au total.",
+   "0,125 L représente un écart de 1,125 L. 125 cL divisés par 100 donnent 1,25 L.",
+   "125 cL divisés par 100 donnent 1,25 L. Chaque centilitre représente 10 mL, soit 1 250 mL au total."
+  ],
+  "explanation": "1,25 L ; 1 250 mL Calcul : 125 ÷ 100 = 1,25 L ; 125 × 10 = 1 250 mL."
+ },
+ "cdm_037": {
+  "question": "Un flacon contient 0,035 g de substance active. Exprime cette quantité en mg puis en µg. Quels sont les deux résultats exacts ?",
+  "choices": [
+   "35 mg",
+   "3,5 mg",
+   "3500 µg",
+   "350 mg",
+   "35000 µg"
+  ],
+  "rationales": [
+   "En remontant à l’unité initiale, 35 mg correspond à 0,035 g. La quantité est conservée.",
+   "En remontant à l’unité initiale, 3,5 mg correspond à 0,0035 g, soit 31,5 mg de moins que prévu.",
+   "En remontant à l’unité initiale, 3500 µg correspond à 0,0035 g, soit 31,5 mg de moins que prévu.",
+   "En remontant à l’unité initiale, 350 mg correspond à 0,35 g, soit 315 mg de trop.",
+   "En remontant à l’unité initiale, 35000 µg correspond à 0,035 g. La quantité est conservée."
+  ],
+  "explanation": "35 mg ; 35 000 µg Calcul : 0,035 × 1 000 = 35 mg ; 35 × 1 000 = 35 000 µg. Autre méthode / vérification : En une étape : 0,035 g × 1 000 000 µg/g = 35 000 µg."
+ },
+ "cdm_040": {
+  "question": "Une quantité totale est de 0,006 kg. Exprime-la en g et en mg. Quels sont les deux résultats exacts ?",
+  "choices": [
+   "0,6 g",
+   "6000 mg",
+   "600 mg",
+   "60 g",
+   "6 g"
+  ],
+  "rationales": [
+   "En remontant à l’unité initiale, 0,6 g correspond à 0,0006 kg, soit 5400 mg de moins que prévu.",
+   "En remontant à l’unité initiale, 6000 mg correspond à 0,006 kg. La quantité est conservée.",
+   "En remontant à l’unité initiale, 600 mg correspond à 0,0006 kg, soit 5400 mg de moins que prévu.",
+   "En remontant à l’unité initiale, 60 g correspond à 0,06 kg, soit 54000 mg de trop.",
+   "En remontant à l’unité initiale, 6 g correspond à 0,006 kg. La quantité est conservée."
+  ],
+  "explanation": "6 g ; 6 000 mg Calcul : 0,006 × 1 000 = 6 g ; 6 × 1 000 = 6 000 mg."
+ },
+ "cdm_041": {
+  "question": "Une prescription fictive indique 750 mg. Les comprimés de 500 mg sont sécables en deux. Quel couple masse en grammes et nombre de comprimés correspond à cette dose ?",
+  "choices": [
+   "0,75 g · 1,5 comprimé(s)",
+   "0,375 g · 0,75 comprimé(s)",
+   "0,75 g · 2 comprimé(s)",
+   "1 g · 2 comprimé(s)",
+   "0,5 g · 1 comprimé(s)"
+  ],
+  "rationales": [
+   "750 mg correspondent à 750 ÷ 1 000 = 0,75 g. Un comprimé et demi apporte 500 + 250 = 750 mg.",
+   "0,375 g représente un écart de 0,375 g. 750 mg correspondent à 750 ÷ 1 000 = 0,75 g. 0,75 comprimé(s) représente un écart de 0,75 comprimé(s). Un comprimé et demi apporte 500 + 250 = 750 mg.",
+   "2 comprimé(s) représente un écart de 0,5 comprimé(s). Un comprimé et demi apporte 500 + 250 = 750 mg.",
+   "1 g représente un écart de 0,25 g. 750 mg correspondent à 750 ÷ 1 000 = 0,75 g. 2 comprimé(s) représente un écart de 0,5 comprimé(s). Un comprimé et demi apporte 500 + 250 = 750 mg.",
+   "0,5 g représente un écart de 0,25 g. 750 mg correspondent à 750 ÷ 1 000 = 0,75 g. 1 comprimé(s) représente un écart de 0,5 comprimé(s). Un comprimé et demi apporte 500 + 250 = 750 mg."
+  ],
+  "explanation": "0,75 g ; 1,5 comprimé Calcul : 750 mg ÷ 1 000 = 0,75 g ; 750 mg ÷ (500 mg/comprimé) = 1,5 comprimé. Autre méthode / vérification : 1 comprimé = 500 mg ; 1/2 comprimé = 250 mg ; 500 + 250 = 750 mg. Attention : N’envisager une fraction que si la présentation et les consignes autorisent ce fractionnement."
+ },
+ "cdm_079": {
+  "question": "Un demi-comprimé représente 250 mg. Pour une masse théorique de 750 mg, quel couple indique la masse en grammes et le nombre de comprimés ?",
+  "choices": [
+   "0,375 g · 0,75 comprimé(s)",
+   "0,75 g · 2 comprimé(s)",
+   "0,75 g · 1,5 comprimé(s)",
+   "1 g · 2 comprimé(s)",
+   "0,5 g · 1 comprimé(s)"
+  ],
+  "rationales": [
+   "0,375 g représente un écart de 0,375 g. 750 mg correspondent à 750 ÷ 1 000 = 0,75 g. 0,75 comprimé(s) représente un écart de 0,75 comprimé(s). Un comprimé et demi apporte 500 + 250 = 750 mg.",
+   "2 comprimé(s) représente un écart de 0,5 comprimé(s). Un comprimé et demi apporte 500 + 250 = 750 mg.",
+   "750 mg correspondent à 750 ÷ 1 000 = 0,75 g. Un comprimé et demi apporte 500 + 250 = 750 mg.",
+   "1 g représente un écart de 0,25 g. 750 mg correspondent à 750 ÷ 1 000 = 0,75 g. 2 comprimé(s) représente un écart de 0,5 comprimé(s). Un comprimé et demi apporte 500 + 250 = 750 mg.",
+   "0,5 g représente un écart de 0,25 g. 750 mg correspondent à 750 ÷ 1 000 = 0,75 g. 1 comprimé(s) représente un écart de 0,5 comprimé(s). Un comprimé et demi apporte 500 + 250 = 750 mg."
+  ],
+  "explanation": "La masse de 750 mg équivaut à 0,75 g et à un comprimé et demi de 500 mg."
+ },
+ "cdm_047": {
+  "question": "Une ampoule de 10 mL contient 500 mg de principe actif. Calcule sa concentration (mg/mL) et le volume pour une dose fictive de 150 mg. Quels sont les deux résultats exacts ?",
+  "choices": [
+   "50 mg/mL",
+   "500 mg/mL",
+   "3 mL",
+   "60 mg/mL",
+   "0,3 mL"
+  ],
+  "rationales": [
+   "500 mg répartis dans 10 mL représentent 50 mg par millilitre.",
+   "Les 500 mg correspondent au contenu des 10 mL de l’ampoule entière.",
+   "Trois millilitres à 50 mg/mL contiennent les 150 mg visés.",
+   "À cette concentration, l’ampoule contiendrait 600 mg au lieu de 500.",
+   "Ce volume apporterait 0,3 × 50 = 15 mg, dix fois moins que prévu."
+  ],
+  "explanation": "50 mg/mL ; 3 mL Calcul : Concentration = 500 ÷ 10 = 50 mg/mL ; 150 ÷ 50 = 3 mL. Autre méthode / vérification : 500 mg/10 mL = 150 mg/x mL ; x = 150 × 10/500 = 3 mL."
+ },
+ "cdm_049": {
+  "question": "Deux présentations contiennent respectivement 100 mg dans 2 mL (A) et 150 mg dans 3 mL (B). Quelles sont leurs concentrations respectives ?",
+  "choices": [
+   "50 mg/mL pour A · 75 mg/mL pour B",
+   "100 mg/mL pour A · 150 mg/mL pour B",
+   "25 mg/mL pour A · 50 mg/mL pour B",
+   "25 mg/mL pour A · 25 mg/mL pour B",
+   "50 mg/mL pour A · 50 mg/mL pour B"
+  ],
+  "rationales": [
+   "75 mg/mL pour B représente un écart de 25 mg/mL pour B. B contient 150 mg dans 3 mL, donc également 50 mg/mL.",
+   "100 mg/mL pour A représente un écart de 50 mg/mL pour A. A contient 100 mg dans 2 mL, soit 50 mg/mL. 150 mg/mL pour B représente un écart de 100 mg/mL pour B. B contient 150 mg dans 3 mL, donc également 50 mg/mL.",
+   "25 mg/mL pour A représente un écart de 25 mg/mL pour A. A contient 100 mg dans 2 mL, soit 50 mg/mL.",
+   "25 mg/mL pour A représente un écart de 25 mg/mL pour A. A contient 100 mg dans 2 mL, soit 50 mg/mL. 25 mg/mL pour B représente un écart de 25 mg/mL pour B. B contient 150 mg dans 3 mL, donc également 50 mg/mL.",
+   "A contient 100 mg dans 2 mL, soit 50 mg/mL. B contient 150 mg dans 3 mL, donc également 50 mg/mL."
+  ],
+  "explanation": "Oui ; 50 mg/mL pour A et B Calcul : A : 100/2 = 50 mg/mL ; B : 150/3 = 50 mg/mL ; concentrations identiques. Attention : Des volumes de flacons différents n’impliquent pas des concentrations différentes."
+ },
+ "cdm_050": {
+  "question": "Une dose totale fictive de 1,2 g doit être répartie en 3 parts égales. Combien de mg par part ? Si chaque comprimé contient 200 mg, combien par part ? Quels sont les deux résultats exacts ?",
+  "choices": [
+   "400 mg par part",
+   "410 mg par part",
+   "1,5 comprimé par part",
+   "600 mg par part",
+   "2 comprimés par part"
+  ],
+  "rationales": [
+   "1 200 mg divisés en trois parts donnent 400 mg chacune.",
+   "Trois parts de 410 mg donneraient 1 230 mg, au-delà de la quantité disponible.",
+   "Un comprimé et demi fournirait 300 mg au lieu des 400 mg nécessaires par part.",
+   "Une telle répartition donnerait 600 × 3 = 1 800 mg au total.",
+   "Deux comprimés de 200 mg fournissent les 400 mg de chaque part."
+  ],
+  "explanation": "400 mg ; 2 comprimés par part Calcul : 1,2 g = 1 200 mg ; 1 200 ÷ 3 = 400 mg ; 400 ÷ 200 = 2 comprimés."
+ },
+ "cdm_055": {
+  "question": "Une ampoule contient 10 mL de solution de NaCl à 0,2 g/mL. Quelle masse totale de NaCl contient-elle en g et en mg ?",
+  "choices": [
+   "2 g · 2000 mg",
+   "0,2 g · 200 mg",
+   "2 g · 200 mg",
+   "20 g · 20000 mg",
+   "0,02 g · 20 mg"
+  ],
+  "rationales": [
+   "20 g pour 100 mL donnent 2 g pour 10 mL. Chaque gramme représente 1 000 mg, soit 2 000 mg pour 2 g.",
+   "0,2 g représente un écart de 1,8 g. 20 g pour 100 mL donnent 2 g pour 10 mL. 200 mg représente un écart de 1800 mg. Chaque gramme représente 1 000 mg, soit 2 000 mg pour 2 g.",
+   "200 mg représente un écart de 1800 mg. Chaque gramme représente 1 000 mg, soit 2 000 mg pour 2 g.",
+   "20 g représente un écart de 18 g. 20 g pour 100 mL donnent 2 g pour 10 mL. 20000 mg représente un écart de 18000 mg. Chaque gramme représente 1 000 mg, soit 2 000 mg pour 2 g.",
+   "0,02 g représente un écart de 1,98 g. 20 g pour 100 mL donnent 2 g pour 10 mL. 20 mg représente un écart de 1980 mg. Chaque gramme représente 1 000 mg, soit 2 000 mg pour 2 g."
+  ],
+  "explanation": "2 g ; 2 000 mg Calcul : Masse = 0,2 g/mL × 10 mL = 2 g ; 2 × 1 000 = 2 000 mg. Autre méthode / vérification : 0,2 g/mL = 200 mg/mL ; 200 × 10 = 2 000 mg."
+ },
+ "cdm_064": {
+  "question": "Exercice fictif pour 1 L de solution. On cherche les volumes correspondant à 1 g de KCl à 10 % et à 2 g de NaCl à 20 % (masse par volume). Quels volumes obtient-on pour chaque produit ?",
+  "choices": [
+   "10 mL de NaCl",
+   "10 mL de KCl",
+   "5 mL de NaCl",
+   "20 mL de KCl",
+   "20 mL de NaCl"
+  ],
+  "rationales": [
+   "À 0,2 g/mL, 10 mL apportent les 2 g de NaCl demandés.",
+   "À 0,1 g/mL, 10 mL correspondent à 1 g de KCl.",
+   "Ce volume correspond à 1 g de NaCl, la moitié de la masse demandée.",
+   "À 10 %, ce volume contiendrait 2 g de KCl au lieu de 1 g.",
+   "Cette valeur inclut les 10 mL de KCl en plus des 10 mL de NaCl."
+  ],
+  "explanation": "À 10 %, 1 g correspond à 10 mL. À 20 %, 2 g correspondent aussi à 10 mL."
+ },
+ "cdm_065": {
+  "question": "Une poche de base de 250 mL reçoit fictivement 0,5 g de KCl à 10 % et 1 g de NaCl à 20 %. Sans retrait, quels sont le volume final et les débits sur 4 h, avec 20 gouttes/mL et arrondi à la goutte la plus proche ?",
+  "choices": [
+   "250 mL · 62,5 mL/h · 21 gouttes/min",
+   "255 mL · 63,75 mL/h · 21 gouttes/min",
+   "260 mL · 65 mL/h · 22 gouttes/min",
+   "265 mL · 66,25 mL/h · 22 gouttes/min",
+   "260 mL · 65 mL/h · 21 gouttes/min"
+  ],
+  "rationales": [
+   "250 mL représente un écart de 10 mL. Les ajouts de 0,5 ÷ 0,1 et 1 ÷ 0,2 représentent 5 mL chacun, soit 260 mL au total. 62,5 mL/h représente un écart de 2,5 mL/h. 260 ÷ 4 donne 65 mL/h. 21 gouttes/min représente un écart de 1 gouttes/min. 65 × 20 ÷ 60 donne 21,67 gouttes/min, arrondies à 22.",
+   "255 mL représente un écart de 5 mL. Les ajouts de 0,5 ÷ 0,1 et 1 ÷ 0,2 représentent 5 mL chacun, soit 260 mL au total. 63,75 mL/h représente un écart de 1,25 mL/h. 260 ÷ 4 donne 65 mL/h. 21 gouttes/min représente un écart de 1 gouttes/min. 65 × 20 ÷ 60 donne 21,67 gouttes/min, arrondies à 22.",
+   "Les ajouts de 0,5 ÷ 0,1 et 1 ÷ 0,2 représentent 5 mL chacun, soit 260 mL au total. 260 ÷ 4 donne 65 mL/h. 65 × 20 ÷ 60 donne 21,67 gouttes/min, arrondies à 22.",
+   "265 mL représente un écart de 5 mL. Les ajouts de 0,5 ÷ 0,1 et 1 ÷ 0,2 représentent 5 mL chacun, soit 260 mL au total. 66,25 mL/h représente un écart de 1,25 mL/h. 260 ÷ 4 donne 65 mL/h.",
+   "21 gouttes/min représente un écart de 1 gouttes/min. 65 × 20 ÷ 60 donne 21,67 gouttes/min, arrondies à 22."
+  ],
+  "explanation": "Les deux ajouts totalisent 10 mL. Le débit volumique est de 260 ÷ 4 = 65 mL/h, soit environ 22 gouttes/min."
+ },
+ "cdm_066": {
+  "question": "Une poche fictive de base de 500 mL doit recevoir 1,5 g de NaCl. On dispose d’ampoules à 10 % de 10 mL. Quel volume total faut-il et combien d’ampoules cela représente-t-il mathématiquement ?",
+  "choices": [
+   "10 mL · 1 ampoule(s) en volume",
+   "15 mL · 2 ampoule(s) en volume",
+   "15 mL · 1,5 ampoule(s) en volume",
+   "20 mL · 2 ampoule(s) en volume",
+   "1,5 mL · 0,15 ampoule(s) en volume"
+  ],
+  "rationales": [
+   "10 mL représente un écart de 5 mL. À 0,1 g/mL, 1,5 g occupent 15 mL. 1 ampoule(s) en volume représente un écart de 0,5 ampoule(s) en volume. En équivalent de volume, 15 ÷ 10 donne 1,5 ampoule.",
+   "2 ampoule(s) en volume représente un écart de 0,5 ampoule(s) en volume. En équivalent de volume, 15 ÷ 10 donne 1,5 ampoule.",
+   "À 0,1 g/mL, 1,5 g occupent 15 mL. En équivalent de volume, 15 ÷ 10 donne 1,5 ampoule.",
+   "20 mL représente un écart de 5 mL. À 0,1 g/mL, 1,5 g occupent 15 mL. 2 ampoule(s) en volume représente un écart de 0,5 ampoule(s) en volume. En équivalent de volume, 15 ÷ 10 donne 1,5 ampoule.",
+   "1,5 mL représente un écart de 13,5 mL. À 0,1 g/mL, 1,5 g occupent 15 mL. 0,15 ampoule(s) en volume représente un écart de 1,35 ampoule(s) en volume. En équivalent de volume, 15 ÷ 10 donne 1,5 ampoule."
+  ],
+  "explanation": "15 mL ; 1,5 ampoule de 10 mL Calcul : 10 % = 0,1 g/mL ; 1,5/0,1 = 15 mL ; 15/10 = 1,5 ampoule. Autre méthode / vérification : Chaque ampoule contient 1 g ; 1,5 g = une ampoule entière et 5 mL de la suivante. Attention : Le nombre d’ampoules ouvertes dépend des règles de préparation et de conservation : ici, seule la quantité mathématique est calculée."
+ },
+ "cdm_067": {
+  "question": "Une poche de base de 500 mL reçoit 10 mL d’un produit A et 15 mL d’un produit B. Sans retrait, calcule volume final et débit en mL/h sur 5 h. Quels sont les deux résultats exacts ?",
+  "choices": [
+   "525 mL",
+   "10,5 mL/h",
+   "105 mL/h",
+   "535 mL",
+   "100 mL/h"
+  ],
+  "rationales": [
+   "Sans retrait, on additionne 500, 10 et 15 mL.",
+   "Sur cinq heures ce débit ne donnerait que 52,5 mL.",
+   "Le volume final de 525 mL divisé par 5 h donne 105 mL/h.",
+   "Cette somme dépasse de 10 mL les 525 mL obtenus avec les deux ajouts.",
+   "Ce débit correspond uniquement au volume de base de 500 mL réparti sur cinq heures."
+  ],
+  "explanation": "525 mL ; 105 mL/h Calcul : V final = 500 + 10 + 15 = 525 mL ; 525/5 = 105 mL/h."
+ },
+ "cdm_070": {
+  "question": "Exercice théorique : on prélève 20 mL de solution à 10 % et on veut 2 % au final. Les volumes sont supposés additifs. Quel volume final et quel volume de diluant ajouter ? Quels sont les deux résultats exacts ?",
+  "choices": [
+   "8 mL de diluant",
+   "100 mL finaux",
+   "110 mL finaux",
+   "80 mL de diluant",
+   "100 mL de diluant"
+  ],
+  "rationales": [
+   "Avec cet ajout le volume serait de 28 mL, trop faible pour diviser la concentration par cinq.",
+   "Passer de 10 % à 2 % multiplie le volume par cinq, soit 20 × 5 mL.",
+   "Le produit 2 × 110 dépasse la valeur initiale 10 × 20.",
+   "Le diluant représente la différence entre les 100 mL finaux et les 20 mL initiaux.",
+   "Ajouter 100 mL conduirait à 120 mL au total, alors que le volume visé est de 100 mL."
+  ],
+  "explanation": "100 mL finaux ; 80 mL de diluant Calcul : C₁V₁ = C₂V₂ ; 10 × 20 = 2 × V₂ ; V₂ = 100 mL ; diluant = 100 − 20 = 80 mL. Autre méthode / vérification : La solution finale est 5 fois moins concentrée (10/2) ; le volume total est 5 × 20 = 100 mL."
+ },
+ "cdm_071": {
+  "question": "Une solution buvable fictive à 4 % (masse par volume) est présentée en flacon de 30 mL contenant 1 200 gouttes. Quelle masse active totale et quel nombre de gouttes par millilitre obtient-on ?",
+  "choices": [
+   "120 mg · 40 gouttes/mL",
+   "1200 mg · 40 gouttes/mL",
+   "1200 mg · 30 gouttes/mL",
+   "120 mg · 30 gouttes/mL",
+   "600 mg · 20 gouttes/mL"
+  ],
+  "rationales": [
+   "120 mg représente un écart de 1080 mg. 4 % correspondent à 40 mg/mL, soit 40 × 30 = 1 200 mg.",
+   "4 % correspondent à 40 mg/mL, soit 40 × 30 = 1 200 mg. Le facteur est de 1 200 gouttes divisées par 30 mL, soit 40 gouttes/mL.",
+   "30 gouttes/mL représente un écart de 10 gouttes/mL. Le facteur est de 1 200 gouttes divisées par 30 mL, soit 40 gouttes/mL.",
+   "120 mg représente un écart de 1080 mg. 4 % correspondent à 40 mg/mL, soit 40 × 30 = 1 200 mg. 30 gouttes/mL représente un écart de 10 gouttes/mL. Le facteur est de 1 200 gouttes divisées par 30 mL, soit 40 gouttes/mL.",
+   "600 mg représente un écart de 600 mg. 4 % correspondent à 40 mg/mL, soit 40 × 30 = 1 200 mg. 20 gouttes/mL représente un écart de 20 gouttes/mL. Le facteur est de 1 200 gouttes divisées par 30 mL, soit 40 gouttes/mL."
+  ],
+  "explanation": "1 200 mg ; 40 gouttes/mL Calcul : 4 % = 40 mg/mL ; masse totale = 40 × 30 = 1 200 mg ; facteur = 1 200 gouttes ÷ 30 mL = 40 gouttes/mL. Autre méthode / vérification : 4 g/100 mL × 30 mL = 1,2 g = 1 200 mg."
+ },
+ "cdm_074": {
+  "question": "Une solution buvable fictive à 2 % est présentée en 15 mL pour 600 gouttes. Quelle masse active (mg) et quel volume représentent 20 gouttes ? Quels sont les deux résultats exacts ?",
+  "choices": [
+   "0,5 mL",
+   "100 mg",
+   "0,1 mL",
+   "11 mg",
+   "10 mg"
+  ],
+  "rationales": [
+   "600 gouttes pour 15 mL donnent 40 gouttes/mL, donc 20 gouttes occupent 0,5 mL.",
+   "Une masse de 100 mg exigerait 5 mL à 20 mg/mL.",
+   "À 40 gouttes/mL, ce volume ne représente que quatre gouttes.",
+   "Ce résultat correspondrait à 0,55 mL, soit 22 gouttes au lieu de 20.",
+   "Une solution à 2 % apporte 20 mg/mL, donc 10 mg dans un demi-millilitre."
+  ],
+  "explanation": "10 mg ; 0,5 mL Calcul : Facteur = 600/15 = 40 gouttes/mL ; 20/40 = 0,5 mL. 2 % = 20 mg/mL ; 0,5 × 20 = 10 mg. Autre méthode / vérification : 15 mL × 20 mg/mL = 300 mg dans 600 gouttes ; 300 × 20/600 = 10 mg."
+ },
+ "cdm_076": {
+  "question": "Une solution buvable fictive contient 10 mg/mL ; son compte-gouttes donne 25 gouttes/mL. Quel volume et combien de gouttes pour 30 mg ?",
+  "choices": [
+   "2 mL · 50 gouttes",
+   "3 mL · 60 gouttes",
+   "4 mL · 100 gouttes",
+   "3 mL · 75 gouttes",
+   "6 mL · 150 gouttes"
+  ],
+  "rationales": [
+   "2 mL représente un écart de 1 mL. 30 mg divisés par 10 mg/mL donnent 3 mL. 50 gouttes représente un écart de 25 gouttes. Chaque millilitre représente 25 gouttes, donc 3 × 25 = 75 gouttes.",
+   "60 gouttes représente un écart de 15 gouttes. Chaque millilitre représente 25 gouttes, donc 3 × 25 = 75 gouttes.",
+   "4 mL représente un écart de 1 mL. 30 mg divisés par 10 mg/mL donnent 3 mL. 100 gouttes représente un écart de 25 gouttes. Chaque millilitre représente 25 gouttes, donc 3 × 25 = 75 gouttes.",
+   "30 mg divisés par 10 mg/mL donnent 3 mL. Chaque millilitre représente 25 gouttes, donc 3 × 25 = 75 gouttes.",
+   "6 mL représente un écart de 3 mL. 30 mg divisés par 10 mg/mL donnent 3 mL. 150 gouttes représente un écart de 75 gouttes. Chaque millilitre représente 25 gouttes, donc 3 × 25 = 75 gouttes."
+  ],
+  "explanation": "3 mL ; 75 gouttes Calcul : Volume = 30/10 = 3 mL ; gouttes = 3 × 25 = 75. Autre méthode / vérification : 10 mg/25 gouttes = 0,4 mg/goutte ; 30/0,4 = 75 gouttes."
+ },
+ "cdm_077": {
+  "question": "Un flacon de 18 mL contient 900 gouttes. Une prise est de 45 gouttes, répétée 4 fois par jour. Calcule volume par prise, volume/jour, nombre de jours complets par flacon. Quels sont les deux résultats exacts ?",
+  "choices": [
+   "0,4 mL/jour",
+   "3,6 mL/jour",
+   "1,9 mL/prise",
+   "9,0 mL/prise",
+   "0,9 mL/prise"
+  ],
+  "rationales": [
+   "À 50 gouttes/mL, ce volume n’apporterait que 20 gouttes sur toute la journée.",
+   "Quatre prises de 0,9 mL représentent 3,6 mL au total.",
+   "Ce volume donnerait 95 gouttes par prise au lieu de 45.",
+   "Ce volume correspondrait à 450 gouttes, dix fois la quantité par prise.",
+   "900 ÷ 18 = 50 gouttes/mL. Une prise représente donc 45 ÷ 50 = 0,9 mL."
+  ],
+  "explanation": "0,9 mL/prise ; 3,6 mL/jour ; 5 jours complets Calcul : Facteur = 900/18 = 50 gouttes/mL ; par prise = 45/50 = 0,9 mL ; par jour = 0,9 × 4 = 3,6 mL ; 18/3,6 = 5 jours. Autre méthode / vérification : 45 × 4 = 180 gouttes/jour ; 900/180 = 5 jours ; 45/50 = 0,9 mL/prise."
+ },
+ "cdm_078": {
+  "question": "Une prescription fictive indique 2 mL d’une solution orale dosée à 5 %, à administrer 2 fois par jour. Le flacon de 30 mL fournit 1 200 gouttes. Quelles sont la masse et la quantité de gouttes par prise, puis la durée en jours complets ?",
+  "choices": [
+   "100 mg/prise · 80 gouttes/prise · 7 jours complets",
+   "50 mg/prise · 40 gouttes/prise · 15 jours complets",
+   "100 mg/prise · 80 gouttes/prise · 8 jours complets",
+   "100 mg/prise · 40 gouttes/prise · 7 jours complets",
+   "200 mg/prise · 160 gouttes/prise · 7 jours complets"
+  ],
+  "rationales": [
+   "2 mL à 50 mg/mL représentent 100 mg. Avec 40 gouttes/mL, une prise représente 80 gouttes. 30 ÷ 4 = 7,5. Seuls sept jours sont complets.",
+   "50 mg/prise représente un écart de 50 mg/prise. 2 mL à 50 mg/mL représentent 100 mg. 40 gouttes/prise représente un écart de 40 gouttes/prise. Avec 40 gouttes/mL, une prise représente 80 gouttes. 15 jours complets représente un écart de 8 jours complets. 30 ÷ 4 = 7,5. Seuls sept jours sont complets.",
+   "8 jours complets représente un écart de 1 jours complets. 30 ÷ 4 = 7,5. Seuls sept jours sont complets.",
+   "40 gouttes/prise représente un écart de 40 gouttes/prise. Avec 40 gouttes/mL, une prise représente 80 gouttes.",
+   "200 mg/prise représente un écart de 100 mg/prise. 2 mL à 50 mg/mL représentent 100 mg. 160 gouttes/prise représente un écart de 80 gouttes/prise. Avec 40 gouttes/mL, une prise représente 80 gouttes."
+  ],
+  "explanation": "100 mg/prise ; 80 gouttes/prise ; 7 jours complets Calcul : 5 % = 50 mg/mL ; 2 × 50 = 100 mg/prise. 1 200/30 = 40 gouttes/mL ; 2 × 40 = 80 gouttes/prise. 4 mL/jour ; 30/4 = 7,5, soit 7 jours complets. Autre méthode / vérification : 1 200 gouttes/ (80 × 2 par jour) = 7,5 jours ; 7 complets."
+ },
+ "cdm_080": {
+  "question": "Une solution orale fictive à 4 % (masse par volume) contient 1 200 gouttes pour 30 mL. Mme Lucien prend 60 gouttes à 8 h, 12 h et 20 h. Quels résultats sont exacts ?",
+  "choices": [
+   "180 mg/jour",
+   "12 000 mg/flacon",
+   "2 mL/prise",
+   "14 jours complets pour deux flacons",
+   "1 200 mg/flacon"
+  ],
+  "rationales": [
+   "Chaque goutte apporte 1 mg. Trois prises de 60 gouttes représentent 180 mg par jour.",
+   "À 4 %, les 30 mL contiennent 1 200 mg, soit dix fois moins que cette valeur.",
+   "Un volume de 2 mL contiendrait 80 gouttes alors que la prise prévue en comporte 60.",
+   "Deux flacons totalisent 2 400 gouttes. À 180 par jour, le quatorzième jour serait incomplet.",
+   "4 g dans 100 mL correspondent à 40 mg/mL, soit 1 200 mg dans les 30 mL du flacon."
+  ],
+  "explanation": "Le flacon apporte 1 200 mg. Une prise représente 1,5 mL et 60 mg, soit 180 mg par jour. Deux flacons couvrent 13 jours complets."
+ },
+ "cdm_090": {
+  "question": "Une poche de 750 mL doit passer en 10 h à 20 gouttes/mL. Calcule gouttes/min, puis estime le volume effectivement perfusé sur 10 h si le réglage manuel reste à 25 gouttes/min. Quels sont les deux résultats exacts ?",
+  "choices": [
+   "35 gouttes/min",
+   "75 mL théoriques",
+   "250 gouttes/min",
+   "750 mL théoriques",
+   "25 gouttes/min"
+  ],
+  "rationales": [
+   "En 600 minutes ce débit donnerait 21 000 gouttes, soit 1 050 mL.",
+   "75 mL correspondent au volume d’une heure à ce débit, et non à dix heures.",
+   "À ce débit, les 15 000 gouttes seraient passées en une heure.",
+   "25 × 600 = 15 000 gouttes. À 20 gouttes par mL, cela donne 750 mL.",
+   "750 mL représentent 15 000 gouttes à répartir sur 600 minutes."
+  ],
+  "explanation": "25 gouttes/min ; 750 mL théoriques Calcul : Débit demandé = 750 × 20/(10 × 60) = 25 gouttes/min. À 25 gouttes/min durant 600 min : 25 × 600/20 = 750 mL. Autre méthode / vérification : 750/10 = 75 mL/h ; 75 × 20/60 = 25 gouttes/min."
+ },
+ "cdm_094": {
+  "question": "Exercice mathématique fictif de pousse-seringue électrique : le volume est de 25 mL et le débit de 50 mL/h. Quelles écritures donnent la durée correspondante ?",
+  "choices": [
+   "0,5 h",
+   "30 min",
+   "15 min",
+   "1 h 30",
+   "1 h"
+  ],
+  "rationales": [
+   "0,5 h correspond à 30 minutes. Le volume obtenu est 25 mL, ce qui correspond au volume initial.",
+   "En 30 minutes, le calcul est 50 × 30 ÷ 60. Le volume obtenu est 25 mL, ce qui correspond au volume initial.",
+   "En 15 minutes, le calcul est 50 × 15 ÷ 60. Le volume obtenu est 12,5 mL, soit 12,5 mL de moins que prévu.",
+   "En 90 minutes, le calcul est 50 × 90 ÷ 60. Le volume obtenu est 75 mL, soit 50 mL de trop.",
+   "En 60 minutes, le calcul est 50 × 60 ÷ 60. Le volume obtenu est 50 mL, soit 25 mL de trop."
+  ],
+  "explanation": "Relation du cahier : T = V ÷ D. Donc 25 ÷ 50 = 0,5 h, soit 30 min. Il s'agit d'un exercice de calcul uniquement, basé sur les relations débit-volume-temps du support."
+ },
+ "cdm_098": {
+  "question": "Exercice mathématique fictif de pousse-seringue électrique : le volume est de 50 mL et le débit de 20 mL/h. Quelles écritures donnent la durée correspondante ?",
+  "choices": [
+   "2,5 h",
+   "3 h 30",
+   "5 h",
+   "2 h 30",
+   "75 min"
+  ],
+  "rationales": [
+   "2,5 h correspond à 150 minutes. Le volume obtenu est 50 mL, ce qui correspond au volume initial.",
+   "En 210 minutes, le calcul est 20 × 210 ÷ 60. Le volume obtenu est 70 mL, soit 20 mL de trop.",
+   "En 300 minutes, le calcul est 20 × 300 ÷ 60. Le volume obtenu est 100 mL, soit 50 mL de trop.",
+   "En 150 minutes, le calcul est 20 × 150 ÷ 60. Le volume obtenu est 50 mL, ce qui correspond au volume initial.",
+   "En 75 minutes, le calcul est 20 × 75 ÷ 60. Le volume obtenu est 25 mL, soit 25 mL de moins que prévu."
+  ],
+  "explanation": "Relation du cahier : T = V ÷ D. Donc 50 ÷ 20 = 2,5 h, soit 2 h 30. Il s'agit d'un exercice de calcul uniquement, basé sur les relations débit-volume-temps du support."
+ },
+ "cdm2_117": {
+  "question": "Quelles équivalences sont exactes ?",
+  "choices": [
+   "0,035 g = 35 mg",
+   "35 mg = 35 000 µg",
+   "1,25 L = 1 250 mL",
+   "0,035 g = 3,5 mg",
+   "125 cL = 125 mL"
+  ],
+  "rationales": [
+   "Multiplier 0,035 par mille donne 35 milligrammes.",
+   "Chaque milligramme contient mille microgrammes, donc 35 × 1 000 = 35 000.",
+   "Un litre vaut 1 000 mL, auxquels s’ajoutent 250 mL pour le quart de litre.",
+   "3,5 mg ne représentent que 0,0035 g, dix fois moins.",
+   "Un centilitre vaut 10 mL. Il faut donc écrire 1 250 mL."
+  ],
+  "explanation": "On harmonise les unités : ×1 000 de g vers mg et de mg vers µg ; 1 L = 1 000 mL."
+ },
+ "cdm2_120": {
+  "question": "Pour comparer 0,05 L, 75 mL et 1 dL, quelles affirmations sont exactes ?",
+  "choices": [
+   "1 dL = 100 mL",
+   "1 dL = 10 mL",
+   "0,05 L = 50 mL",
+   "75 mL est inférieur à 0,05 L",
+   "0,05 L < 75 mL < 1 dL"
+  ],
+  "rationales": [
+   "Un décilitre vaut un dixième de litre, soit 100 mL.",
+   "10 mL correspondent à un centilitre, pas à un décilitre.",
+   "Pour passer des litres aux millilitres, on calcule 0,05 × 1 000.",
+   "75 mL dépassent de 25 mL les 50 mL de départ.",
+   "Une fois les unités harmonisées, on obtient 50 < 75 < 100 en millilitres."
+  ],
+  "explanation": "On convertit tout en mL : 50 mL, 75 mL et 100 mL."
+ },
+ "cdm2_140": {
+  "question": "Concernant les durées, quelles affirmations sont exactes ?",
+  "choices": [
+   "24 h = 1 440 min",
+   "2 h 30 = 150 min",
+   "1 min = 100 s",
+   "2 h 30 = 2,30 h",
+   "2 h 30 = 2,5 h"
+  ],
+  "rationales": [
+   "Une journée comporte 24 fois 60 minutes.",
+   "Deux heures valent 120 minutes, puis on ajoute 30 minutes.",
+   "Une minute est composée de 60 secondes selon le système sexagésimal.",
+   "0,30 heure ne représente que 18 minutes, donc cette écriture indique 2 h 18.",
+   "La demi-heure correspond à 30 ÷ 60 = 0,5 heure."
+  ],
+  "explanation": "30 min = 0,5 h ; 2 h 30 = 150 min. Une heure comporte 60 min, une minute 60 s."
+ },
+ "cdm2_160": {
+  "question": "Pour calculer une concentration, quelles relations sont correctes ?",
+  "choices": [
+   "volume = C ÷ masse",
+   "masse = C × volume",
+   "C = masse ÷ volume",
+   "volume = masse ÷ C",
+   "masse = volume ÷ C"
+  ],
+  "rationales": [
+   "Une concentration divisée par une masse donne l’inverse d’un volume.",
+   "Le produit des mg/mL par les mL restitue des mg.",
+   "La concentration massique exprime la masse contenue par unité de volume.",
+   "Diviser des mg par des mg/mL donne bien un nombre de mL.",
+   "Il faut multiplier le volume par la concentration pour retrouver la masse."
+  ],
+  "explanation": "Ce sont les trois formes algébriques de la relation C = masse/volume."
+ },
+ "cdm2_198": {
+  "question": "Un flacon de 18 mL contient 900 gouttes. Une prise de 45 gouttes est donnée 4 fois/jour. Combien de jours complets couvre le flacon ?",
+  "choices": [
+   "4 jours complets",
+   "6 jours complets",
+   "20 jours complets",
+   "5 jours complets",
+   "10 jours complets"
+  ],
+  "rationales": [
+   "En quatre jours, 720 gouttes sont utilisées. Les 180 restantes couvrent encore une journée.",
+   "Il faudrait 1 080 gouttes pour assurer six jours à 180 gouttes par jour.",
+   "Le flacon couvre 20 prises de 45 gouttes, à raison de quatre prises par jour.",
+   "La consommation quotidienne est de 45 × 4 = 180 gouttes. Le flacon couvre 900 ÷ 180 = 5 jours.",
+   "Dix jours demanderaient 1 800 gouttes, soit deux flacons."
+  ],
+  "explanation": "Facteur = 900/18 = 50 gouttes/mL. Consommation = 45 × 4 = 180 gouttes/jour. 900/180 = 5 jours complets."
+ },
+ "cdm2_157": {
+  "question": "Quelles équivalences sont justes pour des concentrations en masse par volume, exprimées en g pour 100 mL (%) ou pour 1 000 mL (‰) ?",
+  "choices": [
+   "20 % = 0,02 g/mL",
+   "9 ‰ = 0,9 %",
+   "9 ‰ = 9 g/L",
+   "0,9 % = 9 mg/mL",
+   "0,9 % = 0,9 mg/mL"
+  ],
+  "rationales": [
+   "20 % en masse par volume correspondent à 20 g pour 100 mL, soit 0,2 g/mL.",
+   "Neuf pour mille valent neuf dixièmes pour cent.",
+   "Pour une concentration masse par volume, 9 g pour 1 000 mL donnent 9 g/L.",
+   "0,9 g pour 100 mL représentent 900 mg pour 100 mL, soit 9 mg/mL.",
+   "0,9 mg/mL donnent 90 mg pour 100 mL, soit 0,09 %."
+  ],
+  "explanation": "Les conversions du cahier donnent 9 ‰ = 9 g/L = 0,9 % et x % = 10x mg/mL. Ainsi, 0,9 % correspond à 9 mg/mL."
+ },
+ "cdm2_179": {
+  "question": "Deux présentations A = 100 mg/2 mL et B = 150 mg/3 mL : quelles affirmations sont exactes ?",
+  "choices": [
+   "B = 50 mg/mL",
+   "B = 75 mg/mL",
+   "A est deux fois plus concentrée",
+   "A = 50 mg/mL",
+   "Les concentrations sont identiques"
+  ],
+  "rationales": [
+   "Les 150 mg de B se répartissent dans 3 mL, soit 50 mg/mL.",
+   "Cette valeur résulterait de 150 mg dans 2 mL, alors que B contient 3 mL.",
+   "A et B présentent le même rapport entre masse et volume.",
+   "Pour A, le quotient de 100 mg par 2 mL donne 50 mg/mL.",
+   "Les rapports 100 ÷ 2 et 150 ÷ 3 valent tous deux 50 mg/mL."
+  ],
+  "explanation": "A : 100/2 = 50 mg/mL ; B : 150/3 = 50 mg/mL. Avant la proportion, il faut mettre la dose prescrite et la concentration disponible dans des unités compatibles."
+ },
+ "cdm_062": {
+  "question": "Pour une poche de base de 500 mL, une prescription mathématique fictive indique 2 g de NaCl par litre. Les ampoules de NaCl sont dosées à 20 % (m/V). Quelle masse de NaCl et quel volume de solution faut-il calculer pour cette poche ?",
+  "choices": [
+   "1 g de NaCl · 5 mL",
+   "0,5 g de NaCl · 2,5 mL",
+   "1 g de NaCl · 10 mL",
+   "2 g de NaCl · 10 mL",
+   "2 g de NaCl · 5 mL"
+  ],
+  "rationales": [
+   "Un demi-litre à 2 g/L correspond à une masse de 1 g. À 0,2 g/mL, le volume correspondant est 1 ÷ 0,2 = 5 mL.",
+   "0,5 g de NaCl représente un écart de 0,5 g de NaCl. Un demi-litre à 2 g/L correspond à une masse de 1 g. 2,5 mL représente un écart de 2,5 mL. À 0,2 g/mL, le volume correspondant est 1 ÷ 0,2 = 5 mL.",
+   "10 mL représente un écart de 5 mL. À 0,2 g/mL, le volume correspondant est 1 ÷ 0,2 = 5 mL.",
+   "2 g de NaCl représente un écart de 1 g de NaCl. Un demi-litre à 2 g/L correspond à une masse de 1 g. 10 mL représente un écart de 5 mL. À 0,2 g/mL, le volume correspondant est 1 ÷ 0,2 = 5 mL.",
+   "2 g de NaCl représente un écart de 1 g de NaCl. Un demi-litre à 2 g/L correspond à une masse de 1 g."
+  ],
+  "explanation": "1 g de NaCl ; 5 mL Calcul : 2 g/L × 0,5 L = 1 g ; 20 % = 0,2 g/mL ; 1/0,2 = 5 mL. Autre méthode / vérification : 20 % = 2 g/10 mL : 1 g correspond à 5 mL."
+ },
+ "cdm_072": {
+  "question": "Une solution buvable fictive est dosée à 4 % (m/V), soit 40 mg/mL, et son compte-gouttes délivre 40 gouttes/mL. Une prise de 60 gouttes représente quel volume et quelle masse active ?",
+  "choices": [
+   "1 mL · 40 mg",
+   "1,5 mL · 30 mg",
+   "2 mL · 80 mg",
+   "3 mL · 120 mg",
+   "1,5 mL · 60 mg"
+  ],
+  "rationales": [
+   "1 mL représente un écart de 0,5 mL. 60 gouttes divisées par 40 gouttes/mL représentent 1,5 mL. 40 mg représente un écart de 20 mg. La masse est 1,5 × 40 = 60 mg.",
+   "30 mg représente un écart de 30 mg. La masse est 1,5 × 40 = 60 mg.",
+   "2 mL représente un écart de 0,5 mL. 60 gouttes divisées par 40 gouttes/mL représentent 1,5 mL. 80 mg représente un écart de 20 mg. La masse est 1,5 × 40 = 60 mg.",
+   "3 mL représente un écart de 1,5 mL. 60 gouttes divisées par 40 gouttes/mL représentent 1,5 mL. 120 mg représente un écart de 60 mg. La masse est 1,5 × 40 = 60 mg.",
+   "60 gouttes divisées par 40 gouttes/mL représentent 1,5 mL. La masse est 1,5 × 40 = 60 mg."
+  ],
+  "explanation": "1,5 mL ; 60 mg Calcul : V = 60/40 = 1,5 mL ; dose = 1,5 × 40 mg/mL = 60 mg. Autre méthode / vérification : Le flacon contient 1 200 mg dans 1 200 gouttes : 1 mg/goutte ; 60 gouttes = 60 mg."
+ },
+ "cdm_073": {
+  "question": "Une solution buvable fictive est dosée à 4 % (m/V), soit 40 mg/mL. Chaque flacon de 30 mL contient 1 200 gouttes (40 gouttes/mL). À raison de 60 gouttes par prise, 3 fois par jour, quelle est la masse active quotidienne et combien de jours COMPLETS couvrent 2 flacons ?",
+  "choices": [
+   "60 mg/jour · 40 jours complets",
+   "180 mg/jour · 6 jours complets",
+   "180 mg/jour · 14 jours complets",
+   "120 mg/jour · 20 jours complets",
+   "180 mg/jour · 13 jours complets"
+  ],
+  "rationales": [
+   "60 mg/jour représente un écart de 120 mg/jour. 40 mg pour 40 gouttes donnent 1 mg par goutte, donc 180 mg pour trois prises. 40 jours complets représente un écart de 27 jours complets. 2 400 ÷ 180 donne 13 journées et un reste de 60 gouttes.",
+   "6 jours complets représente un écart de 7 jours complets. 2 400 ÷ 180 donne 13 journées et un reste de 60 gouttes.",
+   "14 jours complets représente un écart de 1 jours complets. 2 400 ÷ 180 donne 13 journées et un reste de 60 gouttes.",
+   "120 mg/jour représente un écart de 60 mg/jour. 40 mg pour 40 gouttes donnent 1 mg par goutte, donc 180 mg pour trois prises. 20 jours complets représente un écart de 7 jours complets. 2 400 ÷ 180 donne 13 journées et un reste de 60 gouttes.",
+   "40 mg pour 40 gouttes donnent 1 mg par goutte, donc 180 mg pour trois prises. 2 400 ÷ 180 donne 13 journées et un reste de 60 gouttes."
+  ],
+  "explanation": "180 mg/jour ; 13 jours complets Calcul : Chaque prise = 60 mg ; 3 × 60 = 180 mg/jour. Deux flacons = 2 × 1 200 = 2 400 gouttes ; 180 gouttes/jour ; 2 400/180 = 13,33 : 13 jours complets. Autre méthode / vérification : Deux flacons contiennent 2 × 1 200 = 2 400 mg ; 2 400/180 = 13,33 jours. Attention : Ne pas arrondir 13,33 à 14 jours COMPLETS : il reste 60 gouttes après 13 jours."
+ },
+ "cdm_039": {
+  "question": "Classe les quatre volumes suivants du plus petit au plus grand, sans modifier les valeurs : 0,05 L ; 75 mL ; 1 dL ; 250 cL. Quelle proposition respecte cet ordre ?",
+  "choices": [
+   "75 mL < 0,05 L < 1 dL < 250 cL",
+   "0,05 L < 75 mL < 1 dL < 250 cL",
+   "0,05 L < 1 dL < 75 mL < 250 cL",
+   "250 cL < 1 dL < 75 mL < 0,05 L",
+   "1 dL < 75 mL < 0,05 L < 250 cL"
+  ],
+  "rationales": [
+   "Le premier terme est plus grand que le deuxième car 0,05 L ne représentent que 50 mL.",
+   "En millilitres, la suite croissante est 50, 75, 100 puis 2 500.",
+   "Le décilitre représente 100 mL et doit donc venir après 75 mL.",
+   "Les 250 cL représentent 2 500 mL, le volume le plus grand de la série.",
+   "Le premier terme vaut 100 mL, alors que le dernier vaut seulement 50 mL."
+  ],
+  "explanation": "On convertit tous les volumes en millilitres : 0,05 L = 50 mL ; 75 mL = 75 mL ; 1 dL = 100 mL ; 250 cL = 2 500 mL. L'ordre croissant est donc 0,05 L < 75 mL < 1 dL < 250 cL (réponse B). Chaque proposition doit reprendre exactement les quatre volumes de l'énoncé ; seul leur ordre peut changer."
+ },
+ "psychologie_sante_p01_002": {
+  "question": "Quelles affirmations décrivent la définition de la santé de l’Organisation mondiale de la santé (OMS) et ses limites ?",
+  "choices": [
+   "Le bien-être physique en fait partie.",
+   "Un bilan médical normal établit cet état.",
+   "Le bien-être mental et social y figure.",
+   "Le bien-être matériel est son quatrième volet explicite.",
+   "La notion de bien-être complet pose un problème de mesure."
+  ],
+  "rationales": [
+   "La dimension corporelle constitue l’un des trois volets de la définition.",
+   "Le bilan somatique ne renseigne pas à lui seul sur les dimensions mentale et sociale.",
+   "La formulation associe la vie psychique et les relations sociales à la dimension physique.",
+   "Le niveau matériel appartient ici au modèle de qualité de vie à quatre dimensions.",
+   "La satisfaction dépend du vécu de chacun, ce qui complique la définition d’un seuil commun."
+  ],
+  "explanation": "La dimension corporelle constitue l’un des trois volets de la définition. La formulation associe la vie psychique et les relations sociales à la dimension physique. La satisfaction dépend du vécu de chacun, ce qui complique la définition d’un seuil commun."
+ },
+ "psychologie_sante_p01_005": {
+  "question": "Une personne atteinte d’une maladie chronique estime avoir une bonne qualité de vie. Comment interpréter son témoignage ?",
+  "choices": [
+   "Son appréciation peut coexister avec des limitations physiques.",
+   "Sa réponse indique que les limitations ont régressé.",
+   "Son évaluation dépend de plusieurs dimensions de sa vie.",
+   "Le score fonctionnel constitue la référence pour rectifier son ressenti.",
+   "Son appréciation mérite d’être recueillie directement."
+  ],
+  "rationales": [
+   "La santé physique est un domaine parmi plusieurs qui contribuent à son appréciation.",
+   "Une amélioration ressentie peut aussi venir des relations ou de l’environnement matériel.",
+   "L’expérience physique, psychologique, sociale et matérielle contribue au jugement global.",
+   "L’autonomie et la satisfaction vécue mesurent deux aspects différents.",
+   "L’autoévaluation donne accès au point de vue du patient sur sa propre vie."
+  ],
+  "explanation": "La santé physique est un domaine parmi plusieurs qui contribuent à son appréciation. L’expérience physique, psychologique, sociale et matérielle contribue au jugement global. L’autoévaluation donne accès au point de vue du patient sur sa propre vie."
+ },
+ "psychologie_sante_p01_012": {
+  "question": "Une personne relie sa maladie à une épreuve familiale et refuse un soin. Quelles démarches aident à comprendre cette réaction ?",
+  "choices": [
+   "Lui demander quel sens elle donne à cette épreuve.",
+   "Interpréter ce refus comme une méconnaissance du traitement.",
+   "Distinguer son explication d’une cause médicalement établie.",
+   "Retenir la chronologie familiale comme preuve de la cause.",
+   "Explorer ce qu’elle pense pouvoir maîtriser."
+  ],
+  "rationales": [
+   "La représentation personnelle aide à comprendre comment elle explique sa maladie.",
+   "Le refus peut aussi être lié au sens donné à la maladie, sans défaut de connaissance établi.",
+   "Une attribution personnelle éclaire le vécu sans établir un lien de causalité.",
+   "Une succession temporelle ne démontre pas que le premier événement a causé le second.",
+   "La contrôlabilité perçue fait partie de la représentation et peut orienter les conduites."
+  ],
+  "explanation": "La représentation personnelle aide à comprendre comment elle explique sa maladie. Une attribution personnelle éclaire le vécu sans établir un lien de causalité. La contrôlabilité perçue fait partie de la représentation et peut orienter les conduites."
+ },
+ "psychologie_sante_p01_014": {
+  "question": "Comment interpréter un facteur de risque en psychologie de la santé ?",
+  "choices": [
+   "Il modifie la probabilité d’une difficulté.",
+   "Il identifie le moment où la difficulté apparaît.",
+   "Il peut tenir à l’individu ou à son environnement.",
+   "Il faut distinguer prédisposition et déclenchement.",
+   "Il permet de déduire le niveau de protection disponible."
+  ],
+  "rationales": [
+   "Une fréquence accrue dans un groupe ne détermine pas le devenir de chaque individu.",
+   "La vulnérabilité peut précéder de longtemps l’événement qui précipite le trouble.",
+   "Les caractéristiques personnelles et les conditions sociales participent à la vulnérabilité.",
+   "Un terrain de vulnérabilité et l’événement qui précipite une difficulté ont des rôles différents.",
+   "Les appuis et les ressources se recherchent séparément des risques."
+  ],
+  "explanation": "Une fréquence accrue dans un groupe ne détermine pas le devenir de chaque individu. Les caractéristiques personnelles et les conditions sociales participent à la vulnérabilité. Un terrain de vulnérabilité et l’événement qui précipite une difficulté ont des rôles différents."
+ },
+ "psychologie_sante_p01_015": {
+  "question": "Quels éléments décrivent des conditions socio-environnementales de santé ?",
+  "choices": [
+   "La qualité du logement.",
+   "L’accessibilité des services de soins.",
+   "Les ressources économiques du ménage.",
+   "La confiance en sa capacité à agir.",
+   "Le sentiment individuel de contrôle."
+  ],
+  "rationales": [
+   "L’habitat décrit une condition matérielle du milieu de vie.",
+   "La possibilité de recourir à des services dépend notamment de leur organisation.",
+   "Le niveau de ressources participe aux conditions socio-économiques de vie.",
+   "Cette croyance décrit une ressource personnelle appelée auto-efficacité.",
+   "Ce jugement porte sur la marge d’action que la personne pense avoir."
+  ],
+  "explanation": "L’habitat décrit une condition matérielle du milieu de vie. La possibilité de recourir à des services dépend notamment de leur organisation. Le niveau de ressources participe aux conditions socio-économiques de vie."
+ },
+ "psychologie_sante_p01_020": {
+  "question": "Quels exemples décrivent une aide effectivement reçue, au-delà de la présence d’un réseau ?",
+  "choices": [
+   "Un proche aide à régler le loyer.",
+   "Une amie écoute la personne évoquer son inquiétude.",
+   "Un collègue explique les démarches pour obtenir une aide.",
+   "La personne connaît plusieurs voisins dans son immeuble.",
+   "La personne pense pouvoir appeler sa sœur en cas de besoin."
+  ],
+  "rationales": [
+   "La prise en charge d’une dépense constitue une aide matérielle.",
+   "L’écoute apporte ici un soutien émotionnel concret.",
+   "L’information transmise permet de préparer une décision.",
+   "Le nombre de relations décrit son réseau sans identifier une aide apportée.",
+   "La possibilité anticipée de demander de l’aide relève de la disponibilité perçue."
+  ],
+  "explanation": "La prise en charge d’une dépense constitue une aide matérielle. L’écoute apporte ici un soutien émotionnel concret. L’information transmise permet de préparer une décision."
+ },
+ "psychologie_sante_p01_021": {
+  "question": "« Je connais beaucoup de monde mais personne ne m’aide quand ça va mal. » Que faut-il explorer pour comprendre ce décalage ?",
+  "choices": [
+   "La satisfaction à l’égard des aides disponibles.",
+   "Le nombre de proches comme mesure de la satisfaction.",
+   "La différence entre contacts et personnes mobilisables.",
+   "L’adéquation entre l’aide proposée et le besoin exprimé.",
+   "La fréquence des échanges comme équivalent de l’aide reçue."
+  ],
+  "rationales": [
+   "Un réseau important peut fournir une aide jugée peu satisfaisante.",
+   "Le nombre renseigne sur la structure du réseau et pas sur la qualité ressentie.",
+   "Une connaissance peut être présente dans le réseau sans pouvoir aider en cas de difficulté.",
+   "Un conseil pratique peut décevoir une personne qui recherchait une écoute.",
+   "Des échanges fréquents peuvent ne comporter aucun soutien concret."
+  ],
+  "explanation": "Un réseau important peut fournir une aide jugée peu satisfaisante. Une connaissance peut être présente dans le réseau sans pouvoir aider en cas de difficulté. Un conseil pratique peut décevoir une personne qui recherchait une écoute."
+ },
+ "psychologie_sante_p01_023": {
+  "question": "Que désigne le processus de résilience ?",
+  "choices": [
+   "Une adaptation en présence d’une adversité.",
+   "Un faible niveau de stress avant toute épreuve.",
+   "La poursuite d’un développement malgré des difficultés.",
+   "La mobilisation possible de liens affectifs.",
+   "Un retour à l’état émotionnel exact d’avant l’épreuve."
+  ],
+  "rationales": [
+   "L’épreuve constitue le contexte dans lequel cette adaptation prend son sens.",
+   "Le ressenti initial ne renseigne pas sur la trajectoire après l’adversité.",
+   "Le processus se manifeste dans la manière dont la personne continue à se construire.",
+   "Les ressources externes peuvent soutenir les capacités internes de la personne.",
+   "Poursuivre son développement peut impliquer une transformation durable."
+  ],
+  "explanation": "L’épreuve constitue le contexte dans lequel cette adaptation prend son sens. Le processus se manifeste dans la manière dont la personne continue à se construire. Les ressources externes peuvent soutenir les capacités internes de la personne."
+ },
+ "psychologie_sante_p01_024": {
+  "question": "Quels rapprochements peut-on faire entre les conceptions de la résilience de Rutter et de Cyrulnik ?",
+  "choices": [
+   "Toutes deux envisagent la poursuite d’une trajectoire après l’adversité.",
+   "Rutter définit la résilience par une faible exposition initiale.",
+   "Cyrulnik met en avant le développement dans un environnement défavorable.",
+   "Rutter décrit des stratégies d’ajustement ayant un rôle protecteur.",
+   "Les deux formulations placent la protection avant la survenue de l’épreuve."
+  ],
+  "rationales": [
+   "Rutter évoque la vie après l’épreuve et Cyrulnik la poursuite du développement.",
+   "Son propos concerne justement des personnes confrontées à des événements très éprouvants.",
+   "Le contraste entre milieu adverse et développement est central dans cette formulation.",
+   "La personne peut élaborer des réponses adaptées dans des circonstances difficiles.",
+   "Elles décrivent aussi des capacités qui se développent en situation d’adversité."
+  ],
+  "explanation": "Rutter évoque la vie après l’épreuve et Cyrulnik la poursuite du développement. Le contraste entre milieu adverse et développement est central dans cette formulation. La personne peut élaborer des réponses adaptées dans des circonstances difficiles."
+ },
+ "psychologie_sante_p01_025": {
+  "question": "Quel est l’intérêt d’une étude longitudinale de trente ans comme celle d’Emmy Werner pour comprendre la résilience ?",
+  "choices": [
+   "Repérer une adaptation favorable malgré des risques initiaux.",
+   "Établir la trajectoire à partir d’une observation ponctuelle.",
+   "Rechercher les ressources protectrices associées aux trajectoires.",
+   "Attribuer les différences de devenir à une seule cause identifiée par la durée du suivi.",
+   "Observer comment le devenir évolue avec le temps."
+  ],
+  "rationales": [
+   "Le suivi permet de comparer le contexte initial et le devenir observé.",
+   "Une observation isolée ne mesure pas l’évolution au fil des années.",
+   "Les différences de devenir invitent à étudier les appuis personnels et environnementaux.",
+   "Un suivi prolongé n’isole pas par lui-même les effets de chaque facteur.",
+   "La répétition des observations distingue une trajectoire d’un état à un instant donné."
+  ],
+  "explanation": "Le suivi permet de comparer le contexte initial et le devenir observé. Les différences de devenir invitent à étudier les appuis personnels et environnementaux. La répétition des observations distingue une trajectoire d’un état à un instant donné."
+ },
+ "psychologie_sante_p01_026": {
+  "question": "Quelles affirmations distinguent les composantes de l’hostilité et leurs liens avec la santé ?",
+  "choices": [
+   "Une association avec un risque ne démontre pas une causalité individuelle.",
+   "Pensées, émotions et conduites peuvent y participer.",
+   "La colère ressentie constitue la composante cognitive.",
+   "La méfiance peut orienter l’interprétation d’une situation.",
+   "Penser qu’un collègue nous en veut constitue déjà une conduite agressive."
+  ],
+  "rationales": [
+   "Une relation statistique ne permet pas de désigner la cause de la maladie d’une personne.",
+   "L’attribution d’intentions, la colère et les conduites hostiles relèvent de registres différents.",
+   "La colère est un affect. La pensée concerne ici l’interprétation des intentions.",
+   "Prêter des intentions malveillantes à autrui modifie l’évaluation de ses actes.",
+   "Cette attribution décrit une pensée qui peut exister sans acte agressif."
+  ],
+  "explanation": "Une relation statistique ne permet pas de désigner la cause de la maladie d’une personne. L’attribution d’intentions, la colère et les conduites hostiles relèvent de registres différents. Prêter des intentions malveillantes à autrui modifie l’évaluation de ses actes."
+ },
+ "psychologie_sante_p01_028": {
+  "question": "Dans le modèle transactionnel du stress, quelles questions relèvent de l’évaluation secondaire ?",
+  "choices": [
+   "De quelles compétences est-ce que je dispose ?",
+   "Qui pourrait m’aider à faire face ?",
+   "Quelles actions me sont accessibles ?",
+   "Qu’est-ce que je risque de perdre ?",
+   "Est-ce une menace ou un défi ?"
+  ],
+  "rationales": [
+   "La personne évalue les ressources personnelles qu’elle peut mobiliser.",
+   "Les aides disponibles constituent des ressources externes.",
+   "La recherche de moyens pour agir caractérise cette seconde évaluation.",
+   "La perte potentielle concerne l’enjeu de la situation, évalué en premier lieu.",
+   "Cette qualification correspond à l’évaluation primaire du sens de la situation."
+  ],
+  "explanation": "La personne évalue les ressources personnelles qu’elle peut mobiliser. Les aides disponibles constituent des ressources externes. La recherche de moyens pour agir caractérise cette seconde évaluation."
+ },
+ "psychologie_sante_p01_034": {
+  "question": "Quelles caractéristiques décrivent les mécanismes de défense face à la maladie ?",
+  "choices": [
+   "Ils peuvent atténuer une angoisse difficile à supporter.",
+   "Ils résultent d’un plan d’action élaboré consciemment.",
+   "Ils peuvent permettre une intégration progressive de l’épreuve.",
+   "Ils échappent en grande partie à la conscience.",
+   "Leur présence indique une adaptation réussie."
+  ],
+  "rationales": [
+   "La défense vise à préserver l’équilibre psychique face à une tension.",
+   "Leur fonctionnement est principalement inconscient, contrairement à un plan délibéré.",
+   "Une protection transitoire peut ménager du temps avant d’affronter la réalité.",
+   "La personne n’a pas forcément conscience du processus qui la protège.",
+   "Une défense peut aussi entraver l’ajustement lorsqu’elle devient rigide."
+  ],
+  "explanation": "La défense vise à préserver l’équilibre psychique face à une tension. Une protection transitoire peut ménager du temps avant d’affronter la réalité. La personne n’a pas forcément conscience du processus qui la protège."
+ },
+ "psychologie_sante_p01_035": {
+  "question": "Après une annonce, une personne affirme que le médecin a dû se tromper de dossier. Quelles attitudes permettent d’explorer un éventuel déni ?",
+  "choices": [
+   "Envisager la fonction protectrice de cette réaction.",
+   "Considérer la contestation comme une décision de refus de soins.",
+   "Repérer si cette réaction gêne l’accès aux soins.",
+   "Recueillir ce que la personne a compris avant de proposer une interprétation.",
+   "Retenir une stratégie consciente de dissimulation."
+  ],
+  "rationales": [
+   "La mise à distance d’une réalité pénible peut limiter l’angoisse initiale.",
+   "Mettre en doute une information ne précise pas encore la décision concernant un soin.",
+   "Les conséquences concrètes permettent de distinguer protection temporaire et obstacle à l’adaptation.",
+   "Le sens de ses propos dépend notamment de ce qu’elle a pu intégrer.",
+   "Le déni peut se produire sans intention de cacher une information."
+  ],
+  "explanation": "La mise à distance d’une réalité pénible peut limiter l’angoisse initiale. Les conséquences concrètes permettent de distinguer protection temporaire et obstacle à l’adaptation. Le sens de ses propos dépend notamment de ce qu’elle a pu intégrer."
+ },
+ "psychologie_sante_p01_036": {
+  "question": "Quelles affirmations caractérisent la projection comme mécanisme de défense ?",
+  "choices": [
+   "La personne attribue à autrui un affect qu’elle refuse en elle.",
+   "Le souvenir reste conscient mais détaché de l’émotion.",
+   "Elle peut se manifester sous la forme de reproches.",
+   "Elle consiste à demander du réconfort à un proche.",
+   "Elle peut déplacer vers un tiers l’origine perçue d’une pensée pénible."
+  ],
+  "rationales": [
+   "Le contenu rejeté en soi est perçu comme venant de l’extérieur.",
+   "Cette séparation entre affect et représentation correspond à l’isolation.",
+   "Une personne peut reprocher à autrui une hostilité qu’elle ne reconnaît pas en elle.",
+   "La recherche de soutien devant l’angoisse caractérise l’affiliation.",
+   "La défense modifie l’attribution de la pensée, sans en établir l’origine réelle."
+  ],
+  "explanation": "Le contenu rejeté en soi est perçu comme venant de l’extérieur. Une personne peut reprocher à autrui une hostilité qu’elle ne reconnaît pas en elle. La défense modifie l’attribution de la pensée, sans en établir l’origine réelle."
+ },
+ "psychologie_sante_p01_038": {
+  "question": "Quelles associations entre mécanisme et description sont exactes ?",
+  "choices": [
+   "Isolation et séparation entre un souvenir conscient et son affect.",
+   "Refoulement et maintien hors de la conscience de représentations conflictuelles.",
+   "Dénégation et refus de reconnaître comme sien un contenu exprimé.",
+   "Isolation et attribution à autrui de ses propres affects.",
+   "Refoulement et recherche de soutien auprès d’un proche."
+  ],
+  "rationales": [
+   "Le contenu reste accessible alors que l’émotion associée est mise à distance.",
+   "La représentation elle-même est écartée du champ conscient.",
+   "La pensée apparaît dans le discours mais la personne en récuse l’appartenance.",
+   "L’attribution à l’extérieur caractérise la projection.",
+   "La recherche d’aide correspond à l’affiliation."
+  ],
+  "explanation": "Le contenu reste accessible alors que l’émotion associée est mise à distance. La représentation elle-même est écartée du champ conscient. La pensée apparaît dans le discours mais la personne en récuse l’appartenance."
+ },
+ "psychologie_sante_p01_039": {
+  "question": "Quelles associations permettent de distinguer activisme, combativité et retrait apathique ?",
+  "choices": [
+   "L’activisme privilégie l’action au détriment du vécu des affects.",
+   "La combativité peut constituer une forme d’activisme.",
+   "Le retrait apathique peut protéger par le détachement.",
+   "Le retrait apathique se traduit par une multiplication des initiatives.",
+   "Une activité très intense atteste une bonne élaboration émotionnelle."
+  ],
+  "rationales": [
+   "L’action peut occuper la place de l’élaboration émotionnelle.",
+   "L’énergie mobilisée face à la maladie peut contenir le désarroi.",
+   "Le désinvestissement limite momentanément l’exposition aux affects pénibles.",
+   "La multiplication des actions évoque davantage l’activisme que le retrait.",
+   "L’agitation peut précisément empêcher de penser et d’exprimer ce qui est ressenti."
+  ],
+  "explanation": "L’action peut occuper la place de l’élaboration émotionnelle. L’énergie mobilisée face à la maladie peut contenir le désarroi. Le désinvestissement limite momentanément l’exposition aux affects pénibles."
+ },
+ "psychologie_sante_p01_040": {
+  "question": "Que traduit l’affiliation lorsqu’elle intervient comme mécanisme de défense ?",
+  "choices": [
+   "La recherche d’un appui face à l’angoisse.",
+   "La mise à distance de l’affect associé à un souvenir.",
+   "La mobilisation de relations déjà constituées.",
+   "La recherche de réconfort compatible avec l’autonomie.",
+   "Le désinvestissement des relations pour éviter l’angoisse."
+  ],
+  "rationales": [
+   "Le soutien est sollicité pour traverser une situation éprouvante.",
+   "Cette séparation relève de l’isolation.",
+   "Une personne peut se tourner vers son réseau de soutien existant.",
+   "L’aide peut être sollicitée sans dépendance envers la personne qui l’apporte.",
+   "Le retrait s’oppose ici au mouvement vers autrui caractéristique de l’affiliation."
+  ],
+  "explanation": "Le soutien est sollicité pour traverser une situation éprouvante. Une personne peut se tourner vers son réseau de soutien existant. L’aide peut être sollicitée sans dépendance envers la personne qui l’apporte."
+ },
+ "psychologie_sante_p01_041": {
+  "question": "Quels exemples ou descriptions correspondent à la sublimation ou à l’humour défensif ?",
+  "choices": [
+   "Investir une activité artistique à partir d’une impulsion agressive.",
+   "Trouver un aspect insolite à sa propre situation éprouvante.",
+   "Écarter de la conscience une représentation conflictuelle.",
+   "Transformer une pulsion en tendresse envers la même personne.",
+   "Attribuer à l’entourage une agressivité que l’on refuse en soi."
+  ],
+  "rationales": [
+   "La sublimation peut orienter une énergie pulsionnelle vers une activité valorisée.",
+   "L’humour défensif porte ici sur l’expérience de la personne elle-même.",
+   "Ce mécanisme correspond au refoulement et ne suppose pas de transformation du but.",
+   "Dans cette acception de la sublimation, le but change tandis que l’objet demeure.",
+   "Cette attribution correspond à la projection."
+  ],
+  "explanation": "La sublimation peut orienter une énergie pulsionnelle vers une activité valorisée. L’humour défensif porte ici sur l’expérience de la personne elle-même. Dans cette acception de la sublimation, le but change tandis que l’objet demeure."
+ },
+ "psychologie_sante_p01_042": {
+  "question": "Quels éléments décrivent l’annonce diagnostique et son impact psychologique ?",
+  "choices": [
+   "Elle comporte un acte médical d’information du patient.",
+   "Elle peut bouleverser les repères identitaires du patient.",
+   "Elle peut aussi constituer une épreuve pour les proches.",
+   "Elle correspond à l’acceptation des contraintes du traitement.",
+   "Elle suppose que la personne a intégré le sens du diagnostic."
+  ],
+  "rationales": [
+   "Le médecin nomme auprès du patient la pathologie ou le handicap diagnostiqué.",
+   "Le diagnostic peut modifier la manière dont la personne se définit.",
+   "Le retentissement psychologique peut s’étendre à l’entourage.",
+   "L’acceptation décrit une réaction possible au diagnostic, distincte de l’acte d’informer.",
+   "L’annonce peut entraîner une sidération qui gêne l’analyse immédiate de l’information."
+  ],
+  "explanation": "Le médecin nomme auprès du patient la pathologie ou le handicap diagnostiqué. Le diagnostic peut modifier la manière dont la personne se définit. Le retentissement psychologique peut s’étendre à l’entourage."
+ },
+ "psychologie_sante_p01_043": {
+  "question": "Quelles associations entre réactions à une annonce et manifestations sont exactes ?",
+  "choices": [
+   "Sidération et difficulté momentanée à analyser l’information.",
+   "Colère et sentiment d’injustice.",
+   "Acceptation et conviction que le médecin a confondu deux dossiers.",
+   "Acceptation et prise en compte des contraintes du traitement.",
+   "Déni et tentative de négocier un sursis."
+  ],
+  "rationales": [
+   "Le choc peut suspendre la capacité à réfléchir à ce qui vient d’être dit.",
+   "La révolte peut s’exprimer par le sentiment de subir une sanction injuste.",
+   "Cette mise en doute de la réalité du diagnostic évoque plutôt un déni.",
+   "La personne commence à intégrer les conséquences concrètes de la maladie.",
+   "Négocier un délai évoque le marchandage, alors que le déni conteste la réalité."
+  ],
+  "explanation": "Le choc peut suspendre la capacité à réfléchir à ce qui vient d’être dit. La révolte peut s’exprimer par le sentiment de subir une sanction injuste. La personne commence à intégrer les conséquences concrètes de la maladie."
+ },
+ "psychologie_sante_p01_044": {
+  "question": "Après l’annonce d’un diagnostic, une patiente reste silencieuse. Quelles interprétations ou démarches sont justifiées ?",
+  "choices": [
+   "Envisager une sidération momentanée.",
+   "Retenir que la patiente accepte les contraintes du traitement.",
+   "Envisager que l’information soit difficile à intégrer.",
+   "Laisser un temps puis explorer ce qu’elle a entendu.",
+   "Identifier un déni sur la base de cette réaction."
+  ],
+  "rationales": [
+   "Le silence peut accompagner une difficulté transitoire à penser après le choc.",
+   "L’absence de parole ne renseigne pas sur son accord ni sur le sens compris.",
+   "La capacité à analyser le message peut être momentanément réduite.",
+   "Le recueil de son vécu permet de préciser le sens de ce silence.",
+   "Le silence seul ne montre pas que la patiente récuse la réalité du diagnostic."
+  ],
+  "explanation": "Le silence peut accompagner une difficulté transitoire à penser après le choc. La capacité à analyser le message peut être momentanément réduite. Le recueil de son vécu permet de préciser le sens de ce silence."
+ },
+ "psychologie_sante_p01_046": {
+  "question": "Quelles propositions distinguent le corps-objet et le corps-sujet ?",
+  "choices": [
+   "La description anatomique relève du corps-objet.",
+   "Le récit du vécu corporel relève du corps-sujet.",
+   "Une mesure biologique exprime le corps-sujet.",
+   "Les deux regards peuvent concerner une même personne.",
+   "La signification intime d’une cicatrice décrit le corps-objet."
+  ],
+  "rationales": [
+   "Elle considère le corps à travers ses structures observables.",
+   "Le récit fait intervenir l’expérience et l’histoire de la personne.",
+   "Le dosage objective un paramètre sans restituer ce que la personne ressent.",
+   "Un même changement peut être décrit anatomiquement et raconté comme une expérience.",
+   "La valeur donnée à la cicatrice appartient à l’expérience subjective."
+  ],
+  "explanation": "Elle considère le corps à travers ses structures observables. Le récit fait intervenir l’expérience et l’histoire de la personne. Un même changement peut être décrit anatomiquement et raconté comme une expérience."
+ },
+ "psychologie_sante_p01_049": {
+  "question": "Après une amputation, que distingue-t-on à propos du membre fantôme ?",
+  "choices": [
+   "Une personne peut percevoir la présence du membre absent.",
+   "Une douleur peut être ressentie dans le membre absent.",
+   "La perception de présence peut être distinguée de la douleur.",
+   "Le terme algohallucinose désigne la perception non douloureuse du membre.",
+   "La sensation de présence traduit une disparition de la représentation du membre."
+  ],
+  "rationales": [
+   "La représentation corporelle peut persister après la modification anatomique.",
+   "Cette expérience douloureuse est appelée algohallucinose.",
+   "Percevoir encore le membre et y ressentir une douleur sont deux phénomènes distincts.",
+   "Le préfixe algo renvoie ici à l’expérience douloureuse.",
+   "Elle illustre au contraire la persistance de cette représentation."
+  ],
+  "explanation": "La représentation corporelle peut persister après la modification anatomique. Cette expérience douloureuse est appelée algohallucinose. Percevoir encore le membre et y ressentir une douleur sont deux phénomènes distincts."
+ },
+ "psychologie_sante_p01_050": {
+  "question": "Quels raisonnements sont compatibles avec une approche psychosomatique de la maladie ?",
+  "choices": [
+   "Relier l’expérience psychique et l’histoire corporelle.",
+   "Retenir une origine psychique dès qu’une cause organique n’est pas identifiée.",
+   "Garder les facteurs biologiques dans l’analyse.",
+   "Distinguer une contribution possible du psychisme d’une responsabilité du patient.",
+   "Traiter le contexte social comme une conséquence sans rôle dans l’analyse."
+  ],
+  "rationales": [
+   "Cette approche envisage les liens entre les dimensions qui constituent la personne.",
+   "L’absence d’explication organique disponible n’établit pas le mécanisme causal.",
+   "La dimension psychique complète l’étude des autres facteurs de maladie.",
+   "L’étude des interactions ne permet pas de rendre une personne responsable de sa maladie.",
+   "L’environnement social et culturel fait partie des dimensions à considérer."
+  ],
+  "explanation": "Cette approche envisage les liens entre les dimensions qui constituent la personne. La dimension psychique complète l’étude des autres facteurs de maladie. L’étude des interactions ne permet pas de rendre une personne responsable de sa maladie."
+ },
+ "psychologie_sante_p01_054": {
+  "question": "Une personne atteinte d’une maladie chronique garde une activité sociale mais signale une fatigue et des difficultés financières. Quelles dimensions évaluer ?",
+  "choices": [
+   "La gêne physique liée à la fatigue.",
+   "La satisfaction financière à partir de la fréquence des sorties.",
+   "La place des relations dans son quotidien.",
+   "Le bien-être psychologique à partir du seul niveau de fatigue.",
+   "Le retentissement matériel des difficultés financières."
+  ],
+  "rationales": [
+   "Le retentissement corporel contribue à la qualité de vie physique.",
+   "Les activités sociales ne permettent pas de déduire la situation matérielle.",
+   "Les liens et activités avec autrui participent à la dimension sociale.",
+   "Un symptôme physique ne restitue pas la manière dont la personne vit la situation.",
+   "Les conditions économiques participent à la qualité de vie."
+  ],
+  "explanation": "Le retentissement corporel contribue à la qualité de vie physique. Les liens et activités avec autrui participent à la dimension sociale. Les conditions économiques participent à la qualité de vie."
+ },
+ "psychologie_sante_p01_055": {
+  "question": "Comment distinguer événement de vie, difficulté durable et tracas ?",
+  "choices": [
+   "Un événement peut rompre rapidement une continuité de vie.",
+   "Une difficulté de vie peut être caractérisée par une durée d’au moins quatre semaines.",
+   "Un incident quotidien est classé parmi les événements majeurs du fait de sa répétition.",
+   "Une série d’événements peut prolonger l’exposition au stress.",
+   "Le nombre d’événements mesure directement le stress perçu."
+  ],
+  "rationales": [
+   "Une modification soudaine peut transformer la trajectoire habituelle de la personne.",
+   "Ce seuil sert à repérer une situation problématique qui se prolonge.",
+   "Le cumul des tracas peut peser sur le vécu sans changer la nature de chaque incident.",
+   "La succession des changements multiplie les efforts d’adaptation dans le temps.",
+   "La personne évalue aussi la signification de chaque événement et ses ressources."
+  ],
+  "explanation": "Une modification soudaine peut transformer la trajectoire habituelle de la personne. Ce seuil sert à repérer une situation problématique qui se prolonge. La succession des changements multiplie les efforts d’adaptation dans le temps."
+ },
+ "psychologie_sante_p01_057": {
+  "question": "Que peut-on retenir des descriptions historiques des profils comportementaux A et B ?",
+  "choices": [
+   "L’impatience et la compétitivité caractérisent le type A.",
+   "Le type B se caractérise par une compétitivité moins marquée.",
+   "Le profil global A explique mieux le risque que ses composantes spécifiques.",
+   "Les résultats initiaux ont été nuancés par la suite.",
+   "La méfiance systématique envers autrui caractérise le type B."
+  ],
+  "rationales": [
+   "Le besoin de réussite et la pression temporelle participent à cette description.",
+   "La tolérance envers autrui et une moindre agressivité contrastent avec le type A.",
+   "Les travaux ultérieurs ont notamment distingué le rôle particulier de l’hostilité.",
+   "Les études ultérieures n’ont pas retrouvé une association aussi nette pour le profil global.",
+   "Les croyances négatives envers les autres relèvent de l’hostilité."
+  ],
+  "explanation": "Le besoin de réussite et la pression temporelle participent à cette description. La tolérance envers autrui et une moindre agressivité contrastent avec le type A. Les études ultérieures n’ont pas retrouvé une association aussi nette pour le profil global."
+ },
+ "psychologie_sante_p01_058": {
+  "question": "Comment interpréter les travaux historiques sur le profil C et le cancer ?",
+  "choices": [
+   "L’inhibition d’émotions négatives fait partie de la description du profil.",
+   "Les travaux établissent une origine psychologique du cancer.",
+   "Les études ont produit des résultats contradictoires.",
+   "Le profil permet de déterminer la cause de la maladie chez un patient.",
+   "Il faut distinguer lien statistique et causalité."
+  ],
+  "rationales": [
+   "Ce style d’ajustement est notamment associé à une difficulté à exprimer certains affects.",
+   "Une association rapportée ne démontre pas un mécanisme causal.",
+   "Les conclusions varient selon les recherches sur personnalité et cancer.",
+   "Une description comportementale ne fournit pas une explication individuelle de la maladie.",
+   "Deux phénomènes peuvent être associés sans que l’un provoque l’autre."
+  ],
+  "explanation": "Ce style d’ajustement est notamment associé à une difficulté à exprimer certains affects. Les conclusions varient selon les recherches sur personnalité et cancer. Deux phénomènes peuvent être associés sans que l’un provoque l’autre."
+ },
+ "psychologie_sante_p01_061": {
+  "question": "Quelles affirmations décrivent l’auto-efficacité ?",
+  "choices": [
+   "Elle concerne la croyance en sa capacité à réussir une tâche.",
+   "Elle mesure la quantité d’aide reçue.",
+   "Elle peut soutenir l’ajustement à une difficulté.",
+   "Elle correspond à une mesure objective de performance.",
+   "Une échelle de Jerusalem et Schwarzer explore cette croyance."
+  ],
+  "rationales": [
+   "La personne évalue ce qu’elle se sent capable de mobiliser pour agir.",
+   "L’aide effective relève du soutien social reçu.",
+   "Se croire capable d’agir constitue une ressource face à la situation.",
+   "La confiance déclarée et le résultat observé peuvent différer.",
+   "Cette échelle porte sur le sentiment généralisé d’efficacité personnelle."
+  ],
+  "explanation": "La personne évalue ce qu’elle se sent capable de mobiliser pour agir. Se croire capable d’agir constitue une ressource face à la situation. Cette échelle porte sur le sentiment généralisé d’efficacité personnelle."
+ },
+ "psychologie_sante_p01_062": {
+  "question": "« Ma famille m’aide, mais je doute de pouvoir faire mes soins seul. » Quelles interprétations distinguent les ressources de ce patient ?",
+  "choices": [
+   "Le soutien familial peut coexister avec une faible auto-efficacité perçue.",
+   "Son doute indique une faible disponibilité de sa famille.",
+   "Il est pertinent de préciser les gestes qu’il pense pouvoir réaliser.",
+   "L’aide reçue constitue une mesure de sa compétence technique.",
+   "Son appréciation ne suffit pas à conclure à une incapacité."
+  ],
+  "rationales": [
+   "La présence d’aide extérieure ne détermine pas la confiance personnelle.",
+   "Le doute concerne sa capacité à effectuer le soin et il décrit une aide familiale.",
+   "La confiance peut être explorée à partir des exigences de la tâche.",
+   "L’aide renseigne sur son entourage, tandis que la compétence se vérifie dans l’action.",
+   "Une croyance sur ses capacités se distingue de la performance observée."
+  ],
+  "explanation": "La présence d’aide extérieure ne détermine pas la confiance personnelle. La confiance peut être explorée à partir des exigences de la tâche. Une croyance sur ses capacités se distingue de la performance observée."
+ },
+ "c11_s1_q024": {
+  "question": "Pour 2023, on retient une moyenne mondiale de 712 décès maternels par jour. Quels ordres de grandeur en déduit-on sur 365 jours ?",
+  "choices": [
+   "Environ un décès toutes les deux minutes.",
+   "Environ deux décès par minute.",
+   "Environ vingt décès par heure.",
+   "Environ 260 000 décès sur l’année.",
+   "Environ 214 000 décès sur l’année."
+  ],
+  "rationales": [
+   "Une journée compte 1 440 minutes. Le quotient 1 440 ÷ 712 donne environ 2,02 minutes entre deux décès.",
+   "Deux décès par minute correspondraient à 2 880 par jour. Ici 712 ÷ 1 440 vaut environ 0,49 décès par minute.",
+   "En divisant 712 par 24, on obtient environ 29,7 décès par heure.",
+   "Le produit 712 × 365 donne 259 880 décès, arrondis à 260 000.",
+   "Sur 365 jours, 214 000 décès représenteraient environ 586 décès par jour, en dessous de la moyenne donnée."
+  ],
+  "explanation": "Sur la base de 712 décès par jour, le calcul donne environ un décès toutes les deux minutes et 259 880 décès en 365 jours."
+ },
+ "gestion_stress_v149_004": {
+  "question": "Une étudiante aborde son premier stage avec davantage d’autonomie. Quelles réactions sont compatibles avec cette situation ?",
+  "choices": [
+   "Les responsabilités peuvent stimuler son développement.",
+   "La peur de mal faire indique une compétence insuffisante.",
+   "La crainte d’une erreur peut accompagner la prise de responsabilités.",
+   "Les appuis disponibles peuvent modifier son ressenti.",
+   "L’intérêt pour les nouvelles tâches écarte l’hypothèse d’une anxiété."
+  ],
+  "rationales": [
+   "L’autonomie peut être vécue comme une occasion de progresser.",
+   "Le manque d’assurance des débuts peut exister indépendamment de la compétence technique.",
+   "Une situation nouvelle peut être évaluée comme une menace.",
+   "L’encadrement représente une ressource face à la demande.",
+   "Une même responsabilité peut susciter de l’enthousiasme et de l’inquiétude."
+  ],
+  "explanation": "L’autonomie peut être vécue comme une occasion de progresser. Une situation nouvelle peut être évaluée comme une menace. L’encadrement représente une ressource face à la demande."
+ },
+ "gestion_stress_v149_005": {
+  "question": "Quels éléments décrivent des facteurs psychosociaux liés à l’organisation du travail, à distinguer de leurs manifestations ?",
+  "choices": [
+   "Les difficultés d’endormissement en fin de poste.",
+   "Les rapports dégradés avec l’encadrement.",
+   "L’obligation de masquer ses émotions face au public.",
+   "Les tensions musculaires en fin de journée.",
+   "L’obligation de réaliser des actes que l’on désapprouve."
+  ],
+  "rationales": [
+   "Le sommeil perturbé constitue une manifestation possible du stress.",
+   "Les relations au travail font partie des familles de risques psychosociaux.",
+   "Cette contrainte relève des exigences émotionnelles du poste.",
+   "Ces tensions décrivent un retentissement corporel chez la personne.",
+   "Le conflit entre une prescription de travail et ses convictions relève des conflits de valeurs."
+  ],
+  "explanation": "Les relations au travail font partie des familles de risques psychosociaux. Cette contrainte relève des exigences émotionnelles du poste. Le conflit entre une prescription de travail et ses convictions relève des conflits de valeurs."
+ },
+ "gestion_stress_v149_007": {
+  "question": "Une soignante sait comment assurer un soin de qualité mais manque des moyens nécessaires. Elle estime agir contre ses valeurs. Quels concepts décrivent directement ce décalage ?",
+  "choices": [
+   "L’insécurité de l’emploi.",
+   "Le conflit de valeurs.",
+   "La dissimulation des émotions.",
+   "La qualité empêchée.",
+   "Le défaut de reconnaissance par les collègues."
+  ],
+  "rationales": [
+   "Aucune menace concernant le maintien de son emploi n’est évoquée.",
+   "La soignante constate un écart entre ses convictions et ce qu’elle peut faire.",
+   "Le récit porte sur les moyens de travail et ne décrit pas une obligation de masquer ses affects.",
+   "Elle connaît les exigences du soin mais ne dispose pas des moyens de les satisfaire.",
+   "Aucun jugement de ses collègues ne figure dans la situation."
+  ],
+  "explanation": "La soignante constate un écart entre ses convictions et ce qu’elle peut faire. Elle connaît les exigences du soin mais ne dispose pas des moyens de les satisfaire."
+ },
+ "gestion_stress_v149_008": {
+  "question": "Deux étudiants reçoivent la même consigne. L’un se sent débordé, l’autre se sent prêt. Quelles explications sont compatibles avec le modèle transactionnel ?",
+  "choices": [
+   "La perception de la menace se déduit de la durée de la tâche.",
+   "Une contrainte commune peut prendre des significations différentes.",
+   "Le sentiment de contrôle correspond au nombre de collègues présents.",
+   "La marge d’action perçue peut modifier le stress.",
+   "Les ressources personnelles et humaines peuvent différer."
+  ],
+  "rationales": [
+   "La durée décrit une contrainte extérieure et ne mesure pas l’évaluation de chacun.",
+   "Un même événement peut être évalué comme une menace ou un défi.",
+   "La perception de sa marge d’action se distingue du décompte des personnes disponibles.",
+   "L’appréciation de ce que chacun peut faire intervient dans l’adaptation.",
+   "Les compétences mobilisables et les aides accessibles modifient l’équilibre avec la demande."
+  ],
+  "explanation": "Un même événement peut être évalué comme une menace ou un défi. L’appréciation de ce que chacun peut faire intervient dans l’adaptation. Les compétences mobilisables et les aides accessibles modifient l’équilibre avec la demande."
+ },
+ "gestion_stress_v149_009": {
+  "question": "Une famille hausse le ton et le soignant se sent mis en cause. Quelles distinctions aident à analyser le stress ?",
+  "choices": [
+   "Considérer la hausse du ton comme une mesure de l’intention de nuire.",
+   "Repérer les collègues qui pourraient prendre le relais.",
+   "Prendre l’intensité de l’émotion comme mesure de la gravité des faits.",
+   "Nommer l’émotion éprouvée par le soignant.",
+   "Séparer les paroles entendues du sens qu’on leur attribue."
+  ],
+  "rationales": [
+   "Le volume de la voix est observable, l’intention reste une interprétation.",
+   "L’aide accessible dans le service fait partie des ressources.",
+   "Le ressenti traduit une évaluation personnelle de l’événement.",
+   "Identifier le ressenti permet de le distinguer de ce qui a été dit.",
+   "Cette distinction évite de transformer une interprétation en fait établi."
+  ],
+  "explanation": "L’aide accessible dans le service fait partie des ressources. Identifier le ressenti permet de le distinguer de ce qui a été dit. Cette distinction évite de transformer une interprétation en fait établi."
+ },
+ "gestion_stress_v149_012": {
+  "question": "Quels médiateurs sont associés à l’activation du système nerveux autonome lors de l’alerte, par distinction avec l’axe hypophyso-surrénalien ?",
+  "choices": [
+   "Le cortisol.",
+   "L’hormone adrénocorticotrope.",
+   "La noradrénaline.",
+   "L’adrénaline.",
+   "Les glucocorticoïdes."
+  ],
+  "rationales": [
+   "Le cortisol correspond ici à la production hormonale surrénalienne.",
+   "Cette hormone est libérée par l’hypophyse dans la voie hormonale.",
+   "Son taux augmente lors de la mobilisation du système nerveux autonome.",
+   "L’activation autonome s’accompagne notamment d’une hausse de l’adrénaline.",
+   "Cette famille inclut le cortisol et relève de l’autre voie décrite."
+  ],
+  "explanation": "Son taux augmente lors de la mobilisation du système nerveux autonome. L’activation autonome s’accompagne notamment d’une hausse de l’adrénaline."
+ },
+ "gestion_stress_v149_013": {
+  "question": "Quelles associations entre organe et hormone sont exactes pour la réponse hormonale au stress ?",
+  "choices": [
+   "Hypophyse et libération de cortisol.",
+   "Surrénales et sécrétion d’hormone adrénocorticotrope.",
+   "Surrénales et production de cortisol.",
+   "Hypophyse et libération d’hormone adrénocorticotrope (ACTH).",
+   "Hypophyse et libération d’adrénaline."
+  ],
+  "rationales": [
+   "Le cortisol est associé aux surrénales, en aval de la commande hypophysaire.",
+   "La commande adrénocorticotrope est produite au niveau hypophysaire.",
+   "Les surrénales fournissent le cortisol dans cette réponse.",
+   "L’ACTH constitue le signal hypophysaire adressé aux surrénales.",
+   "L’adrénaline relève de l’activation autonome et non de la sécrétion hypophysaire."
+  ],
+  "explanation": "Les surrénales fournissent le cortisol dans cette réponse. L’ACTH constitue le signal hypophysaire adressé aux surrénales."
+ },
+ "gestion_stress_v149_018": {
+  "question": "Que désigne le coping dans une situation stressante ?",
+  "choices": [
+   "Des efforts pour agir sur la situation ou réguler son ressenti.",
+   "L’intensité de la contrainte imposée par la tâche.",
+   "L’ensemble des stratégies d’ajustement mobilisées.",
+   "La quantité de soutien disponible avant la situation.",
+   "La sécrétion de cortisol associée à la réaction biologique."
+  ],
+  "rationales": [
+   "L’ajustement peut porter sur le problème rencontré ou sur les émotions.",
+   "La demande extérieure correspond au stresseur, pas à la réponse élaborée.",
+   "Le terme désigne le processus d’adaptation aux difficultés.",
+   "Le soutien est une ressource. Le solliciter peut devenir une stratégie.",
+   "La réponse hormonale ne décrit pas la manière de faire face à la difficulté."
+  ],
+  "explanation": "L’ajustement peut porter sur le problème rencontré ou sur les émotions. Le terme désigne le processus d’adaptation aux difficultés."
+ },
+ "gestion_stress_v149_019": {
+  "question": "Après une critique, un étudiant pense « je suis nul ». Quelles démarches permettent d’analyser cette réaction ?",
+  "choices": [
+   "Reprendre les mots précis et leur contexte.",
+   "Traiter ce jugement sur soi comme une mesure de compétence.",
+   "Distinguer la remarque du patient du jugement global sur soi.",
+   "Vérifier le point technique concerné et adapter sa réponse.",
+   "Déduire de sa gêne que le reproche est justifié."
+  ],
+  "rationales": [
+   "Les paroles réellement prononcées permettent de préciser ce qui est contesté.",
+   "Une pensée de dévalorisation ne constitue pas une évaluation technique.",
+   "La conclusion sur sa valeur dépasse le fait rapporté.",
+   "Une analyse factuelle peut faire apparaître un ajustement concret.",
+   "Une émotion renseigne sur le vécu et non sur la validité du reproche."
+  ],
+  "explanation": "Les paroles réellement prononcées permettent de préciser ce qui est contesté. La conclusion sur sa valeur dépasse le fait rapporté. Une analyse factuelle peut faire apparaître un ajustement concret."
+ },
+ "gestion_stress_v149_020": {
+  "question": "Comment articuler réponse biologique et évaluation cognitive du stress ?",
+  "choices": [
+   "Déduire le degré de menace perçue du nom du stresseur.",
+   "Distinguer réponse adaptative et diagnostic individuel.",
+   "Assimiler le soutien disponible à la réponse hormonale.",
+   "Déduire le niveau de contrôle perçu de l’intensité de la réaction physique.",
+   "Tenir compte des ressources et de l’interprétation individuelles."
+  ],
+  "rationales": [
+   "La signification donnée à la situation dépend de la personne.",
+   "Un modèle décrit un mécanisme et ne suffit pas à caractériser une personne.",
+   "L’un est une ressource sociale, l’autre une réaction de l’organisme.",
+   "Le contrôle perçu porte sur les possibilités d’agir que la personne identifie.",
+   "Le modèle transactionnel les associe à l’évaluation de la demande."
+  ],
+  "explanation": "Un modèle décrit un mécanisme et ne suffit pas à caractériser une personne. Le modèle transactionnel les associe à l’évaluation de la demande."
+ },
+ "gestion_stress_v149_021": {
+  "question": "En situation tendue, une soignante se concentre sur une alarme et ne remarque plus les autres signaux. Qu’est-ce qui caractérise l’effet tunnel dans ce cas ?",
+  "choices": [
+   "Une incapacité à initier une action.",
+   "La focalisation sur un signal au détriment des autres.",
+   "Une observation restreinte malgré une activité en cours.",
+   "Un rétrécissement du champ attentionnel.",
+   "Une dispersion de l’attention entre plusieurs tâches."
+  ],
+  "rationales": [
+   "La paralysie de l’action évoque la sidération. Ici la soignante reste mobilisée.",
+   "L’attention consacrée à l’alarme limite la prise en compte du reste.",
+   "Une personne peut continuer à agir tout en négligeant certains indices.",
+   "Le phénomène décrit une restriction cognitive de l’observation.",
+   "Le problème présenté est une concentration excessive sur un seul signal."
+  ],
+  "explanation": "L’attention consacrée à l’alarme limite la prise en compte du reste. Une personne peut continuer à agir tout en négligeant certains indices. Le phénomène décrit une restriction cognitive de l’observation."
+ },
+ "gestion_stress_v149_024": {
+  "question": "Quels temps appartiennent au cycle émotionnel qui se termine par un retour à l’équilibre ?",
+  "choices": [
+   "La charge liée à l’excitation sensitive.",
+   "L’évaluation du soutien social disponible.",
+   "Le repos associé à la décharge végétative.",
+   "La décharge par l’action ou la parole.",
+   "La classification des facteurs de risque professionnels."
+  ],
+  "rationales": [
+   "L’activation initiale correspond à la phase de charge.",
+   "L’inventaire des ressources intervient dans le modèle transactionnel.",
+   "Cette phase de récupération suit l’expression de l’émotion.",
+   "L’expression constitue le deuxième temps du cycle.",
+   "Cette analyse concerne l’environnement de travail et non le déroulement de l’émotion."
+  ],
+  "explanation": "L’activation initiale correspond à la phase de charge. Cette phase de récupération suit l’expression de l’émotion. L’expression constitue le deuxième temps du cycle."
+ },
+ "gestion_stress_v149_026": {
+  "question": "Quelles manifestations font partie du groupe désigné par le sigle SAFA dans le stress dépassé ?",
+  "choices": [
+   "La restriction du champ d’observation.",
+   "L’agitation incoordonnée.",
+   "La sidération.",
+   "La fatigue chronique.",
+   "La fuite panique et les actions automatiques."
+  ],
+  "rationales": [
+   "L’effet tunnel correspond à une restriction de l’attention distincte des quatre manifestations du sigle.",
+   "Le premier A désigne une activité désorganisée qui entrave la décision.",
+   "Le S correspond à une paralysie de l’action et de la volonté.",
+   "Le F renvoie à la fuite panique, et non à une fatigue prolongée.",
+   "Le F et le dernier A désignent respectivement ces deux réactions de débordement."
+  ],
+  "explanation": "Le premier A désigne une activité désorganisée qui entrave la décision. Le S correspond à une paralysie de l’action et de la volonté. Le F et le dernier A désignent respectivement ces deux réactions de débordement."
+ },
+ "gestion_stress_v149_027": {
+  "question": "Après un événement brutal, une personne reste immobile et silencieuse. Quelles lectures de la situation sont justifiées ?",
+  "choices": [
+   "L’immobilité peut coexister avec une forte tension.",
+   "Cette observation établit une réaction différée.",
+   "Le contexte et la capacité d’agir sont à préciser.",
+   "Le silence traduit un retour à l’équilibre.",
+   "La sidération fait partie des hypothèses possibles."
+  ],
+  "rationales": [
+   "Une réaction de stress dépassé peut prendre la forme d’un arrêt de l’action.",
+   "La scène est observée immédiatement. Un délai devrait être documenté pour parler de réaction différée.",
+   "Ces éléments permettent de mieux décrire le retentissement de l’événement.",
+   "Une absence de parole ne permet pas de conclure à une récupération.",
+   "Une inhibition de l’action est compatible avec cette réaction."
+  ],
+  "explanation": "Une réaction de stress dépassé peut prendre la forme d’un arrêt de l’action. Ces éléments permettent de mieux décrire le retentissement de l’événement. Une inhibition de l’action est compatible avec cette réaction."
+ },
+ "gestion_stress_v149_029": {
+  "question": "Que signifie le qualificatif « différé » appliqué à une réaction de stress ?",
+  "choices": [
+   "Elle peut être ressentie au moment du relâchement.",
+   "Elle implique une exposition répétitive.",
+   "Il faut distinguer le moment de l’événement de celui de la réaction.",
+   "Elle peut émerger après la fin de l’événement.",
+   "Elle correspond à une agitation incoordonnée pendant la menace."
+  ],
+  "rationales": [
+   "La réaction peut s’exprimer quand la pression immédiate diminue.",
+   "La répétition de situations stressantes caractérise plutôt le stress chronique.",
+   "Le décalage temporel constitue la caractéristique recherchée.",
+   "Une manifestation après coup est compatible avec ce type de stress.",
+   "Cette manifestation immédiate évoque un stress dépassé."
+  ],
+  "explanation": "La réaction peut s’exprimer quand la pression immédiate diminue. Le décalage temporel constitue la caractéristique recherchée. Une manifestation après coup est compatible avec ce type de stress."
+ },
+ "gestion_stress_v149_030": {
+  "question": "Une collègue passe sans saluer. Comment éviter d’alimenter un stress à partir de cette observation ?",
+  "choices": [
+   "Retenir son intention de nous éviter comme un fait.",
+   "Envisager plusieurs explications à son comportement.",
+   "Vérifier ce qui s’est passé si la situation le justifie.",
+   "Utiliser sa propre inquiétude pour confirmer un conflit.",
+   "Identifier « elle m’en veut » comme une hypothèse."
+  ],
+  "rationales": [
+   "Le comportement observé ne permet pas de connaître son intention.",
+   "Une autre hypothèse permet de remettre en perspective la première interprétation.",
+   "La clarification peut apporter des faits qui manquaient.",
+   "Une inquiétude indique une émotion vécue, pas l’existence d’un différend.",
+   "Cette phrase attribue un état d’esprit à la collègue sans l’avoir vérifié."
+  ],
+  "explanation": "Une autre hypothèse permet de remettre en perspective la première interprétation. La clarification peut apporter des faits qui manquaient. Cette phrase attribue un état d’esprit à la collègue sans l’avoir vérifié."
+ },
+ "gestion_stress_v149_032": {
+  "question": "Quelles manifestations relèvent du retentissement corporel du stress chronique ?",
+  "choices": [
+   "Des tensions posturales ou troubles musculosquelettiques.",
+   "Des troubles du sommeil.",
+   "Des oublis plus fréquents.",
+   "Une fatigue persistante ou des douleurs.",
+   "Un sentiment de dévalorisation."
+  ],
+  "rationales": [
+   "Le retentissement physiologique peut concerner la posture et l’appareil locomoteur.",
+   "La récupération nocturne peut être perturbée lorsque le stress se prolonge.",
+   "Les oublis décrivent ici le retentissement sur la concentration et le travail.",
+   "Ces deux plaintes font partie des manifestations corporelles décrites.",
+   "Il relève du registre psychologique et de l’humeur."
+  ],
+  "explanation": "Le retentissement physiologique peut concerner la posture et l’appareil locomoteur. La récupération nocturne peut être perturbée lorsque le stress se prolonge. Ces deux plaintes font partie des manifestations corporelles décrites."
+ },
+ "gestion_stress_v149_033": {
+  "question": "Quels signes relèvent des modifications psychiques ou comportementales possibles du stress chronique ?",
+  "choices": [
+   "Des changements de consommation ou d’alimentation.",
+   "L’irritabilité ou la dévalorisation.",
+   "Des douleurs posturales.",
+   "Le retrait ou l’agressivité.",
+   "Une modification du rythme respiratoire."
+  ],
+  "rationales": [
+   "Ces habitudes peuvent se modifier lorsque les contraintes se prolongent.",
+   "Elles concernent respectivement l’humeur et l’appréciation de soi.",
+   "Elles décrivent un retentissement corporel plutôt qu’un comportement.",
+   "Ces changements se manifestent dans la manière d’interagir.",
+   "Il s’agit ici d’une manifestation physiologique."
+  ],
+  "explanation": "Ces habitudes peuvent se modifier lorsque les contraintes se prolongent. Elles concernent respectivement l’humeur et l’appréciation de soi. Ces changements se manifestent dans la manière d’interagir."
+ },
+ "gestion_stress_v149_034": {
+  "question": "Quelles sont les trois dimensions du modèle de l’épuisement professionnel ou burn-out ?",
+  "choices": [
+   "L’intensité de la charge de travail.",
+   "La déshumanisation des relations ou le cynisme.",
+   "La baisse de la concentration.",
+   "La diminution du sentiment d’accomplissement au travail.",
+   "L’épuisement émotionnel."
+  ],
+  "rationales": [
+   "La charge décrit un facteur possible en amont de l’épuisement.",
+   "La mise à distance affective constitue la dimension relationnelle.",
+   "C’est un retentissement possible du stress mais elle ne définit pas l’une des trois dimensions.",
+   "La personne a le sentiment de moins réussir dans son activité.",
+   "Il traduit l’usure des ressources émotionnelles mobilisées au travail."
+  ],
+  "explanation": "La mise à distance affective constitue la dimension relationnelle. La personne a le sentiment de moins réussir dans son activité. Il traduit l’usure des ressources émotionnelles mobilisées au travail."
+ },
+ "gestion_stress_v149_038": {
+  "question": "Quels éléments peuvent caractériser une situation potentiellement traumatisante ou ses suites ?",
+  "choices": [
+   "La répétition quotidienne d’une même tâche comme critère de traumatisme.",
+   "Un sentiment d’effroi ou d’impuissance.",
+   "Une confrontation à la mort ou à une violence intense.",
+   "Des reviviscences ou un évitement ultérieurs.",
+   "Une baisse d’accomplissement professionnel comme critère spécifique."
+  ],
+  "rationales": [
+   "Une contrainte répétitive évoque le stress chronique sans établir un traumatisme.",
+   "Ces réactions peuvent accompagner une confrontation éprouvante.",
+   "Cette exposition peut déborder les capacités habituelles d’adaptation.",
+   "Des souvenirs envahissants et l’évitement de rappels peuvent survenir après coup.",
+   "Cette dimension appartient au modèle de l’épuisement professionnel."
+  ],
+  "explanation": "Ces réactions peuvent accompagner une confrontation éprouvante. Cette exposition peut déborder les capacités habituelles d’adaptation. Des souvenirs envahissants et l’évitement de rappels peuvent survenir après coup."
+ },
+ "gestion_stress_v149_039": {
+  "question": "Pourquoi une fatigue ou une irritabilité isolée ne permet-elle pas de conclure à un épuisement professionnel ?",
+  "choices": [
+   "La fatigue désigne précisément une perte d’accomplissement.",
+   "L’irritabilité mesure le degré de cynisme.",
+   "Le moment du premier signe suffit à préciser son origine.",
+   "Ce signe peut apparaître dans plusieurs situations.",
+   "Il faut aussi examiner la durée et les répercussions."
+  ],
+  "rationales": [
+   "La sensation de fatigue ne renseigne pas directement sur la réussite perçue au travail.",
+   "Une modification de l’humeur et une mise à distance relationnelle sont distinctes.",
+   "Une coïncidence temporelle ne démontre pas que le travail en est la cause.",
+   "Fatigue et irritabilité figurent dans différents tableaux de stress.",
+   "Le contexte et le retentissement apportent des informations absentes du signe isolé."
+  ],
+  "explanation": "Fatigue et irritabilité figurent dans différents tableaux de stress. Le contexte et le retentissement apportent des informations absentes du signe isolé."
+ },
+ "gestion_stress_v149_040": {
+  "question": "Après une situation potentiellement traumatisante, comment interpréter les réactions observées ?",
+  "choices": [
+   "Assimiler un cauchemar lié à l’événement à un évitement.",
+   "Classer le retrait social parmi les reviviscences.",
+   "Rechercher quand les réactions sont apparues.",
+   "Distinguer une réaction différée d’un diagnostic établi.",
+   "Repérer une éventuelle hyperréactivité."
+  ],
+  "rationales": [
+   "Le cauchemar traduit ici une répétition de l’expérience vécue.",
+   "Le retrait décrit une modification de la vie relationnelle, sans répétition nécessaire de la scène.",
+   "Les manifestations peuvent être immédiates ou survenir après un délai.",
+   "Le moment d’apparition ne caractérise pas à lui seul un syndrome.",
+   "Des sursauts face à des stimuli peuvent témoigner de cette réactivité accrue."
+  ],
+  "explanation": "Les manifestations peuvent être immédiates ou survenir après un délai. Le moment d’apparition ne caractérise pas à lui seul un syndrome. Des sursauts face à des stimuli peuvent témoigner de cette réactivité accrue."
+ },
+ "gestion_stress_v149_042": {
+  "question": "Quels axes décrivent la façon personnelle de réagir au stress, à distinguer des contraintes extérieures ?",
+  "choices": [
+   "Le niveau d’activité mentale.",
+   "La sensibilité émotionnelle.",
+   "La rigidité des procédures du service.",
+   "Le degré de reconnaissance par l’encadrement.",
+   "Le tonus et la réactivité."
+  ],
+  "rationales": [
+   "Il peut aller d’une faible mobilisation à une activité mentale intense.",
+   "Elle décrit la manière de ressentir les émotions et sensations.",
+   "Cette contrainte appartient à l’organisation du travail.",
+   "Il caractérise les rapports sociaux dans l’environnement professionnel.",
+   "La facilité à se mobiliser ou à redescendre en tension renseigne sur la réaction individuelle."
+  ],
+  "explanation": "Il peut aller d’une faible mobilisation à une activité mentale intense. Elle décrit la manière de ressentir les émotions et sensations. La facilité à se mobiliser ou à redescendre en tension renseigne sur la réaction individuelle."
+ },
+ "gestion_stress_v149_044": {
+  "question": "À quoi sert une réévaluation personnelle des besoins fondamentaux au moins une fois par mois ?",
+  "choices": [
+   "Envisager des ajustements réalisables.",
+   "Fixer la durée d’un cycle de stress.",
+   "Établir un score diagnostique d’épuisement.",
+   "Prendre régulièrement du recul sur son vécu.",
+   "Identifier des besoins insuffisamment satisfaits."
+  ],
+  "rationales": [
+   "Un besoin repéré peut orienter une modification concrète des habitudes.",
+   "La fréquence du bilan est un repère de prévention, sans valeur de durée biologique.",
+   "Cet exercice de réflexion ne fournit pas de seuil diagnostique.",
+   "Le rythme proposé invite à observer ce qui a changé dans sa situation.",
+   "Les repérer permet de chercher des solutions en lien avec la difficulté."
+  ],
+  "explanation": "Un besoin repéré peut orienter une modification concrète des habitudes. Le rythme proposé invite à observer ce qui a changé dans sa situation. Les repérer permet de chercher des solutions en lien avec la difficulté."
+ },
+ "gestion_stress_v149_045": {
+  "question": "Une étudiante prépare une situation difficile. Quelle action appartient à la gestion primaire du stress ?",
+  "choices": [
+   "Demander un relais pendant l’échange.",
+   "Revenir avec le tuteur sur la scène terminée.",
+   "Réguler sa respiration au moment où la tension monte.",
+   "Analyser les réactions survenues à la fin du poste.",
+   "Identifier les ressources mobilisables avant l’échange."
+  ],
+  "rationales": [
+   "Le relais intervient ici au cours de l’événement, en gestion secondaire.",
+   "La reprise après coup relève du temps tertiaire.",
+   "La régulation pendant la situation se situe au deuxième temps.",
+   "Cette analyse intervient après l’exposition et relève du troisième temps.",
+   "La gestion primaire regroupe les actions préparatoires en amont du stress."
+  ],
+  "explanation": "La gestion primaire regroupe les actions préparatoires en amont du stress."
+ },
+ "gestion_stress_v149_049": {
+  "question": "Après une situation émotionnellement chargée, quelles actions participent à une analyse réflexive ?",
+  "choices": [
+   "Nommer ses réactions et les appuis mobilisés.",
+   "Déduire l’intention de l’interlocuteur de l’émotion ressentie.",
+   "Décrire les faits avant d’examiner leur interprétation.",
+   "Considérer l’issue de l’échange comme une mesure globale de sa valeur.",
+   "Préparer un ajustement pour une prochaine situation."
+  ],
+  "rationales": [
+   "Ce bilan permet d’identifier ce qui a facilité ou gêné l’ajustement.",
+   "Le ressenti personnel ne démontre pas ce que l’autre voulait faire.",
+   "Distinguer les deux permet de faire la part des choses.",
+   "Une conclusion générale sur soi dépasse ce que permet d’établir une situation.",
+   "Transformer l’expérience en piste d’action relie l’analyse à la prévention."
+  ],
+  "explanation": "Ce bilan permet d’identifier ce qui a facilité ou gêné l’ajustement. Distinguer les deux permet de faire la part des choses. Transformer l’expérience en piste d’action relie l’analyse à la prévention."
+ },
+ "gestion_stress_v149_014": {
+  "question": "Quels termes nomment les trois phases du syndrome général d’adaptation décrit par Selye ?",
+  "choices": [
+   "L’évaluation primaire.",
+   "La résistance.",
+   "La décharge expressive.",
+   "L’épuisement.",
+   "L’alarme."
+  ],
+  "rationales": [
+   "Elle appartient au modèle transactionnel et porte sur la signification de la situation.",
+   "Elle suit l’alarme et correspond au maintien de l’adaptation face à la contrainte.",
+   "La décharge par l’expression est un temps du cycle émotionnel.",
+   "Cette phase correspond à la baisse de la résistance lorsque la contrainte se prolonge.",
+   "La première phase traduit la mobilisation immédiate de l’organisme."
+  ],
+  "explanation": "Elle suit l’alarme et correspond au maintien de l’adaptation face à la contrainte. Cette phase correspond à la baisse de la résistance lorsque la contrainte se prolonge. La première phase traduit la mobilisation immédiate de l’organisme."
+ },
+ "gestion_stress_v149_041": {
+  "question": "Avant une séance, chaque participant évalue de 0 à 5 son état physique et son état psychologique. Quelle utilisation est cohérente avec cette grille ?",
+  "choices": [
+   "Distinguer les deux composantes de son ressenti.",
+   "Situer son état au moment de la séance.",
+   "Comparer son propre ressenti à différents moments.",
+   "Interpréter 5 comme le degré maximal d’épuisement.",
+   "Additionner les deux scores pour établir un diagnostic."
+  ],
+  "rationales": [
+   "Les deux colonnes permettent de rapporter des niveaux différents sur chaque axe.",
+   "La graduation traduit la manière dont la personne se sent à cet instant.",
+   "Répéter la cotation permet de relever des variations personnelles.",
+   "Le haut de cette échelle désigne au contraire une très bonne forme.",
+   "La grille décrit deux ressentis et ne définit pas de seuil diagnostique combiné."
+  ],
+  "explanation": "Les deux colonnes permettent de rapporter des niveaux différents sur chaque axe. La graduation traduit la manière dont la personne se sent à cet instant. Répéter la cotation permet de relever des variations personnelles."
+ },
+ "gestion_stress_v149_047": {
+  "question": "Après une situation éprouvante, quels repères de récupération peut-on mobiliser dans la journée ?",
+  "choices": [
+   "Prévoir un espace pour exprimer son ressenti le jour même.",
+   "Interpréter les vingt minutes du sas comme une durée maximale.",
+   "Se ménager un sas d’au moins vingt minutes en cas de saturation.",
+   "Classer le retour sur une situation terminée dans la gestion primaire.",
+   "Choisir une modalité physique ou psychique de récupération."
+  ],
+  "rationales": [
+   "Mettre en mots l’expérience fait partie des moyens de décharge psychique.",
+   "Le repère indiqué pour ce temps de transition est un minimum.",
+   "Un temps de transition est proposé lorsque la tension devient difficile à supporter.",
+   "La gestion primaire intervient avant l’exposition. L’analyse après coup appartient au temps tertiaire.",
+   "Le repos corporel et la mise en mots sont des possibilités complémentaires."
+  ],
+  "explanation": "Le sas de transition de vingt minutes au minimum est un repère de récupération proposé dans ce TD."
+ },
+ "niveaux_organisation_002": {
+  "question": "Quels repères de taille et de composition décrivent le niveau chimique du corps humain ?",
+  "choices": [
+   "Un atome mesure environ 10⁻¹⁵ m.",
+   "Un atome mesure environ 10⁻¹⁰ m.",
+   "La taille du noyau est de l’ordre de 10⁻¹⁰ m.",
+   "Carbone, azote, oxygène et hydrogène représentent environ 96 % de la masse corporelle.",
+   "Calcium, potassium, chlore et sodium représentent environ 96 % de la masse corporelle."
+  ],
+  "rationales": [
+   "Cet ordre de grandeur correspond au noyau de l’atome.",
+   "Cette échelle est celle de l’atome entier, bien supérieure à celle du noyau.",
+   "La valeur indiquée est celle de l’atome. Le noyau est environ cent mille fois plus petit dans ce modèle.",
+   "Ce pourcentage se rapporte à la masse cumulée de ces quatre éléments.",
+   "Ces éléments sont présents mais ne forment pas le groupe majoritaire en masse."
+  ],
+  "explanation": "Cette échelle est celle de l’atome entier, bien supérieure à celle du noyau. Ce pourcentage se rapporte à la masse cumulée de ces quatre éléments."
+ },
+ "niveaux_organisation_003": {
+  "question": "Quelle définition correspond au niveau moléculaire ?",
+  "choices": [
+   "Une substance identifiée par un symbole chimique.",
+   "Une unité structurale et fonctionnelle vivante.",
+   "Un assemblage d’au moins deux atomes liés chimiquement.",
+   "Une association de cellules jouant un rôle homologue.",
+   "Un assemblage de tissus assurant une fonction déterminée."
+  ],
+  "rationales": [
+   "Un symbole comme C ou H identifie un élément chimique.",
+   "Il s’agit de la cellule, constituée de nombreuses molécules organisées.",
+   "La liaison chimique entre les atomes caractérise ici la molécule.",
+   "Des cellules réunies autour d’un même rôle forment un tissu.",
+   "Cette association définit un organe, à un niveau supérieur au niveau moléculaire."
+  ],
+  "explanation": "La liaison chimique entre les atomes caractérise ici la molécule."
+ },
+ "niveaux_organisation_004": {
+  "question": "Que recouvre la notion de métabolisme ?",
+  "choices": [
+   "Les transformations chimiques de molécules en d’autres substances.",
+   "L’ensemble des réactions chimiques nécessaires à la vie.",
+   "Le transport mécanique du sang dans les vaisseaux.",
+   "L’étude de la forme et des rapports des organes.",
+   "Le classement des organes par cavité corporelle."
+  ],
+  "rationales": [
+   "La dégradation et la synthèse modifient les substances de départ.",
+   "Le terme regroupe notamment anabolisme et catabolisme.",
+   "La circulation déplace des substances sans définir leur transformation chimique.",
+   "Cette description des structures relève de l’anatomie.",
+   "Ce classement renseigne sur une localisation anatomique et non sur les réactions chimiques."
+  ],
+  "explanation": "La dégradation et la synthèse modifient les substances de départ. Le terme regroupe notamment anabolisme et catabolisme."
+ },
+ "niveaux_organisation_006": {
+  "question": "Quels ordres de grandeur le modèle pédagogique de Vanessa Petit retient-il pour décrire la diversité cellulaire humaine ?",
+  "choices": [
+   "Environ 30 types cellulaires.",
+   "Environ 10¹⁴ cellules au total.",
+   "Environ 300 types cellulaires.",
+   "Environ 10¹⁰ cellules au total.",
+   "Environ 3 000 types cellulaires."
+  ],
+  "rationales": [
+   "Le modèle en distingue environ dix fois plus.",
+   "Cette estimation concerne le nombre de cellules individuelles dans le modèle présenté.",
+   "Il s’agit du nombre de catégories spécialisées, distinct de l’effectif total.",
+   "Cet ordre de grandeur est inférieur de quatre puissances de dix à la valeur du modèle.",
+   "Cette valeur multiplie par dix le nombre de catégories retenu."
+  ],
+  "explanation": "Cette estimation concerne le nombre de cellules individuelles dans le modèle présenté. Il s’agit du nombre de catégories spécialisées, distinct de l’effectif total."
+ },
+ "niveaux_organisation_007": {
+  "question": "Quels mécanismes expliquent l’augmentation du nombre de cellules et l’apparition de cellules spécialisées à partir d’une cellule initiale ?",
+  "choices": [
+   "La contraction musculaire.",
+   "La propagation d’un influx nerveux.",
+   "La division cellulaire.",
+   "La différenciation cellulaire.",
+   "La sécrétion glandulaire."
+  ],
+  "rationales": [
+   "La contraction produit un mouvement dans un tissu déjà spécialisé.",
+   "La transmission du message est une fonction de cellules spécialisées.",
+   "Elle augmente le nombre de cellules issues de la cellule de départ.",
+   "Elle conduit à la spécialisation des cellules.",
+   "Il s’agit de la production d’une substance par des cellules déjà différenciées."
+  ],
+  "explanation": "Elle augmente le nombre de cellules issues de la cellule de départ. Elle conduit à la spécialisation des cellules."
+ },
+ "niveaux_organisation_008": {
+  "question": "Quelles caractéristiques permettent de reconnaître l’hématopoïèse ?",
+  "choices": [
+   "Elle aboutit à la production de cellules sanguines.",
+   "La moelle osseuse y participe.",
+   "Elle correspond au transport du dioxygène dans les vaisseaux.",
+   "Elle illustre la différenciation cellulaire.",
+   "Elle désigne la réparation d’un vaisseau lésé."
+  ],
+  "rationales": [
+   "La formation des différentes cellules du sang est l’objet de ce processus.",
+   "Elle est le site de production illustré par l’exemple de différenciation cellulaire.",
+   "Le transport est une fonction circulatoire distincte de la fabrication des cellules.",
+   "Les lignées sanguines conduisent à des cellules spécialisées.",
+   "La limitation du saignement renvoie à l’hémostase, terme voisin mais de sens différent."
+  ],
+  "explanation": "La formation des différentes cellules du sang est l’objet de ce processus. Elle est le site de production illustré par l’exemple de différenciation cellulaire. Les lignées sanguines conduisent à des cellules spécialisées."
+ },
+ "niveaux_organisation_010": {
+  "question": "Quelles fonctions associer aux épithéliums de revêtement et glandulaires ?",
+  "choices": [
+   "La transmission de l’influx aux organes.",
+   "La protection des surfaces.",
+   "La sécrétion de substances.",
+   "Le brassage par contraction des parois.",
+   "Le soutien mécanique par le tissu de charpente."
+  ],
+  "rationales": [
+   "Le tissu nerveux assure la transmission de ce message.",
+   "Un épithélium de revêtement forme une barrière comme celle de l’épiderme.",
+   "L’activité de sécrétion caractérise les épithéliums glandulaires.",
+   "Le mouvement est assuré par les cellules musculaires.",
+   "Ce rôle est attribué au tissu conjonctif."
+  ],
+  "explanation": "Un épithélium de revêtement forme une barrière comme celle de l’épiderme. L’activité de sécrétion caractérise les épithéliums glandulaires."
+ },
+ "niveaux_organisation_013": {
+  "question": "Quelles propriétés ou variétés appartiennent au tissu musculaire ?",
+  "choices": [
+   "La capacité de produire un mouvement par contraction.",
+   "Une forme striée squelettique ou cardiaque.",
+   "Une forme lisse.",
+   "Une organisation en neurones et cellules gliales.",
+   "Une division en revêtement et glandes."
+  ],
+  "rationales": [
+   "La contractilité permet aux cellules musculaires de générer un mouvement.",
+   "Le muscle squelettique et le muscle cardiaque sont deux exemples de tissu strié.",
+   "La classification distingue les muscles lisses des muscles striés.",
+   "Ces deux populations sont constitutives du tissu nerveux.",
+   "Cette distinction concerne les épithéliums selon leur fonction."
+  ],
+  "explanation": "La contractilité permet aux cellules musculaires de générer un mouvement. Le muscle squelettique et le muscle cardiaque sont deux exemples de tissu strié. La classification distingue les muscles lisses des muscles striés."
+ },
+ "niveaux_organisation_014": {
+  "question": "Quels critères caractérisent un organe dans la hiérarchie des niveaux d’organisation ?",
+  "choices": [
+   "L’association d’au moins deux types de tissus.",
+   "Un rôle déterminé dans l’organisme.",
+   "La présence d’une lumière centrale comme critère de définition.",
+   "Une forme généralement reconnaissable.",
+   "Un ensemble d’organes travaillant à une même fonction."
+  ],
+  "rationales": [
+   "Plusieurs tissus coopèrent dans la réalisation d’une fonction.",
+   "Les rôles des tissus se combinent pour assurer celui de l’organe.",
+   "Une lumière caractérise un organe creux alors qu’un organe plein en est dépourvu au centre.",
+   "L’organisation des tissus donne habituellement à l’organe une forme identifiable.",
+   "La coopération entre plusieurs organes définit le niveau systémique."
+  ],
+  "explanation": "Plusieurs tissus coopèrent dans la réalisation d’une fonction. Les rôles des tissus se combinent pour assurer celui de l’organe. L’organisation des tissus donne habituellement à l’organe une forme identifiable."
+ },
+ "niveaux_organisation_015": {
+  "question": "Quels couples tissu et fonction sont exacts pour la paroi de l’estomac ?",
+  "choices": [
+   "Tissu nerveux et contrôle des activités gastriques.",
+   "Épithélium et mouvement de brassage.",
+   "Tissu musculaire et brassage du contenu.",
+   "Tissu conjonctif et maintien de la forme.",
+   "Tissu musculaire et sécrétion des sucs gastriques."
+  ],
+  "rationales": [
+   "Le tissu nerveux participe à la commande des activités de l’estomac.",
+   "Le brassage exige une contraction musculaire. L’épithélium assure notamment la sécrétion.",
+   "Les contractions de la paroi mettent le contenu gastrique en mouvement.",
+   "Le conjonctif fournit le soutien structural de la paroi.",
+   "Cette production relève des cellules épithéliales glandulaires."
+  ],
+  "explanation": "Le tissu nerveux participe à la commande des activités de l’estomac. Les contractions de la paroi mettent le contenu gastrique en mouvement. Le conjonctif fournit le soutien structural de la paroi."
+ },
+ "niveaux_organisation_016": {
+  "question": "Quels éléments décrivent un organe creux ?",
+  "choices": [
+   "Un parenchyme prédominant sans grande cavité centrale.",
+   "Une cavité interne appelée lumière.",
+   "Une possibilité de transit ou de stockage dans la cavité.",
+   "L’œsophage et la vessie comme exemples.",
+   "Une lumière constituée par le tissu de soutien."
+  ],
+  "rationales": [
+   "Cette organisation est celle d’un organe plein.",
+   "La lumière est l’espace délimité par la paroi.",
+   "Le contenu peut traverser l’organe ou y être retenu.",
+   "L’un assure le transit et l’autre le stockage dans une cavité.",
+   "Le soutien appartient à la paroi, tandis que la lumière désigne son espace intérieur."
+  ],
+  "explanation": "La lumière est l’espace délimité par la paroi. Le contenu peut traverser l’organe ou y être retenu. L’un assure le transit et l’autre le stockage dans une cavité."
+ },
+ "niveaux_organisation_017": {
+  "question": "Quels organes sont classés parmi les organes pleins ?",
+  "choices": [
+   "Le foie.",
+   "Les reins.",
+   "La rate.",
+   "L’œsophage.",
+   "La vessie."
+  ],
+  "rationales": [
+   "Il est principalement constitué de tissu fonctionnel sans grande lumière centrale.",
+   "Ils sont classés parmi les organes à parenchyme prédominant.",
+   "Son organisation correspond à celle d’un organe plein.",
+   "Sa lumière permet le passage du contenu vers l’estomac.",
+   "Sa cavité de stockage en fait un organe creux."
+  ],
+  "explanation": "Il est principalement constitué de tissu fonctionnel sans grande lumière centrale. Ils sont classés parmi les organes à parenchyme prédominant. Son organisation correspond à celle d’un organe plein."
+ },
+ "niveaux_organisation_018": {
+  "question": "Quelles propositions permettent de définir le parenchyme ?",
+  "choices": [
+   "Il correspond au tissu fonctionnel d’un organe.",
+   "Il correspond à l’espace où circule le contenu d’un organe creux.",
+   "Il désigne une membrane qui tapisse une cavité fermée.",
+   "Il constitue une part prépondérante d’un organe plein.",
+   "Il désigne le revêtement d’une cavité en continuité avec l’extérieur."
+  ],
+  "rationales": [
+   "Le parenchyme participe aux fonctions propres de l’organe.",
+   "Cet espace interne est appelé lumière.",
+   "Ce revêtement est une séreuse.",
+   "Un organe plein est décrit par la prédominance de son tissu fonctionnel.",
+   "Une telle cavité est tapissée par une muqueuse."
+  ],
+  "explanation": "Le parenchyme participe aux fonctions propres de l’organe. Un organe plein est décrit par la prédominance de son tissu fonctionnel."
+ },
+ "niveaux_organisation_023": {
+  "question": "Quels éléments permettent de reconnaître le niveau systémique ?",
+  "choices": [
+   "Le regroupement de cellules de rôle homologue.",
+   "L’assemblage d’atomes liés chimiquement.",
+   "La coopération de plusieurs organes.",
+   "La réalisation d’une fonction commune par ces organes.",
+   "L’association de tissus dans une seule structure anatomique."
+  ],
+  "rationales": [
+   "Cette association correspond au niveau tissulaire.",
+   "Cette description correspond au niveau moléculaire.",
+   "Les rôles des organes se complètent au sein d’un système.",
+   "La fonction partagée explique leur regroupement en système.",
+   "L’association de tissus définit d’abord le niveau de l’organe."
+  ],
+  "explanation": "Les rôles des organes se complètent au sein d’un système. La fonction partagée explique leur regroupement en système."
+ },
+ "niveaux_organisation_024": {
+  "question": "Combien de systèmes compte le classement qui distingue les systèmes osseux et musculaire mais regroupe immunité et réseau lymphatique ?",
+  "choices": [
+   "Neuf.",
+   "Dix.",
+   "Douze.",
+   "Onze.",
+   "Treize."
+  ],
+  "rationales": [
+   "Ce total omet deux des onze ensembles recensés dans le classement.",
+   "La fusion des ensembles osseux et musculaire ferait perdre une unité.",
+   "Compter séparément immunité et réseau lymphatique ajouterait une unité.",
+   "La liste distingue notamment les systèmes osseux et musculaire et conserve un ensemble immunitaire et lymphatique.",
+   "Ce nombre ajoute deux ensembles aux onze catégories retenues."
+  ],
+  "explanation": "La liste distingue notamment les systèmes osseux et musculaire et conserve un ensemble immunitaire et lymphatique."
+ },
+ "niveaux_organisation_026": {
+  "question": "Quelles caractéristiques correspondent au système endocrinien ?",
+  "choices": [
+   "Il comprend des glandes productrices d’hormones.",
+   "La thyroïde en fait partie.",
+   "Il intervient dans la régulation de la croissance.",
+   "Son mode de communication caractéristique est l’influx nerveux.",
+   "Il regroupe le cœur, le sang et les vaisseaux."
+  ],
+  "rationales": [
+   "Les glandes endocrines interviennent par leurs sécrétions hormonales.",
+   "Cette glande est citée comme exemple d’organe producteur d’hormones.",
+   "La croissance fait partie des activités réglées par les hormones.",
+   "Ce signal caractérise le système nerveux plutôt que la communication hormonale.",
+   "Cette composition correspond au système cardiovasculaire."
+  ],
+  "explanation": "Les glandes endocrines interviennent par leurs sécrétions hormonales. Cette glande est citée comme exemple d’organe producteur d’hormones. La croissance fait partie des activités réglées par les hormones."
+ },
+ "niveaux_organisation_027": {
+  "question": "Quelles fonctions sont attribuées au système cardiovasculaire ?",
+  "choices": [
+   "Le transport de dioxygène et de nutriments.",
+   "La production d’hormones par la thyroïde.",
+   "Le transport du dioxyde de carbone et des déchets cellulaires.",
+   "La participation au maintien de l’homéostasie.",
+   "La production d’un influx nerveux par les neurones."
+  ],
+  "rationales": [
+   "Le sang distribue ces substances en circulant dans les vaisseaux.",
+   "La production relève du système endocrinien, même si les hormones circulent ensuite.",
+   "La circulation permet d’acheminer ces produits depuis les tissus.",
+   "Les échanges assurés par la circulation contribuent à l’équilibre interne.",
+   "Cette fonction est assurée par les cellules du système nerveux."
+  ],
+  "explanation": "Le sang distribue ces substances en circulant dans les vaisseaux. La circulation permet d’acheminer ces produits depuis les tissus. Les échanges assurés par la circulation contribuent à l’équilibre interne."
+ },
+ "niveaux_organisation_028": {
+  "question": "Quels éléments appartiennent au système respiratoire ou à ses fonctions ?",
+  "choices": [
+   "Les fosses nasales et le pharynx.",
+   "La trachée et les bronches.",
+   "Le transport des nutriments dans les vaisseaux.",
+   "L’élimination du dioxyde de carbone.",
+   "La sécrétion des sucs gastriques."
+  ],
+  "rationales": [
+   "Ces structures font partie des voies aériennes supérieures.",
+   "Elles appartiennent aux voies aériennes inférieures.",
+   "Cette distribution est une fonction du système cardiovasculaire.",
+   "La respiration permet d’évacuer ce déchet gazeux.",
+   "La sécrétion gastrique appartient au système digestif."
+  ],
+  "explanation": "Ces structures font partie des voies aériennes supérieures. Elles appartiennent aux voies aériennes inférieures. La respiration permet d’évacuer ce déchet gazeux."
+ },
+ "niveaux_organisation_030": {
+  "question": "Quelles questions relèvent de l’anatomie ?",
+  "choices": [
+   "Quelle forme a l’estomac ?",
+   "Où se trouve le cœur ?",
+   "Quel rapport spatial unit la trachée et l’œsophage ?",
+   "Comment le tissu musculaire produit-il un mouvement ?",
+   "Comment les hormones régulent-elles la croissance ?"
+  ],
+  "rationales": [
+   "La forme d’une structure est une donnée anatomique.",
+   "La localisation d’un organe appartient à l’étude des structures.",
+   "Les relations entre structures sont étudiées en anatomie.",
+   "Le mécanisme de contraction est une question de fonctionnement physiologique.",
+   "L’étude d’une régulation relève de la physiologie."
+  ],
+  "explanation": "La forme d’une structure est une donnée anatomique. La localisation d’un organe appartient à l’étude des structures. Les relations entre structures sont étudiées en anatomie."
+ },
+ "niveaux_organisation_031": {
+  "question": "Quels sujets relèvent de la physiologie plutôt que de l’anatomie descriptive ?",
+  "choices": [
+   "Le rôle des contractions dans le brassage gastrique.",
+   "La position du cœur dans le thorax.",
+   "La fonction des glandes endocrines dans la croissance.",
+   "La forme extérieure de la rate.",
+   "La disposition de la trachée par rapport à l’œsophage."
+  ],
+  "rationales": [
+   "La question porte sur la fonction assurée par la contraction.",
+   "Une localisation relève de la description anatomique.",
+   "L’étude du rôle des hormones concerne le fonctionnement de l’organisme.",
+   "La forme constitue une caractéristique anatomique.",
+   "Il s’agit d’un rapport spatial entre deux structures."
+  ],
+  "explanation": "La question porte sur la fonction assurée par la contraction. L’étude du rôle des hormones concerne le fonctionnement de l’organisme."
+ },
+ "niveaux_organisation_035": {
+  "question": "Comment le plan sagittal médian partage-t-il le corps en position anatomique ?",
+  "choices": [
+   "Il sépare une partie droite et une partie gauche.",
+   "Il sépare une partie antérieure et une partie postérieure.",
+   "Il passe au milieu du corps et délimite deux moitiés.",
+   "Il sépare une partie supérieure et une partie inférieure.",
+   "Il est synonyme de plan coronal."
+  ],
+  "rationales": [
+   "Le plan sagittal distingue les deux côtés du corps.",
+   "Cette séparation correspond au plan frontal.",
+   "La précision « médian » impose un passage par le milieu.",
+   "Cette séparation correspond au plan transversal.",
+   "Le terme coronal désigne le plan frontal."
+  ],
+  "explanation": "Le plan sagittal distingue les deux côtés du corps. La précision « médian » impose un passage par le milieu."
+ },
+ "niveaux_organisation_037": {
+  "question": "En position anatomique, quelles correspondances sont correctes pour le tronc ?",
+  "choices": [
+   "Ventral et antérieur désignent la même direction.",
+   "Postérieur signifie vers l’arrière.",
+   "Dorsal signifie vers l’avant.",
+   "Antérieur signifie vers l’avant.",
+   "Supérieur et antérieur sont synonymes."
+  ],
+  "rationales": [
+   "Pour le tronc, la direction ventrale est orientée vers l’avant.",
+   "Le repère postérieur se situe du côté du dos.",
+   "La face dorsale du tronc se situe en arrière.",
+   "Le côté antérieur correspond à la face ventrale du tronc.",
+   "Supérieur indique la direction de la tête, sur un autre axe."
+  ],
+  "explanation": "Pour le tronc, la direction ventrale est orientée vers l’avant. Le repère postérieur se situe du côté du dos. Le côté antérieur correspond à la face ventrale du tronc."
+ },
+ "niveaux_organisation_038": {
+  "question": "Comment appliquer les termes proximal et distal au membre inférieur ?",
+  "choices": [
+   "Le pied est proximal par rapport au genou.",
+   "Proximal indique une position proche de la racine du membre.",
+   "Distal indique une position éloignée de cette racine.",
+   "La hanche sert de repère pour la racine du membre inférieur.",
+   "La cheville est proximale par rapport à la cuisse."
+  ],
+  "rationales": [
+   "Le pied est plus éloigné de la hanche que le genou.",
+   "La comparaison se fait en remontant vers le point d’attache du membre.",
+   "Une structure plus distale se trouve plus loin du point d’attache.",
+   "La distance à la hanche permet d’ordonner cuisse, genou, jambe et pied.",
+   "La cheville est plus éloignée de la hanche que la cuisse."
+  ],
+  "explanation": "La comparaison se fait en remontant vers le point d’attache du membre. Une structure plus distale se trouve plus loin du point d’attache. La distance à la hanche permet d’ordonner cuisse, genou, jambe et pied."
+ },
+ "niveaux_organisation_039": {
+  "question": "En position anatomique, comment décrire le rapport entre la trachée et l’œsophage au niveau du cou ?",
+  "choices": [
+   "L’œsophage est postérieur à la trachée.",
+   "Le rapport décrit concerne l’axe antéropostérieur.",
+   "La trachée est antérieure à l’œsophage.",
+   "Les deux conduits sont disposés côte à côte sur un axe droite-gauche.",
+   "En allant du dos vers l’avant, on rencontre la trachée avant l’œsophage."
+  ],
+  "rationales": [
+   "Il se situe derrière la voie aérienne au niveau considéré.",
+   "L’avant et l’arrière permettent de comparer les deux conduits sur cet axe.",
+   "La voie aérienne est située en avant du conduit digestif.",
+   "Le rapport principal décrit ici les place l’un devant l’autre.",
+   "Depuis l’arrière, le conduit digestif précède la trachée."
+  ],
+  "explanation": "Il se situe derrière la voie aérienne au niveau considéré. L’avant et l’arrière permettent de comparer les deux conduits sur cet axe. La voie aérienne est située en avant du conduit digestif."
+ },
+ "niveaux_organisation_042": {
+  "question": "Quels rapports anatomiques concernent le diaphragme ?",
+  "choices": [
+   "Il constitue la limite entre abdomen et pelvis.",
+   "Il sépare verticalement les poumons droit et gauche.",
+   "Il sépare les cavités thoracique et abdominale.",
+   "Le cœur repose sur lui.",
+   "Il constitue la limite supérieure du thorax."
+  ],
+  "rationales": [
+   "La limite recherchée se situe entre thorax et abdomen.",
+   "La région entre les deux poumons est le médiastin.",
+   "La cavité thoracique est au-dessus de cette séparation et l’abdomen en dessous.",
+   "Le support cardiovasculaire décrit cet appui à la base du thorax.",
+   "Il ferme la partie inférieure de la cavité thoracique."
+  ],
+  "explanation": "La cavité thoracique est au-dessus de cette séparation et l’abdomen en dessous. Le support cardiovasculaire décrit cet appui à la base du thorax."
+ },
+ "niveaux_organisation_043": {
+  "question": "Quels espaces ou régions appartiennent au thorax ?",
+  "choices": [
+   "La cavité péricardique.",
+   "La région épigastrique.",
+   "Les cavités pleurales.",
+   "Le médiastin.",
+   "La région hypogastrique."
+  ],
+  "rationales": [
+   "Le péricarde entoure le cœur dans le thorax.",
+   "L’épigastre occupe le centre de l’étage abdominal supérieur.",
+   "Elles accompagnent les poumons de part et d’autre du thorax.",
+   "Cette région centrale se situe entre les deux poumons.",
+   "L’hypogastre se situe à l’étage inférieur de l’abdomen."
+  ],
+  "explanation": "Le péricarde entoure le cœur dans le thorax. Elles accompagnent les poumons de part et d’autre du thorax. Cette région centrale se situe entre les deux poumons."
+ },
+ "niveaux_organisation_045": {
+  "question": "Dans la division abdomino-pelvienne en neuf régions, quels territoires occupent l’étage supérieur ?",
+  "choices": [
+   "L’épigastre.",
+   "L’hypochondre gauche.",
+   "L’hypogastre.",
+   "L’hypochondre droit.",
+   "La région ombilicale."
+  ],
+  "rationales": [
+   "L’épigastre se situe au centre de l’étage supérieur du point de vue du patient.",
+   "L’hypochondre gauche se situe à gauche de l’étage supérieur du point de vue du patient.",
+   "L’hypogastre se situe au centre de l’étage inférieur du point de vue du patient.",
+   "L’hypochondre droit se situe à droite de l’étage supérieur du point de vue du patient.",
+   "La région ombilicale se situe au centre de l’étage moyen du point de vue du patient."
+  ],
+  "explanation": "L’épigastre se situe au centre de l’étage supérieur du point de vue du patient. L’hypochondre gauche se situe à gauche de l’étage supérieur du point de vue du patient. L’hypochondre droit se situe à droite de l’étage supérieur du point de vue du patient."
+ },
+ "niveaux_organisation_046": {
+  "question": "Dans la division abdomino-pelvienne en neuf régions, quels territoires occupent l’étage moyen ?",
+  "choices": [
+   "La région ombilicale.",
+   "Le flanc droit.",
+   "Le flanc gauche.",
+   "L’épigastre.",
+   "L’hypogastre."
+  ],
+  "rationales": [
+   "La région ombilicale se situe au centre de l’étage moyen du point de vue du patient.",
+   "Le flanc droit se situe à droite de l’étage moyen du point de vue du patient.",
+   "Le flanc gauche se situe à gauche de l’étage moyen du point de vue du patient.",
+   "L’épigastre se situe au centre de l’étage supérieur du point de vue du patient.",
+   "L’hypogastre se situe au centre de l’étage inférieur du point de vue du patient."
+  ],
+  "explanation": "La région ombilicale se situe au centre de l’étage moyen du point de vue du patient. Le flanc droit se situe à droite de l’étage moyen du point de vue du patient. Le flanc gauche se situe à gauche de l’étage moyen du point de vue du patient."
+ },
+ "niveaux_organisation_047": {
+  "question": "Dans la division abdomino-pelvienne en neuf régions, quels territoires occupent l’étage inférieur ?",
+  "choices": [
+   "L’hypochondre gauche.",
+   "L’hypogastre.",
+   "La région iliaque droite.",
+   "La région iliaque gauche.",
+   "Le flanc droit."
+  ],
+  "rationales": [
+   "L’hypochondre gauche se situe à gauche de l’étage supérieur du point de vue du patient.",
+   "L’hypogastre se situe au centre de l’étage inférieur du point de vue du patient.",
+   "La région iliaque droite se situe à droite de l’étage inférieur du point de vue du patient.",
+   "La région iliaque gauche se situe à gauche de l’étage inférieur du point de vue du patient.",
+   "Le flanc droit se situe à droite de l’étage moyen du point de vue du patient."
+  ],
+  "explanation": "L’hypogastre se situe au centre de l’étage inférieur du point de vue du patient. La région iliaque droite se situe à droite de l’étage inférieur du point de vue du patient. La région iliaque gauche se situe à gauche de l’étage inférieur du point de vue du patient."
+ },
+ "niveaux_organisation_048": {
+  "question": "Quelles associations entre un organe et sa projection abdominale principale sont exactes ?",
+  "choices": [
+   "Le foie et l’étage abdominal supérieur.",
+   "Le foie et l’hypochondre gauche.",
+   "Le foie et l’hypochondre droit.",
+   "L’estomac et l’épigastre.",
+   "L’estomac et l’hypogastre."
+  ],
+  "rationales": [
+   "Sa position sous le diaphragme le place dans la partie haute de l’abdomen.",
+   "Le foie se projette principalement du côté droit du patient.",
+   "Il occupe principalement la région supérieure droite sous le diaphragme.",
+   "La projection gastrique décrite correspond à la région centrale de l’étage supérieur.",
+   "L’hypogastre est la région centrale inférieure, à distinguer de l’épigastre."
+  ],
+  "explanation": "Sa position sous le diaphragme le place dans la partie haute de l’abdomen. Il occupe principalement la région supérieure droite sous le diaphragme. La projection gastrique décrite correspond à la région centrale de l’étage supérieur."
+ },
+ "pssm_p01_q007": {
+  "question": "Quels constats portent sur les lycéens dans les résultats EnCLASS 2024 présentés en TD ?",
+  "choices": [
+   "20 % rapportent une tentative de suicide.",
+   "19 % ont reçu un diagnostic de dépression.",
+   "Environ 20 % rapportent des idées suicidaires.",
+   "39 % présentent au moins un des deux indicateurs.",
+   "Environ 19 % présentent un risque important de dépression."
+  ],
+  "rationales": [
+   "Le questionnaire cité porte sur des pensées suicidaires, distinctes du passage à l’acte.",
+   "Un indicateur de risque ne vaut pas confirmation diagnostique.",
+   "Un lycéen sur cinq déclare en avoir déjà eu.",
+   "Une même personne peut appartenir aux deux groupes. Leur recouvrement est inconnu.",
+   "Cette proportion décrit un risque repéré chez les lycéens."
+  ],
+  "explanation": "Un lycéen sur cinq déclare en avoir déjà eu. Cette proportion décrit un risque repéré chez les lycéens."
+ },
+ "pssm_p01_q009": {
+  "question": "Quels éléments décrivent des contraintes du contexte de vie des jeunes adultes, à distinguer des manifestations de souffrance ?",
+  "choices": [
+   "Des troubles du sommeil.",
+   "Des pensées obsédantes.",
+   "Des difficultés financières et des incertitudes sur l’avenir.",
+   "Une baisse de la concentration.",
+   "Un départ du domicile familial associé à un isolement."
+  ],
+  "rationales": [
+   "La modification du sommeil relève du retentissement physique.",
+   "Elles relèvent des changements dans la sphère des pensées.",
+   "Ces contraintes matérielles et ces perspectives peuvent fragiliser la personne.",
+   "Il s’agit d’une manifestation cognitive à repérer.",
+   "La transition résidentielle peut modifier les appuis sociaux disponibles."
+  ],
+  "explanation": "Ces contraintes matérielles et ces perspectives peuvent fragiliser la personne. La transition résidentielle peut modifier les appuis sociaux disponibles."
+ },
+ "pssm_p01_q012": {
+  "question": "Quelles manifestations relèvent du retentissement physique d’une souffrance psychique ?",
+  "choices": [
+   "Des variations de poids et des troubles digestifs.",
+   "Des pensées obsédantes et des troubles de la mémoire.",
+   "Un retrait social et des conflits répétés.",
+   "De la fatigue et des troubles du sommeil.",
+   "Une humeur dépressive et de la méfiance."
+  ],
+  "rationales": [
+   "L’appétit et la digestion peuvent se modifier, avec perte ou prise de poids.",
+   "Ces changements concernent la pensée et les fonctions cognitives.",
+   "Le retentissement décrit est relationnel.",
+   "Ces signes corporels figurent parmi les changements à repérer.",
+   "Ces manifestations concernent le vécu émotionnel et les pensées."
+  ],
+  "explanation": "L’appétit et la digestion peuvent se modifier, avec perte ou prise de poids. Ces signes corporels figurent parmi les changements à repérer."
+ },
+ "pssm_p01_q017": {
+  "question": "Thomas rentre tard, devient irritable, dort mal et boit davantage pour décompresser. Les disputes se multiplient à la maison. Quels éléments doivent alerter ?",
+  "choices": [
+   "Les troubles du sommeil associés à l’irritabilité et aux conflits.",
+   "Un diagnostic de dépendance établi par les retours tardifs.",
+   "L’augmentation de la consommation pour décompresser.",
+   "Un trouble du sommeil identifié comme cause des disputes.",
+   "Un conflit familial identifié comme point de départ des difficultés."
+  ],
+  "rationales": [
+   "Les changements s’accumulent et retentissent sur la vie familiale.",
+   "Une modification des horaires ne caractérise pas une dépendance.",
+   "La comparaison avec ses habitudes montre une évolution préoccupante.",
+   "Les faits sont concomitants sans établir le sens du lien causal.",
+   "Les disputes font partie du tableau, mais rien ne permet de les situer à l’origine du changement."
+  ],
+  "explanation": "Les changements s’accumulent et retentissent sur la vie familiale. La comparaison avec ses habitudes montre une évolution préoccupante."
+ },
+ "pssm_p01_q030": {
+  "question": "Quel est l’objectif immédiat du repérage précoce de la souffrance psychique ?",
+  "choices": [
+   "Déterminer la cause clinique du changement.",
+   "Détecter un changement préoccupant et son retentissement.",
+   "Classer la personne dans une catégorie diagnostique.",
+   "Sélectionner un traitement à partir des symptômes.",
+   "Mesurer la gravité en comptant les manifestations."
+  ],
+  "rationales": [
+   "Le repérage identifie des signes avant que leur origine soit établie.",
+   "La durée, l’accumulation et les répercussions guident l’attention.",
+   "Un même signe peut se rencontrer dans plusieurs situations.",
+   "Le recueil des signes ne constitue pas une décision thérapeutique.",
+   "Le nombre doit être rapproché de la durée et des conséquences sur la vie quotidienne."
+  ],
+  "explanation": "La durée, l’accumulation et les répercussions guident l’attention."
+ },
+ "pssm_p01_q036": {
+  "question": "Dans le repérage d’un changement de comportement, que désigne l’apathie ?",
+  "choices": [
+   "Une méfiance envers les intentions d’autrui.",
+   "Une difficulté à maintenir l’attention.",
+   "Une perception inhabituelle de certains sons.",
+   "Une réaction émotionnelle particulièrement intense.",
+   "Une diminution de l’initiative et de la participation."
+  ],
+  "rationales": [
+   "La méfiance concerne la manière d’interpréter les relations avec les autres.",
+   "Ce signe concerne la concentration plutôt que l’élan à agir.",
+   "L’expérience décrite relève du registre perceptif.",
+   "Une sensibilité accrue diffère d’une diminution de l’engagement.",
+   "Une baisse de motivation peut se traduire par une passivité inhabituelle."
+  ],
+  "explanation": "Une baisse de motivation peut se traduire par une passivité inhabituelle."
+ },
+ "pssm_p01_q050": {
+  "question": "Une étudiante reçoit du soutien, conserve une activité plaisante mais présente une souffrance persistante. Quelles propositions interprètent correctement les facteurs protecteurs ?",
+  "choices": [
+   "Le soutien reçu permet de classer la souffrance comme passagère.",
+   "Le soutien constitue une ressource à prendre en compte.",
+   "Une activité appréciée peut coexister avec une souffrance.",
+   "La durée et le retentissement restent à explorer.",
+   "Le maintien d’un loisir établit que les études sont préservées."
+  ],
+  "rationales": [
+   "La durée s’apprécie sur l’évolution du vécu, indépendamment de la présence d’aide.",
+   "L’entourage peut aider la personne à traverser une difficulté.",
+   "Le maintien d’un intérêt ne renseigne pas sur tous les aspects de la vie.",
+   "La persistance est un signal même lorsque des appuis existent.",
+   "L’activité de loisir et la vie étudiante sont deux domaines différents."
+  ],
+  "explanation": "L’entourage peut aider la personne à traverser une difficulté. Le maintien d’un intérêt ne renseigne pas sur tous les aspects de la vie. La persistance est un signal même lorsque des appuis existent."
+ },
+ "fievre_palu_20261027_003": {
+  "question": "Une personne présente une fièvre après un voyage tropical. Quels éléments orientent l’évaluation initiale ?",
+  "choices": [
+   "Rechercher des signes de gravité.",
+   "Identifier les symptômes associés.",
+   "Limiter les hypothèses aux maladies tropicales de la destination.",
+   "Préciser les expositions et la chronologie du séjour.",
+   "Utiliser la durée du séjour comme durée d’incubation."
+  ],
+  "rationales": [
+   "Une atteinte neurologique peut orienter vers une forme grave qui impose une évaluation urgente.",
+   "Un ictère ou une diarrhée ne conduisent pas aux mêmes hypothèses.",
+   "Des infections courantes comme la grippe restent possibles au retour.",
+   "Les activités et les dates permettent de rapprocher les symptômes des risques encourus.",
+   "Le délai d’incubation part de l’exposition et non de la date d’arrivée."
+  ],
+  "explanation": "Une atteinte neurologique peut orienter vers une forme grave qui impose une évaluation urgente. Un ictère ou une diarrhée ne conduisent pas aux mêmes hypothèses. Les activités et les dates permettent de rapprocher les symptômes des risques encourus."
+ },
+ "fievre_palu_20261027_010": {
+  "question": "Après un séjour tropical, une personne présente un ictère et de la fièvre. Quelles hypothèses figurent parmi les causes associées à ce tableau ?",
+  "choices": [
+   "Un paludisme grave.",
+   "Une hépatite virale.",
+   "Une leptospirose.",
+   "Une shigellose comme cause typique de l’ictère.",
+   "Une grippe comme explication typique de la jaunisse."
+  ],
+  "rationales": [
+   "L’ictère fait partie des manifestations possibles d’une forme grave.",
+   "Une atteinte hépatique virale peut associer jaunisse et fièvre.",
+   "L’association fièvre et ictère fait rechercher une exposition compatible avec cette hypothèse.",
+   "Le tableau d’orientation rattache la shigellose au syndrome diarrhéique.",
+   "La grippe peut expliquer une fièvre de retour mais l’ictère oriente vers d’autres causes."
+  ],
+  "explanation": "L’ictère fait partie des manifestations possibles d’une forme grave. Une atteinte hépatique virale peut associer jaunisse et fièvre. L’association fièvre et ictère fait rechercher une exposition compatible avec cette hypothèse."
+ },
+ "fievre_palu_20261027_030": {
+  "question": "Un paludisme est confirmé chez un adulte qui présente des convulsions. Quelles interprétations sont justifiées ?",
+  "choices": [
+   "Les convulsions représentent un signe neurologique de gravité.",
+   "L’orientation doit tenir compte de l’urgence neurologique.",
+   "La recherche d’autres défaillances reste pertinente.",
+   "La présence de convulsions reste compatible avec un accès classé simple.",
+   "La gravité se juge sur la périodicité des pics fébriles."
+  ],
+  "rationales": [
+   "Elles figurent dans les critères de gravité du paludisme.",
+   "L’apparition d’une atteinte neurologique modifie le niveau de surveillance nécessaire.",
+   "Une atteinte respiratoire ou rénale peut accompagner les manifestations neurologiques.",
+   "Les convulsions orientent vers une atteinte neurologique grave.",
+   "La présence de convulsions est un critère indépendant du rythme de la fièvre."
+  ],
+  "explanation": "Elles figurent dans les critères de gravité du paludisme. L’apparition d’une atteinte neurologique modifie le niveau de surveillance nécessaire. Une atteinte respiratoire ou rénale peut accompagner les manifestations neurologiques."
+ },
+ "fievre_palu_20261027_038": {
+  "question": "Une personne fébrile revient d’une zone impaludée après avoir pris une chimioprophylaxie. Quels renseignements ou constats restent pertinents ?",
+  "choices": [
+   "Documenter le séjour et la prévention prise.",
+   "Garder le paludisme parmi les hypothèses.",
+   "Rechercher une atteinte neurologique ou respiratoire.",
+   "Assimiler la prise préventive à un traitement curatif déjà réalisé.",
+   "Dater une éventuelle exposition du jour de l’arrêt de la prévention."
+  ],
+  "rationales": [
+   "L’itinéraire et la prophylaxie font partie de l’histoire du voyage.",
+   "La prise préventive réduit le risque sans constituer un résultat diagnostique.",
+   "Ces signes peuvent faire suspecter une forme grave.",
+   "Prévenir l’infection et traiter un accès déclaré correspondent à deux objectifs distincts.",
+   "Les circonstances du séjour permettent de situer l’exposition éventuelle."
+  ],
+  "explanation": "L’itinéraire et la prophylaxie font partie de l’histoire du voyage. La prise préventive réduit le risque sans constituer un résultat diagnostique. Ces signes peuvent faire suspecter une forme grave."
+ },
+ "vih_b13_20261027_004": {
+  "question": "Comment distinguer une infection par le virus de l’immunodéficience humaine (VIH) du stade sida ?",
+  "choices": [
+   "La découverte d’une sérologie positive établit le stade sida.",
+   "Une personne vivant avec le VIH peut ne pas être au stade sida.",
+   "Le sida correspond à un stade avancé de l’infection.",
+   "Une infection opportuniste chez une personne transplantée suffit à établir un sida.",
+   "Une infection opportuniste peut révéler le stade sida."
+  ],
+  "rationales": [
+   "Le diagnostic de l’infection et l’évaluation de son stade sont deux démarches distinctes.",
+   "L’infection peut être diagnostiquée avant que les défenses ne soient profondément altérées.",
+   "Le syndrome d’immunodéficience acquise traduit une atteinte importante des défenses.",
+   "La transplantation peut s’accompagner d’une immunodépression sans infection par le VIH.",
+   "Certaines manifestations surviennent lorsque les défenses deviennent insuffisantes chez une personne infectée."
+  ],
+  "explanation": "L’infection peut être diagnostiquée avant que les défenses ne soient profondément altérées. Le syndrome d’immunodéficience acquise traduit une atteinte importante des défenses. Certaines manifestations surviennent lorsque les défenses deviennent insuffisantes chez une personne infectée."
+ },
+ "vih_b13_20261027_007": {
+  "question": "Une personne traitée pour le VIH a une charge virale durablement indétectable. Quelles conclusions peut-on retenir ?",
+  "choices": [
+   "Ce résultat démontre l’élimination du virus de l’organisme.",
+   "Le maintien du traitement participe au contrôle viral.",
+   "Une remontée des lymphocytes T CD4 est possible.",
+   "Le nombre de CD4 peut être déduit du résultat de charge virale.",
+   "Le contrôle durable améliore le pronostic."
+  ],
+  "rationales": [
+   "Une réplication contrôlée est différente d’une éradication du virus.",
+   "Le résultat témoigne de l’efficacité du traitement en cours.",
+   "La diminution de la réplication virale favorise la restauration immunitaire.",
+   "La charge virale et les CD4 mesurent deux dimensions différentes du suivi.",
+   "La préservation des défenses réduit le risque de complications opportunistes."
+  ],
+  "explanation": "Le résultat témoigne de l’efficacité du traitement en cours. La diminution de la réplication virale favorise la restauration immunitaire. La préservation des défenses réduit le risque de complications opportunistes."
+ },
+ "vih_b13_20261027_010": {
+  "question": "Une personne immunodéprimée sans infection VIH présente une pneumocystose. Quels raisonnements sont justes ?",
+  "choices": [
+   "Une infection opportuniste peut survenir sans VIH.",
+   "La pneumocystose permet de conclure au stade sida.",
+   "La cause de l’immunodépression doit être prise en compte.",
+   "La pneumocystose identifie le VIH comme agent de la pneumonie.",
+   "Le diagnostic de pneumocystose ne détermine pas le statut VIH."
+  ],
+  "rationales": [
+   "Différentes causes d’immunodépression peuvent favoriser la pneumocystose.",
+   "Cette qualification suppose que le contexte d’infection par le VIH soit établi.",
+   "Le même tableau peut survenir notamment après une transplantation.",
+   "L’infection opportuniste et la cause du déficit immunitaire sont à distinguer.",
+   "Ce statut requiert une évaluation distincte de celle de l’infection pulmonaire."
+  ],
+  "explanation": "Différentes causes d’immunodépression peuvent favoriser la pneumocystose. Le même tableau peut survenir notamment après une transplantation. Ce statut requiert une évaluation distincte de celle de l’infection pulmonaire."
+ },
+ "vih_b13_20261027_018": {
+  "question": "Comment interpréter des données épidémiologiques sur le VIH recueillies à différentes dates ?",
+  "choices": [
+   "Associer chaque estimation à son année de référence.",
+   "Utiliser l’année de présentation comme année de mesure.",
+   "Distinguer persistance de l’épidémie et efficacité des traitements.",
+   "Comparer directement le nombre de diagnostics et celui des nouvelles infections.",
+   "Appliquer une fréquence de groupe au diagnostic d’un individu."
+  ],
+  "rationales": [
+   "Les estimations décrivent une population pendant une période déterminée.",
+   "Une présentation peut reprendre des résultats recueillis plusieurs années auparavant.",
+   "Une amélioration du pronostic individuel peut coexister avec de nouvelles infections.",
+   "Un diagnostic peut révéler une infection acquise auparavant.",
+   "Une estimation collective ne détermine pas le statut sérologique d’une personne."
+  ],
+  "explanation": "Les estimations décrivent une population pendant une période déterminée. Une amélioration du pronostic individuel peut coexister avec de nouvelles infections."
+ },
+ "vih_b13_20261027_021": {
+  "question": "Chez une personne vivant avec le VIH qui présente une infection opportuniste, quels sont les deux objectifs thérapeutiques complémentaires ?",
+  "choices": [
+   "Traiter l’infection opportuniste identifiée.",
+   "Contrôler la réplication du VIH.",
+   "Substituer une prophylaxie au traitement de l’infection déclarée.",
+   "Utiliser le dosage des CD4 comme traitement de l’immunodépression.",
+   "Considérer le traitement de la complication comme un traitement du VIH."
+  ],
+  "rationales": [
+   "Cette infection constitue une complication qui demande une prise en charge spécifique.",
+   "Le traitement antirétroviral vise la cause du déficit immunitaire lié au VIH.",
+   "La prévention d’une infection et le traitement d’une maladie présente sont distincts.",
+   "Ce dosage sert à suivre les défenses et ne constitue pas un traitement.",
+   "Les deux traitements n’ont pas la même cible."
+  ],
+  "explanation": "Cette infection constitue une complication qui demande une prise en charge spécifique. Le traitement antirétroviral vise la cause du déficit immunitaire lié au VIH."
+ },
+ "vih_b13_20261027_034": {
+  "question": "Pourquoi rechercher d’autres infections sexuellement transmissibles (IST) chez une personne vivant avec le VIH ?",
+  "choices": [
+   "Plusieurs infections peuvent coexister.",
+   "La recherche peut porter sur la syphilis ou une infection à gonocoque.",
+   "Une charge virale VIH indétectable écarte les infections associées.",
+   "Le dépistage complète la démarche de prévention.",
+   "Une sérologie VIH renseigne sur la présence de Chlamydia."
+  ],
+  "rationales": [
+   "Une même exposition peut concerner plusieurs agents infectieux.",
+   "Ces IST font partie des infections à envisager selon l’exposition.",
+   "La mesure concerne le VIH et non les autres IST.",
+   "Identifier une infection associée permet de proposer une prise en charge adaptée.",
+   "Le résultat du dépistage du VIH ne détermine pas le statut pour cette autre infection."
+  ],
+  "explanation": "Une même exposition peut concerner plusieurs agents infectieux. Ces IST font partie des infections à envisager selon l’exposition. Identifier une infection associée permet de proposer une prise en charge adaptée."
+ },
+ "vih_b13_20261027_043": {
+  "question": "Comment distinguer la prophylaxie pré-exposition (PrEP) du traitement post-exposition (TPE) au VIH ?",
+  "choices": [
+   "La PrEP anticipe une exposition potentielle.",
+   "Le TPE se discute après une exposition à risque.",
+   "Le délai depuis le contact intervient surtout pour la PrEP.",
+   "La PrEP traite une infection par le VIH déjà diagnostiquée.",
+   "Le TPE est prévu pour anticiper des expositions futures répétées."
+  ],
+  "rationales": [
+   "Elle s’inscrit dans une stratégie préventive mise en place en amont du risque.",
+   "La démarche part d’un événement déjà survenu et de son évaluation.",
+   "L’urgence liée au temps écoulé après un contact concerne le TPE.",
+   "Sa finalité est la prévention de l’acquisition du virus.",
+   "Ce besoin de protection en amont relève d’une discussion sur la PrEP."
+  ],
+  "explanation": "Elle s’inscrit dans une stratégie préventive mise en place en amont du risque. La démarche part d’un événement déjà survenu et de son évaluation."
+ },
+ "vih_b13_20261027_048": {
+  "question": "Que faut-il prendre en compte pour évaluer une exposition potentielle au VIH ?",
+  "choices": [
+   "Distinguer une piqûre d’un contact sur peau intacte.",
+   "Assimiler un contact avec une aiguille abandonnée à une piqûre avec une source connue.",
+   "Tenir compte d’une suppression virale durable documentée lors d’une exposition sexuelle.",
+   "Préciser le type de contact, son délai et les données sur la source.",
+   "Utiliser la sérologie de la source comme unique critère de décision."
+  ],
+  "rationales": [
+   "La présence ou non d’une effraction modifie l’exposition.",
+   "Les circonstances du contact et les informations sur la source sont différentes.",
+   "Le contrôle durable de la charge virale intervient dans l’évaluation du risque sexuel.",
+   "Ces éléments sont complémentaires pour évaluer une indication de traitement post-exposition.",
+   "Le contexte du contact et le contrôle virologique éventuel doivent aussi être pris en compte."
+  ],
+  "explanation": "La présence ou non d’une effraction modifie l’exposition. Le contrôle durable de la charge virale intervient dans l’évaluation du risque sexuel. Ces éléments sont complémentaires pour évaluer une indication de traitement post-exposition."
+ },
+ "infections_urinaires_b1_014": {
+  "question": "Une personne âgée présente une confusion récente et une bactériurie. Que peut-on en conclure sur l’origine urinaire des troubles ?",
+  "choices": [
+   "La bactériurie permet de retenir une cystite symptomatique.",
+   "Il faut préciser si des brûlures mictionnelles sont apparues.",
+   "La cause de la confusion reste à déterminer.",
+   "La confusion permet de localiser l’infection au rein.",
+   "La température et la présence de douleurs lombaires sont à rechercher."
+  ],
+  "rationales": [
+   "Des bactéries peuvent être présentes en dehors d’une infection symptomatique.",
+   "Ce signe local apporte un argument clinique distinct du résultat urinaire.",
+   "La coexistence des deux observations n’établit pas de lien causal.",
+   "Elle ne renseigne pas sur le siège de l’atteinte urinaire.",
+   "Leur association oriente vers une atteinte du haut appareil urinaire."
+  ],
+  "explanation": "Ce signe local apporte un argument clinique distinct du résultat urinaire. La coexistence des deux observations n’établit pas de lien causal. Leur association oriente vers une atteinte du haut appareil urinaire."
+ },
+ "infections_urinaires_b1_027": {
+  "question": "Une personne signale une modification de l’odeur des urines. Quels éléments permettent d’interpréter cette observation ?",
+  "choices": [
+   "Elle oriente vers une localisation rénale plutôt que vésicale.",
+   "Elle ne suffit pas à caractériser une infection symptomatique.",
+   "La recherche de brûlures et de mictions fréquentes est pertinente.",
+   "Elle permet de distinguer infection et colonisation en cas de bactériurie.",
+   "Elle a la même valeur d’orientation qu’une fièvre avec frissons et lombalgie."
+  ],
+  "rationales": [
+   "La localisation haute s’évoque notamment devant une douleur lombaire fébrile.",
+   "Une modification de l’odeur ne décrit ni trouble mictionnel ni signe général.",
+   "Ces deux symptômes orientent vers une atteinte vésicale.",
+   "C’est la confrontation aux manifestations cliniques qui permet cette distinction.",
+   "Cette association de signes généraux et locaux est évocatrice de pyélonéphrite."
+  ],
+  "explanation": "Une modification de l’odeur ne décrit ni trouble mictionnel ni signe général. Ces deux symptômes orientent vers une atteinte vésicale."
+ },
+ "v820_micro_025": {
+  "question": "Une radiographie du genou montre un liseré calcique dans le cartilage. Quelles interprétations sont compatibles avec une chondrocalcinose ?",
+  "choices": [
+   "Le dépôt caractéristique est constitué d’urate de sodium.",
+   "L’image permet de dater le début de la poussée douloureuse.",
+   "Le siège cartilagineux du liseré est évocateur.",
+   "La radiographie apporte un argument en faveur d’un dépôt calcique.",
+   "Le liseré correspond à une perte de densité de l’os sous-jacent."
+  ],
+  "rationales": [
+   "L’urate correspond au mécanisme de la goutte.",
+   "La radiographie montre un dépôt et ne renseigne pas sur la date des symptômes.",
+   "Le cartilage est un site de dépôt des cristaux de pyrophosphate de calcium.",
+   "La calcification visible fournit un indice morphologique au diagnostic.",
+   "L’anomalie décrite concerne une calcification cartilagineuse, distincte d’une déminéralisation osseuse."
+  ],
+  "explanation": "Le cartilage est un site de dépôt des cristaux de pyrophosphate de calcium. La calcification visible fournit un indice morphologique au diagnostic."
+ },
+ "pulm_bact_015": {
+  "question": "Pour un nourrisson né en 2019, quel schéma général de vaccination contre les infections invasives à pneumocoque était prévu en France ?",
+  "choices": [
+   "Deux doses à 2 et 4 mois.",
+   "Trois doses à 2, 4 et 11 mois.",
+   "Une vaccination obligatoire pour cette cohorte.",
+   "Trois doses à 2, 4 et 6 mois.",
+   "Une indication liée à la présence de facteurs de risque individuels."
+  ],
+  "rationales": [
+   "Ces deux injections constituent le début du schéma auquel s’ajoute celle du onzième mois.",
+   "Il s’agit des trois âges indiqués pour cette cohorte de nourrissons.",
+   "L’obligation concerne les nourrissons nés à partir du 1er janvier 2018.",
+   "La troisième injection est située à 11 mois, au-delà du premier semestre.",
+   "Le calendrier général vise la cohorte de naissance indépendamment de ce critère."
+  ],
+  "explanation": "Il s’agit des trois âges indiqués pour cette cohorte de nourrissons. L’obligation concerne les nourrissons nés à partir du 1er janvier 2018."
+ },
+ "ist_hors_vih_056": {
+  "question": "Dans la stratégie française de dépistage du cancer du col de l’utérus présentée pour 2025, quel changement intervient à 30 ans en population générale ?",
+  "choices": [
+   "Le dépistage primaire recherche le papillomavirus humain (HPV).",
+   "Le dépistage commence avec le premier test HPV à 30 ans.",
+   "La cytologie reste le test primaire avant une éventuelle recherche du virus.",
+   "Le critère d’âge intervient dans le choix du premier examen.",
+   "Le test HPV prend la place de la cytologie en première intention."
+  ],
+  "rationales": [
+   "Le test de première intention cible le virus à partir de cet âge.",
+   "La stratégie comporte déjà une phase de dépistage cytologique dès 25 ans.",
+   "Cette proposition conserve la priorité donnée à la cytologie avant 30 ans.",
+   "La période de 25 à 29 ans et celle débutant à 30 ans ont des tests primaires différents.",
+   "Le remplacement concerne le dépistage primaire et ne préjuge pas des examens de suivi."
+  ],
+  "explanation": "Le test de première intention cible le virus à partir de cet âge. La période de 25 à 29 ans et celle débutant à 30 ans ont des tests primaires différents. Le remplacement concerne le dépistage primaire et ne préjuge pas des examens de suivi."
+ },
+ "plaies_p1_032": {
+  "question": "Pour une plaie du pied diabétique, quel délai maximal théorique est indiqué pour l’avis spécialisé, indépendamment des situations imposant une évaluation plus précoce ?",
+  "choices": [
+   "Dans les 12 heures.",
+   "Dans les 24 heures.",
+   "Dans les 48 heures.",
+   "Dans les 72 heures.",
+   "Dans les 96 heures."
+  ],
+  "rationales": [
+   "Ce délai plus court ne correspond pas à la limite théorique demandée.",
+   "Une surveillance quotidienne et le délai maximal pour l’avis spécialisé sont deux repères distincts.",
+   "L’avis doit notamment permettre d’évaluer une neuropathie ou une artériopathie associée.",
+   "Trois jours dépassent le délai de deux jours retenu pour cette évaluation.",
+   "Attendre quatre jours excéderait le délai prévu compte tenu des risques infectieux et fonctionnels."
+  ],
+  "explanation": "L’avis doit notamment permettre d’évaluer une neuropathie ou une artériopathie associée."
+ },
+ "plaies_p1_041": {
+  "question": "Quelles caractéristiques décrivent le tulle gras vaseliné et son adaptation à une plaie ?",
+  "choices": [
+   "Le tulle recouvre une marge de peau saine pour maintenir les berges humides.",
+   "La trame assure l’absorption des exsudats abondants.",
+   "La compresse comporte de larges mailles imprégnées de vaseline.",
+   "Le dessèchement de la compresse facilite son retrait.",
+   "La découpe épouse les dimensions de la plaie."
+  ],
+  "rationales": [
+   "Un débordement favorise la macération de la peau périphérique.",
+   "Les mailles servent à retenir la vaseline et à maintenir une interface humide.",
+   "La trame constitue le support de la substance grasse.",
+   "Un tulle sec risque au contraire de rendre le retrait douloureux.",
+   "L’ajustement limite l’exposition des berges à l’humidité."
+  ],
+  "explanation": "La trame constitue le support de la substance grasse. L’ajustement limite l’exposition des berges à l’humidité."
+ },
+ "stoma_p01_026": {
+  "question": "Lors de la pose d’un support adhésif de stomie, quels gestes favorisent l’adhérence ?",
+  "choices": [
+   "Appliquer le support sans le mettre en tension.",
+   "Lisser de la périphérie vers la stomie.",
+   "Lisser du centre vers les bords pendant quelques minutes.",
+   "Étirer la périphérie avant de la mettre en contact avec la peau.",
+   "Terminer la pose dès le premier contact de l’adhésif avec la peau."
+  ],
+  "rationales": [
+   "La pose se fait sans étirement de l’adhésif.",
+   "Le mouvement préconisé part du centre et se dirige vers les bords.",
+   "Cette pression progressive avec les doigts favorise l’adhérence du support.",
+   "La consigne de pose sans traction vaut aussi pour les bords.",
+   "L’application initiale est suivie d’un temps de lissage."
+  ],
+  "explanation": "La pose se fait sans étirement de l’adhésif. Cette pression progressive avec les doigts favorise l’adhérence du support."
+ },
+ "stoma_p01_027": {
+  "question": "Pour un appareillage de stomie en deux pièces, quels rythmes de changement sont proposés en l’absence de fuite, à adapter aux besoins de la personne ?",
+  "choices": [
+   "Un support adhésif neuf chaque jour.",
+   "Trois changements du support par semaine.",
+   "Un changement de poche par jour.",
+   "Trois changements de poche par semaine.",
+   "Un changement du support par semaine."
+  ],
+  "rationales": [
+   "Le rythme quotidien correspond à la poche, les deux éléments ont des fréquences distinctes.",
+   "Ce rythme permet de conserver le support entre certains changements de poche.",
+   "La poche est renouvelée quotidiennement, même si le support reste en place.",
+   "Cette fréquence est celle du support du dispositif en deux pièces.",
+   "Un renouvellement hebdomadaire est moins fréquent que les trois prévus."
+  ],
+  "explanation": "Ce rythme permet de conserver le support entre certains changements de poche. La poche est renouvelée quotidiennement, même si le support reste en place."
+ },
+ "cellules_064": {
+  "question": "Quelles propriétés caractérisent le potentiel d’action d’un neurone ?",
+  "choices": [
+   "Le potentiel de membrane s’écarte rapidement de sa valeur de repos.",
+   "Une stimulation suffisante permet son déclenchement.",
+   "Des mouvements ioniques transmembranaires interviennent.",
+   "La repolarisation précède la dépolarisation initiale.",
+   "Un stimulus sous le seuil déclenche un potentiel d’action de faible amplitude."
+  ],
+  "rationales": [
+   "Une dépolarisation amorce la variation transitoire du potentiel.",
+   "La réponse obéit à la loi du tout ou rien lorsque le seuil est atteint.",
+   "Les échanges d’ions modifient la différence de potentiel entre les faces de la membrane.",
+   "La repolarisation suit la première variation et ramène le potentiel vers le repos.",
+   "Une stimulation insuffisante ne déclenche pas de potentiel d’action, même réduit."
+  ],
+  "explanation": "Une dépolarisation amorce la variation transitoire du potentiel. La réponse obéit à la loi du tout ou rien lorsque le seuil est atteint. Les échanges d’ions modifient la différence de potentiel entre les faces de la membrane."
+ },
+ "genetique_002": {
+  "question": "Comment décrire deux versions différentes d’un même gène portées par une paire de chromosomes homologues ?",
+  "choices": [
+   "Le locus indique la position du gène sur le chromosome.",
+   "Chaque différence de séquence définit un nouveau locus.",
+   "La présence de deux versions différentes définit l’homozygotie.",
+   "Les deux versions sont deux allèles du gène.",
+   "Les deux versions occupent des positions différentes sur les homologues."
+  ],
+  "rationales": [
+   "Il désigne une adresse chromosomique qui permet de situer la séquence.",
+   "La séquence peut varier sans changer d’emplacement sur les homologues.",
+   "L’homozygotie correspond à deux allèles identiques au locus étudié.",
+   "Le terme allèle désigne une variante du même gène.",
+   "Elles se trouvent au même locus sur les deux chromosomes de la paire."
+  ],
+  "explanation": "Il désigne une adresse chromosomique qui permet de situer la séquence. Le terme allèle désigne une variante du même gène."
+ },
+ "droits_patients_p01_q012": {
+  "question": "Quelle démarche intègre le suivi de la souffrance d’un patient qui ne peut plus communiquer verbalement ?",
+  "choices": [
+   "Anticiper, évaluer avec un outil adapté, agir puis réévaluer et tracer.",
+   "Privilégier une autoévaluation chiffrée, puis reconduire la dernière note connue.",
+   "Évaluer avant le soin puis utiliser la dose administrée comme mesure du résultat.",
+   "Consigner le soin réalisé et déduire le soulagement du silence du patient.",
+   "Recueillir le ressenti des proches et le reporter comme autoévaluation du patient."
+  ],
+  "rationales": [
+   "La comparaison des évaluations permet de suivre le soulagement obtenu et d’en garder une trace.",
+   "Une hétéroévaluation adaptée permet d’apprécier l’état actuel en l’absence de réponse exploitable.",
+   "La dose renseigne sur le moyen employé, sans mesurer le bénéfice obtenu.",
+   "L’absence de plainte verbale est peu informative chez une personne qui ne communique plus.",
+   "Le témoignage de l’entourage se distingue d’une appréciation formulée par la personne elle-même."
+  ],
+  "explanation": "La comparaison des évaluations permet de suivre le soulagement obtenu et d’en garder une trace."
+ },
+ "droits_patients_p01_q017": {
+  "question": "Un adulte est hors d’état d’exprimer sa volonté. Hors urgence, un arrêt de traitement pour obstination déraisonnable est envisagé. Quels repères s’appliquent ?",
+  "choices": [
+   "En l’absence de directives, solliciter d’abord le témoignage de la personne de confiance.",
+   "Confier la décision d’arrêt au proche qui connaît le mieux le patient.",
+   "Organiser une procédure collégiale et inscrire la décision motivée au dossier.",
+   "Départager les témoignages en comptant les avis favorables à l’arrêt.",
+   "Rechercher d’abord d’éventuelles directives anticipées."
+  ],
+  "rationales": [
+   "Son témoignage sur les souhaits du patient prime celui des autres proches.",
+   "Les proches témoignent de sa volonté, la responsabilité de la décision demeure médicale.",
+   "La concertation précède une décision dont les motifs doivent être traçables.",
+   "La recherche porte sur la volonté du malade, indépendamment du nombre de proches de chaque avis.",
+   "Elles permettent de prendre connaissance d’une volonté exprimée à l’avance par le patient."
+  ],
+  "explanation": "Son témoignage sur les souhaits du patient prime celui des autres proches. La concertation précède une décision dont les motifs doivent être traçables. Elles permettent de prendre connaissance d’une volonté exprimée à l’avance par le patient."
+ },
+ "droits_patients_p01_q020": {
+  "question": "En droit français, comment distinguer la sédation profonde et continue jusqu’au décès de l’aide à mourir dans les textes de 2016 et 2026 ?",
+  "choices": [
+   "Le dispositif d’aide à mourir prévoit le recours à une substance létale.",
+   "La sédation profonde vise à éviter une souffrance dans des situations définies.",
+   "Le critère distinctif est la présence ou l’absence de proches.",
+   "L’admission à une sédation vaut reconnaissance des critères d’aide à mourir.",
+   "L’aide à mourir désigne le volet antalgique de la sédation profonde."
+  ],
+  "rationales": [
+   "La finalité de l’acte distingue ce dispositif du soulagement par sédation.",
+   "L’altération de la conscience poursuit ici un objectif de soulagement.",
+   "La distinction tient aux objectifs et aux conditions propres à chaque dispositif.",
+   "Les conditions d’accès des deux dispositifs font l’objet d’appréciations distinctes.",
+   "L’analgésie associée à une sédation s’inscrit dans le traitement de la souffrance."
+  ],
+  "explanation": "La finalité de l’acte distingue ce dispositif du soulagement par sédation. L’altération de la conscience poursuit ici un objectif de soulagement."
+ },
+ "droits_patients_p01_q021": {
+  "question": "Parmi les conditions cumulatives prévues par le texte français du 18 août 2026 relatif à l’aide à mourir, lesquelles concernent la personne qui en fait la demande ?",
+  "choices": [
+   "Être apte à manifester une volonté libre et éclairée.",
+   "Ne faire l’objet d’aucune mesure de protection juridique.",
+   "Présenter une affection grave et incurable en phase avancée ou terminale engageant le pronostic vital.",
+   "Obtenir la cosignature de la personne de confiance.",
+   "Avoir atteint l’âge de 18 ans."
+  ],
+  "rationales": [
+   "La demande engage la volonté propre de la personne.",
+   "La protection d’un majeur ne présume pas à elle seule une incapacité à exprimer sa volonté.",
+   "La gravité, le caractère incurable et le stade de l’affection font partie du critère médical.",
+   "Le rôle d’accompagnement ne confère pas un pouvoir de codécision.",
+   "La majorité est l’un des critères à réunir, indépendamment des autres conditions."
+  ],
+  "explanation": "La demande engage la volonté propre de la personne. La gravité, le caractère incurable et le stade de l’affection font partie du critère médical. La majorité est l’un des critères à réunir, indépendamment des autres conditions."
+ },
+ "droits_patients_p01_q027": {
+  "question": "En cas de pronostic grave, à quelles conditions des informations peuvent-elles être communiquées aux proches pour soutenir la personne malade ?",
+  "choices": [
+   "Tenir compte de l’opposition éventuelle du patient.",
+   "Donner aux proches accès aux comptes rendus du séjour au titre de leur soutien.",
+   "Confier l’annonce du pronostic au membre de l’équipe le plus proche de la famille, quelle que soit sa fonction.",
+   "Sélectionner les renseignements nécessaires au soutien direct du patient.",
+   "Étendre l’information aux données antérieures demandées pour le suivi familial."
+  ],
+  "rationales": [
+   "Une opposition fait obstacle à cette information au titre du soutien.",
+   "Cette possibilité d’information est limitée par son but et ne vaut pas accès au dossier.",
+   "L’information sur le pronostic relève du médecin.",
+   "La finalité du partage fixe la limite des éléments communicables.",
+   "La demande de la famille ne suffit pas à établir leur utilité pour le soutien direct."
+  ],
+  "explanation": "Une opposition fait obstacle à cette information au titre du soutien. La finalité du partage fixe la limite des éléments communicables."
+ },
+ "droits_patients_p01_q029": {
+  "question": "Un examen peut révéler une anomalie génétique grave pour laquelle les apparentés pourraient bénéficier d’une prévention. Quelles étapes sont prévues ?",
+  "choices": [
+   "Faire figurer l’identité du patient dans l’avis initial adressé par le médecin à la famille.",
+   "Si le patient le demande par écrit, signaler aux apparentés l’existence d’une information médicale familiale.",
+   "Joindre au premier courrier du médecin le compte rendu génétique nominatif.",
+   "Organiser avec le patient les modalités de l’information familiale par écrit.",
+   "Aborder avant l’examen les risques du silence pour la famille."
+  ],
+  "rationales": [
+   "Cet avis préserve l’identité de la personne à l’origine du signalement.",
+   "Le médecin peut ainsi relayer l’information sans dévoiler l’anomalie dans le premier message.",
+   "L’avis initial est distinct de la transmission spécialisée des données génétiques.",
+   "Cette préparation anticipe la conduite à tenir en cas de découverte significative.",
+   "L’information préalable porte aussi sur les conséquences possibles pour les apparentés concernés."
+  ],
+  "explanation": "Le médecin peut ainsi relayer l’information sans dévoiler l’anomalie dans le premier message. Cette préparation anticipe la conduite à tenir en cas de découverte significative. L’information préalable porte aussi sur les conséquences possibles pour les apparentés concernés."
+ },
+ "droits_patients_p01_q039": {
+  "question": "Un adulte capable d’exprimer sa volonté retire son accord à un soin programmé après avoir signé le formulaire. Quelle règle s’applique ?",
+  "choices": [
+   "La signature engage la personne jusqu’à la fin du soin programmé.",
+   "Le retrait devient effectif après confirmation par la personne de confiance.",
+   "Le retrait requiert une modification préalable des risques annoncés.",
+   "Le patient peut retirer son accord à tout moment.",
+   "Le patient doit motiver son changement de décision par écrit."
+  ],
+  "rationales": [
+   "Le document atteste un accord à un moment donné et ne le rend pas irrévocable.",
+   "Cette dernière accompagne le patient sans valider sa décision personnelle.",
+   "Le droit de revenir sur son choix existe même si l’information médicale reste identique.",
+   "Le consentement demeure révocable après sa formalisation écrite.",
+   "Le retrait ne dépend pas de la justification du choix."
+  ],
+  "explanation": "Le consentement demeure révocable après sa formalisation écrite."
+ },
+ "droits_patients_p01_q077": {
+  "question": "Après une admission en soins psychiatriques sans consentement, un risque d’une particulière gravité justifie une consultation du dossier en présence d’un médecin. Le patient refuse cette modalité. Quel rôle revient à la commission départementale des soins psychiatriques (CDSP) ?",
+  "choices": [
+   "Elle désigne le médecin qui assistera le patient à sa place.",
+   "Elle se prononce sur la pertinence du traitement prescrit.",
+   "Elle peut être saisie du désaccord relatif à la consultation du dossier.",
+   "Son avis lie le demandeur mais reste consultatif pour l’établissement.",
+   "Son avis s’impose aux deux parties."
+  ],
+  "rationales": [
+   "La désignation du médecin appartient au patient.",
+   "La question soumise concerne ici les modalités d’accès aux informations.",
+   "Le refus de cette modalité exceptionnelle ouvre la voie à la saisine de la commission.",
+   "Le détenteur des informations est également tenu de le respecter.",
+   "Le demandeur et le détenteur des informations sont tous deux concernés."
+  ],
+  "explanation": "Le refus de cette modalité exceptionnelle ouvre la voie à la saisine de la commission. Le demandeur et le détenteur des informations sont tous deux concernés."
+ },
+ "droits_patients_p01_q081": {
+  "question": "Une personne sans maladie connue participe à une action de dépistage. À quel titre est-elle déjà usagère du système de santé ?",
+  "choices": [
+   "Parce que le dépistage vaut diagnostic d’une maladie.",
+   "Parce que la participation équivaut à une admission hospitalière.",
+   "Parce qu’elle bénéficie d’une action de prévention.",
+   "Parce qu’un traitement a déjà été décidé lors de l’inscription.",
+   "Parce qu’une surveillance de maladie chronique est engagée."
+  ],
+  "rationales": [
+   "L’examen recherche une éventuelle affection dont l’existence reste à déterminer.",
+   "L’usage d’un service de prévention peut se faire hors hospitalisation.",
+   "Le système de santé intervient aussi auprès des personnes sans maladie diagnostiquée.",
+   "Participer à un dépistage ne présuppose aucune décision thérapeutique.",
+   "Le dépistage se distingue du suivi d’une affection déjà identifiée."
+  ],
+  "explanation": "Le système de santé intervient aussi auprès des personnes sans maladie diagnostiquée."
+ },
+ "droits_patients_p01_q086": {
+  "question": "Dans l’organisation hospitalière décrite à l’IFSI, quelles missions relèvent de la chargée des relations avec les usagers et les associations (CRUA) ?",
+  "choices": [
+   "Désigner les représentants des usagers pour leur mandat.",
+   "Coordonner le traitement d’une réclamation avec les services concernés.",
+   "Défendre la position du patient au titre d’un mandat associatif bénévole.",
+   "Organiser les échanges sur les réclamations avec les acteurs concernés.",
+   "Fixer le montant de la réparation financière dans le circuit des réclamations simples."
+  ],
+  "rationales": [
+   "Cette désignation relève de l’agence régionale de santé.",
+   "La chargée sollicite notamment l’encadrement et le responsable du service pour recueillir des éléments.",
+   "Cette fonction est celle du représentant des usagers, distinct du professionnel de l’établissement.",
+   "Les revues avec les représentants et les médiateurs servent à exploiter les retours des patients.",
+   "Le traitement d’une demande indemnitaire relève d’un circuit distinct."
+  ],
+  "explanation": "La chargée sollicite notamment l’encadrement et le responsable du service pour recueillir des éléments. Les revues avec les représentants et les médiateurs servent à exploiter les retours des patients."
+ },
+ "droits_patients_p01_q088": {
+  "question": "Dans un établissement où la commission des usagers (CDU) se réunit chaque trimestre, quelles affirmations décrivent son fonctionnement et celui des revues de réclamations ?",
+  "choices": [
+   "Les revues de réclamations tiennent lieu de séances de la CDU.",
+   "Les représentants des usagers y participent sur invitation ponctuelle du médiateur.",
+   "Les représentants des usagers peuvent proposer des améliorations.",
+   "Une revue peut réunir les médiateurs et les représentants en dehors de la séance plénière.",
+   "La création de cette commission dépend du volume des réclamations reçues."
+  ],
+  "rationales": [
+   "Le service décrit deux temps de travail distincts organisés en parallèle.",
+   "Ils sont membres de droit de la commission.",
+   "Leur participation permet de porter les difficultés et propositions des patients.",
+   "Ce format complémentaire permet de travailler sur les réclamations dans un groupe plus restreint.",
+   "L’existence de l’instance s’inscrit dans les obligations de l’établissement."
+  ],
+  "explanation": "Leur participation permet de porter les difficultés et propositions des patients. Ce format complémentaire permet de travailler sur les réclamations dans un groupe plus restreint."
+ },
+ "v820_a1p4_004": {
+  "question": "Dans le modèle de Virginia Henderson, à quelles sources de difficulté correspondent les expressions « ne peut », « ne veut » et « ne sait » ?",
+  "choices": [
+   "« Ne peut » renvoie au manque de connaissances.",
+   "« Ne veut » renvoie au manque de force physique.",
+   "« Ne veut » explore la volonté de réaliser l’activité.",
+   "« Ne peut » peut renvoyer à un manque de force.",
+   "« Ne sait » décrit un manque de motivation."
+  ],
+  "rationales": [
+   "La capacité à réaliser une action se distingue du savoir nécessaire pour la réaliser.",
+   "Un obstacle physique s’analyse dans la dimension « ne peut ».",
+   "Cette dimension conduit à rechercher ce qui motive le choix de la personne.",
+   "La personne peut connaître le geste et souhaiter le faire sans en avoir les capacités physiques.",
+   "Cette expression désigne une difficulté liée aux connaissances."
+  ],
+  "explanation": "Cette dimension conduit à rechercher ce qui motive le choix de la personne. La personne peut connaître le geste et souhaiter le faire sans en avoir les capacités physiques."
+ },
+ "v820_a1p4_009": {
+  "question": "Une personne dort sept heures mais se réveille épuisée et reste fatiguée dans la journée. Comment évaluer son indépendance pour le besoin de dormir et de se reposer ?",
+  "choices": [
+   "Retenir la durée du sommeil comme critère de satisfaction.",
+   "Confronter la durée au ressenti du réveil et aux capacités dans la journée.",
+   "Conclure à une dépendance pour les autres besoins à partir de la fatigue.",
+   "Assimiler l’absence d’aide au coucher à un repos satisfaisant.",
+   "Classer la fatigue diurne dans le besoin de se mouvoir en écartant le sommeil."
+  ],
+  "rationales": [
+   "La durée rapportée ne renseigne pas à elle seule sur la récupération.",
+   "La fatigue persistante suggère que le repos n’a pas eu l’effet récupérateur attendu.",
+   "Chaque besoin appelle une analyse de ses manifestations propres.",
+   "Se mettre au lit sans aide et récupérer pendant la nuit sont deux dimensions distinctes.",
+   "La persistance de la fatigue au réveil oriente aussi vers le besoin de repos."
+  ],
+  "explanation": "La fatigue persistante suggère que le repos n’a pas eu l’effet récupérateur attendu."
+ },
+ "v820_epist_003": {
+  "question": "Quels rapports les sciences infirmières entretiennent-elles avec la pratique clinique ?",
+  "choices": [
+   "Elles constituent une discipline professionnelle.",
+   "Elles éclairent l’évaluation et la décision en situation de soin.",
+   "Leur objet se confond avec la codification des gestes techniques.",
+   "Elles tirent leur identité de la transposition des seuls savoirs médicaux.",
+   "Elles séparent l’étude de la personne de son environnement de vie."
+  ],
+  "rationales": [
+   "La discipline développe des savoirs liés à l’exercice des soins infirmiers.",
+   "Les connaissances servent à comprendre la situation avant de choisir une intervention.",
+   "La discipline considère aussi la personne et ses interactions avec l’environnement.",
+   "La construction de savoirs infirmiers propres caractérise le développement de la discipline.",
+   "L’interaction entre la personne et son milieu fait partie de l’objet étudié."
+  ],
+  "explanation": "La discipline développe des savoirs liés à l’exercice des soins infirmiers. Les connaissances servent à comprendre la situation avant de choisir une intervention."
+ },
+ "v820_epist_030": {
+  "question": "Une personne âgée informée des risques refuse une intervention. Quelles attitudes reconnaissent sa capacité de choix ?",
+  "choices": [
+   "Faire du bénéfice attendu par l’équipe le critère du consentement.",
+   "Assimiler sa compréhension des explications à un accord pour le soin.",
+   "Reconnaître qu’un refus peut traduire une décision personnelle réfléchie.",
+   "Explorer les raisons et les priorités qui orientent sa décision.",
+   "Considérer la préférence des proches comme l’expression du choix du patient."
+  ],
+  "rationales": [
+   "L’intérêt clinique perçu par les professionnels ne permet pas de déduire le choix personnel.",
+   "Comprendre une proposition et y consentir sont deux actes distincts.",
+   "Le désaccord avec l’équipe reste compatible avec un choix éclairé.",
+   "Cette démarche aide à comprendre le sens que la personne donne à la situation.",
+   "Les proches peuvent avoir des priorités différentes de celles de la personne concernée."
+  ],
+  "explanation": "Le désaccord avec l’équipe reste compatible avec un choix éclairé. Cette démarche aide à comprendre le sens que la personne donne à la situation."
+ },
+ "v820_epist_039": {
+  "question": "Deux personnes ont la même pathologie et des priorités de vie différentes. Comment individualiser leurs projets de soins ?",
+  "choices": [
+   "Identifier ce qui compte pour chacune des personnes.",
+   "Déduire les objectifs personnels de la sévérité de la pathologie.",
+   "Examiner les ressources et contraintes du milieu de vie de chacune.",
+   "Reprendre pour la seconde les priorités exprimées par la première.",
+   "Utiliser les préférences du soignant pour hiérarchiser les choix personnels."
+  ],
+  "rationales": [
+   "La qualité de vie est appréciée à partir des valeurs de la personne elle-même.",
+   "La sévérité clinique ne décrit pas les préférences individuelles.",
+   "L’environnement modifie les possibilités d’agir dans la situation réelle.",
+   "La similitude des diagnostics ne garantit pas des choix communs.",
+   "Le professionnel accompagne la décision à partir du sens donné au soin par le patient."
+  ],
+  "explanation": "La qualité de vie est appréciée à partir des valeurs de la personne elle-même. L’environnement modifie les possibilités d’agir dans la situation réelle."
+ },
+ "v820_ethique_001": {
+  "question": "Quelles caractéristiques distinguent la morale personnelle des autres repères qui guident les soins ?",
+  "choices": [
+   "Elle tire sa force obligatoire des lois et décrets.",
+   "Sa transgression peut susciter un remords intérieur.",
+   "Elle trouve sa source dans la conscience individuelle.",
+   "Elle comporte une dimension subjective.",
+   "Sa transgression relève en elle-même de la discipline ordinale."
+  ],
+  "rationales": [
+   "Ces textes constituent des sources du droit.",
+   "La personne évalue sa conduite au regard de ses propres convictions.",
+   "Les convictions de chacun orientent son appréciation du bien et du mal.",
+   "Deux personnes peuvent porter des jugements moraux différents sur une même situation.",
+   "Une sanction ordinale relève du manquement à des règles déontologiques."
+  ],
+  "explanation": "La personne évalue sa conduite au regard de ses propres convictions. Les convictions de chacun orientent son appréciation du bien et du mal. Deux personnes peuvent porter des jugements moraux différents sur une même situation."
+ },
+ "v820_ethique_005": {
+  "question": "Face à un dilemme de soin, comment distinguer réflexion éthique et morale personnelle ?",
+  "choices": [
+   "Une réflexion éthique peut être menée en équipe pluriprofessionnelle.",
+   "L’examen éthique interroge le sens et les valeurs de l’action envisagée.",
+   "La morale personnelle s’appuie sur des convictions individuelles.",
+   "L’éthique tranche le dilemme par une sanction disciplinaire.",
+   "La morale personnelle est définie par le code de la profession."
+  ],
+  "rationales": [
+   "La confrontation des points de vue permet une délibération collégiale.",
+   "La démarche consiste à argumenter ce qui paraît juste dans cette situation.",
+   "Son point de départ est la conscience propre à chacun.",
+   "La délibération éclaire le choix sans disposer d’un pouvoir disciplinaire.",
+   "Le code formalise la déontologie commune aux professionnels."
+  ],
+  "explanation": "La confrontation des points de vue permet une délibération collégiale. La démarche consiste à argumenter ce qui paraît juste dans cette situation. Son point de départ est la conscience propre à chacun."
+ },
+ "v820_ethique_027": {
+  "question": "Un patient sans directives anticipées ne peut plus s’exprimer. Comment comprendre le rôle de la personne de confiance dans une discussion de limitation de traitement ?",
+  "choices": [
+   "Elle signe la décision de limitation en lieu et place du médecin.",
+   "Elle rapporte ce que le patient a pu exprimer auparavant.",
+   "Son témoignage sur les souhaits du patient prévaut sur les autres témoignages.",
+   "Elle contribue à la réflexion sans porter la décision médicale.",
+   "Elle indique quel traitement elle choisirait pour elle-même."
+  ],
+  "rationales": [
+   "Le recueil d’un témoignage ne transfère pas la responsabilité de la décision médicale.",
+   "Ses propos aident à reconstruire la volonté de la personne malade.",
+   "Cette priorité permet de hiérarchiser les éléments recueillis en cas de divergence.",
+   "Le médecin responsable décide à l’issue du processus collégial.",
+   "Son avis personnel se distingue des souhaits qu’aurait exprimés le patient."
+  ],
+  "explanation": "Ses propos aident à reconstruire la volonté de la personne malade. Cette priorité permet de hiérarchiser les éléments recueillis en cas de divergence. Le médecin responsable décide à l’issue du processus collégial."
+ },
+ "v820_ethique_031": {
+  "question": "Mme L. déambule la nuit, a chuté deux fois ce mois-ci et crie quand on tente de la retenir. Sa fille demande une contention. Quels faits documentent respectivement le risque de chute et l’opposition au maintien ?",
+  "choices": [
+   "La demande familiale traduit le consentement de la résidente.",
+   "La déambulation constitue à elle seule un refus de contention.",
+   "La demande de la fille établit la fréquence des chutes.",
+   "Les deux chutes récentes attestent un risque déjà concrétisé.",
+   "Les cris au moment du maintien évoquent une opposition."
+  ],
+  "rationales": [
+   "La fille exprime son inquiétude, sans établir le choix de Mme L.",
+   "Se déplacer la nuit ne renseigne pas directement sur la réaction au maintien.",
+   "Le nombre d’événements provient de l’histoire des chutes et non de la demande familiale.",
+   "La répétition des événements donne une base factuelle à la préoccupation de sécurité.",
+   "Le lien entre le geste et la réaction fait de celle-ci un élément à prendre en compte."
+  ],
+  "explanation": "La répétition des événements donne une base factuelle à la préoccupation de sécurité. Le lien entre le geste et la réaction fait de celle-ci un élément à prendre en compte."
+ },
+ "v820_ethique_034": {
+  "question": "Mme L., atteinte de troubles cognitifs modérés, déambule la nuit. Elle s’agite et crie quand on la retient. Quelles dimensions de son autonomie faut-il explorer ?",
+  "choices": [
+   "Rechercher si ses déplacements répondent à un besoin.",
+   "Prendre en compte l’agitation comme expression possible de sa volonté.",
+   "Déduire du diagnostic que ses préférences sont ininterprétables.",
+   "Intégrer sa liberté d’aller et venir à la réflexion sur la sécurité.",
+   "Retenir l’accord de l’équipe comme expression du souhait de Mme L."
+  ],
+  "rationales": [
+   "Une douleur, une inquiétude ou un besoin d’aller aux toilettes peuvent donner sens au déplacement.",
+   "Une opposition peut se manifester par le comportement.",
+   "Les troubles cognitifs laissent possibles des manifestations de choix et de refus.",
+   "La prévention des chutes doit aussi tenir compte du coût d’une restriction de liberté.",
+   "Une décision concertée entre professionnels ne décrit pas le point de vue de la résidente."
+  ],
+  "explanation": "Une douleur, une inquiétude ou un besoin d’aller aux toilettes peuvent donner sens au déplacement. Une opposition peut se manifester par le comportement. La prévention des chutes doit aussi tenir compte du coût d’une restriction de liberté."
+ },
+ "v820_ethique_043": {
+  "question": "M. R. a demandé si son état était grave alors que son fils souhaitait lui cacher le diagnostic. Après l’annonce médicale, quelles actions relèvent de l’accompagnement infirmier ?",
+  "choices": [
+   "Tracer la question du patient, la demande du fils et les suites données.",
+   "Repérer une éventuelle détresse et proposer un soutien psychologique.",
+   "Reformuler les éléments annoncés en vérifiant leur compréhension.",
+   "Faire dépendre les échanges ultérieurs de l’accord préalable du fils.",
+   "Compléter l’annonce par une estimation personnelle du pronostic."
+  ],
+  "rationales": [
+   "Ces informations permettent à l’équipe de comprendre le déroulement des échanges.",
+   "L’accompagnement se poursuit après la transmission de l’information médicale.",
+   "La reformulation aide le patient à s’approprier le message déjà délivré.",
+   "La place du fils dans les échanges dépend des souhaits de M. R.",
+   "Une estimation nouvelle dépasse la reformulation de ce que le médecin a annoncé."
+  ],
+  "explanation": "Ces informations permettent à l’équipe de comprendre le déroulement des échanges. L’accompagnement se poursuit après la transmission de l’information médicale. La reformulation aide le patient à s’approprier le message déjà délivré."
+ },
+ "v820_ethique_047": {
+  "question": "Kévin souhaite garder son diagnostic confidentiel vis-à-vis de sa compagne. Quelles règles encadrent les échanges au sein de l’équipe qui assure son suivi ?",
+  "choices": [
+   "L’appartenance au même établissement suffit à justifier l’accès aux informations.",
+   "Les données échangées doivent être nécessaires au suivi.",
+   "Le partage interne autorise à transmettre le même message à la compagne.",
+   "Les soignants qui suivent Kévin peuvent échanger les éléments utiles à leur mission.",
+   "La continuité des soins peut justifier une transmission ciblée."
+  ],
+  "rationales": [
+   "Le professionnel doit participer à la prise en charge et avoir besoin de ces données.",
+   "Le contenu est limité par la finalité du soin et les missions du destinataire.",
+   "Le cadre des échanges entre soignants ne s’étend pas à l’entourage.",
+   "Le périmètre de l’équipe et le rôle de chacun encadrent les échanges.",
+   "Une information pertinente aide les professionnels à coordonner le suivi."
+  ],
+  "explanation": "Le contenu est limité par la finalité du soin et les missions du destinataire. Le périmètre de l’équipe et le rôle de chacun encadrent les échanges. Une information pertinente aide les professionnels à coordonner le suivi."
+ },
+ "fievre_palu_20261027_012": {
+  "question": "Une personne a passé plusieurs jours dans un hôpital à l’étranger avant son rapatriement sanitaire. Quelles informations sont pertinentes à l’admission pour apprécier le risque de portage de bactéries multirésistantes ?",
+  "choices": [
+   "Préciser le lieu, la durée et les soins reçus pendant le séjour.",
+   "Signaler cet antécédent à l’équipe qui assure l’accueil.",
+   "Vérifier les précautions prévues par le protocole local pour un rapatriement.",
+   "Consigner une infection active sur la base de l’hospitalisation à l’étranger.",
+   "Interpréter l’absence de fièvre comme un argument excluant le portage."
+  ],
+  "rationales": [
+   "Le recours à un établissement de santé fait partie des expositions à documenter.",
+   "La connaissance du parcours de soins permet à l’équipe de prendre en compte le risque dès l’admission.",
+   "Les mesures de prévention dépendent du contexte et des consignes de l’établissement.",
+   "Un risque de portage n’établit pas l’existence d’une infection déclarée.",
+   "Une personne peut être porteuse sans présenter les manifestations d’une infection."
+  ],
+  "explanation": "Le recours à un établissement de santé fait partie des expositions à documenter. La connaissance du parcours de soins permet à l’équipe de prendre en compte le risque dès l’admission. Les mesures de prévention dépendent du contexte et des consignes de l’établissement."
+ },
+ "v820_ias_056": {
+  "question": "Quelles mesures correspondent aux précautions respiratoires renforcées de type « air » pour la chambre et les personnes qui y entrent ?",
+  "choices": [
+   "Réserver le port du FFP2 aux gestes susceptibles de produire un aérosol.",
+   "Utiliser le contrôle visuel des élastiques à la place du contrôle d’étanchéité.",
+   "Prévoir un masque de protection respiratoire FFP2 pour les personnels et visiteurs.",
+   "Maintenir la porte fermée et organiser des aérations régulières.",
+   "Passer au masque chirurgical lors d’une absence momentanée du patient."
+  ],
+  "rationales": [
+   "Ces précautions concernent aussi les entrées sans réalisation de geste.",
+   "La vérification de l’ajustement du masque recherche des fuites au niveau du visage.",
+   "Les visiteurs qui entrent dans la chambre sont concernés au même titre que les soignants.",
+   "La gestion de la porte et le renouvellement de l’air sont deux mesures complémentaires.",
+   "La consigne de protection respiratoire à l’entrée reste valable pendant cette absence."
+  ],
+  "explanation": "Les visiteurs qui entrent dans la chambre sont concernés au même titre que les soignants. La gestion de la porte et le renouvellement de l’air sont deux mesures complémentaires."
+ },
+ "v820_iastd_006": {
+  "question": "Que signifie le classement d’une bactérie parmi les bactéries multirésistantes (BMR) pour les précautions de soin ?",
+  "choices": [
+   "La multirésistance porte sur des antibiotiques.",
+   "Les indications d’hygiène des mains restent à respecter.",
+   "Le sigle classe les bactéries selon leur résistance aux produits d’entretien.",
+   "Le port de gants tient lieu d’hygiène des mains après le soin.",
+   "Le caractère multirésistant indique une transmission respiratoire."
+  ],
+  "rationales": [
+   "Le classement décrit une résistance à plusieurs agents antibactériens utilisés en thérapeutique.",
+   "La prévention de la transmission manuportée reste nécessaire lors des contacts de soin.",
+   "L’activité des produits sur les surfaces relève d’une autre appréciation.",
+   "Le retrait des gants est lui-même une indication d’hygiène des mains.",
+   "La sensibilité aux antibiotiques et la voie de transmission sont deux caractéristiques distinctes."
+  ],
+  "explanation": "Le classement décrit une résistance à plusieurs agents antibactériens utilisés en thérapeutique. La prévention de la transmission manuportée reste nécessaire lors des contacts de soin."
+ },
+ "v820_iastd_036": {
+  "question": "Dans le protocole d’entretien de l’environnement présenté pour Clostridioides difficile, quel rôle est attribué au produit de type Oxyfloor ?",
+  "choices": [
+   "Il correspond à l’option d’entretien en un temps.",
+   "Il est choisi pour son activité sporicide sur l’environnement.",
+   "Il intervient comme phase préalable à la séquence détergent et eau de Javel.",
+   "Il est classé parmi les produits de friction des mains.",
+   "Son indication est l’antisepsie de la peau avant un soin."
+  ],
+  "rationales": [
+   "Le tableau distingue ce procédé de la séquence en quatre temps avec détergent et eau de Javel.",
+   "L’objectif concerne la contamination du matériel et des surfaces par des spores.",
+   "Les deux procédés sont décrits comme des alternatives.",
+   "Une désinfection de surface relève d’un usage différent de l’hygiène des mains.",
+   "La cible du protocole est l’environnement matériel du patient."
+  ],
+  "explanation": "Le tableau distingue ce procédé de la séquence en quatre temps avec détergent et eau de Javel. L’objectif concerne la contamination du matériel et des surfaces par des spores."
+ },
+ "v820_iastd_050": {
+  "question": "Comment adapter les équipements de protection à un soin en évitant les protections inutiles ?",
+  "choices": [
+   "Effectuer une hygiène des mains au retrait des gants.",
+   "Examiner le risque d’exposition et les précautions applicables avant de mettre des gants.",
+   "Choisir le masque en fonction du mode de transmission et du geste.",
+   "Reconduire les équipements du soin précédent si le patient reste le même.",
+   "Déduire du port d’un FFP2 qu’une paire de gants est également indiquée."
+  ],
+  "rationales": [
+   "Le port de gants ne supprime pas l’indication d’hygiène après le geste.",
+   "L’indication dépend du contact prévu et des mesures complémentaires éventuelles.",
+   "Le besoin de protection respiratoire varie notamment selon le risque d’aérosol.",
+   "Deux gestes auprès d’une même personne peuvent exposer à des risques différents.",
+   "La protection respiratoire et la protection des mains répondent à des risques distincts."
+  ],
+  "explanation": "Le port de gants ne supprime pas l’indication d’hygiène après le geste. L’indication dépend du contact prévu et des mesures complémentaires éventuelles. Le besoin de protection respiratoire varie notamment selon le risque d’aérosol."
+ },
+ "v820_trauma_004": {
+  "question": "Après une fracture, comment articuler le mécanisme de l’accident et l’examen de la peau en regard du foyer ?",
+  "choices": [
+   "Un traumatisme direct invite à examiner la peau au point d’impact.",
+   "Un mécanisme indirect permet de classer la fracture comme fermée.",
+   "Il faut distinguer le mécanisme direct ou indirect du caractère ouvert ou fermé.",
+   "Des phlyctènes suffisent à qualifier une fracture d’ouverte.",
+   "Le récit de l’accident complète la recherche de complications locales."
+  ],
+  "rationales": [
+   "Une lésion locale peut accompagner le choc reçu par le membre.",
+   "L’existence d’une plaie doit être appréciée séparément du mécanisme.",
+   "Le premier renseigne sur les circonstances, le second sur la lésion cutanée associée.",
+   "Une souffrance de la peau peut aussi accompagner une fracture fermée.",
+   "L’interrogatoire renseigne sur le mécanisme tandis que l’examen précise l’état des tissus."
+  ],
+  "explanation": "Une lésion locale peut accompagner le choc reçu par le membre. Le premier renseigne sur les circonstances, le second sur la lésion cutanée associée. L’interrogatoire renseigne sur le mécanisme tandis que l’examen précise l’état des tissus."
+ },
+ "v820_trauma_008": {
+  "question": "Quelles propositions décrivent un traitement orthopédique d’une fracture par opposition à une ostéosynthèse chirurgicale ?",
+  "choices": [
+   "Une immobilisation plâtrée peut assurer la contention.",
+   "Une plaque vissée est une forme de contention orthopédique externe.",
+   "La présence d’une réduction suffit à classer le traitement comme chirurgical.",
+   "La fixation par clou relève de l’autre catégorie de traitement.",
+   "Le maintien de la réduction peut être obtenu sans implant osseux."
+  ],
+  "rationales": [
+   "Le plâtre est un moyen externe de maintenir la réduction.",
+   "La fixation par plaque et vis appartient à l’ostéosynthèse chirurgicale.",
+   "La réduction peut aussi être suivie d’une immobilisation plâtrée.",
+   "Un clou constitue un matériel d’ostéosynthèse posé chirurgicalement.",
+   "Un dispositif externe permet une contention sans fixation interne."
+  ],
+  "explanation": "Le plâtre est un moyen externe de maintenir la réduction. Un clou constitue un matériel d’ostéosynthèse posé chirurgicalement. Un dispositif externe permet une contention sans fixation interne."
+ },
+ "droit_intro_029": {
+  "question": "Qui peut saisir directement le Conseil constitutionnel pour contrôler une loi ordinaire avant sa promulgation ?",
+  "choices": [
+   "Un groupe de trente députés et trente sénateurs.",
+   "Un justiciable invoquant une question prioritaire de constitutionnalité.",
+   "Un groupe de cinquante-neuf sénateurs sans autre signataire.",
+   "Le président de la République.",
+   "Un groupe de soixante députés ou de soixante sénateurs."
+  ],
+  "rationales": [
+   "Le seuil de soixante s’apprécie au sein d’une même assemblée.",
+   "La question prioritaire intervient à l’occasion d’un litige et suit un circuit de filtrage.",
+   "Une saisine parlementaire collective exige au moins soixante membres de la chambre concernée.",
+   "Il figure parmi les autorités habilitées à saisir directement le Conseil.",
+   "Chaque assemblée peut atteindre séparément le seuil prévu pour cette saisine."
+  ],
+  "explanation": "Il figure parmi les autorités habilitées à saisir directement le Conseil. Chaque assemblée peut atteindre séparément le seuil prévu pour cette saisine."
+ },
+ "droit_intro_031": {
+  "question": "Pour une disposition déclarée contraire à la Constitution, quels effets dépendent du moment du contrôle ?",
+  "choices": [
+   "Avant promulgation, la disposition est abrogée après son entrée en vigueur.",
+   "Après promulgation, le juge se borne à écarter la disposition dans le litige en cours.",
+   "Une disposition censurée avant promulgation ne peut pas être promulguée en l’état.",
+   "La saisine par un justiciable entraîne par elle-même l’abrogation du texte.",
+   "Une censure après promulgation peut conduire à l’abrogation de la disposition."
+  ],
+  "rationales": [
+   "Le contrôle préalable intervient avant que cette disposition puisse être promulguée.",
+   "Cette conséquence évoque le contrôle de conventionnalité et non l’effet de la censure constitutionnelle.",
+   "La décision fait obstacle à la promulgation du passage non conforme.",
+   "Soulever la question ouvre un examen avec filtrage, sans préjuger de la décision.",
+   "L’abrogation concerne une disposition déjà entrée dans l’ordre juridique."
+  ],
+  "explanation": "La décision fait obstacle à la promulgation du passage non conforme. L’abrogation concerne une disposition déjà entrée dans l’ordre juridique."
+ },
+ "droit_intro_058": {
+  "question": "Dans une affaire pénale susceptible d’appel, quelles parties peuvent exercer ce recours et sur quel objet ?",
+  "choices": [
+   "Le prévenu ou l’accusé peut contester sa condamnation.",
+   "Le ministère public peut contester la décision pénale.",
+   "La partie civile peut faire appel sur ses intérêts civils.",
+   "La partie civile peut demander par son appel une aggravation de la peine.",
+   "Un témoin peut contester la peine en sa qualité de témoin."
+  ],
+  "rationales": [
+   "La personne condamnée peut demander un nouvel examen de la décision pénale.",
+   "Il exerce l’action publique et dispose d’une faculté d’appel.",
+   "Son recours porte sur la réparation du dommage subi.",
+   "Le prononcé de la peine dépasse le champ des intérêts civils.",
+   "La contribution à la preuve ne confère pas la qualité de partie au procès."
+  ],
+  "explanation": "La personne condamnée peut demander un nouvel examen de la décision pénale. Il exerce l’action publique et dispose d’une faculté d’appel. Son recours porte sur la réparation du dommage subi."
+ },
+ "homeostasie_041": {
+  "question": "Quelles associations entre mécanisme hépatique et devenir du glycogène sont exactes ?",
+  "choices": [
+   "La glycogénolyse met en réserve le glucose après un repas.",
+   "La glycogénogenèse mobilise les réserves pendant le jeûne.",
+   "La glycogénolyse dégrade le glycogène hépatique.",
+   "La glycogénogenèse transforme le glucose en réserve de glycogène.",
+   "Le glucagon stimule la synthèse de glycogène lors d’une baisse de glycémie."
+  ],
+  "rationales": [
+   "La mise en réserve correspond à la synthèse de glycogène.",
+   "La mobilisation d’un stock existant relève de la glycogénolyse.",
+   "Ce mécanisme mobilise une réserve lorsque l’apport en glucose diminue.",
+   "L’insuline favorise ce stockage dans la période suivant un repas.",
+   "Le glucagon favorise alors la mobilisation des réserves pour relever la glycémie."
+  ],
+  "explanation": "Ce mécanisme mobilise une réserve lorsque l’apport en glucose diminue. L’insuline favorise ce stockage dans la période suivant un repas."
+ },
+ "homeostasie_046": {
+  "question": "Quels mécanismes peuvent favoriser une hypoglycémie ou contribuer à sa correction ?",
+  "choices": [
+   "Une hausse de la sécrétion de glucagon favorise la baisse de glycémie.",
+   "Un apport de sucre et le glucagon figurent parmi les moyens de correction selon la situation.",
+   "Un excès d’insuline peut faire baisser la glycémie.",
+   "Le jeûne peut favoriser l’apparition d’une hypoglycémie.",
+   "Une diminution de la production de glucagon protège contre l’hypoglycémie."
+  ],
+  "rationales": [
+   "Le glucagon possède un effet hyperglycémiant.",
+   "Le premier apporte du sucre, le second favorise notamment la mobilisation des réserves hépatiques.",
+   "L’action hypoglycémiante devient excessive par rapport aux besoins.",
+   "L’interruption des apports rend la glycémie dépendante des mécanismes de compensation.",
+   "Elle réduit la capacité de contre-régulation face à une baisse de glycémie."
+  ],
+  "explanation": "Le premier apporte du sucre, le second favorise notamment la mobilisation des réserves hépatiques. L’action hypoglycémiante devient excessive par rapport aux besoins. L’interruption des apports rend la glycémie dépendante des mécanismes de compensation."
+ },
+ "homeostasie_048": {
+  "question": "Quels enchaînements contribuent au rétrocontrôle négatif de la glycémie ?",
+  "choices": [
+   "Une hausse de glycémie stimule une réponse insulinique qui réduit cette hausse.",
+   "Après un repas, l’insuline stimule la libération hépatique du glucose stocké.",
+   "Une baisse de glycémie favorise la sécrétion de glucagon.",
+   "Le foie peut mettre en réserve une partie du glucose après le repas.",
+   "Pendant le jeûne, le glucagon freine la mobilisation du glycogène hépatique."
+  ],
+  "rationales": [
+   "La réponse hormonale ramène la variable vers sa valeur d’équilibre.",
+   "Elle favorise le stockage et freine la dégradation du glycogène.",
+   "L’effet hyperglycémiant de cette hormone s’oppose à la variation initiale.",
+   "La synthèse de glycogène contribue à limiter la hausse postprandiale.",
+   "Le glucagon stimule au contraire la glycogénolyse hépatique."
+  ],
+  "explanation": "La réponse hormonale ramène la variable vers sa valeur d’équilibre. L’effet hyperglycémiant de cette hormone s’oppose à la variation initiale. La synthèse de glycogène contribue à limiter la hausse postprandiale."
+ },
+ "homeostasie_056": {
+  "question": "Quels éléments sont compatibles avec une hyperhydratation par excès d’eau libre ?",
+  "choices": [
+   "Une élévation de la natrémie par concentration du liquide extracellulaire.",
+   "Une diminution de la concentration sanguine de sodium.",
+   "Une insuffisance rénale limitant l’élimination de l’eau.",
+   "Des apports hydriques dépassant les capacités d’élimination.",
+   "Une protection contre l’œdème cérébral liée à la dilution du sodium."
+  ],
+  "rationales": [
+   "Un excès relatif d’eau dilue le liquide extracellulaire.",
+   "L’augmentation du volume d’eau peut entraîner une hyponatrémie de dilution.",
+   "Une élimination insuffisante favorise l’accumulation d’eau.",
+   "Un bilan hydrique positif peut conduire à un excès d’eau corporelle.",
+   "L’œdème cérébral figure parmi les complications neurologiques possibles."
+  ],
+  "explanation": "L’augmentation du volume d’eau peut entraîner une hyponatrémie de dilution. Une élimination insuffisante favorise l’accumulation d’eau. Un bilan hydrique positif peut conduire à un excès d’eau corporelle."
+ },
+ "homeostasie_070": {
+  "question": "Quels liens existent entre régulation de la kaliémie, homéostasie et manifestations pathologiques ?",
+  "choices": [
+   "Une baisse de l’excrétion urinaire du potassium favorise une hypokaliémie.",
+   "Le vieillissement renforce la stabilité du milieu interne en améliorant les régulations.",
+   "Une élimination rénale insuffisante peut provoquer une hyperkaliémie.",
+   "Les écarts de kaliémie dans les deux sens peuvent entraîner des troubles cardiaques.",
+   "Une perturbation de l’équilibre interne peut avoir une expression pathologique."
+  ],
+  "rationales": [
+   "La rétention de potassium tend à augmenter sa concentration dans le sang.",
+   "La moindre efficacité des systèmes de régulation favorise au contraire l’instabilité.",
+   "Le potassium moins bien éliminé peut s’accumuler.",
+   "Le potassium participe au fonctionnement des cellules excitables.",
+   "Les troubles cardiaques liés à la kaliémie en constituent un exemple."
+  ],
+  "explanation": "Le potassium moins bien éliminé peut s’accumuler. Le potassium participe au fonctionnement des cellules excitables. Les troubles cardiaques liés à la kaliémie en constituent un exemple."
+ },
+ "urinaire_014": {
+  "question": "Quel trajet suit l’urine définitive entre les tubes collecteurs du rein et l’uretère ?",
+  "choices": [
+   "Elle passe par le bassinet avant de gagner l’uretère.",
+   "Elle gagne le bassinet avant les calices.",
+   "Elle passe de l’uretère aux calices rénaux.",
+   "Elle rejoint les calices avant le bassinet.",
+   "Elle rejoint directement l’uretère depuis les tubes collecteurs."
+  ],
+  "rationales": [
+   "Le bassinet constitue le point de départ de l’uretère.",
+   "Les calices se situent en amont du bassinet dans le sens de l’écoulement.",
+   "L’uretère est situé en aval des cavités collectrices du rein.",
+   "Les calices recueillent l’urine puis convergent vers le bassinet.",
+   "Ce trajet omet les calices et le bassinet."
+  ],
+  "explanation": "Le bassinet constitue le point de départ de l’uretère. Les calices recueillent l’urine puis convergent vers le bassinet."
+ },
+ "immunitaire_021": {
+  "question": "Quelles propriétés distinguent l’immunité adaptative de la défense innée lors des contacts successifs avec un antigène ?",
+  "choices": [
+   "Elle précède les défenses innées lors du premier contact.",
+   "Elle reconnaît les agents selon le même principe non spécifique que les barrières naturelles.",
+   "Elle comporte une mémoire immunitaire.",
+   "Sa réponse est dirigée contre un antigène particulier.",
+   "Elle doit être reconstruite à l’identique à chaque nouvelle exposition."
+  ],
+  "rationales": [
+   "La réponse innée intervient précocement, avant la mise en place de la réponse adaptative.",
+   "La reconnaissance ciblée distingue la réponse adaptative de ces barrières.",
+   "Un contact antérieur peut modifier la réponse ultérieure au même antigène.",
+   "La spécificité permet de distinguer des cibles antigéniques différentes.",
+   "Une mémoire du premier contact peut persister et influencer la réponse suivante."
+  ],
+  "explanation": "Un contact antérieur peut modifier la réponse ultérieure au même antigène. La spécificité permet de distinguer des cibles antigéniques différentes."
+ },
+ "repro_032": {
+  "question": "Quelles modifications accompagnent la phase proliférative qui précède l’ovulation ?",
+  "choices": [
+   "La couche fonctionnelle de l’endomètre se détache.",
+   "La couche fonctionnelle de l’endomètre se reconstitue.",
+   "La glaire cervicale devient plus claire et moins visqueuse.",
+   "Le corps jaune est la structure ovarienne dominante pendant cette phase.",
+   "La glaire cervicale s’épaissit pour former un bouchon."
+  ],
+  "rationales": [
+   "Cette élimination caractérise la phase menstruelle précédente.",
+   "La prolifération restaure la muqueuse après les menstruations.",
+   "Cet aspect facilite le passage des spermatozoïdes vers l’utérus.",
+   "Il se constitue à partir du follicule rompu après l’ovulation.",
+   "L’augmentation de viscosité correspond à la période qui suit l’ovulation."
+  ],
+  "explanation": "La prolifération restaure la muqueuse après les menstruations. Cet aspect facilite le passage des spermatozoïdes vers l’utérus."
+ },
+ "repro_049": {
+  "question": "Lors d’une fécondation humaine normale, quels nombres de chromosomes correspondent aux cellules indiquées, en comptant les chromosomes et non les chromatides ?",
+  "choices": [
+   "Ovocyte fécondable, 23 chromosomes.",
+   "Ovocyte fécondable, 46 chromosomes.",
+   "Spermatozoïde, 23 chromosomes.",
+   "Spermatozoïde, 46 chromosomes.",
+   "Cellule-œuf après réunion des lots parentaux, 23 chromosomes."
+  ],
+  "rationales": [
+   "La méiose réduit de moitié le nombre de chromosomes du gamète féminin.",
+   "Une éventuelle duplication des chromatides ne double pas le nombre de chromosomes du gamète.",
+   "Le gamète masculin apporte un exemplaire de chaque paire.",
+   "Ce nombre correspond aux cellules diploïdes avant la réduction méiotique.",
+   "Les deux lots de 23 chromosomes reconstituent un ensemble de 46 chromosomes."
+  ],
+  "explanation": "La méiose réduit de moitié le nombre de chromosomes du gamète féminin. Le gamète masculin apporte un exemplaire de chaque paire."
+ },
+ "a21_resp_p01_006": {
+  "question": "Un infirmier confie un soin autorisé à un aide-soignant. Quelles responsabilités conserve-t-il dans cette collaboration ?",
+  "choices": [
+   "Considérer qu’un acte prescrit devient transférable après explication.",
+   "Contrôler la réalisation et réévaluer le résultat.",
+   "Vérifier l’adéquation du soin à la situation et à la qualification du collaborateur.",
+   "Transférer au collaborateur le choix des actes relevant de cette collaboration.",
+   "Donner les consignes adaptées à la situation."
+  ],
+  "rationales": [
+   "La collaboration visée porte sur des soins du rôle propre répondant aux conditions prévues.",
+   "La responsabilité d’encadrement inclut le suivi du soin confié.",
+   "La décision concerne à la fois le choix de l’acte et celui de la personne qui le réalise.",
+   "C’est à l’infirmier de déterminer les actes qu’il peut confier.",
+   "Le collaborateur doit disposer des indications nécessaires pour le soin décidé."
+  ],
+  "explanation": "La responsabilité d’encadrement inclut le suivi du soin confié. La décision concerne à la fois le choix de l’acte et celui de la personne qui le réalise. Le collaborateur doit disposer des indications nécessaires pour le soin décidé."
+ },
+ "a21_resp_p01_007": {
+  "question": "Une aide-soignante diplômée aide un patient à faire sa toilette dans le cadre d’une collaboration avec l’infirmière. Quels repères s’appliquent ?",
+  "choices": [
+   "L’aide à la toilette fait partie des soins pouvant être confiés.",
+   "L’autorisation inclut les soins prescrits programmés au même moment.",
+   "La qualification de la collaboratrice est déduite du planning de service.",
+   "L’infirmière apprécie si l’état actuel du patient permet cette organisation.",
+   "L’absence de l’infirmière pendant le geste supprime son rôle de contrôle."
+  ],
+  "rationales": [
+   "Il s’agit d’un soin de la vie quotidienne prévu dans la liste des actes autorisés.",
+   "L’horaire commun ne modifie pas le champ de compétences de chacun.",
+   "L’affectation à un poste ne remplace pas la vérification des compétences requises.",
+   "La décision de confier le soin dépend de la situation concrète de la personne.",
+   "Un soin courant peut être réalisé hors de sa présence tout en restant encadré."
+  ],
+  "explanation": "Il s’agit d’un soin de la vie quotidienne prévu dans la liste des actes autorisés. La décision de confier le soin dépend de la situation concrète de la personne."
+ },
+ "a21_resp_p01_010": {
+  "question": "Quelles caractéristiques formelles sont requises pour le protocole médical servant de base à un acte infirmier sur prescription ?",
+  "choices": [
+   "Il est formalisé par écrit.",
+   "Une validation orale suivie d’une rédaction après le soin tient lieu de protocole préalable.",
+   "Il est établi au préalable, daté et signé par un médecin.",
+   "Il comporte des précisions qualitatives et quantitatives.",
+   "Une signature du cadre de santé peut remplacer la signature médicale."
+  ],
+  "rationales": [
+   "Le texte écrit constitue le support préalable de l’intervention.",
+   "La formalisation doit précéder les actes couverts par ce protocole.",
+   "Ces éléments identifient le prescripteur du protocole et sa date d’établissement.",
+   "La nature et les quantités prévues doivent être définies.",
+   "La validation de l’organisation du service ne se substitue pas à celle du médecin."
+  ],
+  "explanation": "Le texte écrit constitue le support préalable de l’intervention. Ces éléments identifient le prescripteur du protocole et sa date d’établissement. La nature et les quantités prévues doivent être définies."
+ },
+ "a21_resp_p01_031": {
+  "question": "Une infection nosocomiale contractée en établissement a causé un dommage. Quels critères ouvrent la voie à l’indemnisation par solidarité nationale au titre de l’article L. 1142-1-1, 1° ?",
+  "choices": [
+   "Un décès imputable à cette infection.",
+   "Un déficit fonctionnel permanent imputable à cette infection supérieur à 25 %.",
+   "Un déficit fonctionnel permanent fixé à 25 % sans décès.",
+   "Un déficit fonctionnel permanent de 24,5 % sans décès.",
+   "Un décès lié à une autre maladie survenu après cette infection."
+  ],
+  "rationales": [
+   "Le décès constitue un critère distinct du taux de déficit permanent.",
+   "Le texte exige un dépassement strict du seuil de 25 %.",
+   "La valeur limite relève encore du régime applicable aux taux inférieurs ou égaux à 25 %.",
+   "Ce taux reste en deçà du seuil propre aux infections nosocomiales graves.",
+   "L’ordre chronologique ne remplace pas le lien causal avec l’infection."
+  ],
+  "explanation": "Le décès constitue un critère distinct du taux de déficit permanent. Le texte exige un dépassement strict du seuil de 25 %."
+ },
+ "a21_resp_p01_036": {
+  "question": "Après avis de la commission de conciliation et d’indemnisation (CCI), qui peut formuler une offre selon le régime d’indemnisation retenu ?",
+  "choices": [
+   "L’Office national d’indemnisation des accidents médicaux (ONIAM) en cas de solidarité nationale.",
+   "La CCI elle-même sur son budget de fonctionnement.",
+   "L’expert médical ayant évalué les séquelles.",
+   "Le médiateur de l’établissement pour les dossiers relevant de la solidarité nationale.",
+   "L’assureur de la personne ou de l’établissement déclaré responsable."
+  ],
+  "rationales": [
+   "Dans ce cadre, l’office est l’organisme susceptible de présenter l’offre.",
+   "La commission rend un avis qui oriente vers l’organisme chargé de l’offre.",
+   "L’évaluation du dommage éclaire l’avis mais ne fait pas de l’expert le payeur.",
+   "Le traitement d’une réclamation par médiation se distingue d’une indemnisation par l’ONIAM.",
+   "L’avis retenant une responsabilité ouvre en principe la voie à une offre de cet assureur."
+  ],
+  "explanation": "Dans ce cadre, l’office est l’organisme susceptible de présenter l’offre. L’avis retenant une responsabilité ouvre en principe la voie à une offre de cet assureur."
+ },
+ "a21_resp_p01_044": {
+  "question": "Une personne décède après une hospitalisation au cours de laquelle elle a contracté une infection nosocomiale. Quels raisonnements distinguent causalité et indemnisation ?",
+  "choices": [
+   "Il faut déterminer si l’infection a causé le décès.",
+   "Le lieu du décès détermine à lui seul quel organisme doit indemniser.",
+   "L’intervention de la solidarité nationale établit une faute pénale du soignant.",
+   "Le décès doit s’accompagner d’un déficit permanent antérieur supérieur à 25 %.",
+   "Si le décès est imputable à l’infection, la solidarité nationale peut intervenir."
+  ],
+  "rationales": [
+   "La succession des événements ne démontre pas à elle seule l’imputabilité du dommage.",
+   "La qualification de l’infection et les conséquences imputables priment sur le lieu du décès.",
+   "L’indemnisation et la recherche d’une infraction répondent à des conditions distinctes.",
+   "Le décès imputable et le dépassement du seuil sont des critères alternatifs.",
+   "Le décès causé par une infection nosocomiale en établissement entre dans le régime de l’article L. 1142-1-1."
+  ],
+  "explanation": "La succession des événements ne démontre pas à elle seule l’imputabilité du dommage. Le décès causé par une infection nosocomiale en établissement entre dans le régime de l’article L. 1142-1-1."
+ },
+ "a21_resp_p01_046": {
+  "question": "Une infirmière reçoit une demande d’accès à des informations couvertes par le secret. Quels critères encadrent la transmission à un autre professionnel ?",
+  "choices": [
+   "Les informations reçues dans le cadre du soin sont protégées.",
+   "L’exercice de la même profession suffit pour consulter le dossier.",
+   "Dans l’équipe de soins, le partage porte sur les éléments nécessaires à la mission de chacun.",
+   "Une transmission pour le suivi ouvre l’accès aux autres dossiers du service.",
+   "Il faut distinguer le statut professionnel du besoin d’accéder aux informations."
+  ],
+  "rationales": [
+   "Le secret couvre ce que le professionnel apprend dans l’exercice de sa mission.",
+   "Une qualification commune ne crée pas de mission de soin auprès du patient.",
+   "La continuité du suivi détermine quelles données sont pertinentes pour le destinataire.",
+   "L’autorisation s’apprécie au regard de chaque personne prise en charge.",
+   "Un professionnel extérieur au suivi ne dispose pas d’un droit général de consultation."
+  ],
+  "explanation": "Le secret couvre ce que le professionnel apprend dans l’exercice de sa mission. La continuité du suivi détermine quelles données sont pertinentes pour le destinataire. Un professionnel extérieur au suivi ne dispose pas d’un droit général de consultation."
+ },
+ "pssm_p01_q011": {
+  "question": "Lors d’un entretien, quels éléments correspondent à des changements observables du comportement ou des interactions ?",
+  "choices": [
+   "Des céphalées et des troubles digestifs.",
+   "Une accélération du rythme cardiaque.",
+   "L’abandon des rencontres habituelles avec ses amis.",
+   "Des pleurs et un ralentissement des gestes.",
+   "Des pensées envahissantes au moment du coucher."
+  ],
+  "rationales": [
+   "Il s’agit de manifestations physiques rapportées par la personne.",
+   "Ce signe décrit une variation physiologique.",
+   "Cette modification des habitudes sociales traduit un retrait observable.",
+   "L’expression émotionnelle et le rythme des gestes peuvent être observés par l’entourage.",
+   "Le contenu des pensées appartient au vécu cognitif décrit par la personne."
+  ],
+  "explanation": "Cette modification des habitudes sociales traduit un retrait observable. L’expression émotionnelle et le rythme des gestes peuvent être observés par l’entourage."
+ },
+ "pssm_p01_q013": {
+  "question": "Pour distinguer un changement préoccupant d’une variation passagère du comportement, quels repères explorer ?",
+  "choices": [
+   "Le nombre de jours écoulés depuis le premier entretien comme date de début.",
+   "La comparaison avec le mode de vie des collègues du même âge.",
+   "Le nombre de personnes de l’entourage qui ont remarqué le changement.",
+   "L’écart entre les habitudes actuelles et le fonctionnement habituel.",
+   "La persistance et les conséquences sur les activités quotidiennes."
+  ],
+  "rationales": [
+   "Les manifestations peuvent avoir précédé le moment où la personne en a parlé.",
+   "Le point de comparaison pertinent est le fonctionnement antérieur de la personne.",
+   "L’accumulation recherchée porte sur les signes et non sur les témoins.",
+   "Un changement par rapport à la situation antérieure peut alerter.",
+   "La durée et le retentissement donnent du sens à l’ensemble des observations."
+  ],
+  "explanation": "Un changement par rapport à la situation antérieure peut alerter. La durée et le retentissement donnent du sens à l’ensemble des observations."
+ },
+ "pssm_p01_q014": {
+  "question": "Lina abandonne la danse, s’isole, dort mal et prend du retard dans ses études depuis plusieurs semaines. Quelle synthèse distingue les observations d’une hypothèse ?",
+  "choices": [
+   "La perte de plaisir explique l’arrêt de la danse et les difficultés de sommeil.",
+   "Le retard scolaire paraît être le point de départ du retrait social.",
+   "Le sommeil perturbé constitue la cause probable des autres changements.",
+   "Le retrait confirme une perte d’intérêt généralisée pour les activités.",
+   "Plusieurs changements persistent et ont déjà des conséquences sur les études."
+  ],
+  "rationales": [
+   "Lina a interrompu une activité, mais le motif et le lien avec le sommeil restent à préciser.",
+   "La situation ne précise pas l’ordre d’apparition de ces difficultés.",
+   "Leur coexistence ne démontre pas une origine commune liée au sommeil.",
+   "Une activité interrompue ne permet pas de généraliser la perte d’intérêt à tous les domaines.",
+   "La durée, l’accumulation et le retentissement justifient d’explorer la situation."
+  ],
+  "explanation": "La durée, l’accumulation et le retentissement justifient d’explorer la situation."
+ },
+ "pssm_p01_q015": {
+  "question": "Depuis un mois, Adam dort mal, vérifie souvent son agenda et peine à se concentrer. Il évite un oral, ne parvient pas à se détendre et en parle à un ami. Quels éléments constituent des signaux à explorer ?",
+  "choices": [
+   "La confidence à un ami comme preuve de retrait social.",
+   "L’évitement de l’oral associé à la difficulté à se détendre.",
+   "La vérification de l’agenda comme indice d’une désorientation dans le temps.",
+   "La répétition des vérifications associée aux difficultés de sommeil et d’attention.",
+   "Le report d’une présentation comme preuve d’un trouble du langage."
+  ],
+  "rationales": [
+   "Le fait de se confier témoigne ici d’un contact avec un proche.",
+   "La tension ressentie a un retentissement possible sur la participation aux études.",
+   "Rien ne suggère qu’Adam ait perdu ses repères temporels.",
+   "L’accumulation de ces changements depuis un mois mérite d’être prise en compte.",
+   "La situation décrit un évitement sans élément sur les capacités d’expression."
+  ],
+  "explanation": "La tension ressentie a un retentissement possible sur la participation aux études. L’accumulation de ces changements depuis un mois mérite d’être prise en compte."
+ },
+ "pssm_p01_q016": {
+  "question": "Sophie continue à travailler mais dort mal, s’isole et se dévalorise depuis des mois. Quelles interprétations respectent les limites du repérage ?",
+  "choices": [
+   "Le maintien au travail indique que les relations sociales sont préservées.",
+   "La dévalorisation donne une explication causale aux troubles du sommeil.",
+   "La persistance de plusieurs signes mérite une évaluation plus approfondie.",
+   "L’ancienneté des troubles permet de conclure à une origine professionnelle.",
+   "Une activité professionnelle maintenue peut coexister avec une souffrance."
+  ],
+  "rationales": [
+   "Sophie décrit précisément un retrait malgré la poursuite de son activité.",
+   "La chronologie et les liens entre les signes restent à explorer.",
+   "Ces changements durent depuis des mois et touchent plusieurs aspects du quotidien.",
+   "La durée apporte une information sur l’évolution, sans déterminer la cause.",
+   "Le sommeil, l’estime de soi et les relations peuvent se dégrader même quand le travail se poursuit."
+  ],
+  "explanation": "Ces changements durent depuis des mois et touchent plusieurs aspects du quotidien. Le sommeil, l’estime de soi et les relations peuvent se dégrader même quand le travail se poursuit."
+ },
+ "pssm_p01_q021": {
+  "question": "Dans le repérage d’un trouble dépressif, quels éléments sont classés parmi les situations aiguës à distinguer des manifestations de fond ?",
+  "choices": [
+   "Une diminution progressive du plaisir dans les loisirs.",
+   "Un geste d’automutilation sans intention suicidaire rapportée.",
+   "L’apparition d’idées ou de comportements suicidaires.",
+   "Une difficulté persistante à prendre des décisions ordinaires.",
+   "Une diminution durable de l’énergie habituelle."
+  ],
+  "rationales": [
+   "La perte d’intérêt est un signe de fond à explorer dans la durée.",
+   "Ce comportement fait partie des situations aiguës, même en l’absence d’intention déclarée de mourir.",
+   "Il s’agit d’un signal de crise qui requiert une attention immédiate.",
+   "La difficulté de décision figure dans le tableau cognitif du trouble dépressif.",
+   "La fatigue est une manifestation de fond et ne décrit pas à elle seule une crise."
+  ],
+  "explanation": "Ce comportement fait partie des situations aiguës, même en l’absence d’intention déclarée de mourir. Il s’agit d’un signal de crise qui requiert une attention immédiate."
+ },
+ "pssm_p01_q022": {
+  "question": "Quels critères permettent d’apprécier si l’anxiété dépasse une réaction habituelle ?",
+  "choices": [
+   "L’impact sur les relations et le travail.",
+   "La présence d’une échéance scolaire précise.",
+   "La persistance des manifestations.",
+   "La gravité des manifestations.",
+   "La possibilité de nommer la situation redoutée."
+  ],
+  "rationales": [
+   "La perturbation du fonctionnement quotidien aide à caractériser le retentissement.",
+   "Le contexte peut expliquer une inquiétude sans renseigner sur sa sévérité.",
+   "La durée aide à distinguer une difficulté installée d’un épisode passager.",
+   "Leur intensité est à apprécier avec leur durée et leurs conséquences.",
+   "Identifier le déclencheur ne permet pas à lui seul de distinguer les deux situations."
+  ],
+  "explanation": "La perturbation du fonctionnement quotidien aide à caractériser le retentissement. La durée aide à distinguer une difficulté installée d’un épisode passager. Leur intensité est à apprécier avec leur durée et leurs conséquences."
+ },
+ "pssm_p01_q025": {
+  "question": "Quel élément définit le plus précisément un trouble psychotique parmi des manifestations pouvant se retrouver dans plusieurs tableaux ?",
+  "choices": [
+   "Une diminution de l’énergie et de la motivation.",
+   "Un retrait progressif des relations sociales.",
+   "Une perte de contact avec la réalité.",
+   "Une baisse de la concentration et de l’attention.",
+   "Une perturbation du sommeil avec irritabilité."
+  ],
+  "rationales": [
+   "Elle peut également accompagner un état dépressif.",
+   "Cette modification du comportement apparaît dans plusieurs formes de souffrance.",
+   "Cette altération du rapport à la réalité caractérise la famille des troubles psychotiques.",
+   "Ces difficultés sont aussi décrites dans les troubles anxieux et dépressifs.",
+   "Ces signes peuvent accompagner des tableaux différents et demandent à être contextualisés."
+  ],
+  "explanation": "Cette altération du rapport à la réalité caractérise la famille des troubles psychotiques."
+ },
+ "pssm_p01_q027": {
+  "question": "Quels éléments aident à apprécier le caractère préjudiciable d’une consommation de substances ?",
+  "choices": [
+   "Classer la gravité d’après la quantité prise lors de la dernière occasion.",
+   "Déduire les effets à long terme du soulagement immédiat ressenti.",
+   "Explorer les répercussions pour la personne et ses proches.",
+   "Utiliser la fréquence habituelle du groupe d’amis comme seuil de gravité.",
+   "Rechercher les vulnérabilités et les conséquences à court et long terme."
+  ],
+  "rationales": [
+   "Une prise isolée ne décrit pas l’évolution de l’usage ni ses conséquences.",
+   "Le bénéfice perçu à court terme peut coexister avec des conséquences dommageables.",
+   "Le préjudice peut toucher la vie individuelle et les relations avec l’entourage.",
+   "La comparaison sociale ne mesure pas les conséquences propres à cette personne.",
+   "Le contexte individuel et l’évolution du retentissement complètent les données de consommation."
+  ],
+  "explanation": "Le préjudice peut toucher la vie individuelle et les relations avec l’entourage. Le contexte individuel et l’évolution du retentissement complètent les données de consommation."
+ },
+ "pssm_p01_q028": {
+  "question": "Quels événements relèvent des situations aiguës associées à l’utilisation de substances ?",
+  "choices": [
+   "La survenue d’un surdosage.",
+   "Une altération de la conscience pouvant aller jusqu’au coma.",
+   "Un retrait social progressif sur plusieurs mois.",
+   "Un comportement qui met la personne ou autrui en danger immédiat.",
+   "Une baisse progressive de motivation dans les études."
+  ],
+  "rationales": [
+   "Une exposition excessive peut provoquer une dégradation brutale de l’état de la personne.",
+   "La modification de la vigilance caractérise ici une situation aiguë.",
+   "Cette évolution mérite une attention mais décrit un changement installé dans le temps.",
+   "Le risque actuel pour la sécurité constitue un élément de crise.",
+   "Cette observation décrit le retentissement quotidien de l’usage plutôt qu’un événement aigu."
+  ],
+  "explanation": "Une exposition excessive peut provoquer une dégradation brutale de l’état de la personne. La modification de la vigilance caractérise ici une situation aiguë. Le risque actuel pour la sécurité constitue un élément de crise."
+ },
+ "pssm_p01_q029": {
+  "question": "En comparant troubles dépressifs, anxieux, psychotiques et troubles liés aux substances, quels constats évitent un diagnostic trop rapide ?",
+  "choices": [
+   "Les troubles du sommeil apparaissent dans plusieurs tableaux.",
+   "Une baisse de concentration permet de privilégier une cause dépressive sur une cause anxieuse.",
+   "Une hallucination permet d’écarter un état de crise lié aux substances.",
+   "Les idées suicidaires sont décrites dans plusieurs familles de troubles.",
+   "Le retrait social distingue à lui seul psychose et difficultés liées aux substances."
+  ],
+  "rationales": [
+   "Ils peuvent par exemple accompagner un trouble anxieux ou dépressif.",
+   "Ces deux tableaux comportent des difficultés de concentration.",
+   "Des hallucinations peuvent aussi survenir dans ce contexte.",
+   "Leur repérage importe indépendamment de l’hypothèse diagnostique initiale.",
+   "Le retrait social est décrit dans les deux tableaux."
+  ],
+  "explanation": "Ils peuvent par exemple accompagner un trouble anxieux ou dépressif. Leur repérage importe indépendamment de l’hypothèse diagnostique initiale."
+ },
+ "pssm_p01_q031": {
+  "question": "Que signifie situer la santé mentale sur un continuum ?",
+  "choices": [
+   "La personne peut connaître différents états de bien-être, de mal-être ou de détresse au fil du temps.",
+   "Le passage du mal-être à un trouble suit un ordre prévisible pour chaque personne.",
+   "Le continuum indique le nombre de signes requis pour établir un diagnostic.",
+   "La position occupée avant une difficulté permet de déduire la trajectoire après celle-ci.",
+   "Le continuum permet de classer les personnes selon la durée de leur suivi."
+  ],
+  "rationales": [
+   "Le modèle représente des positions susceptibles de varier selon les circonstances.",
+   "Le schéma décrit des états possibles sans imposer une évolution individuelle.",
+   "Il situe le vécu psychique et ne fournit pas de barème diagnostique.",
+   "Les répercussions d’un événement varient et nécessitent une nouvelle appréciation.",
+   "L’axe représente des états de santé mentale et non l’ancienneté de la prise en charge."
+  ],
+  "explanation": "Le modèle représente des positions susceptibles de varier selon les circonstances."
+ },
+ "pssm_p01_q037": {
+  "question": "Une personne anxieuse décrit plusieurs sensations. Laquelle correspond au terme « tachycardie » ?",
+  "choices": [
+   "Un rythme cardiaque plus rapide.",
+   "Un rythme cardiaque plus lent.",
+   "Des battements espacés de façon irrégulière.",
+   "Une gêne douloureuse dans la poitrine.",
+   "Des battements perçus comme plus forts."
+  ],
+  "rationales": [
+   "La tachycardie désigne une augmentation de la fréquence des battements du cœur.",
+   "Le ralentissement de la fréquence est le phénomène inverse de celui recherché.",
+   "L’irrégularité décrit la répartition des battements dans le temps sans préciser leur fréquence moyenne.",
+   "La localisation d’une douleur ne renseigne pas sur la fréquence cardiaque.",
+   "L’intensité ressentie peut varier indépendamment du nombre de battements par minute."
+  ],
+  "explanation": "La tachycardie désigne une augmentation de la fréquence des battements du cœur."
+ },
+ "pssm_p01_q038": {
+  "question": "Lors du recueil des signes physiques d’anxiété, quelle plainte correspond à une céphalée ?",
+  "choices": [
+   "Une sensation de rotation de la pièce.",
+   "Une sensation de tension dans les muscles des épaules.",
+   "Une douleur située dans la poitrine.",
+   "Une douleur ressentie au niveau de l’estomac.",
+   "Une douleur ressentie au niveau de la tête."
+  ],
+  "rationales": [
+   "La perception d’un mouvement de l’environnement évoque un vertige.",
+   "La plainte concerne les muscles de la ceinture scapulaire, sans douleur de la tête décrite.",
+   "La localisation correspond à une douleur thoracique.",
+   "La plainte est de localisation gastrique.",
+   "Le terme céphalée désigne un mal de tête, quelle qu’en soit la cause."
+  ],
+  "explanation": "Le terme céphalée désigne un mal de tête, quelle qu’en soit la cause."
+ },
+ "pssm_p01_q042": {
+  "question": "Avant une présentation orale redoutée, quelle réaction illustre un comportement d’évitement ?",
+  "choices": [
+   "Repenser à plusieurs reprises aux questions du jury.",
+   "Renoncer à se présenter afin de ne pas affronter le jury.",
+   "Ressentir des palpitations en entrant dans la salle.",
+   "Se sentir tendu tout en poursuivant la présentation.",
+   "Perdre le fil de son propos au moment des questions."
+  ],
+  "rationales": [
+   "Le phénomène décrit concerne les pensées anticipatoires.",
+   "La personne se soustrait à la situation qu’elle redoute.",
+   "La réaction physique survient alors que la personne entre dans la situation.",
+   "La tension est présente mais la personne reste engagée dans l’activité.",
+   "Une difficulté de concentration pendant l’échange se distingue d’un retrait volontaire."
+  ],
+  "explanation": "La personne se soustrait à la situation qu’elle redoute."
+ },
+ "pssm_p01_q046": {
+  "question": "Quelle observation illustre une agitation psychomotrice, par opposition au ralentissement des mouvements ?",
+  "choices": [
+   "Une personne réfléchit longuement avant de prendre une décision.",
+   "Une personne dit que les mêmes pensées reviennent au coucher.",
+   "Une personne accomplit ses gestes habituels avec une lenteur inhabituelle.",
+   "Une personne tendue multiplie les déplacements et peine à rester assise.",
+   "Une personne interrompt une lecture parce qu’elle perd le fil du texte."
+  ],
+  "rationales": [
+   "Ce constat décrit une difficulté à décider sans précision sur la motricité.",
+   "La répétition évoquée concerne le contenu des pensées et non les mouvements.",
+   "Cette diminution du rythme des gestes correspond au ralentissement psychomoteur.",
+   "L’augmentation de l’activité motrice accompagne ici l’état de tension.",
+   "La difficulté rapportée porte sur la concentration."
+  ],
+  "explanation": "L’augmentation de l’activité motrice accompagne ici l’état de tension."
+ },
+ "diagnostic_bacteriologie_b1_002": {
+  "question": "Quel ensemble désigne-t-on par le terme « microbiote cutané » ?",
+  "choices": [
+   "Les réactions inflammatoires provoquées par une atteinte de la peau.",
+   "Les mécanismes de défense de la barrière cutanée.",
+   "Les micro-organismes responsables d’une infection cutanée déclarée.",
+   "Les cellules de l’hôte qui constituent les différentes couches de la peau.",
+   "La communauté des micro-organismes qui vivent sur la peau."
+  ],
+  "rationales": [
+   "Une réaction de l’hôte est une réponse à une agression, distincte des organismes présents.",
+   "Cette expression désigne des fonctions protectrices plutôt que la communauté qui habite la peau.",
+   "La présence de micro-organismes sur la peau peut être habituelle en dehors de toute infection.",
+   "Ces cellules appartiennent aux tissus de la personne et non à la flore qui y réside.",
+   "Le mot microbiote désigne les organismes associés à un milieu donné, ici la peau."
+  ],
+  "explanation": "Le mot microbiote désigne les organismes associés à un milieu donné, ici la peau."
+ },
+ "v820_micro_008": {
+  "question": "Lors d’une crise articulaire aiguë, quel résultat apporte l’argument spécifique en faveur d’une goutte ?",
+  "choices": [
+   "La présence de cristaux d’urate dans le liquide articulaire.",
+   "Une augmentation sanguine de la protéine C-réactive (CRP).",
+   "Une douleur brutale à la base du premier orteil.",
+   "Une radiographie sans anomalie de l’articulation douloureuse.",
+   "Une uricémie dans les valeurs usuelles pendant la crise."
+  ],
+  "rationales": [
+   "Ces cristaux identifient le dépôt impliqué dans la goutte.",
+   "La CRP témoigne d’une inflammation sans en identifier la cause.",
+   "Cette localisation est évocatrice mais ne précise pas la nature du dépôt.",
+   "La radiographie peut être normale en phase aiguë sans apporter de preuve positive.",
+   "Cette valeur n’exclut pas la goutte et ne la confirme pas davantage."
+  ],
+  "explanation": "Ces cristaux identifient le dépôt impliqué dans la goutte."
+ },
+ "ist_hors_vih_002": {
+  "question": "Dans une liste de révision sur les infections sexuellement transmissibles (IST), quelle association faut-il corriger ?",
+  "choices": [
+   "Treponema pallidum et syphilis.",
+   "Trichomonas vaginalis et vulvo-vaginite.",
+   "Mycoplasma genitalium et urétrite.",
+   "Chlamydia trachomatis et syphilis.",
+   "Chlamydia trachomatis et urétrite."
+  ],
+  "rationales": [
+   "Le tréponème est l’agent responsable de la syphilis. Cette association est correcte.",
+   "Une vulvo-vaginite fait partie des manifestations décrites de la trichomonase.",
+   "Cet agent figure parmi les causes d’inflammation de l’urètre.",
+   "L’agent de la syphilis est Treponema pallidum. C’est donc la proposition erronée recherchée.",
+   "Une urétrite peut constituer une manifestation d’infection à Chlamydia trachomatis."
+  ],
+  "explanation": "L’agent de la syphilis est Treponema pallidum. C’est donc la proposition erronée recherchée."
+ },
+ "plaies_p1_034": {
+  "question": "Comment s’articulent les responsabilités pour le suivi d’une plaie postopératoire dans le cadre d’un pansement prescrit ?",
+  "choices": [
+   "Le protocole du service tient lieu de suivi individuel de la cicatrice.",
+   "La prescription dispense de consulter les procédures de l’établissement.",
+   "La responsabilité du chirurgien englobe la traçabilité à la place du soignant.",
+   "Le choix du pansement transfère à l’infirmier la responsabilité du suivi chirurgical.",
+   "Le chirurgien conserve sa responsabilité et l’infirmier suit prescription et protocole."
+  ],
+  "rationales": [
+   "La procédure commune ne documente pas l’évolution de la plaie du patient.",
+   "La prescription et les modalités institutionnelles de réalisation sont complémentaires.",
+   "Le professionnel qui réalise le soin transmet ses observations et les résultats.",
+   "La participation infirmière aux soins ne transfère pas la responsabilité du chirurgien.",
+   "Le soin prescrit s’inscrit dans le suivi chirurgical et les procédures du service."
+  ],
+  "explanation": "Le soin prescrit s’inscrit dans le suivi chirurgical et les procédures du service."
+ },
+ "droit_intro_005": {
+  "question": "Quel exemple montre qu’une norme professionnelle peut également devenir une règle de droit ?",
+  "choices": [
+   "La désapprobation d’une habitude par les membres d’une équipe.",
+   "La codification de la déontologie infirmière dans le Code de la santé publique.",
+   "Le remords d’un professionnel après une décision difficile.",
+   "La discussion d’un dilemme de soin en réunion pluriprofessionnelle.",
+   "L’adoption par habitude d’une règle de politesse entre collègues."
+  ],
+  "rationales": [
+   "Cette réaction collective illustre une réprobation sociale sans codification juridique.",
+   "L’inscription dans le code donne une portée juridique aux obligations professionnelles concernées.",
+   "La sanction intérieure relève de la conscience morale.",
+   "La réflexion éthique ne confère pas d’elle-même force juridique à la conclusion.",
+   "Un usage partagé se distingue d’une obligation professionnelle codifiée."
+  ],
+  "explanation": "L’inscription dans le code donne une portée juridique aux obligations professionnelles concernées."
+ },
+ "diagnostic_bacteriologie_b1_012": {
+  "question": "Quelle information apporte le nom d’une bactérie figurant sur un compte rendu ?",
+  "choices": [
+   "Il confirme que la bactérie est la cause des symptômes.",
+   "Il fournit la liste des traitements efficaces chez cette personne.",
+   "Il établit à quel moment le patient a acquis cette bactérie.",
+   "Il précise l’identité du micro-organisme signalé.",
+   "Il précise la sévérité des manifestations du patient."
+  ],
+  "rationales": [
+   "L’identité du micro-organisme et son rôle dans le tableau clinique sont deux questions distinctes.",
+   "Le nom ne constitue pas à lui seul une évaluation thérapeutique individuelle.",
+   "L’identification ne date pas la présence du micro-organisme.",
+   "L’objet de l’identification est d’attribuer un nom à la bactérie retrouvée.",
+   "La gravité relève de l’appréciation de l’état clinique."
+  ],
+  "explanation": "L’objet de l’identification est d’attribuer un nom à la bactérie retrouvée."
+ },
+ "diagnostic_virologie_030": {
+  "question": "Dans un compte rendu de réaction de polymérisation en chaîne (PCR), que signifie la mention « multiplex » ?",
+  "choices": [
+   "Plusieurs cibles sont recherchées dans une même analyse.",
+   "La liste des cibles est utile pour interpréter un résultat négatif.",
+   "Un résultat négatif écarte aussi une cause extérieure à la liste.",
+   "Le périmètre de la recherche est défini à l’avance.",
+   "Le terme indique le suivi répété d’une cible à plusieurs dates."
+  ],
+  "rationales": [
+   "Le terme décrit la pluralité des cibles prises en compte conjointement.",
+   "Ce résultat ne porte que sur le périmètre défini pour l’analyse.",
+   "Une cause non recherchée ne peut être écartée sur cette base.",
+   "Le caractère multiple de la recherche ne lui donne pas une portée illimitée.",
+   "Le nombre de cibles et le nombre de dates de suivi correspondent à deux notions différentes."
+  ],
+  "explanation": "Le terme décrit la pluralité des cibles prises en compte conjointement. Ce résultat ne porte que sur le périmètre défini pour l’analyse. Le caractère multiple de la recherche ne lui donne pas une portée illimitée."
+ },
+ "pharmaco_002": {
+  "question": "Que désigne la dénomination commune internationale (DCI) sur un conditionnement de médicament ?",
+  "choices": [
+   "Le nom commercial choisi pour une spécialité.",
+   "Le nom de la substance active.",
+   "Le nom du laboratoire qui commercialise le médicament.",
+   "Le dosage de la substance par unité de prise.",
+   "La forme sous laquelle le médicament est présenté."
+  ],
+  "rationales": [
+   "Ce nom sert à distinguer un produit commercialisé et peut varier selon le fabricant.",
+   "Paracétamol désigne la substance que plusieurs spécialités peuvent avoir en commun.",
+   "Le laboratoire identifie une entreprise et non la molécule.",
+   "Le dosage précise une quantité et complète le nom de la substance.",
+   "La forme pharmaceutique peut varier pour une même substance active."
+  ],
+  "explanation": "Paracétamol désigne la substance que plusieurs spécialités peuvent avoir en commun."
+ },
+ "pharmaco_013": {
+  "question": "Dans un modèle simple d’administration intraveineuse en bolus, quelles affirmations expliquent le profil initial de concentration sanguine ?",
+  "choices": [
+   "La concentration est maximale dès la fin de l’injection.",
+   "La substance est introduite dans la circulation sanguine.",
+   "Le pic initial dépend de la vitesse de vidange gastrique.",
+   "Le passage intestinal précède l’arrivée dans le sang.",
+   "La concentration part de zéro après le bolus et augmente pendant l’absorption."
+  ],
+  "rationales": [
+   "Dans ce modèle, la dose arrive directement dans la circulation sans délai d’absorption digestive.",
+   "Le site d’administration explique l’absence d’une phase de passage depuis le tube digestif.",
+   "La vidange de l’estomac ne détermine pas l’arrivée d’une dose administrée dans une veine.",
+   "Cette étape d’absorption correspond à une autre voie d’administration.",
+   "Ce profil suppose un délai d’absorption que ne comporte pas le modèle intraveineux décrit."
+  ],
+  "explanation": "Dans ce modèle, la dose arrive directement dans la circulation sans délai d’absorption digestive. Le site d’administration explique l’absence d’une phase de passage depuis le tube digestif."
+ },
+ "diagnostic_virologie_015": {
+  "question": "Un compte rendu mentionne des anticorps spécifiques recherchés dans le sérum. Quelles interprétations correspondent à ce sérodiagnostic ?",
+  "choices": [
+   "Il étudie une réponse immunitaire de la personne.",
+   "La mention « sérum » désigne le virus recherché.",
+   "La recherche d’anticorps dans le sérum relève ici du diagnostic indirect.",
+   "Les anticorps détectés constituent le matériel génétique du virus.",
+   "La mention « spécifique » indique qu’on mesure la quantité totale d’anticorps."
+  ],
+  "rationales": [
+   "Les anticorps témoignent de la réponse humorale dirigée contre une cible reconnue.",
+   "Ce terme précise le milieu biologique étudié et ne donne pas l’identité de l’agent.",
+   "La cible de la recherche est un élément de la réponse de l’hôte.",
+   "Ce sont des produits de la réponse immunitaire, distincts du génome viral.",
+   "Elle précise que la recherche est dirigée vers des anticorps reconnaissant une cible déterminée."
+  ],
+  "explanation": "Les anticorps témoignent de la réponse humorale dirigée contre une cible reconnue. La cible de la recherche est un élément de la réponse de l’hôte."
+ },
+ "v820_trauma_052": {
+  "question": "Un pied reste bloqué pendant que le corps pivote. Une fracture des deux os de la jambe est constatée. Quels éléments sont compatibles avec un mécanisme indirect de torsion ?",
+  "choices": [
+   "Les foyers tibial et fibulaire peuvent se situer à des hauteurs différentes.",
+   "Un décalage entre les deux foyers impose de rechercher deux impacts distincts.",
+   "Un trait oblique ou à trajet spiroïde est compatible avec cette rotation.",
+   "Le point de blocage du pied correspond au siège attendu des deux traits.",
+   "Le mécanisme indirect permet de classer la fracture comme fermée."
+  ],
+  "rationales": [
+   "La rotation du segment peut entraîner des ruptures décalées sur les deux os.",
+   "Le mouvement de torsion peut expliquer à lui seul deux foyers situés à des niveaux différents.",
+   "La contrainte rotatoire peut produire un trait qui chemine en biais autour de l’os.",
+   "La contrainte se transmet le long de la jambe, à distance de la zone bloquée.",
+   "Le sens du traumatisme ne renseigne pas sur la présence d’une plaie en regard du foyer."
+  ],
+  "explanation": "La rotation du segment peut entraîner des ruptures décalées sur les deux os. La contrainte rotatoire peut produire un trait qui chemine en biais autour de l’os."
+ },
+ "pharmaco_034": {
+  "question": "Un acide faible existe sous deux formes, AH non chargée et A⁻ chargée. Dans l’estomac, quelles relations entre acidité, ionisation et absorption faut-il retenir ?",
+  "choices": [
+   "Un milieu plus acide favorise la forme A⁻.",
+   "La proportion de chaque forme dépend du pH gastrique.",
+   "La forme AH est la forme ionisée du couple.",
+   "Une baisse d’acidité augmente la proportion de AH.",
+   "Une variation du pH peut modifier l’absorption de ce médicament."
+  ],
+  "rationales": [
+   "L’augmentation des ions H⁺ favorise leur association avec A⁻ pour former AH.",
+   "Le même médicament peut présenter des proportions différentes de AH et de A⁻ selon l’acidité.",
+   "La charge négative est portée par A⁻, tandis que AH est électriquement neutre.",
+   "Une moindre disponibilité de H⁺ favorise la forme dissociée A⁻ dans cet exemple.",
+   "La répartition entre les formes chargée et non chargée varie avec le milieu, ce qui peut modifier le passage du médicament."
+  ],
+  "explanation": "Le même médicament peut présenter des proportions différentes de AH et de A⁻ selon l’acidité. La répartition entre les formes chargée et non chargée varie avec le milieu, ce qui peut modifier le passage du médicament."
+ },
+ "pharmaco_021": {
+  "question": "Quelles associations entre un médicament et sa cible directe sont exactes ?",
+  "choices": [
+   "Oméprazole et enzyme de conversion de l’angiotensine.",
+   "Anesthésique local et récepteur de l’insuline.",
+   "Inhibiteur de l’enzyme de conversion et enzyme transformant l’angiotensine I en II.",
+   "Fluoxétine et pompe sodium-potassium.",
+   "Oméprazole et pompe échangeant H⁺ et K⁺."
+  ],
+  "rationales": [
+   "L’oméprazole cible la pompe à protons, distincte de l’enzyme du système rénine-angiotensine.",
+   "Dans l’exemple de la conduction nerveuse, la cible de l’anesthésique est un canal ionique.",
+   "Le médicament freine la transformation du substrat en produit en inhibant l’enzyme correspondante.",
+   "La cible présentée pour la fluoxétine est le transporteur de la sérotonine.",
+   "La pompe à protons figure parmi les transporteurs membranaires dont l’activité est inhibée."
+  ],
+  "explanation": "Le médicament freine la transformation du substrat en produit en inhibant l’enzyme correspondante. La pompe à protons figure parmi les transporteurs membranaires dont l’activité est inhibée."
+ },
+ "pharmaco_024": {
+  "question": "Dans les voies de signalisation de l’adénylate cyclase et de la phospholipase C, quelles molécules jouent le rôle de second messager ?",
+  "choices": [
+   "La protéine G associée au récepteur.",
+   "L’adénosine monophosphate cyclique (AMPc).",
+   "L’adénylate cyclase membranaire.",
+   "L’inositol trisphosphate (IP₃).",
+   "Le récepteur membranaire couplé à la protéine G."
+  ],
+  "rationales": [
+   "Elle relaie l’activation du récepteur vers une enzyme qui produit le signal intracellulaire.",
+   "L’adénylate cyclase produit l’AMPc qui transmet le signal dans la cellule.",
+   "Cette enzyme fabrique le second messager de cette voie.",
+   "La voie de la phospholipase C génère notamment l’IP₃ qui relaie le signal à l’intérieur de la cellule.",
+   "Il reçoit le signal initial et déclenche la cascade qui engendre les seconds messagers."
+  ],
+  "explanation": "L’adénylate cyclase produit l’AMPc qui transmet le signal dans la cellule. La voie de la phospholipase C génère notamment l’IP₃ qui relaie le signal à l’intérieur de la cellule."
+ },
+ "pharmaco_026": {
+  "question": "À l’équilibre, la moitié des récepteurs est occupée pour une concentration de ligand de 8 nmol/L. Dans le modèle simple de liaison, comment interpréter ce résultat ?",
+  "choices": [
+   "La constante de dissociation Kd vaut 16 nmol/L.",
+   "L’affinité caractérise la tendance du ligand à se fixer à la cible.",
+   "La moitié de l’effet maximal est établie à cette concentration.",
+   "À 8 nmol/L, les récepteurs ont atteint la saturation.",
+   "Le Kd est de 8 nmol/L dans cet exemple."
+  ],
+  "rationales": [
+   "Le Kd se lit à mi-occupation. Doubler la concentration observée ne permet pas de le calculer.",
+   "Elle concerne la liaison du ligand à son récepteur, distincte de l’activation de celui-ci.",
+   "La courbe décrite mesure une occupation. Il faudrait une mesure d’effet pour conclure sur la réponse.",
+   "Une moitié des sites reste libre dans les conditions décrites.",
+   "La concentration correspondant à 50 % de fixation donne le Kd dans ce modèle."
+  ],
+  "explanation": "Elle concerne la liaison du ligand à son récepteur, distincte de l’activation de celui-ci. La concentration correspondant à 50 % de fixation donne le Kd dans ce modèle."
+ },
+ "pharmaco_007": {
+  "question": "Quelles caractéristiques correspondent à la phase I du développement clinique d’un médicament ?",
+  "choices": [
+   "Elle concerne souvent quelques dizaines de volontaires sains.",
+   "Elle vise principalement à comparer le bénéfice clinique chez plusieurs milliers de malades.",
+   "Elle explore notamment la tolérance lors des premières études chez l’être humain.",
+   "Elle se déroule après l’autorisation de mise sur le marché.",
+   "Elle privilégie l’efficacité comparative plutôt que le devenir du produit dans l’organisme."
+  ],
+  "rationales": [
+   "Des patients peuvent toutefois participer d’emblée pour certains produits présumés toxiques.",
+   "Cette comparaison sur de grands effectifs correspond davantage à la phase III.",
+   "L’observation clinique et biologique permet de caractériser la tolérance à différentes doses.",
+   "La phase I appartient au développement clinique qui précède cette autorisation.",
+   "Les concentrations du médicament sont étudiées dès cette phase pour en caractériser la pharmacocinétique."
+  ],
+  "explanation": "Des patients peuvent toutefois participer d’emblée pour certains produits présumés toxiques. L’observation clinique et biologique permet de caractériser la tolérance à différentes doses."
+ },
+ "pharmaco_010": {
+  "question": "Dans un essai à groupes parallèles comparant un médicament à un placebo, comment distinguer randomisation et double aveugle ?",
+  "choices": [
+   "Le double aveugle masque au participant et à l’investigateur le traitement attribué.",
+   "Le placebo apporte une dose réduite du principe actif étudié.",
+   "La randomisation répartit les personnes selon la préférence du médecin.",
+   "Le double aveugle correspond au tirage au sort entre les groupes.",
+   "La randomisation attribue le groupe par un mécanisme aléatoire."
+  ],
+  "rationales": [
+   "Cette méthode limite l’influence de la connaissance du groupe sur les observations.",
+   "La forme témoin imite le traitement sans apporter le principe actif testé.",
+   "Une préférence individuelle ne constitue pas un tirage au sort.",
+   "Le tirage au sort définit la randomisation, distincte du masquage de l’affectation.",
+   "Elle vise à rendre les groupes comparables avant de mesurer les effets."
+  ],
+  "explanation": "Cette méthode limite l’influence de la connaissance du groupe sur les observations. Elle vise à rendre les groupes comparables avant de mesurer les effets."
+ },
+ "pharmaco_014": {
+  "question": "Parmi ces voies d’administration, lesquelles sont parentérales ?",
+  "choices": [
+   "La voie rectale par suppositoire.",
+   "La voie orale par soluté buvable.",
+   "La voie sublinguale par comprimé.",
+   "La voie intraveineuse par perfusion.",
+   "La voie intramusculaire par injection."
+  ],
+  "rationales": [
+   "La voie rectale figure ici parmi les voies muqueuses.",
+   "Le liquide est avalé et emprunte la voie digestive.",
+   "Le passage à travers la muqueuse buccale la distingue de la voie injectable.",
+   "Le produit est apporté directement dans le compartiment vasculaire.",
+   "L’injection dans le muscle appartient aux voies parentérales."
+  ],
+  "explanation": "Le produit est apporté directement dans le compartiment vasculaire. L’injection dans le muscle appartient aux voies parentérales."
+ },
+ "pharmaco_015": {
+  "question": "Lors d’un soin nécessitant des gants stériles, quelles précautions contribuent à préserver l’asepsie ?",
+  "choices": [
+   "Prendre la mise des gants comme substitut à l’hygiène préalable des mains.",
+   "Réaliser l’hygiène des mains entre deux patients.",
+   "Éviter le contact entre les éléments stériles et les surfaces non stériles.",
+   "Conserver une bague si elle est entièrement recouverte par le gant.",
+   "Couvrir les poignets par les manches longues de la tenue habituelle."
+  ],
+  "rationales": [
+   "L’hygiène des mains intervient avant l’enfilage des gants stériles.",
+   "Le changement de patient constitue un nouveau temps d’hygiène.",
+   "Un tel contact risque de compromettre la stérilité du matériel.",
+   "Le retrait des bagues fait partie de la préparation du soignant.",
+   "La tenue décrite pour ce soin laisse les avant-bras dégagés."
+  ],
+  "explanation": "Le changement de patient constitue un nouveau temps d’hygiène. Un tel contact risque de compromettre la stérilité du matériel."
+ },
+ "pharmaco_019": {
+  "question": "Quelle question relève de la pharmacodynamie ?",
+  "choices": [
+   "Quelle part de la dose atteint la circulation générale ?",
+   "Comment la concentration sanguine évolue-t-elle au cours du temps ?",
+   "Dans quels tissus le médicament se répartit-il ?",
+   "Par quelle voie le médicament est-il éliminé ?",
+   "Comment l’effet biologique varie-t-il avec la concentration du médicament ?"
+  ],
+  "rationales": [
+   "Cette question porte sur la biodisponibilité du médicament.",
+   "Le suivi temporel des concentrations relève de la pharmacocinétique.",
+   "La répartition du produit dans l’organisme correspond à sa distribution.",
+   "L’élimination est l’une des étapes du devenir du médicament.",
+   "La relation entre concentration et effet décrit l’action du médicament sur l’organisme."
+  ],
+  "explanation": "La relation entre concentration et effet décrit l’action du médicament sur l’organisme."
+ },
+ "pharmaco_020": {
+  "question": "Quelle liste réunit les quatre grandes familles de cibles pharmacologiques en distinguant les cibles des substances qu’elles transportent ou transforment ?",
+  "choices": [
+   "Canaux ioniques, enzymes, transporteurs et récepteurs.",
+   "Canaux ioniques, enzymes, transporteurs et seconds messagers.",
+   "Canaux ioniques, substrats, transporteurs et récepteurs.",
+   "Ligands, enzymes, transporteurs et récepteurs.",
+   "Canaux ioniques, enzymes, ions transportés et récepteurs."
+  ],
+  "rationales": [
+   "Ces catégories correspondent aux cibles qui assurent le passage d’ions, la catalyse, le transport ou la réception du signal.",
+   "Les seconds messagers relaient le signal en aval. Les récepteurs manquent dans cette liste.",
+   "Un substrat est transformé par une enzyme, famille absente de la liste.",
+   "Le ligand se fixe à une cible. Cette liste omet les canaux ioniques.",
+   "L’ion transporté est distinct de la protéine qui le transporte."
+  ],
+  "explanation": "Ces catégories correspondent aux cibles qui assurent le passage d’ions, la catalyse, le transport ou la réception du signal."
+ },
+ "pharmaco_023": {
+  "question": "Quelle association entre un récepteur et son mode de fonctionnement est correcte ?",
+  "choices": [
+   "Récepteur de l’insuline et ouverture directe d’un canal chlorure.",
+   "Récepteur des minéralocorticoïdes et action par un récepteur intracellulaire.",
+   "Récepteur GABA de type canal et activité tyrosine kinase.",
+   "Récepteur couplé à une protéine G et fixation directe du ligand sur l’ADN.",
+   "Récepteur nucléaire et ouverture immédiate de son pore membranaire."
+  ],
+  "rationales": [
+   "Le récepteur de l’insuline appartient à la famille des récepteurs à activité enzymatique.",
+   "Ce récepteur est classé parmi les récepteurs cytosoliques ou nucléaires.",
+   "L’exemple du GABA concerne un canal chlorure, tandis que l’activité kinase est illustrée par l’insuline.",
+   "Le récepteur membranaire transmet le signal par une protéine G puis par des effecteurs intracellulaires.",
+   "L’ouverture d’un pore caractérise un récepteur-canal et non un récepteur nucléaire."
+  ],
+  "explanation": "Ce récepteur est classé parmi les récepteurs cytosoliques ou nucléaires."
+ },
+ "pharmaco_031": {
+  "question": "Que représentent les quatre lettres du sigle ADME en pharmacocinétique ?",
+  "choices": [
+   "Absorption, distribution, métabolisme, élimination.",
+   "Affinité, distribution, métabolisme, élimination.",
+   "Absorption, dosage, métabolisme, élimination.",
+   "Absorption, distribution, mécanisme d’action, élimination.",
+   "Absorption, distribution, métabolisme, efficacité."
+  ],
+  "rationales": [
+   "Ces termes décrivent l’entrée, la répartition, la transformation et la sortie du médicament.",
+   "L’affinité décrit une liaison à une cible. Le A désigne l’absorption.",
+   "Le D renvoie à la répartition dans l’organisme, appelée distribution.",
+   "Le M désigne la transformation du produit par le métabolisme.",
+   "Le E décrit l’élimination du médicament. L’efficacité concerne le résultat obtenu."
+  ],
+  "explanation": "Ces termes décrivent l’entrée, la répartition, la transformation et la sortie du médicament."
+ },
+ "pharmaco_032": {
+  "question": "Après une prise orale, quels facteurs digestifs peuvent modifier l’absorption intestinale du médicament ?",
+  "choices": [
+   "Le pH gastrique.",
+   "La vitesse de vidange gastrique.",
+   "La fixation du médicament sur les protéines du plasma.",
+   "Le volume de distribution du produit.",
+   "La clairance rénale du médicament."
+  ],
+  "rationales": [
+   "L’acidité du milieu peut modifier la forme sous laquelle une molécule est présente.",
+   "Elle influence le moment où le contenu de l’estomac parvient à l’intestin.",
+   "La liaison plasmatique intervient dans la distribution une fois le médicament arrivé dans le sang.",
+   "Ce paramètre décrit la répartition du produit entre le plasma et les tissus.",
+   "La clairance rénale caractérise une voie d’élimination et ne décrit pas un facteur digestif."
+  ],
+  "explanation": "L’acidité du milieu peut modifier la forme sous laquelle une molécule est présente. Elle influence le moment où le contenu de l’estomac parvient à l’intestin."
+ },
+ "pharmaco_042": {
+  "question": "Après une dose orale de 10 mg, 1 mg de substance active atteint la circulation générale. Quels repères permettent d’interpréter la biodisponibilité absolue F ?",
+  "choices": [
+   "La référence pour cette comparaison est la voie intraveineuse.",
+   "Le rapport recherché est celui de la dose administrée à la quantité qui atteint la circulation.",
+   "La voie intraveineuse a une biodisponibilité de 100 %.",
+   "La biodisponibilité orale vaut 10 % dans cet exemple.",
+   "La biodisponibilité indique le temps d’élimination de la moitié de la dose."
+  ],
+  "rationales": [
+   "L’administration intraveineuse apporte directement la dose dans la circulation générale.",
+   "Ce quotient inverse le calcul. La quantité disponible doit être rapportée à la dose donnée.",
+   "La totalité de la dose administrée par cette voie rejoint la circulation générale.",
+   "Le rapport de 1 mg à 10 mg vaut 0,1. La conversion en pourcentage donne 10 %.",
+   "Une fraction disponible ne donne pas une durée. La demi-vie est un autre paramètre."
+  ],
+  "explanation": "L’administration intraveineuse apporte directement la dose dans la circulation générale. La totalité de la dose administrée par cette voie rejoint la circulation générale. Le rapport de 1 mg à 10 mg vaut 0,1. La conversion en pourcentage donne 10 %."
+ },
+ "pharmaco_054": {
+  "question": "Une personne détourne volontairement un traitement hormonal pour maigrir, en dehors de son indication. Quelles analyses sont justifiées ?",
+  "choices": [
+   "L’usage décrit peut être qualifié de mésusage.",
+   "Cette utilisation peut être à l’origine d’un effet indésirable.",
+   "L’intention de perdre du poids suffit à caractériser une réaction indésirable.",
+   "La conformité de la dose suffit à rendre l’usage conforme.",
+   "La qualification de mésusage dépend de la survenue d’une hospitalisation."
+  ],
+  "rationales": [
+   "La finalité recherchée s’écarte intentionnellement des conditions d’utilisation prévues.",
+   "Une réaction nocive peut aussi résulter d’un usage inapproprié du médicament.",
+   "Une intention décrit le motif de la prise, tandis qu’une réaction indésirable suppose une manifestation nocive.",
+   "L’indication fait aussi partie des conditions d’utilisation à prendre en compte.",
+   "L’hospitalisation est un critère possible de gravité d’un effet indésirable, distinct de la qualification de l’usage."
+  ],
+  "explanation": "La finalité recherchée s’écarte intentionnellement des conditions d’utilisation prévues. Une réaction nocive peut aussi résulter d’un usage inapproprié du médicament."
+ },
+ "pharmaco_058": {
+  "question": "Quel événement constitue à lui seul un critère de gravité d’un effet indésirable médicamenteux au sens de la pharmacovigilance ?",
+  "choices": [
+   "La réaction ne figure pas dans le résumé des caractéristiques du produit.",
+   "La réaction survient après un usage non conforme.",
+   "La réaction entraîne une prolongation de l’hospitalisation.",
+   "La réaction apparaît après la première prise du médicament.",
+   "La réaction disparaît après l’arrêt du médicament."
+  ],
+  "rationales": [
+   "Ce constat caractérise une réaction inattendue, qui peut être grave ou non.",
+   "Le contexte de prise renseigne sur le mésusage éventuel et ne décrit pas ses conséquences.",
+   "La prolongation du séjour fait partie des critères de gravité, comme l’hospitalisation initiale due à la réaction.",
+   "Le délai entre la prise et la réaction est un élément de chronologie.",
+   "L’évolution après l’arrêt aide à étudier le lien avec le médicament sans définir la gravité."
+  ],
+  "explanation": "La prolongation du séjour fait partie des critères de gravité, comme l’hospitalisation initiale due à la réaction."
+ },
+ "pharmaco_059": {
+  "question": "Une réaction inhabituelle est suspectée après la prise d’un médicament. Quelles propositions décrivent le signalement en pharmacovigilance ?",
+  "choices": [
+   "Le signalement doit être effectué par la personne ayant prescrit le traitement.",
+   "Un infirmier ayant observé la réaction peut la déclarer.",
+   "La déclaration suppose d’avoir démontré au préalable le lien causal.",
+   "La survenue d’un effet grave ou inattendu mérite une attention particulière.",
+   "Le patient peut signaler lui-même la réaction."
+  ],
+  "rationales": [
+   "Un professionnel qui constate l’événement peut le signaler même s’il n’est pas le prescripteur.",
+   "La possibilité de signaler s’étend aux professionnels qui constatent une suspicion d’effet indésirable.",
+   "Une suspicion peut être signalée. La chronologie contribue ensuite à l’analyse.",
+   "La gravité porte sur les conséquences et le caractère inattendu sur l’écart aux informations connues.",
+   "Le dispositif permet aussi la participation directe des personnes concernées."
+  ],
+  "explanation": "La possibilité de signaler s’étend aux professionnels qui constatent une suspicion d’effet indésirable. La gravité porte sur les conséquences et le caractère inattendu sur l’écart aux informations connues. Le dispositif permet aussi la participation directe des personnes concernées."
+ },
+ "pharmaco_zip_061": {
+  "question": "Quelles conversions d’unités sont exactes ?",
+  "choices": [
+   "0,01 g correspond à 1 mg.",
+   "1 cg correspond à 10 mg.",
+   "1 mg correspond à 1 000 µg.",
+   "0,1 L correspond à 10 mL.",
+   "1 mmol correspond à 0,01 mol."
+  ],
+  "rationales": [
+   "Un gramme contient 1 000 mg. Un centième de gramme correspond donc à 10 mg.",
+   "Le centigramme vaut 0,01 g et le milligramme vaut 0,001 g, soit un rapport de dix.",
+   "En passant du milligramme au microgramme, on multiplie la valeur numérique par 1 000.",
+   "Un litre vaut 1 000 mL. Son dixième représente 100 mL.",
+   "Le préfixe milli signifie un millième, soit 0,001 mol."
+  ],
+  "explanation": "Le centigramme vaut 0,01 g et le milligramme vaut 0,001 g, soit un rapport de dix. En passant du milligramme au microgramme, on multiplie la valeur numérique par 1 000."
+ },
+ "pharmaco_zip_062": {
+  "question": "Pour un ion divalent comme le calcium Ca²⁺, à quelle concentration en millimoles par litre correspondent 300 milliéquivalents par litre ?",
+  "choices": [
+   "75 mmol/L.",
+   "100 mmol/L.",
+   "150 mmol/L.",
+   "300 mmol/L.",
+   "600 mmol/L."
+  ],
+  "rationales": [
+   "Diviser par quatre reviendrait à appliquer deux fois le facteur lié à la charge.",
+   "Une division par trois conviendrait à une charge de valeur absolue trois.",
+   "Chaque millimole de Ca²⁺ compte pour deux milliéquivalents. Il faut donc diviser 300 par deux.",
+   "L’égalité numérique entre ces deux unités s’applique aux ions monovalents.",
+   "Multiplier par deux convertit des millimoles de calcium en milliéquivalents. Le sens demandé est inverse."
+  ],
+  "explanation": "Chaque millimole de Ca²⁺ compte pour deux milliéquivalents. Il faut donc diviser 300 par deux."
+ },
+ "pharmaco_zip_063": {
+  "question": "Une solution contient 0,9 % de chlorure de sodium (NaCl) en masse par volume. Quelles quantités sont correctes ?",
+  "choices": [
+   "9 g dans 1 L.",
+   "4,5 g dans 500 mL.",
+   "0,9 g dans 10 mL.",
+   "45 mg dans 50 mL.",
+   "90 mg dans 1 mL."
+  ],
+  "rationales": [
+   "La concentration est de 0,9 g pour 100 mL. Un litre représente dix fois ce volume.",
+   "Le volume est la moitié d’un litre et contient donc la moitié de 9 g.",
+   "La masse de 0,9 g correspond à 100 mL. Dans 10 mL, elle vaut 0,09 g.",
+   "Un demi-décilitre contient 0,45 g, soit 450 mg après conversion.",
+   "Le rapport de 900 mg à 100 mL donne 9 mg par millilitre."
+  ],
+  "explanation": "La concentration est de 0,9 g pour 100 mL. Un litre représente dix fois ce volume. Le volume est la moitié d’un litre et contient donc la moitié de 9 g."
+ },
+ "pharmaco_zip_066": {
+  "question": "Pour étudier la biodisponibilité d’un générique par rapport au médicament d’origine, que faut-il distinguer ?",
+  "choices": [
+   "La comparaison porte sur la masse totale des comprimés, excipients compris.",
+   "La formulation d’origine sert de référence pour la comparaison.",
+   "La voie intraveineuse remplace le médicament d’origine comme comparateur dans cette étude.",
+   "La concentration à un seul instant représente toute l’exposition au médicament.",
+   "L’aire sous la courbe des concentrations en fonction du temps permet de comparer l’exposition."
+  ],
+  "rationales": [
+   "La masse de la forme pharmaceutique ne renseigne pas sur l’exposition sanguine après administration.",
+   "On rapproche ici deux formulations de la même substance active.",
+   "La référence intraveineuse concerne la biodisponibilité absolue. La question porte sur la comparaison entre formulations.",
+   "L’exposition sur la durée s’apprécie sur l’ensemble de la courbe des concentrations.",
+   "Cette aire intègre les concentrations observées au cours du temps après l’administration."
+  ],
+  "explanation": "On rapproche ici deux formulations de la même substance active. Cette aire intègre les concentrations observées au cours du temps après l’administration."
+ },
+ "pharmaco_zip_068": {
+  "question": "Quel repère de sécurité faut-il retenir pour l’ibuprofène, un anti-inflammatoire non stéroïdien (AINS), pendant la grossesse ?",
+  "choices": [
+   "La bonne tolérance maternelle permet d’écarter un risque fœtal.",
+   "La contre-indication est liée au risque de malformation pendant les premiers mois et prend fin au sixième mois.",
+   "L’ibuprofène est contre-indiqué à partir du début du sixième mois de grossesse.",
+   "La contre-indication débute au début du neuvième mois.",
+   "Un usage antalgique relève d’un autre calendrier qu’un usage anti-inflammatoire."
+  ],
+  "rationales": [
+   "La mère peut ne ressentir aucun effet gênant alors que le fœtus est exposé à un risque.",
+   "La toxicité pour le fœtus reste précisément un enjeu à ce stade de la grossesse.",
+   "La toxicité fœtale justifie cette contre-indication. Ce repère ne garantit pas l’innocuité d’une prise plus précoce.",
+   "Ce repère est trop tardif et omet les mois de grossesse déjà concernés.",
+   "La substance active reste l’ibuprofène, quelle que soit la raison de son utilisation."
+  ],
+  "explanation": "La toxicité fœtale justifie cette contre-indication. Ce repère ne garantit pas l’innocuité d’une prise plus précoce."
+ },
+ "v820_neuinf_035": {
+  "question": "Une personne anxieuse doit bénéficier d’une ponction lombaire. Quelles actions font partie de l’accompagnement infirmier pendant le geste médical ?",
+  "choices": [
+   "Aider la personne à garder la position convenue.",
+   "Rassurer la personne et rester attentif à ses réactions.",
+   "Présenter au médecin le matériel nécessaire en préservant sa stérilité.",
+   "Décider de l’indication de la ponction à partir de la plainte douloureuse.",
+   "Déterminer le diagnostic étiologique à partir de la tolérance du geste."
+  ],
+  "rationales": [
+   "L’installation et le maintien de la personne font partie de l’aide apportée au médecin.",
+   "La dimension relationnelle accompagne le soin technique, notamment en cas d’appréhension.",
+   "L’aide matérielle s’inscrit dans les exigences d’asepsie du geste.",
+   "L’évaluation de la douleur fait partie de la surveillance, la décision de ponction reste médicale.",
+   "La surveillance du confort ne permet pas de reconnaître la cause de la maladie."
+  ],
+  "explanation": "L’installation et le maintien de la personne font partie de l’aide apportée au médecin. La dimension relationnelle accompagne le soin technique, notamment en cas d’appréhension. L’aide matérielle s’inscrit dans les exigences d’asepsie du geste."
+ },
+ "v820_neuinf_001": {
+  "question": "Quelle localisation et quelle répartition de l’atteinte définissent une méningite infectieuse ?",
+  "choices": [
+   "Une collection de pus au sein du cerveau.",
+   "Une atteinte diffuse du parenchyme cérébral.",
+   "Une atteinte diffuse des méninges.",
+   "Une collection localisée dans un espace méningé.",
+   "Une collection localisée du cervelet."
+  ],
+  "rationales": [
+   "Une collection intracérébrale correspond à un abcès cérébral.",
+   "L’atteinte diffuse du tissu cérébral correspond à une encéphalite.",
+   "La méningite intéresse les enveloppes du système nerveux central de façon diffuse.",
+   "Une collection à ce niveau est un empyème.",
+   "Il s’agit d’un abcès cérébelleux situé dans le parenchyme."
+  ],
+  "explanation": "La méningite intéresse les enveloppes du système nerveux central de façon diffuse."
+ },
+ "v820_neuinf_002": {
+  "question": "Comment distinguer les infections des méninges de celles du parenchyme nerveux ?",
+  "choices": [
+   "Une méningite désigne une collection localisée dans les méninges.",
+   "Un abcès cérébral correspond à une atteinte diffuse du tissu nerveux.",
+   "Un empyème intracrânien est une collection à l’intérieur du tissu cérébral.",
+   "Une encéphalite désigne une atteinte du parenchyme cérébral.",
+   "Une méningite atteint les enveloppes du système nerveux central."
+  ],
+  "rationales": [
+   "Le terme méningite désigne une atteinte diffuse. Une collection méningée correspond à un empyème.",
+   "L’abcès forme un foyer localisé dans le parenchyme.",
+   "La collection de l’empyème se situe dans un espace méningé.",
+   "Dans la classification anatomique, elle représente l’atteinte diffuse de ce compartiment.",
+   "Ces enveloppes sont les méninges, distinctes du tissu cérébral qu’elles entourent."
+  ],
+  "explanation": "Dans la classification anatomique, elle représente l’atteinte diffuse de ce compartiment. Ces enveloppes sont les méninges, distinctes du tissu cérébral qu’elles entourent."
+ },
+ "v820_neuinf_003": {
+  "question": "Une imagerie décrit une collection purulente localisée dans un espace méningé. Quel terme correspond à cette description ?",
+  "choices": [
+   "Une méningite diffuse.",
+   "Un empyème intracrânien.",
+   "Un abcès cérébral.",
+   "Une encéphalite.",
+   "Un abcès cérébelleux."
+  ],
+  "rationales": [
+   "Ce terme précise le compartiment atteint mais ne rend pas compte de la collection délimitée.",
+   "La présence de pus collecté dans un espace méningé caractérise l’empyème.",
+   "L’abcès cérébral est une collection située dans le cerveau lui-même.",
+   "L’encéphalite atteint le parenchyme cérébral et ne désigne pas une collection méningée.",
+   "Cette collection aurait pour siège le tissu du cervelet."
+  ],
+  "explanation": "La présence de pus collecté dans un espace méningé caractérise l’empyème."
+ },
+ "v820_neuinf_004": {
+  "question": "Quelle description définit un abcès cérébral ?",
+  "choices": [
+   "Une inflammation diffuse des méninges.",
+   "Une collection de pus dans un espace méningé.",
+   "Une atteinte inflammatoire diffuse du tissu cérébral.",
+   "Un œdème diffus du cerveau lié à une inflammation.",
+   "Une collection de pus dans le parenchyme cérébral."
+  ],
+  "rationales": [
+   "La méningite est une atteinte des enveloppes du système nerveux central.",
+   "La localisation méningée oriente vers un empyème.",
+   "Ce caractère diffus évoque une encéphalite.",
+   "L’œdème traduit un gonflement des tissus, distinct d’une collection purulente.",
+   "L’abcès se définit par un foyer purulent délimité à l’intérieur du tissu cérébral."
+  ],
+  "explanation": "L’abcès se définit par un foyer purulent délimité à l’intérieur du tissu cérébral."
+ },
+ "v820_neuinf_005": {
+  "question": "Quelles associations entre nom scientifique et nom usuel d’une bactérie responsable de méningites sont exactes ?",
+  "choices": [
+   "Streptococcus agalactiae et pneumocoque.",
+   "Streptococcus pneumoniae et streptocoque du groupe B.",
+   "Neisseria meningitidis et pneumocoque.",
+   "Neisseria meningitidis et méningocoque.",
+   "Streptococcus pneumoniae et pneumocoque."
+  ],
+  "rationales": [
+   "Streptococcus agalactiae correspond au streptocoque du groupe B.",
+   "Streptococcus pneumoniae est le nom scientifique du pneumocoque.",
+   "Le genre Neisseria correspond ici au méningocoque.",
+   "Le nom d’espèce meningitidis permet ici d’identifier la bactérie appelée méningocoque.",
+   "Ce streptocoque est notamment impliqué dans les méningites bactériennes de l’adulte."
+  ],
+  "explanation": "Le nom d’espèce meningitidis permet ici d’identifier la bactérie appelée méningocoque. Ce streptocoque est notamment impliqué dans les méningites bactériennes de l’adulte."
+ },
+ "v820_neuinf_006": {
+  "question": "Quelle association entre l’étiologie et le tableau clinique est la plus évocatrice d’une méningite virale non compliquée de l’adulte jeune ?",
+  "choices": [
+   "Entérovirus et purpura rapidement extensif.",
+   "Virus de l’herpès et troubles rapidement progressifs de la mémoire.",
+   "Entérovirus et apparition d’une hémiparésie.",
+   "Virus de l’herpès et hallucinations avec confusion.",
+   "Entérovirus et syndrome méningé fébrile sans signe neurologique central supplémentaire."
+  ],
+  "rationales": [
+   "Le purpura extensif est un signe de gravité qui oriente notamment vers une infection invasive à méningocoque.",
+   "Cette association fait craindre une atteinte encéphalitique, au-delà d’une méningite simple.",
+   "Une perte de force latéralisée constitue un signe de localisation qui sort du tableau non compliqué.",
+   "Les perturbations des fonctions supérieures évoquent une participation encéphalitique.",
+   "L’entérovirus est associé à ce tableau de méningite virale sans signe de complication."
+  ],
+  "explanation": "L’entérovirus est associé à ce tableau de méningite virale sans signe de complication."
+ },
+ "v820_neuinf_008": {
+  "question": "Quelle bactérie est particulièrement associée à la méningite du nouveau-né et au portage dans la filière génitale maternelle ?",
+  "choices": [
+   "Streptococcus pneumoniae.",
+   "Neisseria meningitidis.",
+   "Streptococcus agalactiae.",
+   "Haemophilus influenzae.",
+   "Listeria monocytogenes."
+  ],
+  "rationales": [
+   "La présentation épidémiologique du pneumocoque souligne notamment le portage rhinopharyngé.",
+   "Le méningocoque est associé au portage rhinopharyngé et à d’autres profils d’âge.",
+   "Le streptocoque du groupe B est le repère néonatal associé au portage génital maternel.",
+   "Son site de portage habituel évoqué ici est celui des voies aériennes supérieures.",
+   "Le contexte de grossesse peut être pertinent, mais l’indice du portage génital oriente vers le streptocoque B."
+  ],
+  "explanation": "Le streptocoque du groupe B est le repère néonatal associé au portage génital maternel."
+ },
+ "v820_neuinf_009": {
+  "question": "Quels éléments orientent vers Listeria monocytogenes dans l’analyse d’une infection neuro-méningée ?",
+  "choices": [
+   "Un lien caractéristique avec le portage génital du streptocoque B.",
+   "Un tableau viral non compliqué associé à un entérovirus.",
+   "Un âge supérieur à 65 ans dans le profil épidémiologique considéré.",
+   "Une porte d’entrée digestive possible.",
+   "Une présentation caractéristique par purpura fulminans chez l’adulte jeune."
+  ],
+  "rationales": [
+   "Le streptocoque du groupe B est une autre bactérie, associée au contexte néonatal.",
+   "Listeria est une bactérie, et les entérovirus relèvent d’un autre groupe d’agents.",
+   "Le pneumocoque et Listeria font partie des étiologies à envisager chez le sujet âgé.",
+   "Cette voie est cohérente avec l’origine alimentaire possible d’une listériose.",
+   "Dans cette association clinique, le germe particulièrement évocateur est le méningocoque."
+  ],
+  "explanation": "Le pneumocoque et Listeria font partie des étiologies à envisager chez le sujet âgé. Cette voie est cohérente avec l’origine alimentaire possible d’une listériose."
+ },
+ "v820_neuinf_010": {
+  "question": "Quels repères concernent Haemophilus influenzae dans l’étude des méningites ?",
+  "choices": [
+   "Le nom influenzae le classe parmi les virus respiratoires.",
+   "Un portage dans les voies aériennes supérieures est possible.",
+   "Il correspond au streptocoque du groupe B du nouveau-né.",
+   "La vaccination intervient dans la prévention des méningites à Haemophilus de type b.",
+   "Il constitue l’exemple de listériose à porte d’entrée digestive."
+  ],
+  "rationales": [
+   "Malgré son nom, Haemophilus influenzae appartient aux bactéries.",
+   "Le portage à ce niveau se distingue d’une infection méningée déclarée.",
+   "Le streptocoque B est Streptococcus agalactiae, une espèce différente.",
+   "Haemophilus fait partie des agents pour lesquels la prévention vaccinale est mise en avant.",
+   "Ce mode de présentation est associé à Listeria monocytogenes."
+  ],
+  "explanation": "Le portage à ce niveau se distingue d’une infection méningée déclarée. Haemophilus fait partie des agents pour lesquels la prévention vaccinale est mise en avant."
+ },
+ "v820_neuinf_011": {
+  "question": "Une fièvre s’accompagne d’un purpura rapidement extensif évoquant un purpura fulminans. Quelle étiologie est particulièrement associée à ce tableau d’urgence ?",
+  "choices": [
+   "Le méningocoque.",
+   "Le pneumocoque.",
+   "Le streptocoque du groupe B.",
+   "Un entérovirus.",
+   "Listeria monocytogenes."
+  ],
+  "rationales": [
+   "Le purpura fulminans est un signe d’alerte majeur associé à une infection invasive à méningocoque.",
+   "Il est fréquent dans les méningites bactériennes de l’adulte, mais l’indice cutané oriente d’abord vers le méningocoque.",
+   "L’indice épidémiologique caractéristique de ce germe est la période néonatale.",
+   "La présentation typique retenue pour cet agent est une méningite virale non compliquée.",
+   "Un début progressif chez un sujet âgé serait plus évocateur de cette étiologie."
+  ],
+  "explanation": "Le purpura fulminans est un signe d’alerte majeur associé à une infection invasive à méningocoque."
+ },
+ "v820_neuinf_013": {
+  "question": "Lors d’une méningite bactérienne, une augmentation de la perméabilité de la barrière hémato-encéphalique et une diminution de la résorption du liquide cérébrospinal sont décrites. Quelle conséquence associe ces deux phénomènes ?",
+  "choices": [
+   "Un œdème cérébral avec élévation de la pression intracrânienne.",
+   "Une diminution de la pression intracrânienne par drainage accru.",
+   "Une collection focale de pus dans le cerveau.",
+   "Une accélération de la résorption du liquide cérébrospinal.",
+   "Une réduction du volume cérébral liée à une moindre perméabilité vasculaire."
+  ],
+  "rationales": [
+   "Ces perturbations favorisent l’accumulation de liquide dans un espace crânien limité.",
+   "La résorption est diminuée, ce qui contredit l’hypothèse d’une évacuation accrue.",
+   "L’abcès est une lésion délimitée, différente de l’œdème lié aux modifications des échanges.",
+   "Cette réponse inverse l’un des mécanismes décrits dans la situation.",
+   "La perméabilité est augmentée et favorise l’œdème plutôt qu’une réduction de volume."
+  ],
+  "explanation": "Ces perturbations favorisent l’accumulation de liquide dans un espace crânien limité."
+ },
+ "v820_neuinf_019": {
+  "question": "Une personne fébrile se plaint de douleurs et d’intolérance à la lumière. Quel symptôme douloureux complète le tableau classique de syndrome méningé ?",
+  "choices": [
+   "Une céphalée importante.",
+   "Une douleur de l’oreille.",
+   "Une douleur abdominale diffuse.",
+   "Une douleur à la mobilisation d’une jambe après un choc.",
+   "Une douleur musculaire diffuse d’allure fébrile."
+  ],
+  "rationales": [
+   "Le mal de tête s’associe typiquement à la photophobie et peut s’accompagner de vomissements.",
+   "Une otite peut constituer un foyer associé mais l’otalgie ne remplace pas la céphalée dans cette association.",
+   "La présence de vomissements ne suffit pas à retenir une douleur digestive comme signe caractéristique.",
+   "Le contexte traumatique oriente ici vers une douleur locale du membre.",
+   "Des douleurs musculaires peuvent accompagner la fièvre sans caractériser l’irritation méningée."
+  ],
+  "explanation": "Le mal de tête s’associe typiquement à la photophobie et peut s’accompagner de vomissements."
+ },
+ "v820_neuinf_020": {
+  "question": "Chez un adulte fébrile présentant une céphalée et une raideur de nuque, quels symptômes complètent le syndrome méningé habituel sans constituer par eux-mêmes un déficit neurologique focal ?",
+  "choices": [
+   "Une gêne provoquée par la lumière ou le bruit.",
+   "Une baisse de la force du côté droit.",
+   "Une paralysie d’un côté du visage.",
+   "Une paralysie des mouvements d’un œil.",
+   "Des nausées et des vomissements."
+  ],
+  "rationales": [
+   "La photophobie et la phonophobie sont des manifestations recherchées à l’interrogatoire.",
+   "La répartition sur un côté du corps évoque une hémiparésie, signe de localisation.",
+   "Il s’agit d’une atteinte focale qui dépasse le syndrome méningé simple.",
+   "Une atteinte oculomotrice est un signe de localisation neurologique.",
+   "Ces manifestations digestives peuvent accompagner la céphalée méningée."
+  ],
+  "explanation": "La photophobie et la phonophobie sont des manifestations recherchées à l’interrogatoire. Ces manifestations digestives peuvent accompagner la céphalée méningée."
+ },
+ "v820_neuinf_024": {
+  "question": "Devant un syndrome méningé fébrile, quels éléments cutanés ou circulatoires font craindre une forme grave ?",
+  "choices": [
+   "Une photophobie déclenchée par l’éclairage.",
+   "Une raideur de nuque douloureuse.",
+   "Un purpura dont les lésions s’étendent rapidement.",
+   "Des nausées contemporaines de la céphalée.",
+   "Une hypotension persistante accompagnée de marbrures."
+  ],
+  "rationales": [
+   "Elle relève du syndrome méningé et ne traduit pas un trouble circulatoire.",
+   "Elle oriente vers une irritation méningée sans caractériser à elle seule une instabilité circulatoire.",
+   "L’extension du purpura est un signe cutané de gravité.",
+   "Elles peuvent compléter le syndrome méningé sans témoigner à elles seules d’un état de choc.",
+   "L’association évoque une instabilité hémodynamique qui fait craindre un choc."
+  ],
+  "explanation": "L’extension du purpura est un signe cutané de gravité. L’association évoque une instabilité hémodynamique qui fait craindre un choc."
+ },
+ "v820_neuinf_025": {
+  "question": "Quels signes neurologiques de gravité dépassent le tableau habituel de céphalées et de raideur de nuque fébriles ?",
+  "choices": [
+   "Une altération profonde de la vigilance.",
+   "Un état de mal convulsif.",
+   "Une intolérance aux bruits pendant la céphalée.",
+   "L’apparition d’un déficit moteur d’un côté du corps.",
+   "Des vomissements associés à la photophobie sans autre anomalie neurologique."
+  ],
+  "rationales": [
+   "Une diminution importante du niveau de conscience est un critère de gravité neurologique.",
+   "La persistance des convulsions traduit une complication neurologique majeure.",
+   "La phonophobie peut faire partie du syndrome méningé habituel.",
+   "Une faiblesse latéralisée constitue un signe de localisation.",
+   "Cette association fait partie des manifestations classiques et ne décrit pas un déficit central supplémentaire."
+  ],
+  "explanation": "Une diminution importante du niveau de conscience est un critère de gravité neurologique. La persistance des convulsions traduit une complication neurologique majeure. Une faiblesse latéralisée constitue un signe de localisation."
+ },
+ "v820_neuinf_030": {
+  "question": "Quelles observations constituent des signes de localisation neurologique, à distinguer d’un trouble global de la vigilance ?",
+  "choices": [
+   "Une somnolence sans asymétrie retrouvée.",
+   "Une hémiparésie gauche d’apparition récente.",
+   "Une paralysie d’un nerf oculomoteur.",
+   "Une confusion sans déficit focal rapporté.",
+   "Une paralysie faciale unilatérale."
+  ],
+  "rationales": [
+   "La somnolence renseigne sur le niveau d’éveil sans localiser une atteinte.",
+   "La diminution de force limitée à un hémicorps est un déficit latéralisé.",
+   "Le déficit des mouvements oculaires peut désigner une atteinte d’un nerf crânien précis.",
+   "La désorganisation globale des fonctions cognitives ne précise pas à elle seule le siège de l’atteinte.",
+   "L’asymétrie motrice de la face constitue un signe focal."
+  ],
+  "explanation": "La diminution de force limitée à un hémicorps est un déficit latéralisé. Le déficit des mouvements oculaires peut désigner une atteinte d’un nerf crânien précis. L’asymétrie motrice de la face constitue un signe focal."
+ },
+ "v820_neuinf_031": {
+  "question": "Parmi les observations suivantes, lesquelles font partie des signes possibles de souffrance du tronc cérébral chez une personne dont l’état neurologique se dégrade ?",
+  "choices": [
+   "Une gêne à la lumière présente depuis le début de la céphalée.",
+   "L’apparition de troubles ventilatoires.",
+   "Un purpura qui s’étend sur les jambes.",
+   "Une raideur de nuque isolée.",
+   "Une dilatation nouvelle d’une seule pupille."
+  ],
+  "rationales": [
+   "La photophobie évoque l’irritation méningée sans désigner spécifiquement le tronc cérébral.",
+   "Une modification de la ventilation lors de la dégradation neurologique peut révéler une souffrance du tronc cérébral.",
+   "Il s’agit d’un signe de gravité cutané, distinct des signes d’engagement cérébral.",
+   "Elle signale une irritation méningée et ne suffit pas à orienter vers un engagement.",
+   "Une mydriase unilatérale dans ce contexte fait craindre un engagement cérébral."
+  ],
+  "explanation": "Une modification de la ventilation lors de la dégradation neurologique peut révéler une souffrance du tronc cérébral. Une mydriase unilatérale dans ce contexte fait craindre un engagement cérébral."
+ },
+ "v820_neuinf_033": {
+  "question": "Avant une ponction lombaire, quels constats nécessitent de signaler un risque spécifique au médecin pour qu’il réévalue la possibilité du geste immédiat ?",
+  "choices": [
+   "Un trouble connu de la coagulation.",
+   "Une photophobie accompagnant la fièvre.",
+   "Une infection de la peau à l’endroit envisagé pour la ponction.",
+   "Des signes neurologiques faisant craindre un engagement cérébral.",
+   "Une raideur de nuque sans autre signe de gravité."
+  ],
+  "rationales": [
+   "Il expose à une complication hémorragique et doit être pris en compte avant le geste.",
+   "Ce signe du syndrome méningé ne constitue pas en lui-même une contre-indication au geste.",
+   "Une infection locale du site fait partie des contre-indications à rechercher.",
+   "Ce risque impose une évaluation médicale préalable de la sécurité de la ponction.",
+   "Elle contribue à évoquer le diagnostic et ne suffit pas à elle seule à contre-indiquer la ponction."
+  ],
+  "explanation": "Il expose à une complication hémorragique et doit être pris en compte avant le geste. Une infection locale du site fait partie des contre-indications à rechercher. Ce risque impose une évaluation médicale préalable de la sécurité de la ponction."
+ },
+ "v820_neuinf_034": {
+  "question": "Quelles informations sur l’installation et la localisation anatomique d’une ponction lombaire chez l’adulte sont exactes ?",
+  "choices": [
+   "Le repère anatomique se situe entre deux vertèbres thoraciques basses.",
+   "Les espaces entre L3 et L4 ou entre L4 et L5 sont des repères possibles.",
+   "Une installation assise avec le dos arrondi est possible.",
+   "La position assise demande de maintenir le dos en extension.",
+   "La position couchée de référence est le décubitus ventral."
+  ],
+  "rationales": [
+   "Les espaces de référence du geste sont situés dans le rachis lombaire.",
+   "Ces deux espaces intervertébraux appartiennent à la région lombaire basse.",
+   "Cette posture est une des positions décrites, avec le décubitus latéral.",
+   "L’installation assise décrite recherche un dos arrondi, à l’opposé de l’extension.",
+   "La position couchée présentée est sur le côté, donc en décubitus latéral."
+  ],
+  "explanation": "Ces deux espaces intervertébraux appartiennent à la région lombaire basse. Cette posture est une des positions décrites, avec le décubitus latéral."
+ },
+ "neuro_zip_042": {
+  "question": "Lorsqu’une corticothérapie par dexaméthasone est indiquée dans une méningite bactérienne, quelle est sa place dans le raisonnement thérapeutique ?",
+  "choices": [
+   "Elle constitue l’antibiotique dirigé contre la bactérie.",
+   "Elle a pour finalité première de prévenir la transmission aux proches.",
+   "L’indication tient compte du contexte étiologique.",
+   "Elle est utilisée comme test pour identifier l’agent responsable.",
+   "Elle vise à limiter la réaction inflammatoire et certaines séquelles."
+  ],
+  "rationales": [
+   "La dexaméthasone est un corticoïde. Son action attendue porte sur la réaction inflammatoire.",
+   "La prévention chez les contacts répond à une autre question que le traitement de l’inflammation du patient.",
+   "L’intérêt de la corticothérapie varie selon la cause de la méningite.",
+   "Une réponse à un traitement anti-inflammatoire ne précise pas l’identité de l’agent.",
+   "La réduction des lésions liées à l’inflammation explique cet objectif complémentaire du traitement de l’infection."
+  ],
+  "explanation": "L’intérêt de la corticothérapie varie selon la cause de la méningite. La réduction des lésions liées à l’inflammation explique cet objectif complémentaire du traitement de l’infection."
+ },
+ "neuro_zip_043": {
+  "question": "Une personne fébrile présente un syndrome méningé. Quels éléments supplémentaires font évoquer une atteinte encéphalitique compatible avec une origine herpétique ?",
+  "choices": [
+   "Des troubles récents du comportement et de la mémoire.",
+   "Une photophobie accompagnant la céphalée sans modification du comportement.",
+   "Des nausées avec vigilance et fonctions cognitives préservées.",
+   "Une désorganisation rapidement progressive avec hallucinations.",
+   "Une raideur de nuque isolée sans trouble de la vigilance."
+  ],
+  "rationales": [
+   "Ces fonctions supérieures peuvent être perturbées en cas d’atteinte du parenchyme cérébral.",
+   "La photophobie peut s’observer dans un syndrome méningé sans encéphalite.",
+   "Ce symptôme peut accompagner une méningite sans atteinte centrale supplémentaire.",
+   "L’évolution rapide et les troubles des fonctions supérieures font envisager une atteinte encéphalitique.",
+   "Ce signe concerne les méninges et ne démontre pas une atteinte du parenchyme cérébral."
+  ],
+  "explanation": "Ces fonctions supérieures peuvent être perturbées en cas d’atteinte du parenchyme cérébral. L’évolution rapide et les troubles des fonctions supérieures font envisager une atteinte encéphalitique."
+ },
+ "neuro_zip_046": {
+  "question": "Un compte rendu de liquide cérébrospinal (LCS) mentionne une prédominance de lymphocytes sans préciser la cause. Quelles limites faut-il garder à l’esprit devant cette seule information ?",
+  "choices": [
+   "Cette mention donne le nom de l’agent infectieux en cause.",
+   "Plusieurs situations peuvent partager cette caractéristique.",
+   "Ce résultat permet d’écarter une atteinte encéphalitique.",
+   "Le reste du bilan et les manifestations cliniques gardent leur importance.",
+   "La proportion de ces cellules suffit à classer la gravité neurologique."
+  ],
+  "rationales": [
+   "Le type de cellules prédominant ne constitue pas l’identification d’un agent particulier.",
+   "La synthèse distingue plusieurs profils comportant une prédominance de lymphocytes. Il manque donc des informations pour trancher.",
+   "Les troubles de la vigilance, du comportement ou de la mémoire restent à rechercher dans le tableau clinique.",
+   "Un élément isolé du LCS ne résume ni la cause, ni les signes neurologiques présentés par le patient.",
+   "La gravité dépend notamment de la conscience, des signes de localisation et de l’existence de convulsions."
+  ],
+  "explanation": "La synthèse distingue plusieurs profils comportant une prédominance de lymphocytes. Il manque donc des informations pour trancher. Un élément isolé du LCS ne résume ni la cause, ni les signes neurologiques présentés par le patient."
+ },
+ "infections_urinaires_b1_033": {
+  "question": "Une étudiante prépare une bandelette urinaire. Quels éléments doit-elle contrôler pour que les conditions de l’examen soient respectées ?",
+  "choices": [
+   "Le récipient doit être stérile pour que la bandelette soit lisible.",
+   "Le premier jet doit avoir été recueilli pour l’analyse.",
+   "Les urines doivent avoir été émises récemment.",
+   "Une toilette périnéale doit avoir précédé le recueil.",
+   "Le délai de lecture doit correspondre au test utilisé."
+  ],
+  "rationales": [
+   "Pour cet examen, un récipient propre et sec convient. La stérilité du récipient n’est pas exigée.",
+   "Le prélèvement prévu pour la bandelette porte sur le deuxième jet et non sur les premières urines émises.",
+   "L’examen porte sur des urines fraîches. C’est le moment du recueil de cet échantillon qu’il faut vérifier.",
+   "Pour la bandelette urinaire, la toilette périnéale ne fait pas partie des conditions requises.",
+   "Le délai indiqué varie entre une et deux minutes selon le test. Un délai retenu pour une autre référence peut donc être inadapté."
+  ],
+  "explanation": "L’examen porte sur des urines fraîches. C’est le moment du recueil de cet échantillon qu’il faut vérifier. Le délai indiqué varie entre une et deux minutes selon le test. Un délai retenu pour une autre référence peut donc être inadapté."
+ }
+};
 function practiceQuestion(q){
  if(Object.hasOwn(choiceReasons,q?.id))q={...q,rationales:choiceReasons[q.id]};
  if(Object.hasOwn(correctedSummaries,q?.id))q={...q,explanation:correctedSummaries[q.id]};
@@ -30061,7 +36039,9 @@ function practiceQuestion(q){
   v820_rhuminf_014:["Quels éléments cliniques peuvent évoquer une polyarthrite rhumatoïde ?","Une atteinte de plusieurs petites articulations, notamment des doigts et des poignets, avec gonflement, peut évoquer une polyarthrite rhumatoïde, souvent symétrique."]
  };
  if(q?.id&&autonomous[q.id]){q.question=autonomous[q.id][0];q.explanation=autonomous[q.id][1]}
- q=syncCorrectionExplanation(q);return cleanReviewLabel(applyEditorialReview(normalizeMaxThreeAnswers(q)));
+ q=syncCorrectionExplanation(q);const current=cleanReviewLabel(applyEditorialReview(normalizeMaxThreeAnswers(q)));
+ if(!Object.hasOwn(practiceExplanationsR27,current.id))return current;
+ return {...current,...practiceExplanationsR27[current.id]};
 }
 const releaseAssets=new Set(BASE_ASSETS);
 async function cachedBuildAsset(key,request=key){
@@ -30141,7 +36121,7 @@ async function loadCalculsResources(){if(calculsResourcesPromise)return calculsR
  if(!Array.isArray(data?.sheets)||!Array.isArray(data?.infographics))throw Error('Catalogue de calculs invalide');
  return data})().catch(error=>{calculsResourcesPromise=null;throw error});
  return calculsResourcesPromise;}
-async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8531-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8531"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
+async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8532-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8532"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
 // Generated by node tools/build-offline-media.mjs.
 const MEDIA_DIGESTS = {
   "./assets/anatomy/micro/micro_bact_13.webp": "XZdqK5Kt+QzAqlC2hDWcesi9GsKS4lsy+VdI40iVJN8=",
@@ -30544,7 +36524,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"lnblzd5zCK6nHVTOK8y+TeF2HXyj4xJdye4Te7X5gt8=","./v8531-changelog.js":"ttPknaP3eBH8o6JHChqdolL/prltQtMm5mkmhFWYRaY=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"7eGwDb3UlSmHXRZvzXmiFFuFl6V1JVsG265qW+x/2Hk=","./index.html":"7eGwDb3UlSmHXRZvzXmiFFuFl6V1JVsG265qW+x/2Hk=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"YKy9skkQT4jY5WD65UNqHI4PNR+VMQMoDloYFvxi4xc=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"0b30GjUIyqL/ealcy+8rTIxpiSs9QM1iJcqsQhobI8c=","./resource-audit-v821.json":"FtdOZWTzU1recMqVLVbsbWGLDNxCrxSsFhTUAihUl6c=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"8ipebHVeQ3nzTwddWL4R5l75FVDoYqm8sIRN9bAQlpI=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"kUwRuDSqZzvKx4LjsFaG2u1LzEGMUDed6hBmQZFyaUo=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"+Cv3m5P78veW/rHlaJpGfkQ9ZnxZQh3xp8fwOBpOo+A=","./v7-local.js":"qBXRvZDBqwzxLSpvc9298PpDWJe8EK4yEsMMr8P8eqY=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"83E2Dzo+pUzw73ZQBeT5xA0DhVsxoCocdwiLaqIFLYk=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"HL/NNqzSPyc6lbO1K3hS9JApOLgK4Kyri9zWMmb5Em8=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"RceZO9fZ53S0X25jNBMFGMUnPFqCHAPRPyszw3Y7Ric=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"O0mQJxr5X8xRQ2eZOfN0oojUok/vYvjFJXHdJNRanp4=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"QqG1VHOjmUzYbA/peXF9yg5cfah3Yii/Unn4zwzA098=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"Q7WpwXaKnYrVWAVUw57dnF4wTt4kEuYCBQj/e4Se8vc=","./v8378-qcm-feedback.js":"LoqyXhvtCYXH2xNrzS2wlFn81rB03loQahPAZ+pNS3U=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"cboZuHm1G1fSkIuAoQi83CWxYaqeSdrn6Fvow2nfoNM=","./v8532-changelog.js":"sGl/TSD1a9o13Tkxjb3ckFSPgasF57Y/h9OoImbdwWk=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"I72mFLRLUL+VZtsHQVsF2bazE/phObDyuCU9vdw/tjs=","./index.html":"I72mFLRLUL+VZtsHQVsF2bazE/phObDyuCU9vdw/tjs=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"vzgKKhRTRKepgMGlW0OqltQH3+j53Yfe3YeTGtAegi0=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"kdxZp9E4YzVYVseUN78hZClhHKGUezApXIffEarpN8I=","./resource-audit-v821.json":"8rYsP56OlRXpgDq2hSexC0KvqKlGOnjP0+nZXk8YOXw=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"cnoEoROFi84hhJvdQV8YScs7CHPVEqEG9xxsUMoMYro=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"kUwRuDSqZzvKx4LjsFaG2u1LzEGMUDed6hBmQZFyaUo=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"+Cv3m5P78veW/rHlaJpGfkQ9ZnxZQh3xp8fwOBpOo+A=","./v7-local.js":"qBXRvZDBqwzxLSpvc9298PpDWJe8EK4yEsMMr8P8eqY=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"83E2Dzo+pUzw73ZQBeT5xA0DhVsxoCocdwiLaqIFLYk=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"HL/NNqzSPyc6lbO1K3hS9JApOLgK4Kyri9zWMmb5Em8=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"RceZO9fZ53S0X25jNBMFGMUnPFqCHAPRPyszw3Y7Ric=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"O0mQJxr5X8xRQ2eZOfN0oojUok/vYvjFJXHdJNRanp4=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"c2VhB6oDTqhGrQYiyxnmws5ieoNT5PEOh+45ghVdGHM=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"Q7WpwXaKnYrVWAVUw57dnF4wTt4kEuYCBQj/e4Se8vc=","./v8378-qcm-feedback.js":"LoqyXhvtCYXH2xNrzS2wlFn81rB03loQahPAZ+pNS3U=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;
