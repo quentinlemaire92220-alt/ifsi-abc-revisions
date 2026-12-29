@@ -1,6 +1,6 @@
 {
-  "version": "8.30.231",
-  "build": "8531",
+  "version": "8.30.232",
+  "build": "8532",
   "releasedAt": "2026-12-29",
-  "summary": "En entraînement, retrouve les explications disponibles sous chaque proposition. Masque-les ou réessaie sans modifier ton score."
+  "summary": "332 QCM retravaillés en entraînement. Chaque proposition est expliquée, que tu l’aies cochée ou non."
 }
