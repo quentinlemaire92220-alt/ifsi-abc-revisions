@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import {runtimeDeck} from './flashcards-runtime-fixture.mjs';
-const {questions:bank}=await runtimeDeck();
+const {questions:bank}=await runtimeDeck({practice:true});
 const page=fs.readFileSync('index.html','utf8');
 const held=new Set(JSON.parse(page.split('const qcmOnHold=new Set(')[1].split(');')[0]));
 const questions=bank.filter(q=>!held.has(q.id));

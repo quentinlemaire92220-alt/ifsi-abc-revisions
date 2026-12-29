@@ -326,7 +326,7 @@ with sync_playwright() as pw:
  assert len(yiki)==90 and len(set(reason for _,_,_,why in yiki for reason in why))==450
  mixed=0
  for key,source,choices,why in yiki:
-  assert source.startswith(('D1 · La bientraitance','B3 · TD Les paramètres')) and len(set(choices))==len(why)==5
+  assert source.startswith(('D1 · La bientraitance','B3 · TD Les paramètres','B3 · TD Paramètres vitaux, p.')) and len(set(choices))==len(why)==5
   p.evaluate("id=>begin([Q.find(q=>q.id===id)])",key)
   order=p.locator('#choices input').evaluate_all("els=>els.map(e=>+e.value)")
   assert sorted(order)==list(range(5)),key

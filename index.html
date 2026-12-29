@@ -124,7 +124,9 @@ const qcmOnHold=new Set([
 ]);
 function hydrateQcm(){
  const byId=new Map();
- for(const n of [1,2,3,4,5])for(const q of qcmPackData.get(n)||[]){
+ for(const n of [1,2,3,4,5])for(const entry of qcmPackData.get(n)||[]){
+  const {practiceVersion,...original}=entry;
+  const q=practiceVersion?.id===original.id?{...practiceVersion,flashcardSource:original}:original;
   if(!q?.id)continue;
   // Les anciens lots indiquaient le libellé du cours sans son identifiant.
   const courseId=q.courseId||window.IFSI_V741?.courseIdForLabel?.(q.course);

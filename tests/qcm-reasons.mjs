@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import {runtimeDeck} from './flashcards-runtime-fixture.mjs';
-const {questions}=await runtimeDeck(),window={};
+const {questions}=await runtimeDeck({practice:true}),window={};
 vm.runInNewContext(fs.readFileSync('v8378-qcm-feedback.js','utf8'),{window});
 const {html,reasons,summary}=window.IFSI_QCM_FEEDBACK;
 const byId=id=>questions.find(q=>q.id===id);
