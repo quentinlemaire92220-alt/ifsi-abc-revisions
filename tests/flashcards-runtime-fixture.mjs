@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import {webcrypto} from 'node:crypto';
 
 // Execute the production service worker loader, including compressed packs and overrides.
-export async function runtimeDeck({allCards=false,historical=false,loadResources=false}={}){
+export async function runtimeDeck({practice=false,allCards=false,historical=false,loadResources=false}={}){
   const read=p=>historical&&['course-registry-v741.json','questions-5.json','vocabulaire-v1.json','vocals.json','sheets-1.json','sheets-2.json','sheets-3.json'].includes(p)?JSON.stringify(readHistoricalAudioJson(p)):fs.readFileSync(p,'utf8');
   const quiet={log(){},warn(){},error(){}};
   const sw=read('sw.js');
@@ -17,7 +17,10 @@ export async function runtimeDeck({allCards=false,historical=false,loadResources
     loader.base=JSON.parse(read(`questions-${n}.json`));
     const base=vm.runInContext('validQuestions(base.filter(keepQuestion).map(fixKnownContent))',loader);
     if(n===5){const seen=new Set(base.map(q=>q.id));for(const q of extra)if(!seen.has(q.id)){base.push(q);seen.add(q.id)}}
-    questions.push(...base);
+    if(practice){
+      loader.documentRows=base;
+      questions.push(...vm.runInContext('documentRows.map(q=>withPracticeVersion(q).practiceVersion)',loader));
+    }else questions.push(...base);
   }
   const registry=JSON.parse(read('course-registry-v741.json'));
   let vocals=loadResources?JSON.parse(read('vocals.json')):[];

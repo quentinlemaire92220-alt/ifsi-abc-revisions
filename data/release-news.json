@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8531Change",
+    "date": "2026-12-29",
+    "title": "V8.30.231 — Correction détaillée des QCM",
+    "copy": "En entraînement, retrouve les explications disponibles sous chaque proposition. Masque-les ou réessaie sans modifier ton score.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8530Change",
     "date": "2026-12-27",
     "title": "V8.30.230 — Statistiques anonymes fiabilisées",
