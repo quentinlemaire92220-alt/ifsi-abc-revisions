@@ -1,6 +1,6 @@
 {
-  "version": "8.30.232",
-  "build": "8532",
+  "version": "8.30.233",
+  "build": "8533",
   "releasedAt": "2026-12-29",
-  "summary": "332 QCM retravaillés en entraînement. Chaque proposition est expliquée, que tu l’aies cochée ou non."
+  "summary": "25 QCM sur les infections respiratoires virales proposent désormais une explication pour chacun des cinq choix."
 }
