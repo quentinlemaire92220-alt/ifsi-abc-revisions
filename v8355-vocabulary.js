@@ -137,6 +137,7 @@ function balanceAnswerPositions(questions){
    const n=q.choices.length,slot=nextSlot++%n,shift=(slot-q.answers[0]+n)%n;
    q.vocabularyChoiceShift=shift;
    q.choices=q.choices.slice(n-shift).concat(q.choices.slice(0,n-shift));
+   q.rationales=q.rationales.slice(n-shift).concat(q.rationales.slice(0,n-shift));
    q.answers=[slot];
   }
  }
@@ -160,6 +161,21 @@ function vocabPrompt(term,courseId){
  }
  return prefix+'quel terme correspond à cette définition ? '+term.definition;
 }
+function fifthTerm(term,courseId,options){
+ const clean=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+ const used=new Set(options.map(x=>clean(x.term)));
+ const pool=forCourse(courseId);
+ const seed=term.id+':fifth';
+ // Même séquence que la première mise à jour des examens locomoteurs.
+ if(courseId==='appareil_locomoteur')return mix(pool,seed).find(x=>!used.has(clean(x.term)));
+ const definition=clean(term.definition);
+ const available=x=>!used.has(clean(x.term))&&clean(x.definition)!==definition&&
+   !definition.includes(clean(x.term))&&clean(x.baseTerm||x.term)!==clean(term.baseTerm||term.term);
+ const local=mix(pool,seed);
+ return local.find(x=>x.theme===term.theme&&available(x))||local.find(available)||
+   mix(data.filter(x=>x.theme===term.theme&&available(x)),seed)[0]||
+   mix(data.filter(available),seed)[0];
+}
 function questions(){
  const currentRegistry=window.IFSI_V741?.getRegistry?.();
  if(questionCache&&questionRegistry===currentRegistry&&questionData===data)return questionCache;
@@ -167,14 +183,13 @@ function questions(){
  return questionCache=balanceAnswerPositions(data.filter(term=>!term.qcmQuestionId).flatMap(term=>term.courseIds.filter(courseId=>!term.qcmQuestionIdsByCourse?.[courseId]).map(courseId=>{
  const q=makeQuestion(term,forCourse(courseId));
  // Append after mixing to preserve all four historical exam storage indices.
- if(courseId==='appareil_locomoteur'&&q.options.length===4){
-  const used=new Set(q.options.map(x=>x.term.trim().toLocaleLowerCase('fr')));
-  const extra=mix(forCourse(courseId),term.id+':fifth').find(x=>!used.has(x.term.trim().toLocaleLowerCase('fr')));
+ if(q.options.length===4){
+  const extra=fifthTerm(term,courseId,q.options);
   if(extra)q.options.push(extra);
  }
  return {id:'vocab_'+courseId+'_'+term.id,courseId,course:courseName(courseId),theme:'Vocabulaire',difficulty:'easy',kind:'Vocabulaire',vocabularyTermId:term.id,
  question:vocabPrompt(term,courseId),
- choices:q.options.map(x=>x.term),answers:[q.answer],explanation:term.term+' : '+term.definition+(term.distinction?' À distinguer : '+term.distinction:''),officialSupport:false,sourceType:term.sourceType};
+ choices:q.options.map(x=>x.term),rationales:q.options.map(x=>x.definition+(x.id===term.id&&x.distinction?" À distinguer : "+x.distinction:"")),answers:[q.answer],explanation:term.term+' : '+term.definition+(term.distinction?' À distinguer : '+term.distinction:''),officialSupport:false,sourceType:term.sourceType};
 })));}
 function startQuiz(){
  const ids=new Set(filtered().map(x=>x.id));

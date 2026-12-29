@@ -81,13 +81,16 @@ function polishQuestion(q){
 function renderTrainingCorrection(q,sel,ok,reviewMsg=''){
   const exp=$('exp');if(!exp)return;
   exp.replaceChildren();
+  const link=window.IFSI_V741?.getRegistry?.()?.courses?.find(c=>c.id===q.courseId)?.officialSupportUrl;
+  const source=/^https:\/\/(drive|docs)\.google\.com\//.test(link)?link:null;
+  if(window.IFSI_QCM_FEEDBACK?.training?.(exp,q,sel,reviewMsg,source))return;
   const status=document.createElement('b');status.textContent=ok?'✅ Bonne réponse':'❌ À revoir';exp.appendChild(status);
   const summary=document.createElement('div');summary.className='qcm-answer-summary';
   const mine=document.createElement('div'),good=document.createElement('div');
   const mineLabel=document.createElement('b');mineLabel.textContent='Ta réponse : ';mine.append(mineLabel,document.createTextNode(answerLetters(sel)));
   const goodLabel=document.createElement('b');goodLabel.textContent='Bonne réponse : ';good.append(goodLabel,document.createTextNode(answerLetters(q.answers)));
   summary.append(mine,good);exp.appendChild(summary);
-  const explanation=document.createElement('div');explanation.className='qcm-explanation';explanation.textContent=q.explanation||'';exp.appendChild(explanation);
+  const explanation=document.createElement('div');explanation.className='qcm-explanation';const overview=window.IFSI_QCM_FEEDBACK?.summary?.(q);if(overview==null)explanation.textContent=q.explanation||'';else explanation.textContent=overview;if(explanation.textContent)exp.appendChild(explanation);
   window.IFSI_QCM_FEEDBACK?.append(exp,q,sel);
   if(reviewMsg){const note=document.createElement('div');note.className='mastery-note';note.textContent=reviewMsg;exp.appendChild(note)}
 }
@@ -160,7 +163,14 @@ function cleanMetaText(v){return String(v??'').normalize('NFD').replace(/[\u0300
 function updateQuizMeta(){
   const q=currentQuestion(),meta=document.getElementById('meta');if(!q||!meta)return;
   const course=String(q.course||'').trim(),theme=String(window.IFSI_QCM_SUBTHEMES?.resolve?.(q)||q.theme||'').trim();
+  const code=window.IFSI_COURSE_CLASSIFICATION?.courseCode?.({id:q.courseId,ue:q.ue})||q.ue;
   meta.textContent=!theme||cleanMetaText(theme)===cleanMetaText(course)||cleanMetaText(theme)==='general'?course:`${course} • ${theme}`;
+  if(meta.replaceChildren){
+    const tag=document.createElement('b'),title=document.createElement('strong'),sub=document.createElement('span');
+    tag.className='qr-ue';tag.textContent=code||'';title.textContent=course;
+    sub.className='qr-theme';sub.textContent=meta.textContent===course?'':theme;
+    meta.replaceChildren(...(code?[tag]:[]),title,...(sub.textContent?[sub]:[]));
+  }
 }
 function updateFavUI(){
   const favs=readFavs();
@@ -211,7 +221,17 @@ const originalBegin=begin;
 begin=function(a){(a||[]).forEach(polishQuestion);originalBegin(a);if(session?.length)saveResume(0);updateFavUI()};
 
 const originalDraw=draw;
-draw=function(){polishQuestion(currentQuestion());originalDraw();ensureSingleFavoriteButton();updateQuizMeta();updateFavUI()};
+draw=function(){
+  document.getElementById('quiz')?.classList.remove('qr-reviewed');
+  document.getElementById('exp')?.replaceChildren();
+  polishQuestion(currentQuestion());originalDraw();
+  if(window.IFSI_PROGRESS_STORAGE?.getItem('ifsiabc_v7_mode')!=='exam'){
+    document.querySelectorAll('#choices .choice span > b:first-child').forEach((el,j)=>{
+      el.classList.remove('qcm-source-letter');
+      el.textContent=String.fromCharCode(65+j)+'.';
+    });
+  }
+  ensureSingleFavoriteButton();updateQuizMeta();updateFavUI()};
 
 const originalNextQ=nextQ;
 nextQ=function(){const last=i>=session.length-1;originalNextQ();if(last){setResume(null);refreshResumeUI()}else saveResume(i)};

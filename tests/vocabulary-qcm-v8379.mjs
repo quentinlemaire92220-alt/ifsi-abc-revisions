@@ -18,8 +18,11 @@ assert.equal(qs.length,glossary.entries.filter(t=>!t.qcmQuestionId).reduce((n,t)
 assert.equal(new Set(qs.map(q=>q.id)).size,qs.length);
 for(const q of qs){
  assert.equal(q.theme,'Vocabulaire');assert.equal(q.difficulty,'easy');
- const size=q.courseId==='appareil_locomoteur'?5:4;
+ const size=5;
  assert.equal(q.choices.length,size);assert.equal(new Set(q.choices).size,size);
+ assert.equal(q.rationales.length,size);
+ assert.ok(q.explanation.includes(q.rationales[q.answers[0]]));
+ q.choices.forEach((choice,i)=>assert.ok(glossary.entries.some(t=>t.term===choice&&q.rationales[i].startsWith(t.definition)),q.id));
  assert.equal(q.answers.length,1);assert.ok(q.explanation.includes(q.choices[q.answers[0]]));
  assert.equal(q.course,registry.courses.find(c=>c.id===q.courseId).label);
 }

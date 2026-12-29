@@ -1,6 +1,6 @@
 {
-  "version": "8.30.230",
-  "build": "8530",
-  "releasedAt": "2026-12-27",
-  "summary": "Statistiques anonymes plus précises : les parcours publics et les UE sont mieux identifiés. Le réglage de confidentialité reste disponible."
+  "version": "8.30.231",
+  "build": "8531",
+  "releasedAt": "2026-12-29",
+  "summary": "En entraînement, retrouve les explications disponibles sous chaque proposition. Masque-les ou réessaie sans modifier ton score."
 }

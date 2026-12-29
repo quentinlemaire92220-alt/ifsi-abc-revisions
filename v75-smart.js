@@ -87,7 +87,7 @@ function dueLabel(r){
 function showNextReview(r){
   const exp=$75('exp');if(!exp||!r)return;
   exp.querySelector('#v75ReviewNote')?.remove();
-  const d=document.createElement('div');d.id='v75ReviewNote';d.className='v75-next';d.textContent='📅 '+dueLabel(r);exp.appendChild(d);
+  const d=document.createElement('div');d.id='v75ReviewNote';d.className='v75-next';d.textContent='📅 '+dueLabel(r);(exp.querySelector('.qr-note')||exp).prepend(d);
 }
 
 function classifyToday(){
