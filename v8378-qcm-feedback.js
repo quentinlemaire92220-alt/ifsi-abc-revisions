@@ -1,8 +1,8 @@
 /* IFSI ABC - Feedback personnalisé QCM, complément du corrigé officiel. */
 (function(){
 'use strict';
-function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','"':'&#39;'}[c];});}
-// Les valeurs des cases et les lettres du corrigé restent les indices du support publié.
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+// Les choix conservent leurs indices source. Les lettres suivent l’ordre affiché.
 const balancedCourses=new Set([
  'histoire_profession_infirmiere',
  'niveaux_organisation','systeme_digestif','systeme_reproducteur',
@@ -79,9 +79,9 @@ function choiceOrder(q,catalogue){
  if(!courses.has(q.courseId))courses.set(q.courseId,planCourse(catalogue.filter(row=>row.courseId===q.courseId&&(balancedCourses.has(q.courseId)||row.fiveChoicesRevision))));
  return courses.get(q.courseId).get(q.id)||null;
 }
-function reviewChoices(q,indices,catalogue){
+function reviewChoices(q,indices,catalogue,displayed=false){
  const order=choiceOrder(q,catalogue);if(!order)return null;
- return (indices||[]).map(i=>'ABCDE'[order.indexOf(i)]+'. '+q.choices[i]).join(' · ')||'Aucune';
+ return (indices||[]).map(i=>'ABCDE'[displayed?order.indexOf(i):i]+'. '+q.choices[i]).join(' · ')||'Aucune';
 }
 function list(q,selected){
  if(!q||!Array.isArray(q.choices)||!Array.isArray(q.answers)||!Array.isArray(selected))return [];
