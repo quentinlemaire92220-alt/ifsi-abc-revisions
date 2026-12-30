@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8553Change",
+    "date": "2026-12-30",
+    "title": "V8.30.253 — Corrections détaillées des QCM",
+    "copy": "76 QCM proposent une explication pour chaque choix et renvoient aux pages du cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8552Change",
     "date": "2026-12-30",
     "title": "V8.30.252 — Corrections détaillées des QCM",
