@@ -1,6 +1,6 @@
 {
-  "version": "8.30.255",
-  "build": "8555",
+  "version": "8.30.256",
+  "build": "8556",
   "releasedAt": "2026-12-30",
-  "summary": "80 QCM proposent une explication pour chaque choix et renvoient aux pages du cours."
+  "summary": "56 QCM proposent une explication pour chaque choix et renvoient aux pages du cours."
 }
