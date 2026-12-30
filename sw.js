@@ -1,7 +1,7 @@
-// V8.30.255 build 8555 — Catalogue étudiant et révisions
-const BUILD='8555';
-const CACHE='ifsi-abc-v8-30-255-local-revisions';
-const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8555-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
+// V8.30.256 build 8556 — Catalogue étudiant et révisions
+const BUILD='8556';
+const CACHE='ifsi-abc-v8-30-256-local-revisions';
+const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8556-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
 let extraPromise=null,calculsResourcesPromise=null;
 const LEGACY_EXTRA_NAMES=[...Array.from({length:7},(_,i)=>'./qextra-'+String(i+1).padStart(2,'0')+'.txt'),'./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-46.txt','./qextra-50.txt','./qextra-51.txt','./qextra-53.txt','./qextra-54.txt','./qextra-55.txt','./qextra-60.txt'];
 const OVERRIDE_EXTRA_NAMES=['./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-52.txt','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./qextra-61.txt','./qextra-62.txt','./qextra-63.txt','./qextra-64.txt'];
@@ -1700,6 +1700,1070 @@ const correctedSummaries = {
  "v820_digest1_024": "Le rectum mesure environ 15 à 18 cm et sert de réservoir entre le côlon sigmoïde et le canal anal."
 };
 const editorialReview = {
+ "infections_urinaires_b1_013": {
+  "question": "Une femme présente des brûlures mictionnelles puis une douleur lombaire et de la fièvre. Quels éléments guident la réévaluation clinique ?",
+  "choices": [
+   "Réévaluer l’hypothèse initiale de cystite simple.",
+   "Rechercher la présence de frissons et préciser le côté douloureux.",
+   "Envisager une atteinte rénale même si les brûlures sont devenues discrètes.",
+   "Attribuer la douleur lombaire à une cystite basse du fait des brûlures initiales.",
+   "Écarter une atteinte rénale en présence de troubles digestifs."
+  ],
+  "rationales": [
+   "Une fièvre et une douleur lombaire ne correspondent plus au profil de la cystite simple.",
+   "Des frissons associés à une lombalgie unilatérale sont évocateurs d’une atteinte rénale.",
+   "Les signes de cystite peuvent être mineurs ou absents lors d’une pyélonéphrite.",
+   "Une présentation basse au début n’exclut pas une atteinte rénale secondaire.",
+   "Une forme de pyélonéphrite peut se présenter avec des signes digestifs au premier plan."
+  ],
+  "explanation": "Une fièvre et une douleur lombaire ne correspondent plus au profil de la cystite simple. Des frissons associés à une lombalgie unilatérale sont évocateurs d’une atteinte rénale. Les signes de cystite peuvent être mineurs ou absents lors d’une pyélonéphrite.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 14, 16"
+ },
+ "infections_urinaires_b1_016": {
+  "question": "Quels éléments relèvent de la gravité actuelle d’une infection urinaire selon la classification étudiée, à distinguer du terrain ou d’un risque de résistance ?",
+  "choices": [
+   "Une grossesse sans autre complication observée.",
+   "Une anomalie ancienne de l’arbre urinaire sans retentissement actuel.",
+   "Un antécédent récent de colonisation par une entérobactérie résistante.",
+   "Un choc septique.",
+   "Une indication de geste urologique autre qu’un sondage simple."
+  ],
+  "rationales": [
+   "La grossesse est un terrain à risque de complication, distinct d’une gravité déjà constatée.",
+   "Cette anomalie constitue un facteur de risque de complication.",
+   "Cet antécédent oriente l’évaluation du risque de résistance bactérienne.",
+   "Le choc relève de la gravité immédiate et peut compliquer une pyélonéphrite.",
+   "La nécessité d’un tel geste figure dans les éléments de gravité de la classification étudiée."
+  ],
+  "explanation": "Le choc relève de la gravité immédiate et peut compliquer une pyélonéphrite. La nécessité d’un tel geste figure dans les éléments de gravité de la classification étudiée.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 13, 16"
+ },
+ "infections_urinaires_b1_020": {
+  "question": "Quels tableaux symptomatiques sont distingués dans la synthèse de 2026 sur les infections urinaires masculines ?",
+  "choices": [
+   "Une cystite masculine.",
+   "Une bactériurie asymptomatique assimilée à une cystite fébrile.",
+   "Une infection urinaire fébrile.",
+   "Une urine malodorante isolée assimilée à une infection fébrile.",
+   "Un portage sur sonde assimilé à une prostatite aiguë."
+  ],
+  "rationales": [
+   "La rubrique consacrée aux recommandations masculines de 2026 individualise la cystite.",
+   "Une bactériurie sans symptômes est une colonisation.",
+   "Le tableau de 2026 distingue les infections fébriles de la cystite masculine.",
+   "L’odeur seule ne permet pas de retenir une infection urinaire.",
+   "La colonisation d’un dispositif ne démontre pas une infection prostatique."
+  ],
+  "explanation": "La rubrique consacrée aux recommandations masculines de 2026 individualise la cystite. Le tableau de 2026 distingue les infections fébriles de la cystite masculine.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 17, 18, 28, 29"
+ },
+ "infections_urinaires_b1_058": {
+  "question": "Chez une femme présentant fièvre, frissons, douleur lombaire et aggravation rapide, quels éléments orientent l’évaluation du risque ?",
+  "choices": [
+   "La fièvre et les frissons font envisager une infection parenchymateuse.",
+   "Une absence de pollakiurie exclut une atteinte rénale.",
+   "La douleur lombaire est un élément habituel de la cystite simple.",
+   "Une complication systémique grave fait partie des risques à considérer.",
+   "Des troubles digestifs associés rendent la pyélonéphrite improbable."
+  ],
+  "rationales": [
+   "Ces signes généraux associés aux lombalgies orientent vers une pyélonéphrite.",
+   "Les signes urinaires bas peuvent manquer lors d’une pyélonéphrite.",
+   "La forme simple est décrite sans douleur lombaire.",
+   "Une pyélonéphrite peut être compliquée de bactériémie ou de choc septique.",
+   "Le tableau digestif peut même dominer la présentation clinique."
+  ],
+  "explanation": "Ces signes généraux associés aux lombalgies orientent vers une pyélonéphrite. Une pyélonéphrite peut être compliquée de bactériémie ou de choc septique.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 10, 14, 16"
+ },
+ "infections_urinaires_b1_060": {
+  "question": "Quelles observations rendent la transmission clinique plus précise devant une suspicion d’infection urinaire chez une personne âgée ?",
+  "choices": [
+   "Préciser le début de la fièvre par rapport aux signes urinaires.",
+   "Localiser la douleur et noter son évolution.",
+   "Présenter une odeur inhabituelle comme preuve d’infection.",
+   "Conclure à une atteinte rénale sur la seule fréquence des mictions.",
+   "Signaler une altération récente de l’état général chez une personne âgée."
+  ],
+  "rationales": [
+   "La chronologie peut montrer l’apparition d’une atteinte haute après des symptômes bas.",
+   "Une douleur lombaire et une pesanteur pelvienne n’orientent pas vers les mêmes localisations.",
+   "Une odeur inhabituelle peut aussi être associée à une diurèse insuffisante.",
+   "La pollakiurie est un signe fonctionnel bas qui ne localise pas à elle seule une infection au rein.",
+   "Une présentation peu bruyante est possible chez le sujet âgé."
+  ],
+  "explanation": "La chronologie peut montrer l’apparition d’une atteinte haute après des symptômes bas. Une douleur lombaire et une pesanteur pelvienne n’orientent pas vers les mêmes localisations. Une présentation peu bruyante est possible chez le sujet âgé.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 10, 14, 16, 17, 18"
+ },
+ "infections_urinaires_b1_032": {
+  "question": "Pourquoi une bandelette urinaire positive ne suffit-elle pas à affirmer une infection symptomatique chez une personne sondée ?",
+  "choices": [
+   "Une urine malodorante confirme le diagnostic de cystite.",
+   "Une bactériurie sans symptôme peut correspondre à une colonisation.",
+   "Une réaction positive localise l’infection dans le rein.",
+   "Les signes cliniques doivent être pris en compte avec les résultats urinaires.",
+   "Un résultat positif impose une antibiothérapie chez toute personne sondée."
+  ],
+  "rationales": [
+   "L’odeur peut être liée à une diurèse insuffisante.",
+   "La présence de bactéries ne suffit pas à caractériser une infection symptomatique.",
+   "Le siège de l’infection s’apprécie notamment à partir de la fièvre et de la douleur lombaire.",
+   "La distinction entre colonisation et maladie dépend des manifestations observées.",
+   "Le portage sur sonde est fréquent et ne suffit pas à justifier un traitement."
+  ],
+  "explanation": "La présence de bactéries ne suffit pas à caractériser une infection symptomatique. La distinction entre colonisation et maladie dépend des manifestations observées.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 16, 18, 20, 29"
+ },
+ "infections_urinaires_b1_038": {
+  "question": "Quelles données quantitatives urinaires distingue-t-on dans le compte rendu d’un examen cytobactériologique des urines (ECBU) ?",
+  "choices": [
+   "La quantité de bactéries retrouvées.",
+   "La concentration sanguine de créatinine.",
+   "Le nombre de globules blancs dans le sang.",
+   "La concentration sanguine de protéine C-réactive.",
+   "La concentration de leucocytes urinaires."
+  ],
+  "rationales": [
+   "La bactériurie correspond à un dénombrement de bactéries urinaires.",
+   "La créatinine sanguine relève du bilan rénal complémentaire.",
+   "Cette donnée relève de la numération sanguine et non de l’analyse urinaire.",
+   "La protéine C-réactive est un marqueur inflammatoire du bilan sanguin complémentaire.",
+   "La leucocyturie renseigne sur les globules blancs présents dans les urines."
+  ],
+  "explanation": "La bactériurie correspond à un dénombrement de bactéries urinaires. La leucocyturie renseigne sur les globules blancs présents dans les urines.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 20, 23, 24"
+ },
+ "infections_urinaires_b1_056": {
+  "question": "Quelle distinction faire entre leucocyturie et bactériurie ?",
+  "choices": [
+   "La leucocyturie mesure la présence de leucocytes dans les urines.",
+   "La bactériurie correspond à la présence de bactéries dans les urines.",
+   "La leucocyturie correspond à une numération de bactéries.",
+   "La bactériurie est une mesure de la quantité de globules blancs.",
+   "La présence de leucocytes indique directement l’espèce bactérienne."
+  ],
+  "rationales": [
+   "Les leucocytes témoignent d’une réaction de l’organisme dans le contexte étudié.",
+   "Son interprétation dépend notamment du contexte et du germe identifié.",
+   "La numération des bactéries concerne la bactériurie.",
+   "Les globules blancs urinaires sont les leucocytes.",
+   "La réaction leucocytaire ne donne pas l’identité de l’agent."
+  ],
+  "explanation": "Les leucocytes témoignent d’une réaction de l’organisme dans le contexte étudié. Son interprétation dépend notamment du contexte et du germe identifié.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 18, 20, 23"
+ },
+ "infections_urinaires_b1_057": {
+  "question": "Quelles données prendre en compte avant d’interpréter une bactériurie comme une infection symptomatique ?",
+  "choices": [
+   "L’odeur comme critère suffisant de maladie.",
+   "Le sexe du patient.",
+   "L’espèce bactérienne identifiée.",
+   "Le remplacement du seuil bactérien par celui des leucocytes.",
+   "La présence ou l’absence de symptômes."
+  ],
+  "rationales": [
+   "L’odeur seule peut traduire une diurèse insuffisante.",
+   "Le repère de bactériurie est explicitement modulé selon le sexe.",
+   "Le germe intervient dans l’interprétation du seuil de bactériurie.",
+   "Ces deux mesures décrivent des phénomènes différents.",
+   "Cette distinction permet d’envisager notamment une colonisation asymptomatique."
+  ],
+  "explanation": "Le repère de bactériurie est explicitement modulé selon le sexe. Le germe intervient dans l’interprétation du seuil de bactériurie. Cette distinction permet d’envisager notamment une colonisation asymptomatique.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 18, 23"
+ },
+ "infections_urinaires_b1_040": {
+  "question": "Quels éléments participent au choix médical d’un antibiotique pour une infection urinaire ?",
+  "choices": [
+   "La tolérance attendue du traitement.",
+   "L’efficacité attendue selon le type d’infection et les résultats de sensibilité disponibles.",
+   "L’impact écologique individuel et collectif.",
+   "Le classement des traitements selon la seule fréquence nationale des germes.",
+   "La préférence pour un traitement identique pour toute atteinte urinaire."
+  ],
+  "rationales": [
+   "Le risque d’effets indésirables entre dans l’appréciation de la tolérance.",
+   "La localisation et les données de l’antibiogramme peuvent orienter le choix.",
+   "La pression exercée par le traitement sur les bactéries fait partie des critères de choix.",
+   "Le terrain, le type d’infection et les données de sensibilité modifient le choix individuel.",
+   "La stratégie diffère selon le siège de l’infection et le risque de complication."
+  ],
+  "explanation": "Le risque d’effets indésirables entre dans l’appréciation de la tolérance. La localisation et les données de l’antibiogramme peuvent orienter le choix. La pression exercée par le traitement sur les bactéries fait partie des critères de choix.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 12, 26, 30"
+ },
+ "infections_urinaires_b1_041": {
+  "question": "Dans la stratégie thérapeutique enseignée, quel médicament est classé en première intention pour une cystite aiguë simple chez la femme ?",
+  "choices": [
+   "Le pivmécillinam.",
+   "La nitrofurantoïne.",
+   "Une céphalosporine de troisième génération parentérale.",
+   "Une fluoroquinolone.",
+   "La fosfomycine-trométamol."
+  ],
+  "rationales": [
+   "Le tableau de la cystite simple le place en seconde intention.",
+   "Elle apparaît dans la rubrique des cystites à risque de complication lorsque le traitement ne peut attendre.",
+   "Cette classe est citée dans le traitement de la pyélonéphrite aiguë simple.",
+   "Le cours évoque cette classe pour une atteinte rénale, à distinguer de la cystite simple.",
+   "Elle occupe la première ligne du tableau de la cystite aiguë simple."
+  ],
+  "explanation": "Elle occupe la première ligne du tableau de la cystite aiguë simple.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 26, 27"
+ },
+ "infections_urinaires_b1_042": {
+  "question": "Quelles distinctions fait le cours entre une cystite à risque de complication et une cystite aiguë simple ?",
+  "choices": [
+   "Appliquer directement la première intention de la cystite simple dans toutes les situations à risque.",
+   "Attendre si possible les résultats de sensibilité pour la cystite à risque.",
+   "Classer toute cystite récidivante comme une pyélonéphrite.",
+   "Fonder le choix sur le seul nombre de cystites de l’année.",
+   "Distinguer le traitement qui peut attendre de celui qui doit commencer avant les résultats."
+  ],
+  "rationales": [
+   "Le tableau prévoit des stratégies distinctes pour les deux catégories.",
+   "La stratégie privilégie un choix documenté si le délai est compatible avec la situation.",
+   "La répétition des épisodes et leur localisation sont deux critères distincts.",
+   "Le terrain et la présence de facteurs de complication doivent aussi être pris en compte.",
+   "Une stratégie initiale est aussi présentée lorsque l’attente est impossible."
+  ],
+  "explanation": "La stratégie privilégie un choix documenté si le délai est compatible avec la situation. Une stratégie initiale est aussi présentée lorsque l’attente est impossible.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 12, 13, 26"
+ },
+ "infections_urinaires_b1_046": {
+  "question": "Comment lire les chiffres de colonisation des sondes vésicales de 30 % à J3 et de 100 % à J30 rapportés dans les données du cours ?",
+  "choices": [
+   "Trente pour cent des patients présentent une pyélonéphrite à J3.",
+   "Une antibiothérapie devient indiquée chez chaque patient à J30.",
+   "Ces deux chiffres mesurent la proportion de bactéries multirésistantes.",
+   "La proportion de sondes colonisées augmente avec la durée de sondage dans ces données.",
+   "Les chiffres décrivent une colonisation et non la fréquence des infections symptomatiques."
+  ],
+  "rationales": [
+   "Le pourcentage concerne les sondes colonisées et ne précise pas de localisation rénale.",
+   "La colonisation seule ne suffit pas à justifier le traitement d’une infection.",
+   "La colonisation et le profil de résistance bactérienne sont deux données différentes.",
+   "Les deux repères comparent un portage précoce et un portage après un mois.",
+   "La présence de bactéries peut rester asymptomatique."
+  ],
+  "explanation": "Les deux repères comparent un portage précoce et un portage après un mois. La présence de bactéries peut rester asymptomatique.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 18, 29"
+ },
+ "infections_urinaires_b1_047": {
+  "question": "Quelles questions poser chaque jour pour limiter le risque lié à une sonde vésicale à demeure ?",
+  "choices": [
+   "Le maintien facilite-t-il suffisamment le travail pour justifier à lui seul la sonde ?",
+   "L’indication qui a motivé la pose persiste-t-elle ?",
+   "Faut-il conserver la sonde jusqu’au premier signe d’infection avant de réévaluer son indication ?",
+   "La seule durée de sondage motive-t-elle une antibiothérapie préventive quotidienne ?",
+   "Un retrait est-il possible avec l’équipe dès maintenant ?"
+  ],
+  "rationales": [
+   "La commodité de l’organisation ne constitue pas une indication clinique.",
+   "La justification du sondage doit être réexaminée quotidiennement.",
+   "La démarche préventive commence avant toute apparition de symptômes.",
+   "Le risque croissant de colonisation conduit à réévaluer le dispositif et ne prouve pas une infection.",
+   "Limiter la durée d’exposition passe par le retrait dès que la situation le permet."
+  ],
+  "explanation": "La justification du sondage doit être réexaminée quotidiennement. Limiter la durée d’exposition passe par le retrait dès que la situation le permet.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 18, 29, 30"
+ },
+ "infections_urinaires_b1_051": {
+  "question": "Une bandelette urinaire est positive chez 97 des 100 personnes réellement atteintes d’une infection urinaire. Quelle interprétation de cette donnée est exacte ?",
+  "choices": [
+   "La sensibilité observée est de 3 %.",
+   "Sur 100 personnes ayant une bandelette positive, 97 sont atteintes.",
+   "La sensibilité observée est de 97 %.",
+   "Il y a 97 tests positifs pour 100 personnes indemnes.",
+   "La sensibilité correspond ici au rapport de 97 sur 103."
+  ],
+  "rationales": [
+   "Les trois tests négatifs sur cent correspondent aux cas manqués.",
+   "Le groupe de départ comprend les personnes malades et non toutes les personnes ayant un test positif.",
+   "Chez les personnes atteintes, la proportion de tests positifs est de 97 sur 100.",
+   "Aucune personne indemne ne figure dans le groupe étudié.",
+   "Les trois résultats négatifs sont déjà compris parmi les cent personnes atteintes."
+  ],
+  "explanation": "Chez les personnes atteintes, la proportion de tests positifs est de 97 sur 100.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 20"
+ },
+ "infections_urinaires_b1_059": {
+  "question": "Une sonde est en place depuis quatorze jours sans signe clinique d’infection. Quelles conclusions peut-on retenir de cette situation ?",
+  "choices": [
+   "L’ancienneté de la sonde établit le diagnostic de cystite.",
+   "Le franchissement de ce délai justifie à lui seul une antibiothérapie.",
+   "Une colonisation reste possible.",
+   "La nécessité de la sonde reste à réévaluer chaque jour.",
+   "Le repère de quatorze jours du chapitre sur le traitement concerne une infection constituée."
+  ],
+  "rationales": [
+   "La durée d’exposition renseigne sur le risque de colonisation sans démontrer de cystite.",
+   "La seule durée de sondage ne permet pas de diagnostiquer une infection symptomatique.",
+   "Le portage bactérien augmente avec la durée du sondage, même en l’absence de symptômes.",
+   "La réévaluation quotidienne s’applique sans attendre l’apparition d’une infection.",
+   "Il ne suffit pas à imposer un remplacement systématique pour la seule ancienneté du dispositif."
+  ],
+  "explanation": "Le portage bactérien augmente avec la durée du sondage, même en l’absence de symptômes. La réévaluation quotidienne s’applique sans attendre l’apparition d’une infection. Il ne suffit pas à imposer un remplacement systématique pour la seule ancienneté du dispositif.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 18, 29, 30"
+ },
+ "infections_urinaires_b1_045": {
+  "question": "Quels indices font envisager une origine nosocomiale d’une infection urinaire symptomatique pendant une hospitalisation ?",
+  "choices": [
+   "Des symptômes identiques déjà présents à l’admission sans évolution nouvelle.",
+   "Une bactériurie isolée chez un patient sans symptôme.",
+   "Une chronologie compatible avec une infection absente et non incubée à l’admission.",
+   "La mise en place d’une sonde vésicale au cours du séjour avant les symptômes.",
+   "Une modification isolée de l’odeur des urines au troisième jour."
+  ],
+  "rationales": [
+   "La présence initiale de l’infection va à l’encontre d’une acquisition pendant ce séjour.",
+   "Une colonisation asymptomatique ne suffit pas à identifier une infection symptomatique nosocomiale.",
+   "La qualification nosocomiale tient compte du moment de survenue et de l’incubation.",
+   "Le sondage est un facteur majeur des infections urinaires acquises à l’hôpital.",
+   "Le délai ne transforme pas une odeur inhabituelle en signe suffisant d’infection."
+  ],
+  "explanation": "La qualification nosocomiale tient compte du moment de survenue et de l’incubation. Le sondage est un facteur majeur des infections urinaires acquises à l’hôpital.",
+  "reviewSource": "B1 · M. Lepainteur, Prévention de l’infection p. 4–5 · A. Jeblaoui, Infections urinaires · p. 18, 29"
+ },
+ "v820_ias_060": {
+  "question": "Chez un adulte, quelles règles appliquer avant un geste invasif sur une peau saine et visiblement propre ?",
+  "choices": [
+   "Préférer une formulation alcoolique adaptée lorsque son emploi est possible.",
+   "Laver au savon doux toute peau saine avant chaque application.",
+   "Effectuer une application sur la peau propre puis respecter le séchage complet.",
+   "Essuyer avec une compresse dès que le produit est étalé.",
+   "Utiliser successivement deux antiseptiques de familles différentes pour renforcer l’effet."
+  ],
+  "rationales": [
+   "Le choix pour une peau saine tient compte de la compatibilité avec le geste et la personne.",
+   "Le nettoyage préalable dépend de la présence de souillures visibles.",
+   "Le schéma en un temps sur peau propre associe application et attente du séchage.",
+   "Le produit doit sécher spontanément pour que son temps de contact soit respecté.",
+   "La règle du produit unique évite le mélange d’antiseptiques."
+  ],
+  "explanation": "Le choix pour une peau saine tient compte de la compatibilité avec le geste et la personne. Le schéma en un temps sur peau propre associe application et attente du séchage.",
+  "reviewSource": "B1 · M. Khecharem · Prévention du risque infectieux, partie 2 · p. 6, 7, 9, 11, 12"
+ },
+ "v820_ias_061": {
+  "question": "Quels principes guident le choix et l’emploi d’un antiseptique sur une muqueuse ?",
+  "choices": [
+   "Reprendre par défaut le produit alcoolique destiné à la peau saine.",
+   "Appliquer la même séquence de quatre temps à toute muqueuse.",
+   "Sélectionner une formulation compatible avec la muqueuse concernée.",
+   "Respecter le nombre d’applications et le temps de contact prévus pour ce produit.",
+   "Essuyer avec une compresse dès que le produit est étalé."
+  ],
+  "rationales": [
+   "Les indications sur peau saine ne sont pas directement transposables à une muqueuse.",
+   "Les modalités varient selon le produit et le geste envisagé.",
+   "Le choix tient compte de la tolérance du tissu et de l’indication du produit.",
+   "Les modalités sont celles du protocole applicable à la muqueuse.",
+   "Le produit doit sécher spontanément pour que son temps de contact soit respecté."
+  ],
+  "explanation": "Le choix tient compte de la tolérance du tissu et de l’indication du produit. Les modalités sont celles du protocole applicable à la muqueuse.",
+  "reviewSource": "B1 · M. Khecharem · Prévention du risque infectieux, partie 2 · p. 6, 7, 11, 12"
+ },
+ "v820_ias_062": {
+  "question": "Lorsqu’une détersion est nécessaire avant une antisepsie cutanée, quelles étapes précèdent l’application de l’antiseptique ?",
+  "choices": [
+   "Commencer par éliminer les souillures au savon doux.",
+   "Rincer si nécessaire et sécher avant l’application antiseptique.",
+   "Reporter le nettoyage après l’application antiseptique.",
+   "Compenser les souillures par une seconde couche d’antiseptique.",
+   "Appliquer l’antiseptique sur la peau encore mouillée après rinçage."
+  ],
+  "rationales": [
+   "Le nettoyage prépare la peau visiblement sale à l’antisepsie.",
+   "Ces étapes suivent le nettoyage lorsque la peau est souillée.",
+   "Les souillures doivent être éliminées en premier.",
+   "La répétition de l’application ne remplace pas le nettoyage de la peau souillée.",
+   "Le séchage de la peau intervient entre le rinçage et l’antisepsie."
+  ],
+  "explanation": "Le nettoyage prépare la peau visiblement sale à l’antisepsie. Ces étapes suivent le nettoyage lorsque la peau est souillée.",
+  "reviewSource": "B1 · M. Khecharem · Prévention du risque infectieux, partie 2 · p. 6, 7, 9, 11"
+ },
+ "v820_ias_063": {
+  "question": "Après application d’un antiseptique cutané, quelles conditions respecter avant le geste ?",
+  "choices": [
+   "Essuyer avec une compresse dès que le produit est étalé.",
+   "Respecter le temps de contact du produit.",
+   "Attendre le séchage spontané complet avant le geste.",
+   "Souffler sur la zone pour raccourcir l’attente.",
+   "Commencer le geste dès que la surface est uniformément humide."
+  ],
+  "rationales": [
+   "Le produit doit sécher spontanément pour que son temps de contact soit respecté.",
+   "L’action de l’antiseptique se poursuit pendant le séchage.",
+   "La réalisation du geste intervient après le séchage complet.",
+   "Le séchage doit rester spontané sans souffle dirigé sur le site.",
+   "La répartition du produit ne suffit pas à garantir la durée de contact."
+  ],
+  "explanation": "L’action de l’antiseptique se poursuit pendant le séchage. La réalisation du geste intervient après le séchage complet.",
+  "reviewSource": "B1 · M. Khecharem · Prévention du risque infectieux, partie 2 · p. 6, 11, 12"
+ },
+ "v820_ias_064": {
+  "question": "Devant une souillure visible sur la peau, quelles mesures de préparation permettent d’appliquer ensuite l’antiseptique dans les conditions prévues ?",
+  "choices": [
+   "Commencer par éliminer les souillures au savon doux.",
+   "Appliquer l’antiseptique sur la peau encore mouillée après rinçage.",
+   "Essuyer avec une compresse dès que le produit est étalé.",
+   "Rincer si nécessaire et sécher avant l’application antiseptique.",
+   "Utiliser successivement deux antiseptiques de familles différentes pour renforcer l’effet."
+  ],
+  "rationales": [
+   "Le nettoyage prépare la peau visiblement sale à l’antisepsie.",
+   "Le séchage de la peau intervient entre le rinçage et l’antisepsie.",
+   "Le produit doit sécher spontanément pour que son temps de contact soit respecté.",
+   "Ces étapes suivent le nettoyage lorsque la peau est souillée.",
+   "La règle du produit unique évite le mélange d’antiseptiques."
+  ],
+  "explanation": "Le nettoyage prépare la peau visiblement sale à l’antisepsie. Ces étapes suivent le nettoyage lorsque la peau est souillée.",
+  "reviewSource": "B1 · M. Khecharem · Prévention du risque infectieux, partie 2 · p. 6, 7, 9, 11"
+ },
+ "v820_ias_066": {
+  "question": "Quelles pratiques exposent à une mauvaise utilisation des antiseptiques ?",
+  "choices": [
+   "Compléter un flacon entamé avec un flacon neuf de même référence.",
+   "Inscrire la date d’ouverture sur le flacon.",
+   "Mélanger deux antiseptiques avant application.",
+   "Refermer le contenant après utilisation.",
+   "Stocker le flacon à l’abri de la chaleur et de la lumière."
+  ],
+  "rationales": [
+   "Le remplissage complémentaire d’un flacon déjà ouvert est proscrit.",
+   "Cette traçabilité permet de respecter la durée d’utilisation après ouverture.",
+   "La règle est d’utiliser un produit selon une méthode adaptée.",
+   "La fermeture fait partie de la gestion correcte du flacon.",
+   "Ces conditions sont prévues pour la conservation du produit."
+  ],
+  "explanation": "Le remplissage complémentaire d’un flacon déjà ouvert est proscrit. La règle est d’utiliser un produit selon une méthode adaptée.",
+  "reviewSource": "B1 · M. Khecharem · Prévention du risque infectieux, partie 2 · p. 11, 12, 13"
+ },
+ "v820_ias_067": {
+  "question": "Avant une injection, quelles indications concernent spécifiquement la désinfection d’une valve ou d’un obturateur dans le protocole étudié ?",
+  "choices": [
+   "Employer de l’alcool à 70° pour la désinfection du dispositif.",
+   "Manipuler la valve avec une compresse imbibée d’alcool à 70°.",
+   "Utiliser une compresse sèche à la place de la compresse imbibée.",
+   "Appliquer par analogie la recommandation de chlorhexidine destinée à la peau saine.",
+   "Remplacer la désinfection du dispositif par la friction des mains."
+  ],
+  "rationales": [
+   "La consigne de désinfection de la valve précise l’alcool à 70°.",
+   "La compresse imprégnée accompagne la manipulation du dispositif.",
+   "Le support prévoit une compresse imprégnée pour la manipulation.",
+   "Le protocole de la valve est distinct de la préparation cutanée.",
+   "L’hygiène des mains ne réalise pas la désinfection de la valve."
+  ],
+  "explanation": "La consigne de désinfection de la valve précise l’alcool à 70°. La compresse imprégnée accompagne la manipulation du dispositif.",
+  "reviewSource": "B1 · M. Khecharem · Prévention du risque infectieux, partie 2 · p. 9, 10, 11"
+ },
+ "v820_ias_069": {
+  "question": "Que signifie le chiffre 2 barré sur l’emballage d’un dispositif médical ?",
+  "choices": [
+   "Le dispositif est destiné à une seule utilisation.",
+   "Le produit est garanti stérile.",
+   "Une seconde utilisation chez le même patient est exclue.",
+   "Le dispositif est réutilisable après désinfection pour le même patient.",
+   "La durée de validité est de deux ans."
+  ],
+  "rationales": [
+   "Le symbole identifie un dispositif à usage unique.",
+   "Un dispositif à usage unique peut être stérile ou non stérile.",
+   "La définition cumule une utilisation et un seul patient.",
+   "Le traitement après usage ne modifie pas sa destination à usage unique.",
+   "La péremption fait l’objet d’une indication distincte sur l’emballage."
+  ],
+  "explanation": "Le symbole identifie un dispositif à usage unique. La définition cumule une utilisation et un seul patient.",
+  "reviewSource": "B1 · M. Khecharem · Prévention du risque infectieux, partie 2 · p. 14, 23"
+ },
+ "v820_ias_072": {
+  "question": "Quel préalable respecter avant la désinfection ou la stérilisation d’un dispositif médical réutilisable ?",
+  "choices": [
+   "Reporter le nettoyage à l’issue du traitement final.",
+   "S’assurer que le matériel est déjà propre.",
+   "Faire précéder le traitement final par le nettoyage nécessaire.",
+   "Se fonder sur la seule intégrité de l’emballage après traitement.",
+   "Appliquer ce circuit à un dispositif à usage unique encore intact après emploi."
+  ],
+  "rationales": [
+   "Le principe de propreté préalable impose l’ordre inverse.",
+   "La propreté du dispositif conditionne les étapes ultérieures de traitement.",
+   "Le nettoyage élimine les souillures avant désinfection ou stérilisation.",
+   "Le contrôle de l’emballage ne renseigne pas sur le nettoyage préalable.",
+   "Le dispositif à usage unique n’est pas destiné à une nouvelle utilisation."
+  ],
+  "explanation": "La propreté du dispositif conditionne les étapes ultérieures de traitement. Le nettoyage élimine les souillures avant désinfection ou stérilisation.",
+  "reviewSource": "B1 · M. Khecharem · Prévention du risque infectieux, partie 2 · p. 14, 19, 23, 24"
+ },
+ "v820_ias_076": {
+  "question": "Lors du rangement et de l’utilisation de dispositifs stériles emballés, quelles précautions sont attendues ?",
+  "choices": [
+   "Contrôler l’intégrité du sachet et la date de péremption avant emploi.",
+   "Maintenir ensemble les sachets avec un élastique.",
+   "Comprimer les sachets dans un tiroir pour limiter leurs déplacements.",
+   "Considérer comme non stérile un sachet tombé selon la consigne de stockage étudiée.",
+   "Prévoir la même date de péremption pour tous les types d’emballage."
+  ],
+  "rationales": [
+   "Un sachet ouvert ou déchiré ne peut être retenu et la date doit être vérifiée.",
+   "La consigne exclut les élastiques autour des conditionnements.",
+   "Un rangement trop serré expose à des microperforations.",
+   "La règle du cours s’applique même sans déchirure visible après la chute.",
+   "La durée de validité varie selon le conditionnement."
+  ],
+  "explanation": "Un sachet ouvert ou déchiré ne peut être retenu et la date doit être vérifiée. La règle du cours s’applique même sans déchirure visible après la chute.",
+  "reviewSource": "B1 · M. Khecharem · Prévention du risque infectieux, partie 2 · p. 23, 24"
+ },
+ "v820_iastd_020": {
+  "question": "Avant la pose d’un cathéter chez un adulte sur peau saine et propre sans contre-indication, quelle préparation de référence est présentée dans le cours de prévention du risque infectieux ?",
+  "choices": [
+   "Chlorhexidine alcoolique essuyée dès l’application.",
+   "Nettoyage systématique au savon doux suivi d’une application, même sans souillure.",
+   "Chlorhexidine alcoolique avec respect du séchage complet.",
+   "Antiseptique de muqueuse choisi indépendamment du site de ponction.",
+   "Deux antiseptiques différents appliqués successivement après détersion systématique."
+  ],
+  "rationales": [
+   "L’essuyage précoce ne respecte pas le séchage complet.",
+   "La détersion préalable est réservée à la présence de souillures visibles.",
+   "Le cours la retient comme référence cutanée chez l’adulte avant le geste invasif.",
+   "Les recommandations du geste concernent la préparation de la peau saine.",
+   "La stratégie sur peau propre prévoit une application unique d’un produit adapté."
+  ],
+  "explanation": "Le cours la retient comme référence cutanée chez l’adulte avant le geste invasif.",
+  "reviewSource": "B1 · M. Khecharem · Prévention du risque infectieux, partie 2 · p. 6, 7, 9, 12"
+ },
+ "c11_s1_q039": {
+  "question": "Quelles distinctions entre prophylaxie pré-exposition (PrEP) et traitement post-exposition (TPE) au VIH sont exactes ?",
+  "choices": [
+   "La mesure de la charge virale est une forme de PrEP.",
+   "La PrEP vise à anticiper une exposition possible au VIH.",
+   "Le TPE concerne une exposition qui a déjà eu lieu.",
+   "Le TPE est le traitement de fond à vie de la personne vivant avec le VIH.",
+   "Un antécédent d’infection sexuellement transmissible peut conduire à discuter la PrEP."
+  ],
+  "rationales": [
+   "La quantification virale est un examen de suivi et non un traitement préventif.",
+   "L’objectif préventif précède la situation d’exposition redoutée.",
+   "Le traitement post-exposition intervient en réponse à un événement à risque.",
+   "La prise en charge d’une exposition se distingue du traitement de l’infection établie.",
+   "Cet antécédent figure parmi les situations justifiant d’évaluer l’intérêt de cette prévention."
+  ],
+  "explanation": "L’objectif préventif précède la situation d’exposition redoutée. Le traitement post-exposition intervient en réponse à un événement à risque. Cet antécédent figure parmi les situations justifiant d’évaluer l’intérêt de cette prévention.",
+  "reviewSource": "B1 · L. Levi · Virus de l’immunodéficience humaine · p. 21, 22, 24, 25"
+ },
+ "c11_s1_q040": {
+  "question": "Dans la prévention de la transmission sexuelle du VIH, que suppose le message « indétectable = intransmissible » ?",
+  "choices": [
+   "Une protection simultanée contre les autres infections sexuellement transmissibles.",
+   "Une charge virale maintenue indétectable sous traitement.",
+   "L’absence de transmission sexuelle du VIH dans ces conditions.",
+   "Un suivi qui permet de vérifier le maintien du contrôle viral.",
+   "La possibilité d’interrompre le traitement dès le premier résultat indétectable."
+  ],
+  "rationales": [
+   "Le contrôle de la charge virale du VIH ne renseigne pas sur les autres agents infectieux.",
+   "L’efficacité de cette prévention repose sur le contrôle virologique durable.",
+   "Le message est lié à la suppression durable de la charge virale sous traitement.",
+   "La charge virale plasmatique est suivie dans le bilan biologique régulier.",
+   "Le traitement antirétroviral se poursuit pour maintenir le contrôle de l’infection."
+  ],
+  "explanation": "L’efficacité de cette prévention repose sur le contrôle virologique durable. Le message est lié à la suppression durable de la charge virale sous traitement. La charge virale plasmatique est suivie dans le bilan biologique régulier.",
+  "reviewSource": "B1 · L. Levi · Virus de l’immunodéficience humaine · p. 9, 10, 21, 22, 24"
+ },
+ "physiopath_infections_035": {
+  "question": "Comment distinguer les moyens de prévention des infections sexuellement transmissibles (IST) et la prophylaxie pré-exposition au VIH (PrEP) ?",
+  "choices": [
+   "Le préservatif contribue à réduire le risque de plusieurs IST.",
+   "La PrEP contre le VIH ne prévient pas la gonococcie ni la syphilis.",
+   "Le dépistage de la syphilis devient inutile sous PrEP du fait de sa couverture antibactérienne.",
+   "La PrEP désigne le traitement commencé en réponse à une exposition déjà survenue.",
+   "Une charge virale VIH indétectable constitue un test de dépistage du gonocoque."
+  ],
+  "rationales": [
+   "Cette protection vise notamment les expositions sexuelles aux sécrétions génitales.",
+   "Ces bactéries ne font pas partie des cibles de la prophylaxie antivirale.",
+   "La PrEP ne procure pas une protection antibactérienne contre le tréponème.",
+   "Cette situation correspond au traitement post-exposition.",
+   "La charge virale concerne le VIH et le bilan des autres infections repose sur des examens distincts."
+  ],
+  "explanation": "Cette protection vise notamment les expositions sexuelles aux sécrétions génitales. Ces bactéries ne font pas partie des cibles de la prophylaxie antivirale.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso, Physiopathologie des infections p. 28 · L. Levi, VIH · p. 21, 24, 25"
+ },
+ "parasites_champignons_044": {
+  "question": "Quelles caractéristiques relient Cryptococcus et la cryptococcose opportuniste chez une personne immunodéprimée ?",
+  "choices": [
+   "Il s’agit d’un dermatophyte kératinophile.",
+   "Il s’agit d’une levure encapsulée.",
+   "Une atteinte méningée est possible.",
+   "Des céphalées fébriles peuvent accompagner cette atteinte.",
+   "Il s’agit d’une moisissure du genre Aspergillus."
+  ],
+  "rationales": [
+   "Les dermatophytes sont des champignons filamenteux adaptés à la peau et aux phanères.",
+   "La capsule épaisse distingue Cryptococcus parmi les levures étudiées.",
+   "La méningite est une présentation majeure de la cryptococcose opportuniste.",
+   "Elles font partie des signes décrits lors de la présentation neurologique.",
+   "Aspergillus est l’exemple de moisissure présenté séparément des levures."
+  ],
+  "explanation": "La capsule épaisse distingue Cryptococcus parmi les levures étudiées. La méningite est une présentation majeure de la cryptococcose opportuniste. Elles font partie des signes décrits lors de la présentation neurologique.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz, Mycologie p. 33–35 · L. Levi, VIH · p. 14, 18"
+ },
+ "diagnostic_bacteriologie_b1_040": {
+  "question": "Une personne inquiète vous demande si la présence d’une bactérie dans son résultat respiratoire signifie qu’elle a une pneumonie. Quelles réponses relèvent d’une information infirmière adaptée ?",
+  "choices": [
+   "Annoncer le diagnostic sur la seule présence du nom de la bactérie.",
+   "Expliquer avec des termes simples que la présence de cette bactérie doit être interprétée.",
+   "Proposer un échange avec le médecin pour discuter du diagnostic.",
+   "Conclure à une contamination sans tenir compte de la situation clinique.",
+   "Remettre le résultat écrit en remplacement de tout échange oral."
+  ],
+  "rationales": [
+   "La présence du germe ne démontre pas à elle seule une pneumonie et le diagnostic relève du médecin.",
+   "Certaines bactéries peuvent appartenir à la flore habituelle et être pathogènes dans un autre contexte.",
+   "L’information est assurée par chaque professionnel dans le cadre de ses compétences.",
+   "Une bactérie de la flore habituelle peut aussi être impliquée dans une infection.",
+   "L’écrit complète l’entretien individuel sans s’y substituer."
+  ],
+  "explanation": "Certaines bactéries peuvent appartenir à la flore habituelle et être pathogènes dans un autre contexte. L’information est assurée par chaque professionnel dans le cadre de ses compétences.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes p. 9 · A2, Droits des patients · p. 49"
+ },
+ "diagnostic_bacteriologie_b1_031": {
+  "question": "Que qualifie l’expression « résistant à un antibiotique » dans un compte rendu bactériologique ?",
+  "choices": [
+   "La capacité du patient à tolérer le médicament.",
+   "L’intensité du pouvoir pathogène de l’espèce.",
+   "Le caractère symptomatique de l’infection chez le porteur.",
+   "Le degré de gravité clinique de la présentation initiale.",
+   "La bactérie considérée par rapport à cet antibiotique."
+  ],
+  "rationales": [
+   "La tolérance décrit la réaction du patient au médicament.",
+   "Une bactérie multirésistante n’est pas nécessairement plus virulente qu’une bactérie sensible de même espèce.",
+   "Une bactérie résistante peut aussi être présente lors d’une colonisation.",
+   "La résistance limite les options thérapeutiques mais ne constitue pas un score de gravité initial.",
+   "La résistance décrit la sensibilité de la bactérie aux molécules habituellement actives."
+  ],
+  "explanation": "La résistance décrit la sensibilité de la bactérie aux molécules habituellement actives.",
+  "reviewSource": "B1 · S. Ouzani · Prévention du risque infectieux, partie 1 · p. 32, 36, 37"
+ },
+ "diagnostic_bacteriologie_b1_034": {
+  "question": "Quel élément est directement visé par un traitement antibactérien lorsqu’une infection à bactérie multirésistante est documentée ?",
+  "choices": [
+   "La virulence supposée supérieure de toute bactérie résistante.",
+   "La résistance de l’organisme du patient au médicament.",
+   "La durée du séjour comme cible pharmacologique.",
+   "La bactérie impliquée, avec une molécule encore active sur elle.",
+   "Le coût lié aux précautions de contact."
+  ],
+  "rationales": [
+   "Résistance et virulence sont des propriétés distinctes d’une même espèce.",
+   "La résistance aux antibiotiques est une caractéristique de la bactérie.",
+   "Un séjour prolongé est une conséquence possible des difficultés de traitement.",
+   "L’accumulation de résistances réduit le nombre d’antibiotiques susceptibles d’agir.",
+   "Le coût est une conséquence collective de la prise en charge et non la cible du médicament."
+  ],
+  "explanation": "L’accumulation de résistances réduit le nombre d’antibiotiques susceptibles d’agir.",
+  "reviewSource": "B1 · S. Ouzani · Prévention du risque infectieux, partie 1 · p. 32, 37"
+ },
+ "v820_iastd_018": {
+  "question": "Quelles mesures limitent la transmission par du matériel réutilisable en précautions complémentaires ?",
+  "choices": [
+   "Attendre la fin de la tournée pour nettoyer un stéthoscope passé entre plusieurs patients.",
+   "Privilégier du matériel dédié au patient lorsque c’est possible.",
+   "Considérer qu’un matériel resté dans une chambre est prêt pour un autre patient dès sa sortie.",
+   "Appliquer au matériel partagé le bionettoyage adapté avant le patient suivant.",
+   "Appliquer le même produit indépendamment des précautions complémentaires."
+  ],
+  "rationales": [
+   "L’entretien du matériel partagé intervient entre les patients.",
+   "Un dispositif individualisé limite les échanges entre patients.",
+   "Le fait d’avoir été dédié ne garantit pas la propreté lors d’une nouvelle attribution.",
+   "Le traitement entre patients tient compte des exigences particulières liées au micro-organisme.",
+   "Une infection à Clostridioides difficile illustre le besoin d’un traitement adapté."
+  ],
+  "explanation": "Un dispositif individualisé limite les échanges entre patients. Le traitement entre patients tient compte des exigences particulières liées au micro-organisme.",
+  "reviewSource": "B1 · M. Lepainteur · Prévention de l’infection · p. 103, 109, 114"
+ },
+ "v820_iastd_019": {
+  "question": "Pourquoi individualiser le matériel de soins lors d’une infection à Clostridioides difficile ?",
+  "choices": [
+   "L’individualisation limite le partage d’objets pouvant être contaminés.",
+   "Le matériel dédié est dispensé d’entretien tant que le patient est hospitalisé.",
+   "L’entretien requiert une action adaptée aux spores.",
+   "Un détergent-désinfectant courant garantit à lui seul l’action sporicide recherchée.",
+   "L’individualisation rend possible le partage immédiat sans entretien lors du transfert."
+  ],
+  "rationales": [
+   "Un stéthoscope dédié ne circule pas entre les patients pendant son utilisation dans la chambre.",
+   "Les exigences d’entretien concernent le matériel et l’environnement du patient.",
+   "Le protocole spécifique prévoit notamment une option faisant appel à un produit sporicide.",
+   "Cette propriété spécifique doit être prévue par le protocole de traitement.",
+   "Le passage à un autre patient requiert un entretien adapté."
+  ],
+  "explanation": "Un stéthoscope dédié ne circule pas entre les patients pendant son utilisation dans la chambre. Le protocole spécifique prévoit notamment une option faisant appel à un produit sporicide.",
+  "reviewSource": "B1 · M. Lepainteur · Prévention de l’infection · p. 103, 109, 114"
+ },
+ "v820_iastd_027": {
+  "question": "Avant d’équiper une unité mobile de protection (UMP), quel repère permet de connaître les précautions complémentaires à appliquer ?",
+  "choices": [
+   "Déduire les précautions du seul emplacement en chambre individuelle.",
+   "Reprendre les protections prévues pour le patient précédent.",
+   "Choisir les protections selon la seule disponibilité du matériel dédié.",
+   "Vérifier les précautions prescrites et la signalisation de la chambre.",
+   "Attendre le premier transfert pour consulter les précautions."
+  ],
+  "rationales": [
+   "Différents types de précautions peuvent conduire à utiliser une chambre individuelle.",
+   "La prescription et le signalement concernent le patient actuellement pris en charge.",
+   "Le matériel est retenu en fonction des mesures indiquées et non l’inverse.",
+   "La porte ou l’unité mobile matérialise les précautions qui ont été décidées.",
+   "La signalisation est requise dans l’unité avant même les sorties éventuelles."
+  ],
+  "explanation": "La porte ou l’unité mobile matérialise les précautions qui ont été décidées.",
+  "reviewSource": "B1 · M. Lepainteur · Prévention de l’infection · p. 107, 108, 109"
+ },
+ "v820_iastd_028": {
+  "question": "En précautions contact pour portage d’une bactérie multirésistante, que signifie la présence de gants sur l’unité mobile de protection ?",
+  "choices": [
+   "Leur disponibilité ne signifie pas un port systématique à l’entrée.",
+   "Chaque entrée pour un entretien à distance nécessite une paire.",
+   "Ils peuvent être nécessaires pour un soin exposant ou pour le bionettoyage.",
+   "Une même paire peut être gardée pour la toilette puis l’entretien de la chambre.",
+   "Le retrait des gants dispense de l’hygiène des mains à la sortie."
+  ],
+  "rationales": [
+   "Les indications standard du gantage restent applicables dans ce contexte.",
+   "La simple présence dans la chambre ne constitue pas une indication de gantage.",
+   "Le contact avec un liquide biologique ou un produit d’entretien justifie une protection adaptée.",
+   "Un changement de geste impose de retirer la paire utilisée pour le soin.",
+   "L’hygiène des mains demeure nécessaire après le retrait."
+  ],
+  "explanation": "Les indications standard du gantage restent applicables dans ce contexte. Le contact avec un liquide biologique ou un produit d’entretien justifie une protection adaptée.",
+  "reviewSource": "B1 · M. Lepainteur · Prévention de l’infection · p. 30, 31, 96, 111"
+ },
+ "v820_iastd_034": {
+  "question": "Dans une chambre en précautions contact renforcées pour gale, comment limiter le partage des instruments de soin ?",
+  "choices": [
+   "Faire circuler les instruments sans entretien dès lors que le soignant a porté des gants.",
+   "Réserver le matériel dédié aux seuls actes avec effraction cutanée.",
+   "Privilégier un stéthoscope dédié au patient.",
+   "Réserver si possible un tensiomètre à la personne ou utiliser du matériel à usage unique adapté.",
+   "Faire reposer la protection du matériel sur la seule surblouse."
+  ],
+  "rationales": [
+   "Les gants protègent les mains et ne réalisent pas l’entretien des instruments.",
+   "Le stéthoscope et le thermomètre illustrent des usages sans effraction.",
+   "Cet instrument figure parmi les exemples de matériel individualisable.",
+   "L’individualisation et l’usage unique limitent les échanges entre patients.",
+   "La protection de la tenue et la gestion du matériel répondent à des risques complémentaires."
+  ],
+  "explanation": "Cet instrument figure parmi les exemples de matériel individualisable. L’individualisation et l’usage unique limitent les échanges entre patients.",
+  "reviewSource": "B1 · M. Lepainteur · Prévention de l’infection · p. 103, 109, 115"
+ },
+ "v820_iastd_045": {
+  "question": "Quelles vérifications structurent l’utilisation d’une unité mobile de protection (UMP) avant un soin ?",
+  "choices": [
+   "Se fier au matériel déjà présent pour déduire le type d’isolement.",
+   "Vérifier la signalisation des précautions complémentaires prescrites.",
+   "Prévoir les protections adaptées au risque du geste.",
+   "Anticiper l’entretien des appareils partagés après le soin.",
+   "Prévoir la même paire de gants pour deux soins distincts."
+  ],
+  "rationales": [
+   "Le stock ne remplace pas la vérification des mesures indiquées.",
+   "La signalisation permet d’identifier les mesures prévues pour la chambre.",
+   "Les précautions standard restent applicables en complément des mesures spécifiques.",
+   "Le matériel partagé doit être bionettoyé avant de passer au patient suivant.",
+   "Le principe d’une paire par soin reste applicable."
+  ],
+  "explanation": "La signalisation permet d’identifier les mesures prévues pour la chambre. Les précautions standard restent applicables en complément des mesures spécifiques. Le matériel partagé doit être bionettoyé avant de passer au patient suivant.",
+  "reviewSource": "B1 · M. Lepainteur · Prévention de l’infection · p. 30, 31, 103, 107, 108, 109"
+ },
+ "droits_patients_p01_q062": {
+  "question": "Parmi les contrôles d’une admission en soins psychiatriques sans consentement, lesquels appartiennent à la période initiale d’observation de 72 heures ?",
+  "choices": [
+   "Le renouvellement semestriel du contrôle de l’hospitalisation complète.",
+   "Un examen somatique complet et un certificat psychiatrique dans les 24 heures.",
+   "Le premier certificat mensuel de suivi de la mesure.",
+   "Un nouveau certificat psychiatrique dans les 72 heures.",
+   "Le remplacement du certificat de 72 heures par l’audience devant le juge."
+  ],
+  "rationales": [
+   "Le contrôle à six mois relève du suivi ultérieur d’une mesure maintenue.",
+   "Ces deux contrôles interviennent au début de la période d’observation en hospitalisation complète.",
+   "Les certificats périodiques interviennent après les contrôles initiaux.",
+   "Ce certificat porte sur la poursuite éventuelle des soins et la forme de prise en charge proposée.",
+   "Le contrôle judiciaire ne se substitue pas aux certificats médicaux initiaux."
+  ],
+  "explanation": "Ces deux contrôles interviennent au début de la période d’observation en hospitalisation complète. Ce certificat porte sur la poursuite éventuelle des soins et la forme de prise en charge proposée.",
+  "reviewSource": "A2 · T. James · Les droits des patients · p. 71, 74, 75"
+ },
+ "droits_patients_p01_q078": {
+  "question": "Lors du contrôle judiciaire d’une hospitalisation complète en soins psychiatriques sans consentement, que signifie la mainlevée de cette mesure ?",
+  "choices": [
+   "Le maintien de l’hospitalisation complète jusqu’au contrôle semestriel.",
+   "La fin de la mesure de contrainte concernée.",
+   "Le renouvellement du certificat médical initial.",
+   "La suspension des soins librement acceptés par le patient.",
+   "La saisine du juge par un proche."
+  ],
+  "rationales": [
+   "Ce maintien correspond à une décision différente de la mainlevée.",
+   "Le juge peut maintenir la mesure ou y mettre fin, ce qui laisse possible une prise en charge librement consentie.",
+   "Le certificat documente l’évaluation médicale et ne définit pas la décision du juge.",
+   "La mainlevée vise la contrainte et laisse subsister la possibilité des soins libres.",
+   "La saisine déclenche un contrôle dont la mainlevée est une issue possible."
+  ],
+  "explanation": "Le juge peut maintenir la mesure ou y mettre fin, ce qui laisse possible une prise en charge librement consentie.",
+  "reviewSource": "A2 · T. James · Les droits des patients · p. 71, 74, 75"
+ },
+ "diagnostic_bacteriologie_b1_015": {
+  "question": "Dans un bilan infectieux, quelle cible distingue une recherche moléculaire par PCR (réaction en chaîne par polymérase) d’une sérologie ?",
+  "choices": [
+   "Des anticorps spécifiques produits par le patient.",
+   "Du matériel génétique correspondant à la cible recherchée.",
+   "Une protéine antigénique de l’agent.",
+   "La réponse des lymphocytes du patient.",
+   "Le degré de protection conféré par une vaccination."
+  ],
+  "rationales": [
+   "Ces anticorps renseignent sur la réponse humorale de l’hôte.",
+   "La recherche moléculaire vise le génome de l’agent étudié.",
+   "La recherche d’un antigène et celle du génome sont deux modalités directes distinctes.",
+   "La réponse cellulaire appartient aux démarches diagnostiques indirectes.",
+   "La détection de matériel génétique ne mesure pas l’immunisation après vaccination."
+  ],
+  "explanation": "La recherche moléculaire vise le génome de l’agent étudié.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 4, 9, 13, 18"
+ },
+ "diagnostic_bacteriologie_b1_016": {
+  "question": "Que peut étudier une sérologie infectieuse recherchant des anticorps ?",
+  "choices": [
+   "La réponse humorale de la personne.",
+   "La quantité de génome de l’agent en circulation.",
+   "L’observation de l’agent entier.",
+   "La présence d’un antigène de l’agent comme équivalent d’un anticorps.",
+   "La présence d’anticorps dirigés contre un antigène donné."
+  ],
+  "rationales": [
+   "Le sérodiagnostic examine une réaction immunitaire de l’hôte.",
+   "La quantification du génome relève du diagnostic moléculaire direct.",
+   "La visualisation de l’agent est une approche directe.",
+   "L’antigène provient de la cible étudiée alors que les anticorps sont produits par l’hôte.",
+   "La spécificité recherchée relie les anticorps à la cible étudiée."
+  ],
+  "explanation": "Le sérodiagnostic examine une réaction immunitaire de l’hôte. La spécificité recherchée relie les anticorps à la cible étudiée.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 4, 18, 21"
+ },
+ "diagnostic_bacteriologie_b1_018": {
+  "question": "Une recherche moléculaire ciblée est négative. Que peut-on conclure en tenant compte de la limite de détection ?",
+  "choices": [
+   "Le résultat exclut une infection par un autre agent du même groupe.",
+   "Le test atteste une immunité protectrice.",
+   "La quantité de matériel génétique présent est nécessairement nulle.",
+   "La cible recherchée n’a pas été détectée par cet examen.",
+   "Une infection reste envisageable malgré le résultat."
+  ],
+  "rationales": [
+   "Une cible distincte ne peut être écartée sur cette seule recherche.",
+   "La recherche de génome ne mesure pas les anticorps protecteurs.",
+   "La non-détection est compatible avec une quantité inférieure au seuil du test.",
+   "La portée du résultat se limite au matériel génétique visé par le test.",
+   "Le seuil de détection empêche de donner une valeur d’exclusion absolue au résultat négatif."
+  ],
+  "explanation": "La portée du résultat se limite au matériel génétique visé par le test. Le seuil de détection empêche de donner une valeur d’exclusion absolue au résultat négatif.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 4, 9, 13"
+ },
+ "diagnostic_bacteriologie_b1_004": {
+  "question": "Une bactériurie est signalée chez un patient. Quelles données permettent d’en apprécier la signification clinique ?",
+  "choices": [
+   "Une mauvaise odeur des urines considérée comme preuve d’infection.",
+   "Des urines troubles tenues pour un critère suffisant de pyélonéphrite.",
+   "La présence de symptômes urinaires ou généraux.",
+   "L’existence de douleurs lombaires associées à une fièvre.",
+   "L’espèce bactérienne retrouvée."
+  ],
+  "rationales": [
+   "L’odeur peut être liée à une diurèse insuffisante.",
+   "L’aspect des urines seul ne situe pas l’infection dans le rein.",
+   "La présence de bactéries sans symptômes peut correspondre à une colonisation.",
+   "Ces éléments orientent vers une atteinte du haut appareil urinaire.",
+   "L’interprétation du seuil de bactériurie dépend entre autres du germe."
+  ],
+  "explanation": "La présence de bactéries sans symptômes peut correspondre à une colonisation. Ces éléments orientent vers une atteinte du haut appareil urinaire. L’interprétation du seuil de bactériurie dépend entre autres du germe.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 10, 16, 18, 23"
+ },
+ "diagnostic_bacteriologie_b1_035": {
+  "question": "Pourquoi éviter une antibiothérapie inutile dans la prise en charge des symptômes urinaires ?",
+  "choices": [
+   "Elle peut perturber le microbiote.",
+   "Elle contribue au problème de l’antibiorésistance.",
+   "Elle protège la flore vaginale contre les déséquilibres.",
+   "Son impact écologique se limite au patient qui la reçoit.",
+   "Elle expose à des problèmes de tolérance sans bénéfice attendu."
+  ],
+  "rationales": [
+   "La préservation du microbiote est une raison de limiter les prescriptions inutiles.",
+   "L’exposition évitable aux antibiotiques augmente la pression sur les bactéries.",
+   "L’antibiothérapie peut au contraire modifier la flore vaginale.",
+   "Le choix du traitement prend en compte les effets individuels et collectifs.",
+   "La tolérance fait partie des critères de choix à mettre en balance avec l’efficacité."
+  ],
+  "explanation": "La préservation du microbiote est une raison de limiter les prescriptions inutiles. L’exposition évitable aux antibiotiques augmente la pression sur les bactéries. La tolérance fait partie des critères de choix à mettre en balance avec l’efficacité.",
+  "reviewSource": "B1 · A. Jeblaoui · Infections urinaires · p. 9, 26, 31"
+ },
+ "parasites_champignons_017": {
+  "question": "Comment reconnaître un cycle parasitaire indirect dans la classification des hôtes ?",
+  "choices": [
+   "Le cycle comprend un hôte intermédiaire ou un vecteur indispensable.",
+   "Le parasite change de forme au cours du passage intermédiaire.",
+   "Le paludisme illustre cette catégorie.",
+   "Le cycle direct long est un autre nom du cycle indirect.",
+   "Un hôte est qualifié de définitif parce qu’il présente le plus de symptômes."
+  ],
+  "rationales": [
+   "Cette étape intermédiaire distingue ce type de cycle du cycle direct.",
+   "Le rôle de l’hôte intermédiaire dépasse celui d’un simple moyen de transport passif.",
+   "Le cours distingue chez ce parasite un hôte définitif et un hôte intermédiaire.",
+   "Un cycle direct long se déroule sans hôte intermédiaire malgré une étape extérieure.",
+   "Ce statut dépend de la forme parasitaire hébergée et non de la gravité clinique."
+  ],
+  "explanation": "Cette étape intermédiaire distingue ce type de cycle du cycle direct. Le rôle de l’hôte intermédiaire dépasse celui d’un simple moyen de transport passif. Le cours distingue chez ce parasite un hôte définitif et un hôte intermédiaire.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 10, 11"
+ },
+ "parasites_champignons_019": {
+  "question": "Dans la terminologie des cycles parasitaires, comment distinguer les hôtes du parasite responsable du paludisme ?",
+  "choices": [
+   "L’anophèle est l’hôte définitif.",
+   "La présence de symptômes suffit à définir l’hôte définitif.",
+   "L’être humain est l’hôte intermédiaire.",
+   "L’être humain héberge les formes asexuées du cycle étudié.",
+   "Le cycle est direct du fait de la présence d’un hôte humain."
+  ],
+  "rationales": [
+   "Ce statut correspond à l’hôte des formes sexuées dans le cycle présenté.",
+   "Les manifestations cliniques ne déterminent pas la catégorie de l’hôte.",
+   "Le cours le classe selon les formes du parasite qu’il héberge.",
+   "Ce critère explique son statut d’hôte intermédiaire.",
+   "La participation d’un hôte intermédiaire caractérise un cycle indirect."
+  ],
+  "explanation": "Ce statut correspond à l’hôte des formes sexuées dans le cycle présenté. Le cours le classe selon les formes du parasite qu’il héberge. Ce critère explique son statut d’hôte intermédiaire.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 10, 11"
+ },
+ "parasites_champignons_027": {
+  "question": "Quel seuil est retenu pour parler d’hyperéosinophilie dans le chapitre sur les helminthes ?",
+  "choices": [
+   "Plus de 500 éosinophiles par mm³.",
+   "Plus de 50 éosinophiles par mm³.",
+   "Plus de 250 éosinophiles par mm³.",
+   "Plus de 1 000 éosinophiles par mm³.",
+   "Plus de 5 000 éosinophiles par mm³."
+  ],
+  "rationales": [
+   "Le support retient une concentration strictement supérieure à 500 par mm³.",
+   "Cette valeur divise par dix le seuil enseigné.",
+   "Ce seuil est deux fois inférieur au repère du cours.",
+   "Cette valeur est le double du seuil retenu.",
+   "Cette proposition décale le seuil d’un facteur dix vers le haut."
+  ],
+  "explanation": "Le support retient une concentration strictement supérieure à 500 par mm³.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 14"
+ },
+ "parasites_champignons_060": {
+  "question": "Quels éléments guident le raisonnement clinique devant une suspicion de parasitose ou de mycose ?",
+  "choices": [
+   "La nature de l’agent suspecté.",
+   "Le terrain du patient.",
+   "L’adéquation de l’examen à la localisation suspectée.",
+   "Une atteinte classée comme profonde en fonction de la morphologie du champignon.",
+   "L’exclusion des mycoses superficielles chez les patients immunocompétents."
+  ],
+  "rationales": [
+   "La nature de l’agent envisagé oriente les hypothèses diagnostiques.",
+   "Les défenses de l’hôte modifient notamment le risque de mycose opportuniste.",
+   "Le choix de l’examen dépend du site concerné et de l’hypothèse clinique.",
+   "L’aspect du champignon et la profondeur de l’atteinte sont deux classifications distinctes.",
+   "Les mycoses superficielles peuvent survenir quel que soit l’état immunitaire."
+  ],
+  "explanation": "La nature de l’agent envisagé oriente les hypothèses diagnostiques. Les défenses de l’hôte modifient notamment le risque de mycose opportuniste. Le choix de l’examen dépend du site concerné et de l’hypothèse clinique.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 50, 51"
+ },
+ "physiopath_infections_039": {
+  "question": "Quelles associations entre réservoir animal et maladie ou agent infectieux figurent dans les exemples de zoonoses du cours ?",
+  "choices": [
+   "Chat et brucellose dans cette série d’exemples.",
+   "Porc et hépatite E.",
+   "Chat et toxoplasmose.",
+   "Poulet et Campylobacter.",
+   "Mouton et hépatite E dans cette série d’exemples."
+  ],
+  "rationales": [
+   "La brucellose est illustrée par la chèvre et le mouton, le chat par la toxoplasmose.",
+   "Le porc est l’exemple de réservoir animal relié au virus de l’hépatite E.",
+   "Le chat illustre le lien entre un animal et la toxoplasmose.",
+   "Le poulet figure parmi les exemples de réservoirs animaux de cette bactérie.",
+   "Le mouton illustre la brucellose et le porc l’hépatite E."
+  ],
+  "explanation": "Le porc est l’exemple de réservoir animal relié au virus de l’hépatite E. Le chat illustre le lien entre un animal et la toxoplasmose. Le poulet figure parmi les exemples de réservoirs animaux de cette bactérie.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 31, 32"
+ },
+ "v820_iastd_014": {
+  "question": "Lors de la reconstitution d’une solution détergente-désinfectante pour l’entretien des locaux, quelles vérifications s’imposent ?",
+  "choices": [
+   "Consulter les consignes figurant sur la fiche technique.",
+   "Associer un détartrant distinct au détergent-désinfectant pour obtenir un produit multifonction.",
+   "Vérifier la dilution prévue pour cette utilisation.",
+   "Écarter une solution devenue trouble avant la fin de sa durée théorique de conservation.",
+   "Appliquer la dilution du produit précédent lorsque le conditionnement est comparable."
+  ],
+  "rationales": [
+   "Les modalités d’utilisation sont propres au produit choisi.",
+   "Les produits multifonctions formulés par le fabricant ne justifient pas un mélange improvisé.",
+   "Le respect de la dilution fait partie des contrôles avant utilisation.",
+   "Le changement d’aspect prime sur la durée de conservation annoncée.",
+   "Une présentation similaire ne garantit pas des consignes de dilution identiques."
+  ],
+  "explanation": "Les modalités d’utilisation sont propres au produit choisi. Le respect de la dilution fait partie des contrôles avant utilisation. Le changement d’aspect prime sur la durée de conservation annoncée.",
+  "reviewSource": "B1 · M. Lepainteur · Prévention de l’infection · p. 94, 96, 97"
+ },
+ "v820_iastd_047": {
+  "question": "Dans le protocole de prévention de l’infection enseigné à Antoine-Béclère en septembre 2026 pour la gale, quelles consignes distinguent déchets et linge réutilisable ?",
+  "choices": [
+   "Orienter les déchets du cas de gale vers la filière à risque infectieux indiquée dans ce protocole.",
+   "Orienter le linge réutilisable vers le même circuit d’élimination que les déchets.",
+   "Choisir le sac noir des déchets ménagers pour les déchets visés par cette consigne locale.",
+   "Appliquer au linge réutilisable les mesures spécifiques avant le retour au circuit habituel.",
+   "Déterminer la filière des déchets d’après la température de lavage des draps."
+  ],
+  "rationales": [
+   "La consigne locale présentée est la filière des déchets d’activités de soins à risques infectieux et assimilés.",
+   "Le linge est destiné à rejoindre son propre circuit après les mesures spécifiques.",
+   "La fiche consacrée à la gale prévoit une autre filière pour ces déchets.",
+   "Le linge fait l’objet d’un traitement adapté à sa tolérance à la chaleur.",
+   "Ce critère concerne uniquement les dispositions relatives au linge."
+  ],
+  "explanation": "La consigne locale présentée est la filière des déchets d’activités de soins à risques infectieux et assimilés. Le linge fait l’objet d’un traitement adapté à sa tolérance à la chaleur.",
+  "reviewSource": "B1 · M. Lepainteur · Prévention de l’infection · p. 75, 77, 79, 115, 116"
+ },
+ "v820_iastd_049": {
+  "question": "Quelles dispositions assurent la transmission des consignes de précautions complémentaires lors d’une hospitalisation ?",
+  "choices": [
+   "Signaler les précautions sur la porte ou l’unité mobile de protection.",
+   "Faire figurer les précautions dans le dossier du patient.",
+   "Substituer l’affichage à l’information du patient ou de son représentant.",
+   "Informer les professionnels concernés par les transports et les transferts.",
+   "Limiter les consignes respiratoires au personnel en excluant les visiteurs."
+  ],
+  "rationales": [
+   "L’affichage rend le signalement disponible au point d’entrée de la chambre.",
+   "Le dossier permet à l’équipe de retrouver les mesures en vigueur.",
+   "L’information de la personne reste requise malgré la signalisation.",
+   "La continuité des mesures s’étend aux sorties pour examen et aux mutations.",
+   "Le port du masque en précautions gouttelettes concerne aussi les visiteurs."
+  ],
+  "explanation": "L’affichage rend le signalement disponible au point d’entrée de la chambre. Le dossier permet à l’équipe de retrouver les mesures en vigueur. La continuité des mesures s’étend aux sorties pour examen et aux mutations.",
+  "reviewSource": "B1 · M. Lepainteur · Prévention de l’infection · p. 107, 108, 124"
+ },
  "diagnostic_virologie_002": {
   "question": "Quels éléments peuvent être mis en évidence par un diagnostic virologique direct ?",
   "choices": [
@@ -57134,7 +58198,7 @@ async function loadCalculsResources(){if(calculsResourcesPromise)return calculsR
  if(!Array.isArray(data?.sheets)||!Array.isArray(data?.infographics))throw Error('Catalogue de calculs invalide');
  return data})().catch(error=>{calculsResourcesPromise=null;throw error});
  return calculsResourcesPromise;}
-async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8555-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8555"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
+async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8556-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8556"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
 // Generated by node tools/build-offline-media.mjs.
 const MEDIA_DIGESTS = {
   "./assets/anatomy/micro/micro_bact_13.webp": "XZdqK5Kt+QzAqlC2hDWcesi9GsKS4lsy+VdI40iVJN8=",
@@ -57537,7 +58601,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"HdBZZAz+Ckw25MBpYWViSb9I3GN9UfLLB5prZH1nCl4=","./v8555-changelog.js":"T/jKaUgtGGZbTPYdL/Fi0/kmHaMkrTRvVkNtBV/DykM=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"1FCO4LXUS1b7ApJKY+XJYbGmXFl6cwaQk55g0d42KtY=","./index.html":"1FCO4LXUS1b7ApJKY+XJYbGmXFl6cwaQk55g0d42KtY=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"cweraJl4lbG+nxtKPlMlCaP27iewQntvT+21pyRQpKQ=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"l5pkfOR7FI8wuTW087H94j1I7yGkM7IHihDLfmZQbEk=","./resource-audit-v821.json":"3W627e9qVHR58/ZrN/i/lRMTVomfaFDeihZFLz6QsuA=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"dqhRMHK0lyHeeV0+fnzG341sKsX0pwIgvXWf2G7pc8k=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"ydxYIsePCy7ecg/NHYDNvZl7H5OXhsyKlY48E3TFbSQ=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"4u8N8MmyonL+uNpR3oSKNECsY7vSGllONfUJO9q7usA=","./v8556-changelog.js":"uQzEON24tOkQ/ggLB9Fjvz+PPv5Hh8J26ypO0eCzsK0=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"wYA3yKbut9ixCDIOQQBao6eOTcjHzGPJ6dZHN2WGSWI=","./index.html":"wYA3yKbut9ixCDIOQQBao6eOTcjHzGPJ6dZHN2WGSWI=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"S2Wy2oFzWI/s53lIswDI2AC8Qh/ZpygCG7xkIQoO4Qs=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"theyaOXoiMIhRB73X0ZPLwdrY7LWzCYqe/FirG2dnRg=","./resource-audit-v821.json":"c8l2Lq4fePBW/W62CYt+5QhpCcLCvamAiB3FNXU6gi8=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"iKUV9dwqrVCUAUy6GO2uWYRRgX+JF3XDSaj52kc3pt8=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"VWGRKHyQSrybN22GVSeNy7BVzUlpvi/1kdPXr6iIfH0=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;
