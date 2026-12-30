@@ -1,7 +1,7 @@
-// V8.30.241 build 8541 — Catalogue étudiant et révisions
-const BUILD='8541';
-const CACHE='ifsi-abc-v8-30-241-local-revisions';
-const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8541-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
+// V8.30.242 build 8542 — Catalogue étudiant et révisions
+const BUILD='8542';
+const CACHE='ifsi-abc-v8-30-242-local-revisions';
+const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8542-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
 let extraPromise=null,calculsResourcesPromise=null;
 const LEGACY_EXTRA_NAMES=[...Array.from({length:7},(_,i)=>'./qextra-'+String(i+1).padStart(2,'0')+'.txt'),'./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-46.txt','./qextra-50.txt','./qextra-51.txt','./qextra-53.txt','./qextra-54.txt','./qextra-55.txt','./qextra-60.txt'];
 const OVERRIDE_EXTRA_NAMES=['./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-52.txt','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./qextra-61.txt','./qextra-62.txt','./qextra-63.txt','./qextra-64.txt'];
@@ -1700,6 +1700,1106 @@ const correctedSummaries = {
  "v820_digest1_024": "Le rectum mesure environ 15 à 18 cm et sert de réservoir entre le côlon sigmoïde et le canal anal."
 };
 const editorialReview = {
+ "homeostasie_002": {
+  "question": "Quels paramètres internes font l’objet d’une régulation homéostatique ?",
+  "choices": [
+   "La température corporelle",
+   "La natrémie et la kaliémie",
+   "La glycémie",
+   "La température de l’air ambiant",
+   "La teneur en sodium des aliments"
+  ],
+  "rationales": [
+   "La thermorégulation ajuste les gains et les pertes de chaleur pour stabiliser la température interne.",
+   "Les concentrations sanguines de sodium et de potassium sont des variables de l’équilibre hydroélectrolytique.",
+   "La concentration sanguine de glucose est contrôlée notamment par les hormones pancréatiques.",
+   "La température extérieure peut perturber l’équilibre thermique mais elle n’est pas la variable interne régulée.",
+   "Les apports alimentaires influencent le bilan sodé, la variable régulée est la concentration plasmatique."
+  ],
+  "explanation": "La thermorégulation ajuste les gains et les pertes de chaleur pour stabiliser la température interne. Les concentrations sanguines de sodium et de potassium sont des variables de l’équilibre hydroélectrolytique. La concentration sanguine de glucose est contrôlée notamment par les hormones pancréatiques.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 5, 31, 50, 84, 88",
+  "difficulty": "easy"
+ },
+ "homeostasie_006": {
+  "question": "Dans quels exemples la réponse amplifie-t-elle le phénomène initial par rétrocontrôle positif ?",
+  "choices": [
+   "La réduction de la glycémie après son élévation.",
+   "Le recrutement croissant de plaquettes lors de la formation du caillot.",
+   "La production de chaleur par frisson en réponse au froid.",
+   "Le renforcement des contractions utérines par l’ocytocine pendant l’accouchement.",
+   "La sudation lors d’une élévation de température."
+  ],
+  "rationales": [
+   "Cette réponse réduit l’écart initial et relève donc d’une rétro-inhibition.",
+   "L’accumulation plaquettaire favorise le recrutement de nouvelles plaquettes au cours de l’hémostase.",
+   "Le frisson s’oppose au refroidissement qui a déclenché la réponse.",
+   "La sécrétion d’ocytocine et les contractions se renforcent pendant le travail.",
+   "La perte de chaleur par évaporation corrige la hausse de température au lieu de l’amplifier."
+  ],
+  "explanation": "L’accumulation plaquettaire favorise le recrutement de nouvelles plaquettes au cours de l’hémostase. La sécrétion d’ocytocine et les contractions se renforcent pendant le travail.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 8, 9, 10, 41",
+  "difficulty": "medium"
+ },
+ "homeostasie_014": {
+  "question": "Quelles propositions décrivent la succession des mécanismes qui limitent une variation du pH sanguin ?",
+  "choices": [
+   "Les systèmes tampons interviennent avant l’adaptation ventilatoire.",
+   "Les poumons ajustent rapidement l’élimination du dioxyde de carbone.",
+   "La réponse rénale est plus lente et plus durable.",
+   "Les ajustements rénaux précèdent la fixation des ions hydrogène par les tampons.",
+   "La régulation pulmonaire est la plus tardive des trois réponses."
+  ],
+  "rationales": [
+   "La fixation ou la libération d’ions hydrogène constitue la première réponse chimique.",
+   "Cette réponse ventilatoire intervient en second lieu après les tampons.",
+   "Les reins modifient l’élimination des ions acides et la gestion des bicarbonates.",
+   "La réponse des molécules tampons est plus précoce que celle du rein.",
+   "L’adaptation respiratoire est rapide par rapport aux changements rénaux."
+  ],
+  "explanation": "La fixation ou la libération d’ions hydrogène constitue la première réponse chimique. Cette réponse ventilatoire intervient en second lieu après les tampons. Les reins modifient l’élimination des ions acides et la gestion des bicarbonates.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 16, 18, 19",
+  "difficulty": "medium"
+ },
+ "homeostasie_016": {
+  "question": "Quels mécanismes rénaux participent à la correction d’une baisse du pH liée à une production d’ions hydrogène ?",
+  "choices": [
+   "Une augmentation des pertes urinaires de bicarbonates.",
+   "Une adaptation plus lente que la réponse ventilatoire.",
+   "Une excrétion urinaire accrue d’ions hydrogène.",
+   "La production et la réabsorption de bicarbonates.",
+   "Une rétention accrue des ions hydrogène dans le sang."
+  ],
+  "rationales": [
+   "La réponse attendue vise au contraire à conserver ces ions qui participent au tamponnement.",
+   "La compensation rénale est durable mais intervient après l’adaptation des poumons.",
+   "Le rejet de ces ions dans les urines permet de réduire la charge acide.",
+   "Le rein contribue à maintenir les réserves de base en produisant et en récupérant ces ions.",
+   "La rétention de ces ions accentuerait la baisse du pH au lieu de la limiter."
+  ],
+  "explanation": "La compensation rénale est durable mais intervient après l’adaptation des poumons. Le rejet de ces ions dans les urines permet de réduire la charge acide. Le rein contribue à maintenir les réserves de base en produisant et en récupérant ces ions.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 16, 18, 19",
+  "difficulty": "medium"
+ },
+ "homeostasie_017": {
+  "question": "Dans la régulation acido-basique, quels éléments sont correctement associés à leur rôle ?",
+  "choices": [
+   "Poumons et reins comme effecteurs",
+   "Réactions chimiques comme source de perturbation",
+   "pH sanguin comme variable régulée",
+   "Bicarbonates comme centre de décision",
+   "Ventilation pulmonaire comme valeur de consigne"
+  ],
+  "rationales": [
+   "La ventilation agit sur le dioxyde de carbone et les reins sur les ions hydrogène et bicarbonate.",
+   "Une modification de la charge acide au cours des réactions chimiques peut déplacer le pH.",
+   "La boucle étudiée tend à stabiliser le pH sanguin autour de 7,4.",
+   "Ces ions participent aux systèmes tampons et ne constituent pas un centre de commande.",
+   "La ventilation varie pour ajuster les échanges gazeux, la consigne concerne le pH."
+  ],
+  "explanation": "La ventilation agit sur le dioxyde de carbone et les reins sur les ions hydrogène et bicarbonate. Une modification de la charge acide au cours des réactions chimiques peut déplacer le pH. La boucle étudiée tend à stabiliser le pH sanguin autour de 7,4.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 16, 18, 19, 20, 21",
+  "difficulty": "medium"
+ },
+ "homeostasie_018": {
+  "question": "Quels paramètres de la gazométrie artérielle sont associés à la bonne information ?",
+  "choices": [
+   "Les bicarbonates renseignent sur la composante métabolique.",
+   "La pression partielle artérielle en oxygène renseigne sur l’oxygénation.",
+   "Le pH renseigne sur l’équilibre acido-basique.",
+   "La saturation artérielle en oxygène exprime la pression du dioxyde de carbone.",
+   "La pression artérielle en dioxyde de carbone correspond au taux de bicarbonates."
+  ],
+  "rationales": [
+   "Les ions hydrogénocarbonate reflètent notamment la composante rénale de l’équilibre acido-basique.",
+   "La PaO₂ est une pression liée à l’oxygène et s’exprime en mmHg.",
+   "Le pH situe l’état acido-basique par rapport à la valeur de référence de 7,40.",
+   "La saturation concerne l’oxygène, la pression du dioxyde de carbone est la PaCO₂.",
+   "La PaCO₂ est une pression tandis que les bicarbonates sont exprimés en concentration."
+  ],
+  "explanation": "Les ions hydrogénocarbonate reflètent notamment la composante rénale de l’équilibre acido-basique. La PaO₂ est une pression liée à l’oxygène et s’exprime en mmHg. Le pH situe l’état acido-basique par rapport à la valeur de référence de 7,40.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 22",
+  "difficulty": "medium"
+ },
+ "homeostasie_019": {
+  "question": "Quels intervalles correspondent aux repères de gazométrie artérielle donnés par Vanessa Petit ?",
+  "choices": [
+   "Bicarbonates entre 36 et 44 mmol/L",
+   "Pression partielle en dioxyde de carbone entre 22 et 26 mmHg",
+   "Bicarbonates entre 22 et 26 mmol/L",
+   "Pression partielle en oxygène entre 95 et 110 mmHg",
+   "Pression partielle en dioxyde de carbone entre 36 et 44 mmHg"
+  ],
+  "rationales": [
+   "Les valeurs 36 et 44 concernent la pression de dioxyde de carbone et non la concentration des bicarbonates.",
+   "La plage de 22 à 26 est attribuée aux bicarbonates en mmol/L et non à la PaCO₂.",
+   "Cet intervalle correspond à la concentration en bicarbonates de la composante métabolique.",
+   "La plage de 95 à 110 mmHg est celle retenue pour la PaO₂ sur la diapositive.",
+   "Le repère de la PaCO₂ est centré autour de 40 mmHg dans ce tableau."
+  ],
+  "explanation": "Cet intervalle correspond à la concentration en bicarbonates de la composante métabolique. La plage de 95 à 110 mmHg est celle retenue pour la PaO₂ sur la diapositive. Le repère de la PaCO₂ est centré autour de 40 mmHg dans ce tableau.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 22",
+  "difficulty": "medium"
+ },
+ "homeostasie_024": {
+  "question": "Quelle température corporelle sert de consigne dans le modèle de thermorégulation de Vanessa Petit ?",
+  "choices": [
+   "36,3 °C",
+   "37,3 °C",
+   "36,6 °C",
+   "37,0 °C",
+   "36,8 °C"
+  ],
+  "rationales": [
+   "Soustraire la variation journalière de 0,5 °C à la consigne ne définit pas la consigne elle-même.",
+   "Cette valeur ajoute 0,5 °C à la référence et confond variation journalière et point de consigne.",
+   "L’écart moyen de 0,2 °C évoqué pour certaines variations ne remplace pas la référence du modèle.",
+   "Arrondir la référence à un degré entier fait perdre la précision du modèle présenté.",
+   "Le point de consigne choisi pour représenter l’équilibre thermique est de 36,8 °C."
+  ],
+  "explanation": "Le point de consigne choisi pour représenter l’équilibre thermique est de 36,8 °C.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 31, 32, 46",
+  "difficulty": "easy"
+ },
+ "homeostasie_026": {
+  "question": "Quels phénomènes correspondent à des échanges physiques de chaleur entre la peau et son environnement ?",
+  "choices": [
+   "Le rayonnement",
+   "La convection",
+   "Le frisson",
+   "La conduction",
+   "La vasodilatation cutanée"
+  ],
+  "rationales": [
+   "L’énergie peut être transférée par rayonnement comme lors de l’exposition au soleil.",
+   "L’air en mouvement emporte une partie de la chaleur au voisinage de la peau.",
+   "La contraction musculaire produit de la chaleur à l’intérieur de l’organisme.",
+   "Le contact entre la peau et un objet permet un transfert thermique direct.",
+   "Elle modifie la circulation superficielle et facilite les échanges sans constituer un mode physique de transfert."
+  ],
+  "explanation": "L’énergie peut être transférée par rayonnement comme lors de l’exposition au soleil. L’air en mouvement emporte une partie de la chaleur au voisinage de la peau. Le contact entre la peau et un objet permet un transfert thermique direct.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 29, 30, 37, 42",
+  "difficulty": "medium"
+ },
+ "homeostasie_027": {
+  "question": "Quelles situations illustrent correctement un mécanisme de transfert de chaleur ?",
+  "choices": [
+   "Rayonnement et évacuation de l’air chaud par le vent",
+   "Conduction et réchauffement par le soleil à distance",
+   "Convection et déplacement de l’air par un ventilateur",
+   "Évaporation et passage de la sueur à l’état de vapeur",
+   "Conduction et contact entre une main et un haltère froid"
+  ],
+  "rationales": [
+   "Le vent déplace un fluide, ce qui correspond à la convection.",
+   "Le soleil transmet de l’énergie par rayonnement sans contact matériel direct.",
+   "Le déplacement d’air renouvelle la couche d’air réchauffée au contact du corps.",
+   "Le changement d’état de l’eau consomme de l’énergie et contribue au refroidissement.",
+   "La chaleur passe de la main à l’objet directement par la surface de contact."
+  ],
+  "explanation": "Le déplacement d’air renouvelle la couche d’air réchauffée au contact du corps. Le changement d’état de l’eau consomme de l’énergie et contribue au refroidissement. La chaleur passe de la main à l’objet directement par la surface de contact.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 30, 42, 43",
+  "difficulty": "medium"
+ },
+ "homeostasie_030": {
+  "question": "Dans la réponse au froid, quelles associations respectent la cascade de stimulation de la thyroïde ?",
+  "choices": [
+   "L’hypophyse sécrète la thyroxine en réponse à la thyréolibérine.",
+   "La thyroïde augmente la libération de thyroxine (T4).",
+   "La thyroxine favorise la production de chaleur.",
+   "L’hypothalamus libère la thyréolibérine (TRH).",
+   "La thyroïde libère la thyréostimuline (TSH) vers l’hypophyse."
+  ],
+  "rationales": [
+   "La réponse de l’hypophyse est la libération de thyréostimuline, appelée TSH.",
+   "La thyréostimuline hypophysaire stimule la sécrétion thyroïdienne de T4.",
+   "L’augmentation du métabolisme des cellules cibles contribue à la thermogenèse.",
+   "Ce signal hypothalamique stimule l’hypophyse en amont de la thyroïde.",
+   "Le signal TSH circule de l’hypophyse vers la thyroïde et non dans le sens inverse."
+  ],
+  "explanation": "La thyréostimuline hypophysaire stimule la sécrétion thyroïdienne de T4. L’augmentation du métabolisme des cellules cibles contribue à la thermogenèse. Ce signal hypothalamique stimule l’hypophyse en amont de la thyroïde.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 36",
+  "difficulty": "medium"
+ },
+ "homeostasie_031": {
+  "question": "Quelles réponses physiologiques favorisent l’adaptation à une température ambiante élevée ?",
+  "choices": [
+   "La vasodilatation cutanée.",
+   "La diminution du tonus musculaire.",
+   "La vasoconstriction des vaisseaux cutanés.",
+   "La sudation suivie de l’évaporation de la sueur.",
+   "L’apparition de contractions musculaires involontaires."
+  ],
+  "rationales": [
+   "L’augmentation du calibre des vaisseaux superficiels facilite la dissipation de chaleur.",
+   "Une moindre activité musculaire limite la production interne de chaleur.",
+   "La réduction du flux cutané limite les pertes thermiques et participe à la défense contre le froid.",
+   "L’évaporation à la surface cutanée utilise de l’énergie et favorise la thermolyse.",
+   "Les frissons augmentent la production de chaleur et répondent au refroidissement."
+  ],
+  "explanation": "L’augmentation du calibre des vaisseaux superficiels facilite la dissipation de chaleur. Une moindre activité musculaire limite la production interne de chaleur. L’évaporation à la surface cutanée utilise de l’énergie et favorise la thermolyse.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 35, 37, 41, 42",
+  "difficulty": "medium"
+ },
+ "homeostasie_034": {
+  "question": "Comment les réponses thermiques évoluent-elles pendant la montée puis la baisse d’une fièvre ?",
+  "choices": [
+   "Les médiateurs pyrogènes participent au relèvement de la consigne hypothalamique.",
+   "La vasodilatation cutanée limite les pertes lors de la montée fébrile.",
+   "La sudation peut accompagner le retour à une consigne plus basse.",
+   "Le retour à une consigne plus basse stimule la thermogenèse.",
+   "Les frissons peuvent apparaître lors de la montée de la fièvre."
+  ],
+  "rationales": [
+   "Le signal pyrogène intervient par l’intermédiaire des prostaglandines dans le changement de consigne.",
+   "C’est la vasoconstriction qui réduit les pertes cutanées lorsque la consigne augmente.",
+   "Lorsque la consigne diminue, l’évaporation de la sueur contribue à évacuer la chaleur.",
+   "La chaleur excédentaire doit être dissipée par les mécanismes de thermolyse.",
+   "La contraction musculaire produit de la chaleur pour rejoindre la nouvelle valeur de référence."
+  ],
+  "explanation": "Le signal pyrogène intervient par l’intermédiaire des prostaglandines dans le changement de consigne. Lorsque la consigne diminue, l’évaporation de la sueur contribue à évacuer la chaleur. La contraction musculaire produit de la chaleur pour rejoindre la nouvelle valeur de référence.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 47, 48",
+  "difficulty": "medium"
+ },
+ "homeostasie_038": {
+  "question": "Quel organe sécrète l’insuline en réponse à une hausse de la glycémie ?",
+  "choices": [
+   "Le foie",
+   "Le muscle",
+   "Le pancréas",
+   "L’hypophyse",
+   "La glande surrénale"
+  ],
+  "rationales": [
+   "Le foie stocke du glucose sous forme de glycogène en réponse au signal insulinique.",
+   "Les cellules musculaires sont des cibles de l’insuline qui utilisent le glucose.",
+   "La fonction endocrine du pancréas comprend la libération de l’insuline dans le sang.",
+   "Dans la régulation étudiée, l’hypophyse intervient notamment par l’hormone de croissance.",
+   "Le cortisol et l’adrénaline d’origine surrénalienne ont une action hyperglycémiante."
+  ],
+  "explanation": "La fonction endocrine du pancréas comprend la libération de l’insuline dans le sang.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 50, 53, 55, 56, 57, 61",
+  "difficulty": "easy"
+ },
+ "homeostasie_039": {
+  "question": "Comment distinguer les rôles du pancréas et du foie dans la régulation de la glycémie ?",
+  "choices": [
+   "Le foie stocke une partie du glucose sous forme de glycogène.",
+   "Le foie libère l’insuline en réponse à un repas.",
+   "Le pancréas assure une fonction endocrine de régulation.",
+   "Le pancréas est le site du stockage hépatique du glycogène.",
+   "Le pancréas sécrète le glucagon et l’insuline."
+  ],
+  "rationales": [
+   "La mise en réserve hépatique contribue à limiter la hausse de glycémie après un repas.",
+   "Le foie répond à l’insuline tandis que le pancréas en assure la sécrétion.",
+   "Il libère dans la circulation des signaux hormonaux qui agissent sur les organes cibles.",
+   "Le terme hépatique désigne le foie, distinct de la glande qui transmet le signal hormonal.",
+   "Ces deux hormones d’origine pancréatique ont des effets opposés sur la glycémie."
+  ],
+  "explanation": "La mise en réserve hépatique contribue à limiter la hausse de glycémie après un repas. Il libère dans la circulation des signaux hormonaux qui agissent sur les organes cibles. Ces deux hormones d’origine pancréatique ont des effets opposés sur la glycémie.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 53, 55, 56, 57, 58",
+  "difficulty": "medium"
+ },
+ "homeostasie_040": {
+  "question": "Après un repas, quels effets de l’insuline limitent l’augmentation de la glycémie ?",
+  "choices": [
+   "La synthèse de glycogène augmente.",
+   "La dégradation du glycogène hépatique augmente.",
+   "La libération hépatique de glucose s’intensifie.",
+   "La production de glucose à partir de substrats non glucidiques diminue.",
+   "L’entrée de glucose dans les cellules musculaires augmente."
+  ],
+  "rationales": [
+   "La glycogénogenèse permet de mettre en réserve une partie du glucose disponible.",
+   "L’insuline freine la glycogénolyse pour favoriser le stockage après le repas.",
+   "L’orientation vers la mise en réserve limite la contribution du foie au glucose circulant.",
+   "L’insuline inhibe la néoglucogenèse et freine ainsi la production de glucose.",
+   "Le glucose quitte le compartiment sanguin pour être utilisé ou mis en réserve."
+  ],
+  "explanation": "La glycogénogenèse permet de mettre en réserve une partie du glucose disponible. L’insuline inhibe la néoglucogenèse et freine ainsi la production de glucose. Le glucose quitte le compartiment sanguin pour être utilisé ou mis en réserve.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 55, 56, 57",
+  "difficulty": "medium"
+ },
+ "homeostasie_042": {
+  "question": "Lors d’un jeûne court, comment le glucagon s’oppose-t-il à la baisse de glycémie ?",
+  "choices": [
+   "Il augmente la disponibilité du glucose sanguin.",
+   "Il stimule la dégradation du glycogène hépatique.",
+   "Il favorise la synthèse hépatique de glucose à partir de précurseurs non glucidiques.",
+   "Il stimule le stockage hépatique de glucose en glycogène.",
+   "Il est libéré en réponse à une hausse de la glycémie."
+  ],
+  "rationales": [
+   "Cette hormone hyperglycémiante favorise la production endogène de glucose.",
+   "La glycogénolyse rend mobilisable la réserve de glucose du foie.",
+   "La néoglucogenèse complète la mobilisation du glycogène pour soutenir la glycémie.",
+   "La mise en réserve caractérise surtout la réponse insulinique au repas.",
+   "Dans le modèle de jeûne étudié, la baisse de glycémie déclenche sa sécrétion."
+  ],
+  "explanation": "Cette hormone hyperglycémiante favorise la production endogène de glucose. La glycogénolyse rend mobilisable la réserve de glucose du foie. La néoglucogenèse complète la mobilisation du glycogène pour soutenir la glycémie.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 58, 59, 60",
+  "difficulty": "medium"
+ },
+ "homeostasie_044": {
+  "question": "Quelles associations entre hormone et effet hyperglycémiant sont exactes ?",
+  "choices": [
+   "Glucagon et mobilisation du glycogène hépatique",
+   "Cortisol et activation de la néoglucogenèse",
+   "Insuline et stimulation de la glycogénolyse",
+   "Hormone de croissance et stimulation de la sécrétion de glucagon",
+   "Adrénaline et inhibition de la libération de glucose"
+  ],
+  "rationales": [
+   "La dégradation du glycogène par le foie soutient la glycémie pendant le jeûne.",
+   "Le cortisol augmente la production de glucose à partir de précurseurs non glucidiques.",
+   "L’insuline inhibe cette dégradation et favorise la synthèse de glycogène.",
+   "L’action décrite de l’hormone de croissance fait intervenir le signal hyperglycémiant pancréatique.",
+   "La réponse au stress augmente la production de glucose notamment par glycogénolyse."
+  ],
+  "explanation": "La dégradation du glycogène par le foie soutient la glycémie pendant le jeûne. Le cortisol augmente la production de glucose à partir de précurseurs non glucidiques. L’action décrite de l’hormone de croissance fait intervenir le signal hyperglycémiant pancréatique.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 55, 57, 58, 60, 61",
+  "difficulty": "medium"
+ },
+ "homeostasie_045": {
+  "question": "Quelles associations entre hormones qui influencent la glycémie et organes producteurs sont exactes ?",
+  "choices": [
+   "Hormone de croissance et hypophyse",
+   "Cortisol et glandes surrénales",
+   "Adrénaline et glandes surrénales",
+   "Glucagon et foie",
+   "Insuline et hypophyse"
+  ],
+  "rationales": [
+   "La production hypophysaire d’hormone de croissance participe à la régulation de la glycémie.",
+   "Le cortisol est produit par les surrénales sous le contrôle de l’axe hypothalamo-hypophysaire.",
+   "La production surrénalienne d’adrénaline participe à la réponse au stress.",
+   "Le foie répond au glucagon dont la production est pancréatique.",
+   "La sécrétion d’insuline est assurée par le pancréas et non par l’hypophyse."
+  ],
+  "explanation": "La production hypophysaire d’hormone de croissance participe à la régulation de la glycémie. Le cortisol est produit par les surrénales sous le contrôle de l’axe hypothalamo-hypophysaire. La production surrénalienne d’adrénaline participe à la réponse au stress.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 55, 58, 61",
+  "difficulty": "medium"
+ },
+ "homeostasie_052": {
+  "question": "Où est synthétisée la vasopressine, également appelée hormone antidiurétique (ADH) ?",
+  "choices": [
+   "Dans le rein",
+   "Dans la glande surrénale",
+   "Dans le pancréas",
+   "Dans l’hypothalamus",
+   "Dans le foie"
+  ],
+  "rationales": [
+   "Le rein est la cible qui répond à l’ADH dans la régulation de l’eau.",
+   "La surrénale produit notamment l’aldostérone, autre hormone ayant une action rénale.",
+   "Le pancréas endocrine est associé ici à la régulation hormonale de la glycémie.",
+   "L’hypothalamus produit l’ADH qui intervient dans le contrôle de l’équilibre hydrique.",
+   "La production hépatique de glucose ne correspond pas à la synthèse de vasopressine."
+  ],
+  "explanation": "L’hypothalamus produit l’ADH qui intervient dans le contrôle de l’équilibre hydrique.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 53, 61, 70, 85",
+  "difficulty": "easy"
+ },
+ "homeostasie_057": {
+  "question": "Quelles caractéristiques relient le diabète insipide à l’action de l’hormone antidiurétique (ADH) ?",
+  "choices": [
+   "Une élimination abondante d’urines claires.",
+   "Une réponse insuffisante des reins à l’ADH peut en être la cause.",
+   "Un excès d’action de l’ADH explique la polyurie.",
+   "La soif peut accompagner les pertes urinaires.",
+   "La baisse du volume urinaire constitue le signe principal."
+  ],
+  "rationales": [
+   "La diminution de l’action antidiurétique se manifeste par une polyurie avec des urines peu concentrées.",
+   "Le rein peut être insensible à l’hormone même si sa production est conservée.",
+   "Le mécanisme présenté est une insuffisance de production ou d’effet de l’ADH.",
+   "La prise de boissons répond aux pertes d’eau importantes liées à la polyurie.",
+   "La caractéristique retenue est une augmentation marquée du volume d’urines claires."
+  ],
+  "explanation": "La diminution de l’action antidiurétique se manifeste par une polyurie avec des urines peu concentrées. Le rein peut être insensible à l’hormone même si sa production est conservée. La prise de boissons répond aux pertes d’eau importantes liées à la polyurie.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 70, 74",
+  "difficulty": "medium"
+ },
+ "homeostasie_059": {
+  "question": "Quelles associations décrivent les flux de calcium du point de vue du compartiment plasmatique ?",
+  "choices": [
+   "Excrétion urinaire et sortie du compartiment",
+   "Formation osseuse et sortie vers le tissu osseux",
+   "Ostéolyse et transfert du plasma vers l’os",
+   "Apport alimentaire absorbé et entrée dans le compartiment",
+   "Ostéogenèse et libération de calcium osseux"
+  ],
+  "rationales": [
+   "L’élimination par les reins retire du calcium de la circulation.",
+   "L’ostéogenèse incorpore du calcium dans l’os et réduit la fraction disponible dans le plasma.",
+   "L’ostéolyse libère du calcium à partir de l’os vers le milieu circulant.",
+   "Le calcium provenant de l’alimentation représente une entrée d’origine externe.",
+   "La libération de calcium osseux correspond à la résorption et non à la formation de l’os."
+  ],
+  "explanation": "L’élimination par les reins retire du calcium de la circulation. L’ostéogenèse incorpore du calcium dans l’os et réduit la fraction disponible dans le plasma. Le calcium provenant de l’alimentation représente une entrée d’origine externe.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 77",
+  "difficulty": "medium"
+ },
+ "homeostasie_060": {
+  "question": "Quels éléments décrivent la parathormone (PTH) dans la régulation de la calcémie ?",
+  "choices": [
+   "Elle favorise la formation de calcitriol.",
+   "Elle contribue à augmenter la calcémie.",
+   "Elle est produite par les glandes parathyroïdes.",
+   "Elle favorise l’élimination urinaire du calcium.",
+   "Elle est sécrétée par la thyroïde en réponse à une hypercalcémie."
+  ],
+  "rationales": [
+   "La PTH stimule la production rénale de la forme active de la vitamine D.",
+   "Elle favorise notamment la réabsorption rénale du calcium et sa libération à partir de l’os.",
+   "Les parathyroïdes sont situées sur la face postérieure des lobes thyroïdiens.",
+   "La réabsorption rénale favorisée par la PTH limite cette perte de calcium.",
+   "Cette association décrit la calcitonine, qui exerce un effet opposé à celui de la PTH."
+  ],
+  "explanation": "La PTH stimule la production rénale de la forme active de la vitamine D. Elle favorise notamment la réabsorption rénale du calcium et sa libération à partir de l’os. Les parathyroïdes sont situées sur la face postérieure des lobes thyroïdiens.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 78, 79, 80, 81",
+  "difficulty": "medium"
+ },
+ "homeostasie_061": {
+  "question": "Quelles caractéristiques distinguent le calcitriol dans le contrôle du calcium sanguin ?",
+  "choices": [
+   "Il contribue à élever la calcémie.",
+   "Il est produit au niveau rénal à partir de la vitamine D.",
+   "Il favorise l’absorption digestive du calcium.",
+   "Il provient directement de la thyroïde comme la calcitonine.",
+   "Il réduit la réabsorption rénale du calcium."
+  ],
+  "rationales": [
+   "L’augmentation des apports absorbés et la réabsorption rénale participent à cet effet.",
+   "La transformation rénale en forme active est régulée par la parathormone.",
+   "Une plus grande part du calcium présent dans le tube digestif rejoint alors le milieu intérieur.",
+   "La thyroïde produit la calcitonine tandis que le calcitriol est formé au niveau du rein.",
+   "Le modèle associe le calcitriol à la conservation rénale du calcium."
+  ],
+  "explanation": "L’augmentation des apports absorbés et la réabsorption rénale participent à cet effet. La transformation rénale en forme active est régulée par la parathormone. Une plus grande part du calcium présent dans le tube digestif rejoint alors le milieu intérieur.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 78, 79, 80, 81",
+  "difficulty": "medium"
+ },
+ "homeostasie_062": {
+  "question": "Quelles propositions décrivent la calcitonine dans le modèle de régulation de Vanessa Petit ?",
+  "choices": [
+   "Elle contribue à diminuer la calcémie.",
+   "Elle stimule l’absorption intestinale de calcium.",
+   "Elle freine la résorption de l’os.",
+   "Elle est produite par la thyroïde.",
+   "Elle réduit l’élimination urinaire de calcium."
+  ],
+  "rationales": [
+   "Sa réponse à l’hypercalcémie tend à réduire la quantité de calcium en circulation.",
+   "Le schéma étudié associe cette hormone à une réduction de l’absorption digestive.",
+   "L’inhibition de l’ostéolyse limite la libération du calcium osseux vers le sang.",
+   "La glande thyroïde produit la calcitonine, à distinguer de la production parathyroïdienne de PTH.",
+   "Le modèle de la calcitonine prévoit une augmentation de cette voie d’élimination."
+  ],
+  "explanation": "Sa réponse à l’hypercalcémie tend à réduire la quantité de calcium en circulation. L’inhibition de l’ostéolyse limite la libération du calcium osseux vers le sang. La glande thyroïde produit la calcitonine, à distinguer de la production parathyroïdienne de PTH.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 78, 80, 81",
+  "difficulty": "medium"
+ },
+ "homeostasie_065": {
+  "question": "Quels repères correspondent au sodium et à la natrémie dans le cours de Vanessa Petit ?",
+  "choices": [
+   "Le sodium intervient dans le potentiel d’action.",
+   "Le sodium prédomine parmi les cations intracellulaires.",
+   "Le sodium est le principal cation extracellulaire.",
+   "La natrémie de référence est de 140 ± 5 mmol/L.",
+   "La natrémie est le débit d’élimination urinaire du sodium."
+  ],
+  "rationales": [
+   "Les variations des échanges de sodium contribuent au fonctionnement des cellules excitables.",
+   "Le potassium occupe cette place dans le milieu intracellulaire.",
+   "La répartition du sodium diffère de celle du potassium qui prédomine dans la cellule.",
+   "Cette valeur correspond à la concentration plasmatique de sodium retenue dans le cours.",
+   "La natrémie est une concentration sanguine et l’excrétion urinaire se nomme natriurèse."
+  ],
+  "explanation": "Les variations des échanges de sodium contribuent au fonctionnement des cellules excitables. La répartition du sodium diffère de celle du potassium qui prédomine dans la cellule. Cette valeur correspond à la concentration plasmatique de sodium retenue dans le cours.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 84, 88, 89",
+  "difficulty": "medium"
+ },
+ "homeostasie_066": {
+  "question": "Quelle glande sécrète l’aldostérone, qui favorise la réabsorption rénale du sodium ?",
+  "choices": [
+   "La glande thyroïde",
+   "La glande surrénale",
+   "Une glande parathyroïde",
+   "L’hypothalamus",
+   "Le rein"
+  ],
+  "rationales": [
+   "L’hormone thyroïdienne étudiée dans la régulation du calcium est la calcitonine.",
+   "Le signal surrénalien agit sur le rein et facilite le retour du sodium vers le plasma.",
+   "Les parathyroïdes produisent la parathormone qui régule la calcémie.",
+   "Le signal hypothalamique étudié pour la régulation hydrique est la vasopressine.",
+   "Le rein reçoit le signal de l’aldostérone et adapte la réabsorption du sodium."
+  ],
+  "explanation": "Le signal surrénalien agit sur le rein et facilite le retour du sodium vers le plasma.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 70, 78, 81, 85",
+  "difficulty": "easy"
+ },
+ "homeostasie_067": {
+  "question": "Comment les variations de la natrémie influencent-elles la répartition de l’eau dans le modèle osmotique étudié ?",
+  "choices": [
+   "Un déficit relatif en eau dilue le sodium plasmatique.",
+   "Une hyponatrémie de dilution favorise la déshydratation intracellulaire.",
+   "La quantité d’eau peut modifier la concentration du sodium plasmatique.",
+   "Une hyponatrémie peut favoriser l’entrée d’eau dans les cellules.",
+   "Une hypernatrémie peut favoriser la sortie d’eau des cellules."
+  ],
+  "rationales": [
+   "Quand l’eau diminue relativement au sodium, sa concentration plasmatique augmente.",
+   "Le mouvement attendu favorise une augmentation du volume d’eau dans les cellules.",
+   "Une variation de la concentration peut traduire un déficit ou un excès relatif d’eau.",
+   "Le modèle décrit un transfert d’eau depuis le secteur extracellulaire vers le secteur intracellulaire.",
+   "Le déplacement vers le compartiment extracellulaire peut entraîner une déshydratation cellulaire."
+  ],
+  "explanation": "Une variation de la concentration peut traduire un déficit ou un excès relatif d’eau. Le modèle décrit un transfert d’eau depuis le secteur extracellulaire vers le secteur intracellulaire. Le déplacement vers le compartiment extracellulaire peut entraîner une déshydratation cellulaire.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 84, 86, 87",
+  "difficulty": "medium"
+ },
+ "homeostasie_068": {
+  "question": "Quels repères sur le potassium correspondent au cours de Vanessa Petit ?",
+  "choices": [
+   "Le potassium participe au fonctionnement des cellules excitables.",
+   "La kaliémie mesure la concentration de potassium dans les cellules.",
+   "Le potassium est le principal cation intracellulaire.",
+   "L’aldostérone favorise une élévation de la kaliémie.",
+   "La plage de kaliémie retenue est de 3,5 à 4,5 mmol/L."
+  ],
+  "rationales": [
+   "Son rôle dans le potentiel d’action relie la kaliémie à l’excitabilité cellulaire.",
+   "Le suffixe renvoie ici au dosage sanguin, malgré la prédominance intracellulaire du potassium.",
+   "Le milieu intracellulaire est particulièrement riche en potassium par comparaison avec le plasma.",
+   "Son effet sur l’excrétion rénale du potassium est présenté comme hypokaliémiant.",
+   "Cet intervalle est celui présenté pour la concentration plasmatique du potassium."
+  ],
+  "explanation": "Son rôle dans le potentiel d’action relie la kaliémie à l’excitabilité cellulaire. Le milieu intracellulaire est particulièrement riche en potassium par comparaison avec le plasma. Cet intervalle est celui présenté pour la concentration plasmatique du potassium.",
+  "reviewSource": "B1 · V. Petit · Homéostasie · diap. 84, 88, 89",
+  "difficulty": "medium"
+ },
+ "urinaire_001": {
+  "question": "Quels couples regroupent chacun deux composants de l’appareil urinaire ?",
+  "choices": [
+   "Le bassinet et l’artère iliaque",
+   "Les reins et la vessie",
+   "La vessie et l’artère rénale",
+   "Le calice et la veine rénale",
+   "Les uretères et l’urètre"
+  ],
+  "rationales": [
+   "Le bassinet collecte l’urine alors que l’artère iliaque appartient au réseau vasculaire.",
+   "Les reins produisent l’urine tandis que la vessie assure son stockage.",
+   "Le premier organe stocke l’urine et le second élément apporte du sang au rein.",
+   "Le calice reçoit de l’urine tandis que la veine assure un drainage sanguin.",
+   "Les uretères rejoignent la vessie et l’urètre conduit l’urine vers l’extérieur."
+  ],
+  "explanation": "Les reins produisent l’urine tandis que la vessie assure son stockage. Les uretères rejoignent la vessie et l’urètre conduit l’urine vers l’extérieur.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 5, 11, 17, 22, 26, 29",
+  "difficulty": "easy"
+ },
+ "urinaire_002": {
+  "question": "Quelles fonctions relèvent des reins eux-mêmes ?",
+  "choices": [
+   "Assurer la réserve d’urine entre deux mictions.",
+   "Éliminer des déchets du métabolisme.",
+   "Propulser l’urine du bassinet jusqu’à la vessie.",
+   "Participer à l’activation de la vitamine D.",
+   "Commander l’ouverture volontaire du sphincter externe."
+  ],
+  "rationales": [
+   "Le stockage avant la miction relève de la vessie.",
+   "L’élaboration de l’urine permet d’éliminer notamment l’urée issue du métabolisme des acides aminés.",
+   "Ce transport est assuré par les contractions musculaires des uretères.",
+   "La formation de calcitriol illustre la fonction métabolique rénale.",
+   "La fermeture volontaire repose sur le sphincter strié de l’urètre."
+  ],
+  "explanation": "L’élaboration de l’urine permet d’éliminer notamment l’urée issue du métabolisme des acides aminés. La formation de calcitriol illustre la fonction métabolique rénale.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 6, 22, 26, 29",
+  "difficulty": "easy"
+ },
+ "urinaire_004": {
+  "question": "Quels repères correspondent à la morphologie et à la position des reins ?",
+  "choices": [
+   "Le rein droit est plus haut que le gauche.",
+   "Leur contour évoque un haricot avec un hile.",
+   "Ils sont en position rétropéritonéale.",
+   "Leur longueur habituelle est d’environ 6 cm.",
+   "Leur masse unitaire avoisine 300 g."
+  ],
+  "rationales": [
+   "Le repère de hauteur donné place le rein gauche au-dessus du droit.",
+   "Le hile est la région de passage des vaisseaux sur le bord du rein.",
+   "Les reins se situent dans les flancs en arrière du péritoine.",
+   "Les dimensions indiquées sont 12 cm de long pour 6 cm de large et 3 cm d’épaisseur.",
+   "La masse de référence d’un rein varie de 120 à 160 g dans le support."
+  ],
+  "explanation": "Le hile est la région de passage des vaisseaux sur le bord du rein. Les reins se situent dans les flancs en arrière du péritoine.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 9",
+  "difficulty": "easy"
+ },
+ "urinaire_007": {
+  "question": "Quels éléments appartiennent au parenchyme rénal dans la description d’une coupe du rein ?",
+  "choices": [
+   "Le cortex",
+   "Le bassinet",
+   "Les calices",
+   "La médulla",
+   "L’uretère"
+  ],
+  "rationales": [
+   "Le cortex constitue avec la médulla le tissu fonctionnel du rein.",
+   "Le bassinet est une cavité de recueil de l’urine qui se prolonge par l’uretère.",
+   "Les calices appartiennent aux cavités collectrices et non au tissu fonctionnel.",
+   "La région médullaire appartient au parenchyme et comprend les pyramides rénales.",
+   "Ce conduit prolonge les cavités rénales en direction de la vessie."
+  ],
+  "explanation": "Le cortex constitue avec la médulla le tissu fonctionnel du rein. La région médullaire appartient au parenchyme et comprend les pyramides rénales.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 11, 12, 22",
+  "difficulty": "medium"
+ },
+ "urinaire_008": {
+  "question": "Quelles associations décrivent correctement l’organisation du rein ?",
+  "choices": [
+   "Le néphron constitue l’unité fonctionnelle du rein.",
+   "Le corpuscule rénal contient l’anse de Henlé.",
+   "Le parenchyme comporte le cortex et la médulla.",
+   "Les calices constituent les unités de filtration.",
+   "Le bassinet se prolonge par l’uretère."
+  ],
+  "rationales": [
+   "Chaque rein contient environ un million de ces unités structurales et fonctionnelles.",
+   "L’anse fait partie du tubule rénal et ne se trouve pas dans le corpuscule.",
+   "Ces deux régions correspondent au tissu rénal par opposition aux cavités de recueil.",
+   "La filtration relève du corpuscule du néphron, les calices assurent un recueil.",
+   "L’urine collectée dans le bassinet s’écoule dans ce conduit musculaire."
+  ],
+  "explanation": "Chaque rein contient environ un million de ces unités structurales et fonctionnelles. Ces deux régions correspondent au tissu rénal par opposition aux cavités de recueil. L’urine collectée dans le bassinet s’écoule dans ce conduit musculaire.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 11, 12, 13, 22",
+  "difficulty": "medium"
+ },
+ "urinaire_010": {
+  "question": "Quels éléments forment le corpuscule rénal ?",
+  "choices": [
+   "La capsule de Bowman",
+   "Le tubule contourné proximal",
+   "L’anse de Henlé",
+   "Le glomérule",
+   "Le tubule contourné distal"
+  ],
+  "rationales": [
+   "Cette enveloppe recueille le filtrat formé au contact du glomérule.",
+   "Ce tubule reçoit le filtrat après sa formation dans le corpuscule.",
+   "L’anse se situe sur le trajet tubulaire entre les deux segments contournés.",
+   "Le peloton de capillaires forme la composante vasculaire du corpuscule.",
+   "Cette portion appartient au tubule, même si elle revient au voisinage du corpuscule."
+  ],
+  "explanation": "Cette enveloppe recueille le filtrat formé au contact du glomérule. Le peloton de capillaires forme la composante vasculaire du corpuscule.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 12, 13, 19",
+  "difficulty": "easy"
+ },
+ "urinaire_013": {
+  "question": "Quelles propositions respectent l’ordre de passage du filtrat depuis la capsule de Bowman ?",
+  "choices": [
+   "Le tubule distal s’interpose entre la capsule et le tubule proximal.",
+   "Le collecteur débouche dans l’anse de Henlé.",
+   "Le tubule contourné proximal précède l’anse de Henlé.",
+   "La capsule de Bowman reçoit le filtrat à la sortie du tubule proximal.",
+   "Le tubule contourné distal précède le collecteur."
+  ],
+  "rationales": [
+   "La proximité anatomique du segment distal avec le corpuscule ne détermine pas l’ordre d’écoulement.",
+   "Le collecteur reçoit le liquide après son passage dans l’anse et le segment distal.",
+   "Le filtrat quitte la capsule par le segment proximal puis gagne l’anse.",
+   "La capsule se trouve en amont du tubule proximal et reçoit le produit de la filtration glomérulaire.",
+   "Après l’anse, le liquide traverse le segment distal avant le système collecteur."
+  ],
+  "explanation": "Le filtrat quitte la capsule par le segment proximal puis gagne l’anse. Après l’anse, le liquide traverse le segment distal avant le système collecteur.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 13, 19, 37",
+  "difficulty": "medium"
+ },
+ "urinaire_016": {
+  "question": "Quelles relations décrivent le sens de circulation du sang au niveau du glomérule ?",
+  "choices": [
+   "Les capillaires péritubulaires débouchent directement dans l’artériole afférente.",
+   "L’artériole afférente amène le sang vers le glomérule.",
+   "L’artériole efférente conduit le filtrat vers le tubule proximal.",
+   "L’artériole efférente reçoit le sang quittant le glomérule.",
+   "Le sang traverse la capsule de Bowman avant le réseau glomérulaire."
+  ],
+  "rationales": [
+   "Le réseau péritubulaire vient après le passage dans le glomérule.",
+   "Ce vaisseau précède le premier réseau capillaire sur le trajet artériel.",
+   "Le filtrat emprunte la voie tubulaire et le sang poursuit sa route dans l’artériole efférente.",
+   "Le sang issu du peloton capillaire rejoint cette artériole puis un second réseau.",
+   "La capsule recueille le filtrat tandis que le sang circule dans les capillaires."
+  ],
+  "explanation": "Ce vaisseau précède le premier réseau capillaire sur le trajet artériel. Le sang issu du peloton capillaire rejoint cette artériole puis un second réseau.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 17, 19, 20",
+  "difficulty": "medium"
+ },
+ "urinaire_017": {
+  "question": "Comment s’organisent les lits capillaires associés à un néphron ?",
+  "choices": [
+   "Les vasa recta occupent l’intérieur de la capsule à la place du glomérule.",
+   "Le peloton glomérulaire est suivi d’un second réseau capillaire.",
+   "Le réseau péritubulaire précède le glomérule dans le sens artériel.",
+   "Une artériole afférente sépare les deux lits capillaires.",
+   "Les capillaires péritubulaires entourent les tubules des néphrons corticaux."
+  ],
+  "rationales": [
+   "Ces vaisseaux appartiennent à la circulation médullaire en aval du glomérule.",
+   "L’artériole efférente relie le glomérule au réseau situé en aval.",
+   "Le sang a déjà traversé le peloton glomérulaire lorsqu’il atteint les capillaires péritubulaires.",
+   "L’artériole qui relie ces réseaux est efférente, l’afférente apporte le sang au premier.",
+   "La vascularisation corticale associe le lit glomérulaire à ce réseau autour des tubules."
+  ],
+  "explanation": "L’artériole efférente relie le glomérule au réseau situé en aval. La vascularisation corticale associe le lit glomérulaire à ce réseau autour des tubules.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 17, 19, 20",
+  "difficulty": "medium"
+ },
+ "urinaire_018": {
+  "question": "Quels repères caractérisent l’appareil juxtaglomérulaire ?",
+  "choices": [
+   "La capsule de Bowman se prolonge directement par le segment distal à cet endroit.",
+   "Le début du tubule contourné distal côtoie les artérioles du glomérule.",
+   "Les cellules juxtaglomérulaires sont situées dans une paroi artériolaire.",
+   "Le contact avec les artérioles est assuré par le tube collecteur.",
+   "Il participe à la régulation de la fonction rénale."
+  ],
+  "rationales": [
+   "Malgré leur voisinage, le segment qui suit immédiatement la capsule est le tubule proximal.",
+   "Le rapprochement de ce segment tubulaire avec le pôle vasculaire constitue le repère anatomique.",
+   "Ces cellules musculaires lisses spécialisées appartiennent à la composante vasculaire.",
+   "Le segment identifié au voisinage des artérioles est le début du tubule distal.",
+   "La sensibilité à la pression artérielle relie cette structure à la régulation rénale."
+  ],
+  "explanation": "Le rapprochement de ce segment tubulaire avec le pôle vasculaire constitue le repère anatomique. Ces cellules musculaires lisses spécialisées appartiennent à la composante vasculaire. La sensibilité à la pression artérielle relie cette structure à la régulation rénale.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 13, 19, 21",
+  "difficulty": "hard"
+ },
+ "urinaire_019": {
+  "question": "Quels éléments décrivent le trajet des uretères ?",
+  "choices": [
+   "Ils commencent à la sortie de la vessie.",
+   "Ils débouchent au méat urinaire externe.",
+   "Ils relient le corpuscule rénal au collecteur.",
+   "Ils prennent naissance au niveau des bassinets.",
+   "Ils se terminent dans la vessie."
+  ],
+  "rationales": [
+   "La sortie vésicale est le point de départ de l’urètre.",
+   "Le méat marque la terminaison de l’urètre et non celle des uretères.",
+   "Le trajet entre ces éléments relève des tubules du néphron.",
+   "Chaque uretère reçoit l’urine à la sortie des cavités rénales.",
+   "Les deux abouchements urétéraux marquent les angles supérieurs du trigone."
+  ],
+  "explanation": "Chaque uretère reçoit l’urine à la sortie des cavités rénales. Les deux abouchements urétéraux marquent les angles supérieurs du trigone.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 22, 26, 29",
+  "difficulty": "easy"
+ },
+ "urinaire_020": {
+  "question": "Quels caractères distinguent les uretères dans le transport de l’urine ?",
+  "choices": [
+   "Leur paroi musculaire porte le nom de détrusor.",
+   "Leur paroi musculaire permet le péristaltisme.",
+   "Chaque conduit mesure environ 20 à 30 cm.",
+   "Ils comportent une portion prostatique et une portion spongieuse.",
+   "Un sphincter strié volontaire assure leur propulsion."
+  ],
+  "rationales": [
+   "Le détrusor constitue la tunique musculaire de la vessie.",
+   "Les contractions successives propulsent l’urine vers la vessie.",
+   "Ce repère correspond au trajet du bassinet jusqu’à la vessie.",
+   "Ces dénominations correspondent aux segments de l’urètre masculin.",
+   "Le sphincter externe assure la continence urétrale, la propulsion urétérale repose sur le péristaltisme."
+  ],
+  "explanation": "Les contractions successives propulsent l’urine vers la vessie. Ce repère correspond au trajet du bassinet jusqu’à la vessie.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 22, 28, 29, 30",
+  "difficulty": "medium"
+ },
+ "urinaire_021": {
+  "question": "Quels repères caractérisent la vessie ?",
+  "choices": [
+   "Elle assure la filtration du plasma.",
+   "Elle est située entre le rein et le départ de l’uretère.",
+   "Elle stocke l’urine dans la cavité pelvienne.",
+   "Sa paroi musculaire comprend le détrusor.",
+   "Sa tunique musculaire correspond au sphincter externe volontaire."
+  ],
+  "rationales": [
+   "La filtration se déroule dans les corpuscules rénaux avant l’arrivée de l’urine dans la vessie.",
+   "La vessie se situe en aval des deux uretères qui y apportent l’urine.",
+   "Ce réservoir pelvien peut contenir environ 400 à 600 mL dans le modèle étudié.",
+   "Les fibres musculaires lisses du détrusor contribuent à l’expulsion de l’urine.",
+   "Le sphincter externe est strié tandis que la musculature vésicale est lisse."
+  ],
+  "explanation": "Ce réservoir pelvien peut contenir environ 400 à 600 mL dans le modèle étudié. Les fibres musculaires lisses du détrusor contribuent à l’expulsion de l’urine.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 22, 26, 28, 29, 38",
+  "difficulty": "easy"
+ },
+ "urinaire_022": {
+  "question": "Quels orifices délimitent le trigone vésical ?",
+  "choices": [
+   "Les deux orifices des bassinets en haut.",
+   "Le méat urinaire externe en bas.",
+   "Les deux orifices urétéraux en haut.",
+   "Les deux orifices urétéraux en bas.",
+   "L’orifice interne de l’urètre en bas."
+  ],
+  "rationales": [
+   "Les bassinets se situent dans les reins, au départ des uretères.",
+   "Le méat externe se trouve au bout de l’urètre, à distance du trigone.",
+   "Les deux uretères débouchent dans la vessie et définissent les deux angles supérieurs.",
+   "Les deux entrées urétérales forment la base supérieure et non la pointe inférieure.",
+   "La sortie vers l’urètre constitue l’angle inférieur du trigone."
+  ],
+  "explanation": "Les deux uretères débouchent dans la vessie et définissent les deux angles supérieurs. La sortie vers l’urètre constitue l’angle inférieur du trigone.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 22, 26, 29",
+  "difficulty": "medium"
+ },
+ "urinaire_025": {
+  "question": "Quelle fonction urinaire assure l’urètre ?",
+  "choices": [
+   "Conduire l’urine du bassinet vers la vessie.",
+   "Conduire l’urine de la vessie vers l’extérieur.",
+   "Stocker l’urine entre deux mictions.",
+   "Former l’urine primaire à partir du plasma.",
+   "Ajuster les échanges entre le filtrat et le sang."
+  ],
+  "rationales": [
+   "Ce trajet est assuré par chacun des deux uretères.",
+   "La miction emprunte ce conduit qui s’ouvre au méat urinaire.",
+   "La vessie sert de réservoir en amont de l’urètre.",
+   "La formation du filtrat est une fonction glomérulaire.",
+   "Les échanges de réabsorption et de sécrétion sont assurés par les tubules."
+  ],
+  "explanation": "La miction emprunte ce conduit qui s’ouvre au méat urinaire.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 22, 26, 29, 37",
+  "difficulty": "easy"
+ },
+ "urinaire_026": {
+  "question": "Quels repères distinguent l’urètre masculin ?",
+  "choices": [
+   "Sa longueur est d’environ 20 cm.",
+   "Sa portion spongieuse est entourée par la prostate.",
+   "La portion membraneuse contient le méat externe.",
+   "Son sphincter externe est constitué de muscle lisse involontaire.",
+   "Il présente des portions prostatique, membraneuse et spongieuse."
+  ],
+  "rationales": [
+   "Le trajet masculin est nettement plus long que les 3 à 4 cm de l’urètre féminin.",
+   "La prostate entoure la portion initiale dite prostatique.",
+   "Le méat urinaire s’ouvre à l’extrémité du segment spongieux.",
+   "Le sphincter externe est strié et volontaire, le sphincter interne est lisse.",
+   "La division en trois segments suit le conduit depuis la vessie jusqu’au méat."
+  ],
+  "explanation": "Le trajet masculin est nettement plus long que les 3 à 4 cm de l’urètre féminin. La division en trois segments suit le conduit depuis la vessie jusqu’au méat.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 29, 30, 31",
+  "difficulty": "easy"
+ },
+ "urinaire_027": {
+  "question": "Quels repères décrivent l’urètre féminin ?",
+  "choices": [
+   "Sa longueur est de l’ordre de 3 à 4 cm.",
+   "Il débouche dans le canal vaginal.",
+   "Sa longueur avoisine 20 cm.",
+   "Son orifice externe est situé en arrière de l’ouverture vaginale.",
+   "Son méat est situé entre le clitoris et l’orifice vaginal."
+  ],
+  "rationales": [
+   "Ce trajet court relie la vessie au méat situé au niveau vulvaire.",
+   "Les deux orifices sont proches mais l’urètre s’ouvre au niveau de la vulve.",
+   "Cette longueur est celle donnée pour le trajet masculin.",
+   "Le méat se situe du côté du clitoris par rapport à l’orifice vaginal.",
+   "Le méat urinaire est distinct de l’ouverture du vagin."
+  ],
+  "explanation": "Ce trajet court relie la vessie au méat situé au niveau vulvaire. Le méat urinaire est distinct de l’ouverture du vagin.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 29, 30, 31",
+  "difficulty": "easy"
+ },
+ "urinaire_028": {
+  "question": "Quels éléments permettent de comparer correctement les voies urinaires féminines et masculines ?",
+  "choices": [
+   "La différence de longueur de 3 à 4 cm contre 20 cm concerne les uretères.",
+   "La portion prostatique est commune aux deux sexes.",
+   "Chez l’homme, le méat externe termine la portion membraneuse.",
+   "L’urètre est plus court chez la femme.",
+   "Chez la femme, le méat urinaire et l’orifice vaginal sont distincts."
+  ],
+  "rationales": [
+   "Ces deux mesures décrivent les urètres et non les conduits entre reins et vessie.",
+   "La portion entourée par la prostate est propre à l’anatomie masculine.",
+   "Le segment terminal masculin est la portion spongieuse après le segment membraneux.",
+   "Les longueurs indiquées sont de 3 à 4 cm chez la femme contre environ 20 cm chez l’homme.",
+   "Le méat se trouve dans la vulve entre le clitoris et l’ouverture vaginale."
+  ],
+  "explanation": "Les longueurs indiquées sont de 3 à 4 cm chez la femme contre environ 20 cm chez l’homme. Le méat se trouve dans la vulve entre le clitoris et l’ouverture vaginale.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 22, 29, 30, 31",
+  "difficulty": "medium"
+ },
+ "urinaire_029": {
+  "question": "Quels groupes de constituants figurent dans la description de l’urine physiologique de Vanessa Petit ?",
+  "choices": [
+   "Les globules rouges et les plaquettes.",
+   "Les macromolécules plasmatiques en concentration comparable au sang.",
+   "L’eau et les électrolytes.",
+   "Le glucose et les acides aminés en proportion comparable au filtrat initial.",
+   "L’urée et la créatinine."
+  ],
+  "rationales": [
+   "Les éléments figurés du sang sont normalement retenus par la barrière de filtration.",
+   "La barrière glomérulaire limite le passage des macromolécules vers le filtrat.",
+   "L’eau contient notamment des ions sodium, potassium et chlorure.",
+   "Ces nutriments font normalement l’objet d’une réabsorption tubulaire presque complète.",
+   "Ces produits du métabolisme sont cités parmi les déchets éliminés dans l’urine."
+  ],
+  "explanation": "L’eau contient notamment des ions sodium, potassium et chlorure. Ces produits du métabolisme sont cités parmi les déchets éliminés dans l’urine.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 35, 36, 38, 40",
+  "difficulty": "medium"
+ },
+ "urinaire_031": {
+  "question": "Quelles associations décrivent les étapes de formation de l’urine ?",
+  "choices": [
+   "Réabsorption tubulaire et transfert du sang vers l’urine",
+   "Filtration glomérulaire et formation de l’urine primaire",
+   "Sécrétion tubulaire et retour de solutés vers le sang",
+   "Réabsorption et sécrétion tubulaires pour modifier le filtrat",
+   "Filtration glomérulaire et production directe de l’urine définitive"
+  ],
+  "rationales": [
+   "Le retour vers le sang définit la réabsorption et non le passage vers la lumière tubulaire.",
+   "La filtration du plasma produit le liquide initial qui entre dans le néphron.",
+   "La sécrétion ajoute des substances au liquide tubulaire à partir du milieu sanguin.",
+   "Ces échanges de sens opposés transforment l’urine primaire en urine définitive.",
+   "Le filtrat initial doit encore être modifié lors de sa progression dans les tubules."
+  ],
+  "explanation": "La filtration du plasma produit le liquide initial qui entre dans le néphron. Ces échanges de sens opposés transforment l’urine primaire en urine définitive.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 37, 38, 49, 50",
+  "difficulty": "medium"
+ },
+ "urinaire_032": {
+  "question": "Quelles propriétés caractérisent la filtration glomérulaire ?",
+  "choices": [
+   "Les macromolécules traversent aussi aisément que les petits solutés.",
+   "La pression sanguine contribue au passage du liquide vers la capsule.",
+   "Le filtrat passe de la capsule vers les capillaires glomérulaires.",
+   "La membrane retient les éléments figurés du sang.",
+   "Le débit de filtration correspond au volume final excrété."
+  ],
+  "rationales": [
+   "La membrane constitue un obstacle au passage des molécules de grande taille.",
+   "La pression dans les capillaires glomérulaires participe à la formation de l’urine primaire.",
+   "Le mouvement de filtration part des capillaires et se dirige vers l’espace capsulaire.",
+   "La séparation entre plasma filtré et cellules sanguines repose sur cette barrière.",
+   "Une grande partie du filtrat retourne dans le sang par réabsorption tubulaire."
+  ],
+  "explanation": "La pression dans les capillaires glomérulaires participe à la formation de l’urine primaire. La séparation entre plasma filtré et cellules sanguines repose sur cette barrière.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 13, 37, 38, 39",
+  "difficulty": "medium"
+ },
+ "urinaire_038": {
+  "question": "Quels éléments caractérisent la réabsorption obligatoire de l’eau dans le modèle de Vanessa Petit ?",
+  "choices": [
+   "Elle prédomine dans le tubule contourné proximal.",
+   "L’eau suit le mouvement du sodium par osmose.",
+   "Elle dépend principalement de la perméabilité du collecteur modulée par la vasopressine.",
+   "Elle représente environ 80 % dans la répartition proposée.",
+   "L’eau est elle-même transportée par une pompe consommant de l’énergie."
+  ],
+  "rationales": [
+   "Le segment proximal constitue le site principal de cette réabsorption précoce.",
+   "Le transport actif du sodium crée les conditions d’un passage passif de l’eau.",
+   "Cette modulation du collecteur caractérise la composante facultative.",
+   "Le modèle oppose cette fraction majoritaire à la fraction facultative d’environ 20 %.",
+   "L’énergie sert au transport de solutés comme le sodium, l’eau passe par osmose."
+  ],
+  "explanation": "Le segment proximal constitue le site principal de cette réabsorption précoce. Le transport actif du sodium crée les conditions d’un passage passif de l’eau. Le modèle oppose cette fraction majoritaire à la fraction facultative d’environ 20 %.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 40, 41, 42, 44",
+  "difficulty": "medium"
+ },
+ "urinaire_039": {
+  "question": "Comment la réabsorption facultative de l’eau se distingue-t-elle de la réabsorption obligatoire ?",
+  "choices": [
+   "Elle concerne le segment distal et surtout le collecteur.",
+   "Elle varie sous contrôle hormonal.",
+   "Elle prédomine dans le tubule contourné proximal.",
+   "Elle représente environ 20 % dans le modèle de répartition étudié.",
+   "Elle reste identique lorsque la perméabilité à l’eau du collecteur varie."
+  ],
+  "rationales": [
+   "L’ajustement final intervient plus loin que la majeure partie de la réabsorption obligatoire.",
+   "L’action de la vasopressine module la perméabilité à l’eau du collecteur.",
+   "Le segment proximal est surtout associé à la réabsorption obligatoire.",
+   "Ce repère correspond à la part ajustable, distincte des 80 % de la composante obligatoire.",
+   "La variation de perméabilité permet précisément de modifier la quantité d’eau réabsorbée."
+  ],
+  "explanation": "L’ajustement final intervient plus loin que la majeure partie de la réabsorption obligatoire. L’action de la vasopressine module la perméabilité à l’eau du collecteur. Ce repère correspond à la part ajustable, distincte des 80 % de la composante obligatoire.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 42, 44, 45",
+  "difficulty": "medium"
+ },
+ "urinaire_041": {
+  "question": "Quels effets accompagnent une augmentation de l’action de l’hormone antidiurétique (ADH) sur le collecteur ?",
+  "choices": [
+   "La perméabilité à l’eau augmente.",
+   "La réabsorption d’eau augmente.",
+   "Les urines deviennent moins abondantes et plus concentrées.",
+   "Le volume d’urine diluée augmente.",
+   "La réabsorption obligatoire du tube proximal devient le mécanisme régulé par l’ADH."
+  ],
+  "rationales": [
+   "L’ADH facilite le passage de l’eau à travers la paroi du tubule collecteur.",
+   "La perméabilité accrue permet à davantage d’eau de quitter le liquide tubulaire.",
+   "Une part plus grande de l’eau est récupérée au lieu d’être éliminée.",
+   "La production d’urines abondantes et diluées correspond à une moindre action antidiurétique.",
+   "Le site de modulation mis en avant est le collecteur pour la fraction facultative."
+  ],
+  "explanation": "L’ADH facilite le passage de l’eau à travers la paroi du tubule collecteur. La perméabilité accrue permet à davantage d’eau de quitter le liquide tubulaire. Une part plus grande de l’eau est récupérée au lieu d’être éliminée.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 44, 45",
+  "difficulty": "medium"
+ },
+ "urinaire_043": {
+  "question": "Quels composés sont classés parmi les déchets azotés urinaires plutôt que parmi les nutriments presque entièrement réabsorbés ?",
+  "choices": [
+   "L’urée",
+   "La créatinine",
+   "Le glucose",
+   "Les acides aminés",
+   "Le sodium"
+  ],
+  "rationales": [
+   "Le cours classe l’urée parmi les déchets issus du métabolisme des protéines.",
+   "La créatinine est un déchet azoté présent dans l’urine définitive.",
+   "Ce nutriment est normalement récupéré presque intégralement lors du parcours tubulaire.",
+   "Bien qu’azotés, ils figurent parmi les nutriments normalement réabsorbés de manière presque complète.",
+   "Le sodium est un électrolyte à réabsorption variable et non un produit azoté."
+  ],
+  "explanation": "Le cours classe l’urée parmi les déchets issus du métabolisme des protéines. La créatinine est un déchet azoté présent dans l’urine définitive.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 35, 40, 48",
+  "difficulty": "medium"
+ },
+ "urinaire_044": {
+  "question": "Quelles propriétés décrivent la sécrétion tubulaire ?",
+  "choices": [
+   "Elle ajoute des substances au liquide tubulaire à partir du sang.",
+   "Elle récupère les nutriments du filtrat vers les capillaires.",
+   "Elle contribue à éliminer un excès de potassium.",
+   "Elle forme le filtrat initial dans la capsule de Bowman.",
+   "Elle participe à l’équilibre acido-basique par le transfert d’ions hydrogène."
+  ],
+  "rationales": [
+   "Cette direction de transfert est opposée à celle de la réabsorption.",
+   "La récupération des nutriments vers le sang relève de la réabsorption.",
+   "La sécrétion de potassium permet d’ajuster son élimination urinaire aux apports.",
+   "Le liquide initial provient de la filtration glomérulaire avant les échanges tubulaires.",
+   "La sécrétion de ces ions dans la lumière tubulaire contribue à l’élimination de la charge acide."
+  ],
+  "explanation": "Cette direction de transfert est opposée à celle de la réabsorption. La sécrétion de potassium permet d’ajuster son élimination urinaire aux apports. La sécrétion de ces ions dans la lumière tubulaire contribue à l’élimination de la charge acide.",
+  "reviewSource": "B1 · V. Petit · Système urinaire · diap. 37, 49, 50",
+  "difficulty": "medium"
+ },
  "repro_001": {
   "question": "Pourquoi le testicule est-il qualifié de glande mixte ?",
   "choices": [
@@ -21431,15 +22531,6 @@ const editorialReview = {
  },
  "v820_brules_005": {
   "question": "Quels signes peuvent être associés à une brûlure superficielle du premier degré ?"
- },
- "homeostasie_057": {
-  "question": "Quelles affirmations décrivent le diabète insipide ?"
- },
- "homeostasie_024": {
-  "question": "Quelle température sert de consigne dans le modèle de thermorégulation étudié ?"
- },
- "homeostasie_019": {
-  "question": "Quels intervalles de référence des gaz du sang sont retenus dans le cours ?"
  },
  "plaies_p1_037": {
   "question": "Quels gestes d’hygiène faut-il respecter lors de la réfection d’un pansement ?"
@@ -41219,7 +42310,7 @@ async function loadCalculsResources(){if(calculsResourcesPromise)return calculsR
  if(!Array.isArray(data?.sheets)||!Array.isArray(data?.infographics))throw Error('Catalogue de calculs invalide');
  return data})().catch(error=>{calculsResourcesPromise=null;throw error});
  return calculsResourcesPromise;}
-async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8541-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8541"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
+async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8542-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8542"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
 // Generated by node tools/build-offline-media.mjs.
 const MEDIA_DIGESTS = {
   "./assets/anatomy/micro/micro_bact_13.webp": "XZdqK5Kt+QzAqlC2hDWcesi9GsKS4lsy+VdI40iVJN8=",
@@ -41622,7 +42713,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"9WNMc4rvf3QTnJN4WFdiWxPnxWtyi7dri2PW89DoW+Q=","./v8541-changelog.js":"1+nZIb3/EldJLOVhXrI9Nb37YEAR8pdkFesnWXsCrTo=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"4u8vC0EkYp6EwF46uC2uDw2hedShedJFWi1k4w/vD6s=","./index.html":"4u8vC0EkYp6EwF46uC2uDw2hedShedJFWi1k4w/vD6s=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"XbY7g5wTq20eMY3Y5fB+mPYK5gAqV1PsN/4iwcYCFgk=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"TSErgO/CQPdr4nCA0DKqFVd4m5dMftPbWj24Wu074o4=","./resource-audit-v821.json":"MKKcDgCu/zTwvXWUO+oT3k/ebVYCJTwnpmEmCjnVhCg=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"/rtZfYkW6bLDUxTwO3HPUQxHKo5g1aBdybrwQUxG05U=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"LzlTPA/pjhNNA5jCVzptd9/LF8xVJshOZtZ+MhZ4S1Y=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"99ZGl1mNDsQfR1GDO4pq480KE3/2ieX5KnIg7gG1Sio=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"4jMUYGMBm14B/ljIwRM0zhtrpvDj6tLW4MkL/nrKv2Y=","./v8542-changelog.js":"2cmqeaXlQpX4fJxmX+RwvgPwNkJV4vD3E4T3FWtPjWU=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"WJ1qs3WAM+DvE8Ci6NNImA24H7+O1zoeUWrX0AQiRO8=","./index.html":"WJ1qs3WAM+DvE8Ci6NNImA24H7+O1zoeUWrX0AQiRO8=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"xC1Ia4cmVG+LDtOWn1oYX7kHKRHr/keIUccXaSp9jQ0=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"DK8HjT5TV5PtIsnCQVbPAjI+UtgH5ruATG1l6WbY/Eo=","./resource-audit-v821.json":"tvc0T+t/L2MBAN+qunZxK+RiWMWgtW8OQfrOAfMOUos=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"R/p+8KfxbnTr5RIWuavMEpkbTfYFW4DooMiEBOenqGE=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"eIHpBU7lapX2WouSLF4RyghIwrG0LNHSfg9bxUv0qzI=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;

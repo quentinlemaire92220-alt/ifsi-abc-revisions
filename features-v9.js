@@ -74,7 +74,7 @@ function polishQuestion(q){
     q.explanation='Une mobilisation précoce aide à limiter les complications de l’alitement. Le premier lever est accompagné et adapté à la situation. Le début de la rééducation le jour même, si possible, ne signifie pas que chaque patient doit se lever ce jour-là.';
   }
   const rewrite=QUESTION_REWRITES[q.id];
-  if(rewrite)Object.assign(q,rewrite,{choices:[...rewrite.choices],answers:[...rewrite.answers]});
+  if(rewrite && q.choices?.length===4)Object.assign(q,rewrite,{choices:[...rewrite.choices],answers:[...rewrite.answers]});
   else q.question=cleanQuestionPrompt(q.question);
   return q;
 }

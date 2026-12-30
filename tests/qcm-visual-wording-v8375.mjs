@@ -35,6 +35,12 @@ assert.deepEqual([...q.answers],[0,1,3]);
 assert.equal(q.choices.length,4);
 assert.ok(q.choices.every(choice=>!/cité|ici/i.test(choice)),'Les propositions conservent une référence éditoriale inutile');
 
+// Le correctif historique à quatre choix ne doit pas écraser la nouvelle banque.
+const revised={...q,question:'Quels signes orientent le diagnostic ?',choices:['A','B','C','D','E'],rationales:['a','b','c','d','e'],explanation:'Nouvelle correction'};
+const before=JSON.stringify(revised);
+wording.polishQuestion(revised);
+assert.equal(JSON.stringify(revised),before);
+
 const root=new URL('../',import.meta.url);
 const files=fs.readdirSync(root).filter(name=>/^questions-\d+\.json$|^qextra-\d+\.txt$/.test(name));
 const decode=name=>{
