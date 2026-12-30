@@ -1,7 +1,7 @@
-// V8.30.254 build 8554 — Catalogue étudiant et révisions
-const BUILD='8554';
-const CACHE='ifsi-abc-v8-30-254-local-revisions';
-const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8554-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
+// V8.30.255 build 8555 — Catalogue étudiant et révisions
+const BUILD='8555';
+const CACHE='ifsi-abc-v8-30-255-local-revisions';
+const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8555-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
 let extraPromise=null,calculsResourcesPromise=null;
 const LEGACY_EXTRA_NAMES=[...Array.from({length:7},(_,i)=>'./qextra-'+String(i+1).padStart(2,'0')+'.txt'),'./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-46.txt','./qextra-50.txt','./qextra-51.txt','./qextra-53.txt','./qextra-54.txt','./qextra-55.txt','./qextra-60.txt'];
 const OVERRIDE_EXTRA_NAMES=['./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-52.txt','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./qextra-61.txt','./qextra-62.txt','./qextra-63.txt','./qextra-64.txt'];
@@ -1700,6 +1700,1526 @@ const correctedSummaries = {
  "v820_digest1_024": "Le rectum mesure environ 15 à 18 cm et sert de réservoir entre le côlon sigmoïde et le canal anal."
 };
 const editorialReview = {
+ "diagnostic_virologie_002": {
+  "question": "Quels éléments peuvent être mis en évidence par un diagnostic virologique direct ?",
+  "choices": [
+   "Le virus lui-même.",
+   "Les anticorps spécifiques produits par le patient.",
+   "Les antigènes viraux.",
+   "Le génome viral.",
+   "La réponse cellulaire dirigée contre le virus."
+  ],
+  "rationales": [
+   "La mise en évidence de l’agent lui-même relève du diagnostic direct.",
+   "Ces anticorps sont des témoins de la réponse humorale de l’hôte.",
+   "Les antigènes recherchés sont des constituants du virus.",
+   "Le matériel génétique appartient à l’agent infectieux.",
+   "La réaction des cellules immunitaires du patient est un indice indirect."
+  ],
+  "explanation": "La mise en évidence de l’agent lui-même relève du diagnostic direct. Les antigènes recherchés sont des constituants du virus. Le matériel génétique appartient à l’agent infectieux.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 4, 18"
+ },
+ "diagnostic_virologie_003": {
+  "question": "Quels marqueurs de la réponse de l’hôte relèvent du diagnostic virologique indirect ?",
+  "choices": [
+   "Le virus lui-même.",
+   "Les anticorps spécifiques produits par le patient.",
+   "Les antigènes viraux.",
+   "La réponse cellulaire dirigée contre le virus.",
+   "Le génome viral."
+  ],
+  "rationales": [
+   "La mise en évidence de l’agent lui-même relève du diagnostic direct.",
+   "Ces anticorps sont des témoins de la réponse humorale de l’hôte.",
+   "Les antigènes recherchés sont des constituants du virus.",
+   "La réaction des cellules immunitaires du patient est un indice indirect.",
+   "Le matériel génétique appartient à l’agent infectieux."
+  ],
+  "explanation": "Ces anticorps sont des témoins de la réponse humorale de l’hôte. La réaction des cellules immunitaires du patient est un indice indirect.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 4, 18"
+ },
+ "diagnostic_virologie_004": {
+  "question": "Comment distinguer les diagnostics direct et indirect d’une infection virale ?",
+  "choices": [
+   "La recherche d’un constituant viral relève du diagnostic direct.",
+   "Le sérodiagnostic explore la réponse humorale.",
+   "La détection d’un antigène est indirecte lorsque le virus entier reste invisible.",
+   "Les deux démarches peuvent se compléter.",
+   "La recherche des anticorps est directe puisque les anticorps sont mesurables."
+  ],
+  "rationales": [
+   "Un antigène ou une séquence du génome appartient au virus.",
+   "La sérologie recherche des anticorps spécifiques produits par l’hôte.",
+   "Un antigène viral suffit à classer la recherche dans le diagnostic direct.",
+   "L’une renseigne sur l’agent, l’autre sur la réponse de l’organisme.",
+   "Le classement dépend de l’origine de la cible, ici la réponse de l’hôte."
+  ],
+  "explanation": "Un antigène ou une séquence du génome appartient au virus. La sérologie recherche des anticorps spécifiques produits par l’hôte. L’une renseigne sur l’agent, l’autre sur la réponse de l’organisme.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 3, 4, 18"
+ },
+ "diagnostic_virologie_005": {
+  "question": "Quel terme emprunté à une autre discipline risque d’être confondu avec la notion plus large de diagnostic direct en virologie ?",
+  "choices": [
+   "La mise en évidence du génome viral.",
+   "La mise en évidence d’antigènes viraux.",
+   "L’examen direct utilisé en bactériologie ou en parasitologie.",
+   "La détection du virus entier.",
+   "Les anticorps spécifiques produits par le patient."
+  ],
+  "rationales": [
+   "La recherche du matériel génétique est une composante du diagnostic direct virologique.",
+   "Les antigènes sont des cibles directes même en l’absence de visualisation du virus.",
+   "Le diagnostic direct en virologie inclut des recherches d’antigènes ou de génome au-delà de cet examen.",
+   "La présence du virus lui-même est une preuve directe recherchée en virologie.",
+   "Ces anticorps sont des témoins de la réponse humorale de l’hôte."
+  ],
+  "explanation": "Le diagnostic direct en virologie inclut des recherches d’antigènes ou de génome au-delà de cet examen.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 4, 18"
+ },
+ "diagnostic_virologie_006": {
+  "question": "Parmi ces objectifs, lesquels relèvent des tests virologiques visant à étudier les infections et leur évolution, hors bilan vaccinal ?",
+  "choices": [
+   "La mesure de la sensibilité d’une bactérie à un antibiotique.",
+   "Le suivi d’une infection chronique.",
+   "L’évaluation de l’efficacité d’un traitement antiviral.",
+   "L’investigation d’une épidémie.",
+   "La détermination du statut vaccinal par les anticorps protecteurs."
+  ],
+  "rationales": [
+   "Cette question vise une bactérie et sort du champ du diagnostic virologique.",
+   "L’évolution dans le temps peut être appréciée notamment par la charge virale.",
+   "Des mesures successives permettent d’apprécier la réponse au traitement.",
+   "Les tests virologiques contribuent à identifier la cause d’un ensemble de cas.",
+   "L’évaluation des anticorps relève du sérodiagnostic et non de la quantification virale."
+  ],
+  "explanation": "L’évolution dans le temps peut être appréciée notamment par la charge virale. Des mesures successives permettent d’apprécier la réponse au traitement. Les tests virologiques contribuent à identifier la cause d’un ensemble de cas.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 2, 13, 18, 21"
+ },
+ "diagnostic_virologie_034": {
+  "question": "À quelles fins utilise-t-on la quantification du génome viral par PCR en suivi clinique ?",
+  "choices": [
+   "Le suivi d’une infection chronique.",
+   "L’évaluation de l’efficacité d’un traitement antiviral.",
+   "La mesure de la charge virale.",
+   "La mesure de l’avidité des anticorps.",
+   "La détermination du statut vaccinal par les anticorps protecteurs."
+  ],
+  "rationales": [
+   "L’évolution dans le temps peut être appréciée notamment par la charge virale.",
+   "Des mesures successives permettent d’apprécier la réponse au traitement.",
+   "La quantification fournit une valeur de suivi et non un simple résultat de présence.",
+   "L’avidité renseigne sur la force de liaison des anticorps et non sur la quantité de génome viral.",
+   "L’évaluation des anticorps relève du sérodiagnostic et non de la quantification virale."
+  ],
+  "explanation": "L’évolution dans le temps peut être appréciée notamment par la charge virale. Des mesures successives permettent d’apprécier la réponse au traitement. La quantification fournit une valeur de suivi et non un simple résultat de présence.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 13, 21, 28"
+ },
+ "diagnostic_virologie_042": {
+  "question": "Selon le virus étudié, que peut indiquer la présence d’anticorps spécifiques ?",
+  "choices": [
+   "Une réponse à la vaccination contre l’hépatite B.",
+   "Une protection acquise contre toute réinfection par le cytomégalovirus.",
+   "Une infection ancienne par le virus de la rougeole.",
+   "Un portage viral pour certaines infections, comme l’infection par le VIH.",
+   "Une date précise d’infection déduite des seules immunoglobulines M (IgM)."
+  ],
+  "rationales": [
+   "Des anticorps protecteurs peuvent témoigner de la vaccination contre l’hépatite B.",
+   "Une réinfection ou une réactivation reste possible malgré les anticorps.",
+   "La sérologie peut témoigner d’une immunisation acquise lors de cette infection.",
+   "La signification des anticorps dépend du virus et peut inclure une infection persistante.",
+   "La présence d’IgM peut se prolonger ou accompagner une réactivation."
+  ],
+  "explanation": "Des anticorps protecteurs peuvent témoigner de la vaccination contre l’hépatite B. La sérologie peut témoigner d’une immunisation acquise lors de cette infection. La signification des anticorps dépend du virus et peut inclure une infection persistante.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 21, 26"
+ },
+ "diagnostic_virologie_044": {
+  "question": "Pour évaluer le statut immunitaire vis-à-vis d’un virus à partir des anticorps, quelle démarche et quel marqueur sont recherchés ?",
+  "choices": [
+   "La quantification du génome viral.",
+   "Le sérodiagnostic.",
+   "La recherche des immunoglobulines G (IgG) spécifiques.",
+   "La détection d’antigènes du virus.",
+   "La présence isolée d’immunoglobulines M (IgM) comme preuve de protection."
+  ],
+  "rationales": [
+   "La charge virale renseigne sur l’infection et son évolution.",
+   "Cette démarche explore la réponse humorale spécifique du patient.",
+   "Les IgG servent de repère pour l’évaluation du statut immunitaire.",
+   "Un antigène viral témoigne de la cible virale recherchée et non du statut en anticorps.",
+   "Les IgM peuvent persister ou réapparaître sans démontrer une protection."
+  ],
+  "explanation": "Cette démarche explore la réponse humorale spécifique du patient. Les IgG servent de repère pour l’évaluation du statut immunitaire.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 4, 13, 18, 22, 26"
+ },
+ "diagnostic_virologie_045": {
+  "question": "Quelles données sérologiques peuvent contribuer au diagnostic de primo-infection virale, une fois interprétées ensemble ?",
+  "choices": [
+   "Une séroconversion documentée.",
+   "Une avidité forte comme argument en faveur d’un tout premier contact récent.",
+   "La recherche d’immunoglobulines M (IgM) spécifiques.",
+   "L’étude de l’avidité des immunoglobulines G (IgG).",
+   "Une date précise d’infection déduite des seules immunoglobulines M (IgM)."
+  ],
+  "rationales": [
+   "Le passage d’une sérologie négative à une sérologie positive aide à reconnaître une première infection.",
+   "La forte avidité oriente plutôt vers un contact ancien ou une réponse secondaire.",
+   "Les IgM apportent un argument à interpréter avec les autres marqueurs.",
+   "La maturation de la liaison des IgG aide à apprécier l’ancienneté de l’infection.",
+   "La présence d’IgM peut se prolonger ou accompagner une réactivation."
+  ],
+  "explanation": "Le passage d’une sérologie négative à une sérologie positive aide à reconnaître une première infection. Les IgM apportent un argument à interpréter avec les autres marqueurs. La maturation de la liaison des IgG aide à apprécier l’ancienneté de l’infection.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 22, 26, 30"
+ },
+ "diagnostic_virologie_046": {
+  "question": "Quelles situations expliquent qu’une recherche positive d’immunoglobulines M (IgM) spécifiques ne prouve pas une primo-infection récente ?",
+  "choices": [
+   "Une positivité des IgM permet de dater précisément une primo-infection.",
+   "Une réactivation peut s’accompagner d’IgM.",
+   "Des IgM peuvent persister après l’épisode initial.",
+   "Une réaction croisée peut expliquer un signal positif.",
+   "Les IgM permettent directement de calculer la charge virale."
+  ],
+  "rationales": [
+   "La persistance et les réactions croisées limitent cette interprétation.",
+   "La présence d’IgM ne distingue donc pas à elle seule une première infection d’une réactivation.",
+   "Leur disparition peut être suffisamment tardive pour compliquer la datation.",
+   "Un signal sérologique peut provenir d’une réaction avec un antigène apparenté.",
+   "La charge virale correspond à une quantification du génome et non des anticorps."
+  ],
+  "explanation": "La présence d’IgM ne distingue donc pas à elle seule une première infection d’une réactivation. Leur disparition peut être suffisamment tardive pour compliquer la datation. Un signal sérologique peut provenir d’une réaction avec un antigène apparenté.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 13, 26"
+ },
+ "diagnostic_virologie_048": {
+  "question": "Quelles propriétés décrivent l’avidité des immunoglobulines G (IgG) ?",
+  "choices": [
+   "Elle traduit la force de liaison entre antigène et anticorps.",
+   "Elle évolue avec l’ancienneté de l’infection.",
+   "Son interprétation dépend du patient, du virus et de la technique.",
+   "Elle correspond à la concentration sanguine des IgG.",
+   "Elle se déduit de la présence ou de l’absence d’IgM."
+  ],
+  "rationales": [
+   "Une liaison forte correspond à une avidité élevée.",
+   "La maturation progressive des anticorps entraîne une augmentation de l’avidité.",
+   "Ces facteurs influencent l’indice obtenu pour une même ancienneté supposée.",
+   "La quantité d’anticorps et leur force de liaison sont deux propriétés distinctes.",
+   "L’avidité caractérise les IgG et demande une appréciation distincte des IgM."
+  ],
+  "explanation": "Une liaison forte correspond à une avidité élevée. La maturation progressive des anticorps entraîne une augmentation de l’avidité. Ces facteurs influencent l’indice obtenu pour une même ancienneté supposée.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 22, 28, 30"
+ },
+ "diagnostic_virologie_049": {
+  "question": "Comment interpréter l’avidité des immunoglobulines G (IgG) pour apprécier l’ancienneté d’une infection ?",
+  "choices": [
+   "Une avidité faible est compatible avec un début d’infection.",
+   "Une forte avidité peut être observée après une infection ancienne.",
+   "Un indice donné correspond au même nombre de jours pour tous les virus.",
+   "Une réinfection peut s’accompagner d’une avidité élevée.",
+   "Elle se déduit de la présence ou de l’absence d’IgM."
+  ],
+  "rationales": [
+   "Au début de la réponse, les liaisons antigène-anticorps sont encore faibles.",
+   "La maturation de la réponse favorise une liaison plus forte avec le temps.",
+   "Le virus et la méthode utilisée influencent l’interprétation du résultat.",
+   "Une réponse secondaire peut mobiliser des anticorps dont la liaison est déjà forte.",
+   "L’avidité caractérise les IgG et demande une appréciation distincte des IgM."
+  ],
+  "explanation": "Au début de la réponse, les liaisons antigène-anticorps sont encore faibles. La maturation de la réponse favorise une liaison plus forte avec le temps. Une réponse secondaire peut mobiliser des anticorps dont la liaison est déjà forte.",
+  "reviewSource": "B1 · C. Vauloup-Fellous · Bases du diagnostic en virologie · p. 26, 28, 30"
+ },
+ "diagnostic_bacteriologie_b1_051": {
+  "question": "Lorsqu’une infection bactérienne est suspectée, à quelle question répond en premier lieu le diagnostic étiologique ?",
+  "choices": [
+   "Quelle est la sévérité clinique actuelle ?",
+   "Quel agent est responsable de l’infection ?",
+   "Quel est le délai de réception du compte rendu ?",
+   "Quel est le risque de complications à distance ?",
+   "Quel est le retentissement de l’infection sur l’autonomie ?"
+  ],
+  "rationales": [
+   "Cette question relève de l’évaluation de la gravité chez le patient.",
+   "L’étiologie correspond à la cause de l’infection, ici la bactérie responsable.",
+   "Le délai concerne la disponibilité du résultat et ne désigne pas la cause.",
+   "Cette question porte sur l’évolution prévisible de la maladie.",
+   "Le retentissement fonctionnel décrit les conséquences de la maladie."
+  ],
+  "explanation": "L’étiologie correspond à la cause de l’infection, ici la bactérie responsable.",
+  "reviewSource": "B1 · R. Bonnin · Bases du diagnostic en bactériologie · p. 3, 44"
+ },
+ "parasites_champignons_004": {
+  "question": "Quelle relation définit la symbiose au sens de la classification des modes de vie en parasitologie ?",
+  "choices": [
+   "Une relation nutritive avec un hôte qui en subit les conséquences.",
+   "Une association bénéfique pour les deux êtres vivants.",
+   "Une nutrition aux dépens de matières organiques en décomposition.",
+   "Une nutrition sur un être vivant sans trouble pour cet hôte.",
+   "Une vie autonome qui permet de subvenir à ses propres besoins."
+  ],
+  "rationales": [
+   "Le préjudice pour l’hôte caractérise le parasitisme.",
+   "La symbiose se caractérise ici par un bénéfice réciproque.",
+   "L’utilisation de matière en décomposition caractérise le saprophytisme.",
+   "Le commensalisme décrit cette absence de dommage sans exiger de bénéfice réciproque.",
+   "Cette autonomie correspond à la définition de la vie libre."
+  ],
+  "explanation": "La symbiose se caractérise ici par un bénéfice réciproque.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 2, 3"
+ },
+ "parasites_champignons_007": {
+  "question": "Quelles caractéristiques permettent de définir les helminthes ?",
+  "choices": [
+   "Ce sont des vers.",
+   "Ils sont pluricellulaires et possèdent des tissus différenciés.",
+   "Ils peuvent passer par des formes embryonnaires, larvaires et adultes.",
+   "Ils sont classés parmi les protozoaires mobiles.",
+   "Ils appartiennent au règne des champignons microscopiques."
+  ],
+  "rationales": [
+   "Le terme helminthe désigne les vers dans la classification parasitologique.",
+   "La présence de plusieurs cellules organisées en tissus caractérise ces métazoaires.",
+   "Ces formes correspondent aux stades du développement des helminthes.",
+   "Les protozoaires sont unicellulaires alors que les vers sont pluricellulaires.",
+   "Les micromycètes constituent un autre groupe que les helminthes."
+  ],
+  "explanation": "Le terme helminthe désigne les vers dans la classification parasitologique. La présence de plusieurs cellules organisées en tissus caractérise ces métazoaires. Ces formes correspondent aux stades du développement des helminthes.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 4, 5, 6"
+ },
+ "parasites_champignons_008": {
+  "question": "Quels groupes sont placés au même niveau de classification que les helminthes dans la présentation en quatre grands groupes de parasitologie médicale ?",
+  "choices": [
+   "Les protozoaires.",
+   "Les arthropodes.",
+   "Les micromycètes.",
+   "Les ciliés au même niveau que les protozoaires.",
+   "Les acariens au même niveau que les arthropodes."
+  ],
+  "rationales": [
+   "Ces organismes unicellulaires forment un groupe distinct des métazoaires.",
+   "Ce groupe comprend notamment des insectes et des arachnides.",
+   "Cette catégorie rassemble les champignons microscopiques.",
+   "Les cils correspondent à un mode de déplacement chez certains protozoaires.",
+   "Les acariens appartiennent aux arthropodes, comme l’illustre le sarcopte."
+  ],
+  "explanation": "Ces organismes unicellulaires forment un groupe distinct des métazoaires. Ce groupe comprend notamment des insectes et des arachnides. Cette catégorie rassemble les champignons microscopiques.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 4, 5, 6, 25"
+ },
+ "parasites_champignons_009": {
+  "question": "Quelle manifestation illustre une action spoliatrice du parasite sur l’hôte ?",
+  "choices": [
+   "Une obstruction des voies lymphatiques.",
+   "Une toux lors du passage pulmonaire d’Ascaris.",
+   "Des spasmes intestinaux.",
+   "Une perte sanguine associée au paludisme.",
+   "Un choc anaphylactique."
+  ],
+  "rationales": [
+   "L’occlusion de vaisseaux lymphatiques est l’exemple mécanique de la filariose.",
+   "Le passage du ver irrite les voies respiratoires et peut provoquer une toux.",
+   "L’agression de la paroi intestinale peut provoquer des contractions spasmodiques.",
+   "Cet exemple illustre la perte subie par l’hôte dans le mécanisme de spoliation.",
+   "Le cours cite la fissuration d’un kyste hydatique comme circonstance de cette réaction grave."
+  ],
+  "explanation": "Cet exemple illustre la perte subie par l’hôte dans le mécanisme de spoliation.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 7, 8"
+ },
+ "parasites_champignons_011": {
+  "question": "Quel mécanisme et quelle conséquence sont associés à la filariose dans l’exemple d’atteinte lymphatique ?",
+  "choices": [
+   "Une action mécanique.",
+   "Une obstruction des voies lymphatiques.",
+   "Une perte sanguine associée au paludisme.",
+   "Une toux lors du passage pulmonaire d’Ascaris.",
+   "Un choc anaphylactique."
+  ],
+  "rationales": [
+   "L’obstacle physique à la circulation lymphatique caractérise ce mécanisme.",
+   "L’occlusion de vaisseaux lymphatiques est l’exemple mécanique de la filariose.",
+   "Cet exemple illustre la perte subie par l’hôte dans le mécanisme de spoliation.",
+   "Le passage du ver irrite les voies respiratoires et peut provoquer une toux.",
+   "Le cours cite la fissuration d’un kyste hydatique comme circonstance de cette réaction grave."
+  ],
+  "explanation": "L’obstacle physique à la circulation lymphatique caractérise ce mécanisme. L’occlusion de vaisseaux lymphatiques est l’exemple mécanique de la filariose.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 7, 8"
+ },
+ "parasites_champignons_012": {
+  "question": "Quelles manifestations peuvent résulter d’une action irritative des parasites sur les tissus ?",
+  "choices": [
+   "Une toux lors du passage pulmonaire d’Ascaris.",
+   "Une obstruction des voies lymphatiques.",
+   "Des spasmes intestinaux.",
+   "Une diarrhée liée à l’irritation intestinale.",
+   "Une perte sanguine associée au paludisme."
+  ],
+  "rationales": [
+   "Le passage du ver irrite les voies respiratoires et peut provoquer une toux.",
+   "L’occlusion de vaisseaux lymphatiques est l’exemple mécanique de la filariose.",
+   "L’agression de la paroi intestinale peut provoquer des contractions spasmodiques.",
+   "L’irritation digestive peut se manifester par des diarrhées.",
+   "Cet exemple illustre la perte subie par l’hôte dans le mécanisme de spoliation."
+  ],
+  "explanation": "Le passage du ver irrite les voies respiratoires et peut provoquer une toux. L’agression de la paroi intestinale peut provoquer des contractions spasmodiques. L’irritation digestive peut se manifester par des diarrhées.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 7, 8"
+ },
+ "parasites_champignons_013": {
+  "question": "Quelle complication aiguë et quelle catégorie d’action parasitaire sont associées à la fissuration d’un kyste hydatique dans la classification du cours ?",
+  "choices": [
+   "Un choc anaphylactique.",
+   "Une obstruction des voies lymphatiques.",
+   "Une action classée dans les effets toxiques du parasite.",
+   "Une perte sanguine associée au paludisme.",
+   "Une toux lors du passage pulmonaire d’Ascaris."
+  ],
+  "rationales": [
+   "Le cours cite la fissuration d’un kyste hydatique comme circonstance de cette réaction grave.",
+   "L’occlusion de vaisseaux lymphatiques est l’exemple mécanique de la filariose.",
+   "Le cours range la réaction à la fissuration du kyste dans cette rubrique de pathogénicité.",
+   "Cet exemple illustre la perte subie par l’hôte dans le mécanisme de spoliation.",
+   "Le passage du ver irrite les voies respiratoires et peut provoquer une toux."
+  ],
+  "explanation": "Le cours cite la fissuration d’un kyste hydatique comme circonstance de cette réaction grave. Le cours range la réaction à la fissuration du kyste dans cette rubrique de pathogénicité.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 7, 8"
+ },
+ "parasites_champignons_030": {
+  "question": "Quels organismes font partie des protozoaires ?",
+  "choices": [
+   "Plasmodium.",
+   "Entamoeba histolytica.",
+   "Sarcoptes scabiei.",
+   "L’agent de la giardiase.",
+   "Schistosoma haematobium."
+  ],
+  "rationales": [
+   "Ce genre est donné comme exemple de protozoaire responsable du paludisme.",
+   "L’agent de l’amibiase dysentérique est présenté parmi les protozoaires.",
+   "Le sarcopte est un acarien, donc un arthropode.",
+   "La giardiase fait partie des exemples de maladies dues aux protozoaires.",
+   "Ce schistosome est un helminthe pluricellulaire."
+  ],
+  "explanation": "Ce genre est donné comme exemple de protozoaire responsable du paludisme. L’agent de l’amibiase dysentérique est présenté parmi les protozoaires. La giardiase fait partie des exemples de maladies dues aux protozoaires.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 4, 15, 16, 17"
+ },
+ "parasites_champignons_036": {
+  "question": "Quelles propriétés biologiques définissent les champignons ?",
+  "choices": [
+   "Les champignons appartiennent au règne des Fungi.",
+   "Leurs cellules sont eucaryotes et dépourvues de chlorophylle.",
+   "Ils se nourrissent par absorption transmembranaire.",
+   "Ils appartiennent aux végétaux chlorophylliens.",
+   "Ils sont classés comme des métazoaires à tissus différenciés."
+  ],
+  "rationales": [
+   "Ce règne est distinct du règne animal et de celui des plantes.",
+   "La classification cellulaire et l’absence de chlorophylle distinguent les champignons des végétaux chlorophylliens.",
+   "Les substances nutritives passent à travers la membrane.",
+   "Les champignons sont dépourvus de chlorophylle et forment un règne distinct.",
+   "Les métazoaires concernés dans cette classification sont notamment les vers et les arthropodes."
+  ],
+  "explanation": "Ce règne est distinct du règne animal et de celui des plantes. La classification cellulaire et l’absence de chlorophylle distinguent les champignons des végétaux chlorophylliens. Les substances nutritives passent à travers la membrane.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 4, 30"
+ },
+ "parasites_champignons_038": {
+  "question": "Quels groupes distingue-t-on selon la morphologie des champignons ?",
+  "choices": [
+   "Les champignons filamenteux.",
+   "Les champignons opportunistes.",
+   "Les champignons levuriformes.",
+   "Les champignons dimorphiques.",
+   "Les champignons kératinophiles."
+  ],
+  "rationales": [
+   "Les filaments constituent le mycélium caractéristique de cette forme.",
+   "Le comportement opportuniste décrit une relation avec les défenses de l’hôte.",
+   "Les levures constituent le groupe morphologique des formes unicellulaires.",
+   "La possibilité de présenter deux aspects définit ce groupe.",
+   "L’affinité pour la kératine caractérise notamment les dermatophytes et ne définit pas un groupe morphologique autonome."
+  ],
+  "explanation": "Les filaments constituent le mycélium caractéristique de cette forme. Les levures constituent le groupe morphologique des formes unicellulaires. La possibilité de présenter deux aspects définit ce groupe.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 31, 32, 33, 34, 35, 36"
+ },
+ "parasites_champignons_041": {
+  "question": "Quelles caractéristiques décrivent les moisissures environnementales d’intérêt médical ?",
+  "choices": [
+   "Une prédilection pour la kératine des phanères comme trait distinctif.",
+   "Une vie souvent saprophyte dans le milieu extérieur.",
+   "Un comportement opportuniste possible.",
+   "Un risque d’infection invasive en cas de défenses immunitaires affaiblies.",
+   "Une organisation unicellulaire avec bourgeonnement typique."
+  ],
+  "rationales": [
+   "L’affinité pour la kératine caractérise ici les dermatophytes.",
+   "Les moisissures utilisent notamment des substrats en décomposition.",
+   "L’altération des défenses de l’hôte peut favoriser leur pouvoir pathogène.",
+   "L’immunodépression favorise les formes invasives liées à certaines moisissures.",
+   "Cette morphologie est celle des levures, à distinguer du mycélium des moisissures."
+  ],
+  "explanation": "Les moisissures utilisent notamment des substrats en décomposition. L’altération des défenses de l’hôte peut favoriser leur pouvoir pathogène. L’immunodépression favorise les formes invasives liées à certaines moisissures.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 32, 33, 34, 35"
+ },
+ "parasites_champignons_043": {
+  "question": "Quelles levures sont citées parmi les champignons d’intérêt médical ?",
+  "choices": [
+   "Candida.",
+   "Malassezia.",
+   "Cryptococcus.",
+   "Aspergillus fumigatus.",
+   "Les dermatophytes."
+  ],
+  "rationales": [
+   "Ce genre fait partie des levures d’intérêt médical et peut être commensal des muqueuses.",
+   "Cette levure peut faire partie de la flore commensale cutanée.",
+   "Le cours décrit cette levure en soulignant l’épaisseur de sa capsule.",
+   "Aspergillus est l’exemple de moisissure filamenteuse présenté.",
+   "Ces champignons kératinophiles font partie des champignons filamenteux."
+  ],
+  "explanation": "Ce genre fait partie des levures d’intérêt médical et peut être commensal des muqueuses. Cette levure peut faire partie de la flore commensale cutanée. Le cours décrit cette levure en soulignant l’épaisseur de sa capsule.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 32, 33, 34, 35, 37"
+ },
+ "parasites_champignons_048": {
+  "question": "Quelles associations entre champignon et caractéristique sont exactes ?",
+  "choices": [
+   "Dermatophytes et atteintes de la peau ou des phanères.",
+   "Malassezia et commensalisme cutané.",
+   "Candida et commensalisme des muqueuses digestives ou vaginales.",
+   "Dermatophytes et commensalisme digestif typique.",
+   "Aspergillus et levure encapsulée."
+  ],
+  "rationales": [
+   "Leur affinité pour la kératine explique ces localisations.",
+   "La peau est le site de commensalisme donné pour Malassezia.",
+   "Ces muqueuses sont les exemples de localisation commensale de Candida.",
+   "La kératine de la peau et des phanères est la cible caractéristique des dermatophytes.",
+   "Aspergillus est une moisissure, tandis que la levure encapsulée illustrée est Cryptococcus."
+  ],
+  "explanation": "Leur affinité pour la kératine explique ces localisations. La peau est le site de commensalisme donné pour Malassezia. Ces muqueuses sont les exemples de localisation commensale de Candida.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 33, 34, 35, 37"
+ },
+ "parasites_champignons_050": {
+  "question": "Quelles descriptions correspondent aux manifestations superficielles illustrées en mycologie médicale ?",
+  "choices": [
+   "Intertrigo inguinal et lésion rouge du pli.",
+   "Leuconychie et tache blanchâtre sur l’ongle.",
+   "Muguet buccal et enduit blanchâtre crémeux.",
+   "Teigne du cuir chevelu et blanchiment de l’ongle.",
+   "Leuconychie et desquamation d’une plaque alopécique."
+  ],
+  "rationales": [
+   "L’érythème siège dans le pli inguinal pour l’exemple présenté.",
+   "La localisation unguéale de la tache blanche correspond à la leuconychie.",
+   "Cet enduit caractérise la présentation buccale illustrée.",
+   "La teigne illustrée donne des plaques alopéciantes avec desquamation au niveau du cuir chevelu.",
+   "Cette description correspond à la teigne du cuir chevelu et non à une atteinte unguéale."
+  ],
+  "explanation": "L’érythème siège dans le pli inguinal pour l’exemple présenté. La localisation unguéale de la tache blanche correspond à la leuconychie. Cet enduit caractérise la présentation buccale illustrée.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 38, 39, 40, 41"
+ },
+ "parasites_champignons_031": {
+  "question": "Quelles manifestations et quel contexte collectif peuvent caractériser la giardiase ?",
+  "choices": [
+   "Une occlusion lymphatique caractéristique.",
+   "Une diarrhée.",
+   "Une malabsorption.",
+   "Des cas groupés en épidémie.",
+   "Une toux liée au passage pulmonaire de vers."
+  ],
+  "rationales": [
+   "Cet obstacle est illustré par la filariose.",
+   "La giardiase peut se manifester par des selles diarrhéiques.",
+   "L’atteinte digestive peut compromettre l’absorption des nutriments.",
+   "Des épisodes épidémiques sont rapportés pour cette parasitose.",
+   "Le passage pulmonaire est illustré par Ascaris, tandis que la giardiase est liée à un protozoaire."
+  ],
+  "explanation": "La giardiase peut se manifester par des selles diarrhéiques. L’atteinte digestive peut compromettre l’absorption des nutriments. Des épisodes épidémiques sont rapportés pour cette parasitose.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 7, 8, 17"
+ },
+ "parasites_champignons_032": {
+  "question": "Quelles caractéristiques de la gale expliquent le risque de transmission en collectivité ?",
+  "choices": [
+   "Le parasite responsable est un acarien.",
+   "La transmission se fait surtout par contact cutané direct.",
+   "Une transmission par le linge ou la literie est possible.",
+   "La literie constitue la voie prédominante de transmission.",
+   "Le parasite appartient aux insectes comme le pou."
+  ],
+  "rationales": [
+   "Le sarcopte appartient aux acariens et vit au contact de la peau.",
+   "Le contact entre les peaux est le mode principal de passage d’un hôte à un autre.",
+   "Le passage via des objets textiles est plus rare que le contact direct.",
+   "La hiérarchie des voies est inversée, le contact cutané prédomine.",
+   "La pédiculose implique un insecte alors que la gale est due à un acarien."
+  ],
+  "explanation": "Le sarcopte appartient aux acariens et vit au contact de la peau. Le contact entre les peaux est le mode principal de passage d’un hôte à un autre. Le passage via des objets textiles est plus rare que le contact direct.",
+  "reviewSource": "B1 · S. Suyyagh-Albouz · Introduction à la parasitologie et à la mycologie médicales · p. 4, 25, 26"
+ },
+ "physiopath_infections_001": {
+  "question": "Quelles affirmations décrivent les maladies infectieuses et leur importance dans la population ?",
+  "choices": [
+   "Le tétanos est l’exemple retenu de maladie éradiquée.",
+   "Les maladies infectieuses sont dues à des agents pathogènes.",
+   "Le groupe inclut les affections à prions.",
+   "Leur poids dans la mortalité reste important dans les pays à faible revenu.",
+   "La plupart de ces maladies ont été éradiquées au vingtième siècle."
+  ],
+  "rationales": [
+   "Le tétanos illustre le contrôle d’une maladie, la variole son éradication.",
+   "L’origine infectieuse repose sur la présence d’un agent causal.",
+   "Les prions figurent dans la définition générale avec les bactéries, virus, parasites et champignons.",
+   "La part des décès attribuée aux maladies infectieuses y demeure particulièrement élevée en 2019.",
+   "Le recul de leur fréquence ne correspond pas à une éradication de la majorité des maladies."
+  ],
+  "explanation": "L’origine infectieuse repose sur la présence d’un agent causal. Les prions figurent dans la définition générale avec les bactéries, virus, parasites et champignons. La part des décès attribuée aux maladies infectieuses y demeure particulièrement élevée en 2019.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 3, 5"
+ },
+ "physiopath_infections_002": {
+  "question": "Quels facteurs ont contribué au recul des maladies infectieuses au vingtième siècle ?",
+  "choices": [
+   "Les progrès de l’hygiène.",
+   "L’apparition de bactéries multirésistantes.",
+   "Le développement de médicaments anti-infectieux.",
+   "La mise au point de vaccins.",
+   "Une hésitation croissante face à la vaccination."
+  ],
+  "rationales": [
+   "L’amélioration de l’hygiène contribue à prévenir les infections.",
+   "La résistance remet en difficulté les traitements et participe aux défis actuels.",
+   "L’amélioration des traitements s’ajoute à celle des mesures préventives.",
+   "La protection vaccinale a contribué à la diminution des maladies infectieuses.",
+   "L’hésitation vaccinale est évoquée comme facteur de réémergence."
+  ],
+  "explanation": "L’amélioration de l’hygiène contribue à prévenir les infections. L’amélioration des traitements s’ajoute à celle des mesures préventives. La protection vaccinale a contribué à la diminution des maladies infectieuses.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 3, 5"
+ },
+ "physiopath_infections_003": {
+  "question": "Quelle part des décès était attribuée aux maladies infectieuses en 2019 selon les groupes de revenus des pays comparés ?",
+  "choices": [
+   "Environ la moitié des décès dans les pays à faible revenu.",
+   "Moins de 6 % des décès dans les pays à revenu élevé.",
+   "Environ la moitié des décès dans les pays à revenu élevé.",
+   "Moins de 6 % des décès dans les pays à faible revenu.",
+   "Une mortalité de 50 % parmi les personnes infectées dans les pays à faible revenu."
+  ],
+  "rationales": [
+   "La proportion rapportée pour ces pays en 2019 est de 50 %.",
+   "La proportion rapportée dans ces pays se situe sous le seuil de 6 %.",
+   "La proportion de 50 % est rapportée dans les pays à faible revenu.",
+   "Ce chiffre concerne le groupe des pays à revenu élevé.",
+   "Le dénominateur est l’ensemble des décès et non le nombre de malades infectés."
+  ],
+  "explanation": "La proportion rapportée pour ces pays en 2019 est de 50 %. La proportion rapportée dans ces pays se situe sous le seuil de 6 %.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 3"
+ },
+ "physiopath_infections_005": {
+  "question": "Quelles évolutions illustrent les difficultés actuelles du contrôle des maladies infectieuses ?",
+  "choices": [
+   "La réémergence de la rougeole ou de la syphilis.",
+   "L’émergence de nouveaux virus respiratoires.",
+   "L’apparition de bactéries multirésistantes.",
+   "Le tétanos est l’exemple retenu de maladie éradiquée.",
+   "Une disparition de la tuberculose parmi les maladies préoccupantes."
+  ],
+  "rationales": [
+   "Des maladies anciennes peuvent redevenir préoccupantes après une période de recul.",
+   "Le cours cite le SARS-CoV-2 comme exemple de cette évolution.",
+   "La résistance remet en difficulté les traitements et participe aux défis actuels.",
+   "Le tétanos illustre le contrôle d’une maladie, la variole son éradication.",
+   "La tuberculose figure au contraire parmi les exemples de réémergence."
+  ],
+  "explanation": "Des maladies anciennes peuvent redevenir préoccupantes après une période de recul. Le cours cite le SARS-CoV-2 comme exemple de cette évolution. La résistance remet en difficulté les traitements et participe aux défis actuels.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 5"
+ },
+ "physiopath_infections_041": {
+  "question": "Quels éléments forment les trois sommets du triangle épidémiologique ?",
+  "choices": [
+   "Un hôte susceptible.",
+   "Un agent infectieux.",
+   "Un environnement favorable.",
+   "Une porte de sortie.",
+   "Une porte d’entrée."
+  ],
+  "rationales": [
+   "L’hôte est le sommet du triangle dont dépendent les défenses et la vulnérabilité.",
+   "Ce sommet regroupe notamment le pouvoir pathogène et les facteurs de virulence.",
+   "Les conditions du milieu constituent le troisième sommet du modèle.",
+   "Cette étape de la chaîne de transmission ne constitue pas un sommet distinct du triangle.",
+   "Le franchissement d’une porte d’entrée relève du modèle de la chaîne de transmission."
+  ],
+  "explanation": "L’hôte est le sommet du triangle dont dépendent les défenses et la vulnérabilité. Ce sommet regroupe notamment le pouvoir pathogène et les facteurs de virulence. Les conditions du milieu constituent le troisième sommet du modèle.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 20, 36, 37, 39"
+ },
+ "physiopath_infections_042": {
+  "question": "Quelles propriétés se rapportent à l’agent infectieux dans le triangle épidémiologique ?",
+  "choices": [
+   "Le pouvoir pathogène.",
+   "Les facteurs de virulence.",
+   "La capacité d’adaptation du micro-organisme.",
+   "L’état nutritionnel de la personne.",
+   "Le patrimoine génétique du patient."
+  ],
+  "rationales": [
+   "Il caractérise la capacité de l’agent à provoquer une maladie.",
+   "Ces propriétés appartiennent au micro-organisme et interviennent dans sa relation avec l’hôte.",
+   "Cette capacité fait partie des propriétés de l’agent dans le triangle épidémiologique.",
+   "L’état nutritionnel est classé parmi les caractéristiques biologiques de l’hôte.",
+   "Ce facteur de susceptibilité appartient à l’hôte."
+  ],
+  "explanation": "Il caractérise la capacité de l’agent à provoquer une maladie. Ces propriétés appartiennent au micro-organisme et interviennent dans sa relation avec l’hôte. Cette capacité fait partie des propriétés de l’agent dans le triangle épidémiologique.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 37, 39"
+ },
+ "physiopath_infections_043": {
+  "question": "Quels facteurs relèvent de l’environnement dans le triangle épidémiologique ?",
+  "choices": [
+   "Les conditions climatiques.",
+   "La densité de population.",
+   "La précarité socio-économique.",
+   "L’état nutritionnel de la personne.",
+   "Le patrimoine génétique du patient."
+  ],
+  "rationales": [
+   "Le climat est une caractéristique physique du milieu.",
+   "La concentration de personnes fait partie du contexte environnemental.",
+   "Le modèle inclut les conditions socio-économiques parmi les facteurs du milieu.",
+   "L’état nutritionnel est classé parmi les caractéristiques biologiques de l’hôte.",
+   "Ce facteur de susceptibilité appartient à l’hôte."
+  ],
+  "explanation": "Le climat est une caractéristique physique du milieu. La concentration de personnes fait partie du contexte environnemental. Le modèle inclut les conditions socio-économiques parmi les facteurs du milieu.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 38, 39"
+ },
+ "physiopath_infections_048": {
+  "question": "Quels principes expliquent la diversité des issues possibles après une exposition à un micro-organisme ?",
+  "choices": [
+   "Des défenses différentes peuvent se compléter.",
+   "Le micro-organisme provient d’un réservoir.",
+   "La survenue d’une infection dépend des interactions entre l’hôte, l’agent et le milieu.",
+   "Un résultat microbiologique positif impose de conclure à une maladie symptomatique.",
+   "L’absence de symptômes permet d’exclure une infection."
+  ],
+  "rationales": [
+   "L’immunité innée et l’immunité adaptative participent à la réponse selon l’agent.",
+   "La chaîne de transmission relie le réservoir à un hôte susceptible.",
+   "Le triangle épidémiologique associe ces trois composantes.",
+   "Le cours distingue portage, infection asymptomatique et infection symptomatique.",
+   "Une infection asymptomatique est une issue possible de la rencontre."
+  ],
+  "explanation": "L’immunité innée et l’immunité adaptative participent à la réponse selon l’agent. La chaîne de transmission relie le réservoir à un hôte susceptible. Le triangle épidémiologique associe ces trois composantes.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 8, 10, 36, 41"
+ },
+ "physiopath_infections_006": {
+  "question": "Quels facteurs intervenant dès la rencontre entre micro-organisme et hôte influencent l’évolution vers une infection ?",
+  "choices": [
+   "L’intégrité des barrières de l’hôte.",
+   "Le pouvoir pathogène de l’agent.",
+   "Les facteurs de virulence du micro-organisme.",
+   "La qualification finale d’infection asymptomatique.",
+   "La constatation ultérieure d’une maladie symptomatique."
+  ],
+  "rationales": [
+   "La peau et les muqueuses participent à la défense initiale.",
+   "La capacité à provoquer une maladie varie selon le micro-organisme.",
+   "Ces propriétés influencent le résultat de l’interaction avec l’hôte.",
+   "Cette qualification décrit une issue de la rencontre plutôt qu’un facteur initial.",
+   "Les manifestations cliniques caractérisent une évolution déjà survenue."
+  ],
+  "explanation": "La peau et les muqueuses participent à la défense initiale. La capacité à provoquer une maladie varie selon le micro-organisme. Ces propriétés influencent le résultat de l’interaction avec l’hôte.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 7, 8, 11"
+ },
+ "physiopath_infections_011": {
+  "question": "Quelles barrières de l’immunité non spécifique sont classées comme physico-chimiques ?",
+  "choices": [
+   "L’acidité gastrique.",
+   "Les sels biliaires.",
+   "Le drainage par le tapis mucociliaire.",
+   "Les enzymes protéolytiques des sécrétions.",
+   "La flore bactérienne commensale."
+  ],
+  "rationales": [
+   "Le pH acide de l’estomac agit comme barrière chimique.",
+   "Leur action fait partie des mécanismes physico-chimiques de protection.",
+   "Le déplacement du mucus est une défense mécanique.",
+   "Leur activité biochimique participe à la protection des muqueuses.",
+   "Le microbiote constitue une barrière biologique."
+  ],
+  "explanation": "Le pH acide de l’estomac agit comme barrière chimique. Leur action fait partie des mécanismes physico-chimiques de protection. Leur activité biochimique participe à la protection des muqueuses.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 11"
+ },
+ "physiopath_infections_012": {
+  "question": "Quelles fonctions caractérisent la flore bactérienne commensale dans la défense de l’hôte ?",
+  "choices": [
+   "Elle participe à la protection biologique des muqueuses.",
+   "Elle correspond à l’acidité des sécrétions.",
+   "Elle intervient dans les défenses non spécifiques.",
+   "Elle assure le déplacement mécanique du mucus.",
+   "Elle constitue la mémoire des lymphocytes B."
+  ],
+  "rationales": [
+   "La flore commensale s’intègre aux barrières cutanéo-muqueuses.",
+   "L’acidité appartient à la composante physico-chimique des barrières.",
+   "Son rôle de barrière ne nécessite pas une reconnaissance antigénique spécifique.",
+   "Le drainage dépend de l’action du tapis mucociliaire.",
+   "La mémoire spécifique repose sur des cellules de l’immunité adaptative."
+  ],
+  "explanation": "La flore commensale s’intègre aux barrières cutanéo-muqueuses. Son rôle de barrière ne nécessite pas une reconnaissance antigénique spécifique.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 10, 11, 17"
+ },
+ "physiopath_infections_013": {
+  "question": "Quels signes peut-on observer localement au niveau d’un foyer inflammatoire, par opposition aux manifestations générales ?",
+  "choices": [
+   "Une rougeur du site atteint.",
+   "Une tuméfaction liée à un œdème.",
+   "Une chaleur localisée.",
+   "Une hyperthermie générale.",
+   "Une expansion clonale de lymphocytes spécifiques."
+  ],
+  "rationales": [
+   "La dilatation des capillaires contribue à la rougeur locale.",
+   "L’œdème augmente le volume des tissus au niveau du site inflammatoire.",
+   "L’augmentation de chaleur fait partie des manifestations locales de la réaction.",
+   "La fièvre peut accompagner la réaction mais constitue un signe général.",
+   "Ce processus adaptatif se distingue des signes locaux observables du foyer inflammatoire."
+  ],
+  "explanation": "La dilatation des capillaires contribue à la rougeur locale. L’œdème augmente le volume des tissus au niveau du site inflammatoire. L’augmentation de chaleur fait partie des manifestations locales de la réaction.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 12, 16"
+ },
+ "physiopath_infections_015": {
+  "question": "Quelles propositions décrivent le recrutement des leucocytes et la phagocytose pendant la réaction inflammatoire ?",
+  "choices": [
+   "Des granulocytes sont recrutés depuis le sang.",
+   "Les plasmocytes se différencient à partir des monocytes recrutés.",
+   "Des monocytes peuvent devenir des macrophages.",
+   "Des phagocytes peuvent englober des bactéries et des champignons.",
+   "Les lymphocytes T cytotoxiques éliminent leur cible par phagocytose."
+  ],
+  "rationales": [
+   "Les médiateurs inflammatoires favorisent l’arrivée de leucocytes au foyer.",
+   "Les plasmocytes proviennent de la lignée des lymphocytes B.",
+   "Cette transformation participe à la constitution du contingent phagocytaire.",
+   "La phagocytose participe à l’élimination de ces agents.",
+   "Ils détruisent la cellule infectée et les débris sont ensuite phagocytés."
+  ],
+  "explanation": "Les médiateurs inflammatoires favorisent l’arrivée de leucocytes au foyer. Cette transformation participe à la constitution du contingent phagocytaire. La phagocytose participe à l’élimination de ces agents.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 12, 13, 16, 17, 18"
+ },
+ "physiopath_infections_016": {
+  "question": "Comment le système du complément contribue-t-il à la réponse contre un agent infectieux ?",
+  "choices": [
+   "Il constitue un ensemble de cellules mémoire.",
+   "Des protéines du complément peuvent recouvrir l’agent pathogène.",
+   "Il produit les anticorps spécifiques.",
+   "Il peut faciliter la phagocytose.",
+   "Il correspond au récepteur antigénique du lymphocyte T."
+  ],
+  "rationales": [
+   "Le complément est un système de protéines, distinct des lymphocytes mémoire.",
+   "Ce dépôt de protéines facilite sa reconnaissance par les phagocytes.",
+   "La sécrétion d’anticorps revient aux plasmocytes.",
+   "Le revêtement de la cible favorise son ingestion par les cellules phagocytaires.",
+   "Ce récepteur est le TCR, distinct des protéines du complément."
+  ],
+  "explanation": "Ce dépôt de protéines facilite sa reconnaissance par les phagocytes. Le revêtement de la cible favorise son ingestion par les cellules phagocytaires.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 13, 15, 17"
+ },
+ "physiopath_infections_018": {
+  "question": "Quels rôles jouent les cellules tueuses naturelles (NK, Natural Killer) dans la défense immunitaire ?",
+  "choices": [
+   "Les cellules NK peuvent détruire des cellules infectées par des virus.",
+   "Les cellules NK peuvent stimuler la phagocytose des macrophages par un interféron.",
+   "Les cellules NK sont les plasmocytes de l’immunité innée.",
+   "Un signal des macrophages au foyer infectieux peut activer les cellules NK.",
+   "Les cellules NK sécrètent les immunoglobulines de la réponse secondaire."
+  ],
+  "rationales": [
+   "La lyse de cellules infectées fait partie des fonctions cytotoxiques innées.",
+   "Le dialogue entre ces cellules renforce l’activité des macrophages.",
+   "Les plasmocytes dérivent des lymphocytes B de l’immunité adaptative.",
+   "Les macrophages interviennent en amont de la réponse des cellules NK.",
+   "La sécrétion d’immunoglobulines appartient à la lignée B."
+  ],
+  "explanation": "La lyse de cellules infectées fait partie des fonctions cytotoxiques innées. Le dialogue entre ces cellules renforce l’activité des macrophages. Les macrophages interviennent en amont de la réponse des cellules NK.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 14, 16, 17"
+ },
+ "physiopath_infections_020": {
+  "question": "Comment fonctionne le récepteur antigénique des lymphocytes T (TCR) ?",
+  "choices": [
+   "Le récepteur appartient au lymphocyte T.",
+   "Il est sécrété dans le sang par le plasmocyte.",
+   "Il découpe lui-même l’agent infectieux en fragments à présenter.",
+   "Il reconnaît spécifiquement l’antigène présenté par le complexe majeur d’histocompatibilité.",
+   "Il désigne le récepteur porté par le lymphocyte B."
+  ],
+  "rationales": [
+   "Le sigle TCR désigne le récepteur antigénique de la cellule T.",
+   "La protéine sécrétée par le plasmocyte est un anticorps.",
+   "La digestion et la présentation des fragments relèvent de la cellule présentatrice d’antigène.",
+   "La reconnaissance porte sur le fragment antigénique associé à la molécule de présentation.",
+   "Le récepteur antigénique des lymphocytes B est appelé BCR."
+  ],
+  "explanation": "Le sigle TCR désigne le récepteur antigénique de la cellule T. La reconnaissance porte sur le fragment antigénique associé à la molécule de présentation.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 15, 16, 17"
+ },
+ "physiopath_infections_021": {
+  "question": "Quelles conséquences peut avoir l’activation directe d’un lymphocyte T CD8 spécifique ?",
+  "choices": [
+   "La multiplication du clone activé.",
+   "La production de cellules effectrices cytotoxiques.",
+   "La constitution de lymphocytes T CD8 mémoire.",
+   "La différenciation du lymphocyte T CD8 en plasmocyte.",
+   "La sécrétion directe d’anticorps par le lymphocyte T CD8."
+  ],
+  "rationales": [
+   "L’expansion clonale augmente l’effectif des lymphocytes T CD8 spécifiques.",
+   "Les lymphocytes T CD8 activés se différencient en effecteurs capables de détruire les cellules infectées.",
+   "Ces cellules accélèrent la réponse lors d’une nouvelle rencontre avec le même antigène.",
+   "La différenciation en plasmocyte est propre à la lignée B.",
+   "Les anticorps sont sécrétés par des plasmocytes."
+  ],
+  "explanation": "L’expansion clonale augmente l’effectif des lymphocytes T CD8 spécifiques. Les lymphocytes T CD8 activés se différencient en effecteurs capables de détruire les cellules infectées. Ces cellules accélèrent la réponse lors d’une nouvelle rencontre avec le même antigène.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 16, 17, 18"
+ },
+ "physiopath_infections_022": {
+  "question": "Comment une cellule présentatrice d’antigène et un lymphocyte T CD4 coopèrent-ils pour activer un troisième lymphocyte ?",
+  "choices": [
+   "Une cellule présentatrice expose un fragment antigénique.",
+   "Le lymphocyte T CD4 se transforme en lymphocyte B mémoire.",
+   "Le lymphocyte T CD4 fournit des cytokines activatrices.",
+   "Un lymphocyte B ou un lymphocyte T CD8 peut être activé.",
+   "La cellule présentatrice devient un anticorps circulant."
+  ],
+  "rationales": [
+   "Elle présente le fragment associé au complexe majeur d’histocompatibilité.",
+   "Les cellules B mémoire dérivent de la lignée B activée.",
+   "Ces signaux contribuent à l’activation d’autres lymphocytes.",
+   "La coopération permet l’expansion du clone B ou T CD8 concerné.",
+   "La présentation antigénique est une fonction cellulaire, distincte de la sécrétion des anticorps."
+  ],
+  "explanation": "Elle présente le fragment associé au complexe majeur d’histocompatibilité. Ces signaux contribuent à l’activation d’autres lymphocytes. La coopération permet l’expansion du clone B ou T CD8 concerné.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 15, 16, 17"
+ },
+ "physiopath_infections_023": {
+  "question": "Quelles propositions décrivent la réponse adaptative à médiation humorale ?",
+  "choices": [
+   "La perforine est le principal anticorps de la réponse humorale.",
+   "Les plasmocytes sécrètent des anticorps spécifiques.",
+   "Les immunoglobulines M précèdent généralement les immunoglobulines G lors de la réponse initiale.",
+   "Les lymphocytes B mémoire accélèrent la production d’anticorps lors d’un nouveau contact.",
+   "Les plasmocytes détruisent leurs cibles par perforation membranaire."
+  ],
+  "rationales": [
+   "La perforine intervient dans la cytotoxicité des lymphocytes T CD8.",
+   "Ils sont les cellules effectrices de la branche humorale.",
+   "La succession initiale décrite est celle des IgM puis des IgG.",
+   "La mémoire humorale réduit le délai de réponse à l’antigène déjà rencontré.",
+   "Ce mécanisme cytotoxique relève des lymphocytes T CD8."
+  ],
+  "explanation": "Ils sont les cellules effectrices de la branche humorale. La succession initiale décrite est celle des IgM puis des IgG. La mémoire humorale réduit le délai de réponse à l’antigène déjà rencontré.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 16, 17, 18"
+ },
+ "physiopath_infections_025": {
+  "question": "Quels mécanismes caractérisent la réponse adaptative à médiation cellulaire et l’élimination de ses cibles ?",
+  "choices": [
+   "Les lymphocytes T CD8 cytotoxiques sont des effecteurs.",
+   "Une cible peut être détruite par perforation membranaire ou par apoptose.",
+   "Les débris cellulaires sont éliminés par phagocytose.",
+   "La différenciation du lymphocyte T CD8 en plasmocyte.",
+   "La sécrétion directe d’anticorps par le lymphocyte T CD8."
+  ],
+  "rationales": [
+   "Ils participent à la réponse adaptative ciblant les cellules infectées.",
+   "Ces deux mécanismes éliminent les cellules infectées.",
+   "La phagocytose complète l’action destructrice des effecteurs cytotoxiques.",
+   "La différenciation en plasmocyte est propre à la lignée B.",
+   "Les anticorps sont sécrétés par des plasmocytes."
+  ],
+  "explanation": "Ils participent à la réponse adaptative ciblant les cellules infectées. Ces deux mécanismes éliminent les cellules infectées. La phagocytose complète l’action destructrice des effecteurs cytotoxiques.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 16, 17, 18"
+ },
+ "physiopath_infections_032": {
+  "question": "Dans quelles situations la transmission repose-t-elle sur un contact cutané direct ou sur un relais par les mains ou les surfaces ?",
+  "choices": [
+   "Un contact de peau à peau avec une lésion infectée.",
+   "La manipulation d’un téléphone contaminé.",
+   "Des soins successifs avec des mains contaminées.",
+   "L’inhalation de particules en suspension.",
+   "La réception d’un produit sanguin contaminé lors d’une transfusion."
+  ],
+  "rationales": [
+   "Le contact cutané entre les deux personnes est direct.",
+   "Le téléphone sert d’intermédiaire dans la transmission par contact indirect.",
+   "Les mains d’un tiers peuvent assurer le relais entre deux patients.",
+   "L’exposition décrite relève de la voie aérienne.",
+   "L’exposition transfusionnelle relève ici de la voie sanguine."
+  ],
+  "explanation": "Le contact cutané entre les deux personnes est direct. Le téléphone sert d’intermédiaire dans la transmission par contact indirect. Les mains d’un tiers peuvent assurer le relais entre deux patients.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 25, 27, 29"
+ },
+ "physiopath_infections_034": {
+  "question": "Quelles infections sont associées aux sécrétions génitales parmi les exemples d’infections sexuellement transmissibles ?",
+  "choices": [
+   "La syphilis.",
+   "L’infection à gonocoque.",
+   "L’hépatite B.",
+   "La dengue.",
+   "La rougeole."
+  ],
+  "rationales": [
+   "La syphilis fait partie des exemples de transmission sexuelle à partir d’un réservoir humain.",
+   "Le gonocoque appartient au groupe présenté pour les sécrétions génitales.",
+   "La transmission sexuelle de l’hépatite B s’ajoute à la transmission sanguine.",
+   "La dengue illustre ici une transmission par vecteur.",
+   "La rougeole figure parmi les exemples de transmission par voie aérienne."
+  ],
+  "explanation": "La syphilis fait partie des exemples de transmission sexuelle à partir d’un réservoir humain. Le gonocoque appartient au groupe présenté pour les sécrétions génitales. La transmission sexuelle de l’hépatite B s’ajoute à la transmission sanguine.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 25, 28, 29"
+ },
+ "physiopath_infections_037": {
+  "question": "Quelles mesures ciblent spécifiquement la transmission par exposition sanguine ou par vecteur ?",
+  "choices": [
+   "Le dépistage des donneurs de sang.",
+   "Le port d’un masque de protection respiratoire.",
+   "L’utilisation de matériel d’injection à usage unique.",
+   "La lutte antivectorielle.",
+   "L’hygiène des mains après manipulation d’un téléphone partagé."
+  ],
+  "rationales": [
+   "Il réduit le risque lié à la transfusion.",
+   "Le masque cible en premier lieu l’exposition aux particules respiratoires.",
+   "Cette mesure évite le partage d’un matériel susceptible d’être souillé par du sang.",
+   "Elle vise à interrompre la transmission par un organisme vecteur.",
+   "Cette mesure interrompt une transmission indirecte par contact avec un objet."
+  ],
+  "explanation": "Il réduit le risque lié à la transfusion. Cette mesure évite le partage d’un matériel susceptible d’être souillé par du sang. Elle vise à interrompre la transmission par un organisme vecteur.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 25, 27, 29"
+ },
+ "physiopath_infections_038": {
+  "question": "Quels éléments décrivent la transmission d’un agent infectieux de la mère à l’enfant pendant la grossesse ou la naissance ?",
+  "choices": [
+   "Un passage transplacentaire pendant la grossesse.",
+   "Un contact avec les sécrétions génitales lors de la naissance.",
+   "Une exposition au streptocoque du groupe B lors de l’accouchement.",
+   "Une exposition au moment du passage dans la filière génitale classée comme transplacentaire.",
+   "Une transmission au fœtus par le placenta classée comme postnatale."
+  ],
+  "rationales": [
+   "Le placenta est une voie possible de transmission au fœtus.",
+   "La filière génitale expose le nouveau-né pendant l’accouchement.",
+   "Cette bactérie est un exemple de transmission par la filière génitale.",
+   "La voie génitale se distingue du passage à travers le placenta.",
+   "Le passage transplacentaire survient pendant la grossesse, avant la naissance."
+  ],
+  "explanation": "Le placenta est une voie possible de transmission au fœtus. La filière génitale expose le nouveau-né pendant l’accouchement. Cette bactérie est un exemple de transmission par la filière génitale.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 30"
+ },
+ "physiopath_infections_050": {
+  "question": "Quelles associations entre mesure de prévention et voie de transmission ciblée sont cohérentes ?",
+  "choices": [
+   "Hygiène des mains et contact indirect.",
+   "Masque adapté et particules respiratoires.",
+   "Dépistage des donneurs et risque transfusionnel.",
+   "Préservatif et prévention des infections transmises par un vecteur.",
+   "Matériel d’injection à usage unique et inhalation d’aérosols."
+  ],
+  "rationales": [
+   "Les mains peuvent transporter un agent entre une surface et une personne.",
+   "La protection respiratoire est adaptée à la nature de l’exposition aérienne.",
+   "Le dépistage concerne le risque associé au sang donné.",
+   "Le préservatif cible la transmission sexuelle.",
+   "Le matériel à usage unique cible notamment les expositions sanguines."
+  ],
+  "explanation": "Les mains peuvent transporter un agent entre une surface et une personne. La protection respiratoire est adaptée à la nature de l’exposition aérienne. Le dépistage concerne le risque associé au sang donné.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 25, 27, 28, 29"
+ },
+ "pulm_bact_018": {
+  "question": "Comment caractériser Legionella pneumophila et son réservoir habituel ?",
+  "choices": [
+   "Un agent dont le réservoir habituel est exclusivement humain.",
+   "Une bactérie dont la transmission habituelle repose sur les quintes de toux d’un proche.",
+   "Une bactérie opportuniste pouvant atteindre les personnes fragilisées.",
+   "Une bactérie présente dans l’environnement, en particulier dans l’eau.",
+   "Un agent dont le réservoir typique est aviaire."
+  ],
+  "rationales": [
+   "Le réservoir hydrique distingue la légionelle des agents strictement humains.",
+   "Ce mode de transmission évoque la coqueluche, contrairement à l’exposition environnementale aux légionelles.",
+   "L’âge supérieur à 50 ans et l’immunodépression font partie des terrains évoqués.",
+   "Les réseaux d’eau sont un réservoir environnemental de légionelles.",
+   "L’association aux oiseaux correspond à la psittacose."
+  ],
+  "explanation": "L’âge supérieur à 50 ans et l’immunodépression font partie des terrains évoqués. Les réseaux d’eau sont un réservoir environnemental de légionelles.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 17, 18, 23, 31"
+ },
+ "pulm_bact_019": {
+  "question": "Quelles manifestations correspondent à la maladie des légionnaires ?",
+  "choices": [
+   "Une forme bénigne sans pneumonie.",
+   "Des quintes suivies d’une inspiration bruyante caractéristique.",
+   "Une pneumonie potentiellement grave.",
+   "Une pneumopathie atypique après exposition professionnelle aux oiseaux.",
+   "Un syndrome pseudo-grippal avec toux sèche et parfois des troubles digestifs."
+  ],
+  "rationales": [
+   "Cette description correspond à la fièvre de Pontiac.",
+   "Le chant du coq est décrit pendant la phase paroxystique de la coqueluche.",
+   "La maladie des légionnaires constitue la forme pulmonaire sévère de la légionellose.",
+   "Cette exposition oriente en priorité vers une psittacose.",
+   "Des manifestations extrapulmonaires peuvent accompagner cette pneumonie."
+  ],
+  "explanation": "La maladie des légionnaires constitue la forme pulmonaire sévère de la légionellose. Des manifestations extrapulmonaires peuvent accompagner cette pneumonie.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 17, 24, 31"
+ },
+ "pulm_bact_021": {
+  "question": "Quels antécédents d’exposition orientent vers une légionellose devant une pneumonie ?",
+  "choices": [
+   "Une exposition à l’eau en aérosol lors d’une douche.",
+   "Une exposition à des aérosols d’une tour aéroréfrigérante.",
+   "Un contact rapproché avec une personne qui tousse comme voie habituelle.",
+   "Une exposition aux poussières d’origine aviaire.",
+   "Un contact domestique avec une personne ayant une coqueluche."
+  ],
+  "rationales": [
+   "La douche fait partie des sources d’exposition hydrique décrites.",
+   "Les installations produisant des aérosols d’eau sont des sources environnementales possibles.",
+   "La légionellose est reliée aux aérosols d’eau et non à la toux du malade.",
+   "Cet antécédent évoque surtout Chlamydophila psittaci.",
+   "Ce contact expose à Bordetella pertussis et non à la source hydrique recherchée."
+  ],
+  "explanation": "La douche fait partie des sources d’exposition hydrique décrites. Les installations produisant des aérosols d’eau sont des sources environnementales possibles.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 18, 23, 31"
+ },
+ "pulm_bact_022": {
+  "question": "Quels repères épidémiologiques caractérisent la légionellose en France ?",
+  "choices": [
+   "Une déclaration obligatoire est prévue en France.",
+   "Une fièvre de Pontiac suppose une pneumonie confirmée.",
+   "La transmission interhumaine ne constitue pas le mode habituel.",
+   "Une bactérie dont la transmission habituelle repose sur les quintes de toux d’un proche.",
+   "Un agent dont le réservoir typique est aviaire."
+  ],
+  "rationales": [
+   "La légionellose figure parmi les maladies à déclaration obligatoire dans le cours.",
+   "La fièvre de Pontiac se distingue justement par l’absence de pneumonie.",
+   "L’exposition aux aérosols d’eau explique le mode de contamination habituel.",
+   "Ce mode de transmission évoque la coqueluche, contrairement à l’exposition environnementale aux légionelles.",
+   "L’association aux oiseaux correspond à la psittacose."
+  ],
+  "explanation": "La légionellose figure parmi les maladies à déclaration obligatoire dans le cours. L’exposition aux aérosols d’eau explique le mode de contamination habituel.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 17, 18, 23, 31"
+ },
+ "pulm_bact_024": {
+  "question": "Chez une personne dont la légionellose est confirmée, quelles règles temporelles distinguent les origines nosocomiales certaine et probable dans la classification étudiée ?",
+  "choices": [
+   "L’hospitalisation couvre les dix jours de la période d’incubation retenue.",
+   "Deux jours d’hospitalisation avant les premiers signes suffisent à la certitude.",
+   "Le décompte des dix jours commence au premier signe respiratoire.",
+   "Une hospitalisation de cinq jours avant les signes est classée certaine.",
+   "Un séjour de neuf jours avant les premiers signes relève encore de la catégorie probable."
+  ],
+  "rationales": [
+   "Le classement certain exige la présence à l’hôpital pendant toute cette période.",
+   "Un séjour de deux à neuf jours relève de la catégorie probable.",
+   "La période étudiée précède les premiers signes.",
+   "Cinq jours se situent dans la fenêtre du cas probable.",
+   "La fenêtre de deux à neuf jours relève de la catégorie probable, en deçà des dix jours nécessaires à la certitude."
+  ],
+  "explanation": "Le classement certain exige la présence à l’hôpital pendant toute cette période. La fenêtre de deux à neuf jours relève de la catégorie probable, en deçà des dix jours nécessaires à la certitude.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 20"
+ },
+ "pulm_bact_025": {
+  "question": "Quelles mesures relèvent du traitement ou de la prévention de la légionellose ?",
+  "choices": [
+   "La vaccination contre le pneumocoque comme prévention spécifique.",
+   "Une antibiothérapie pour la maladie des légionnaires.",
+   "Un contrôle et un entretien réguliers des réseaux d’eau.",
+   "Le port du masque par l’entourage comme prévention principale de la contamination hydrique.",
+   "Le dépistage de la coqueluche chez les proches comme mesure spécifique."
+  ],
+  "rationales": [
+   "Le vaccin antipneumococcique cible Streptococcus pneumoniae.",
+   "La prise en charge médicale de cette pneumonie bactérienne repose sur un traitement antibiotique.",
+   "Ces actions préventives visent le réservoir environnemental de la légionelle.",
+   "Le risque hydrique relève du contrôle des installations d’eau.",
+   "Cette démarche concerne un agent différent de Legionella pneumophila."
+  ],
+  "explanation": "La prise en charge médicale de cette pneumonie bactérienne repose sur un traitement antibiotique. Ces actions préventives visent le réservoir environnemental de la légionelle.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 13, 18, 21, 23, 33"
+ },
+ "pulm_bact_028": {
+  "question": "Quels éléments sont typiques de la phase catarrhale de la coqueluche ?",
+  "choices": [
+   "Une toux sèche à prédominance nocturne avec rhinorrhée.",
+   "Des quintes avec reprise inspiratoire bruyante.",
+   "Une durée de l’ordre d’une à deux semaines.",
+   "Des quintes résiduelles avec asthénie en fin d’évolution.",
+   "Une forte contagiosité dès cette période."
+  ],
+  "rationales": [
+   "Ces signes précoces caractérisent la phase catarrhale.",
+   "Il s’agit de la présentation paroxystique de la coqueluche.",
+   "La phase catarrhale précède la phase paroxystique plus prolongée.",
+   "Cette association décrit le déclin et la convalescence.",
+   "La transmission est déjà importante avant les quintes caractéristiques."
+  ],
+  "explanation": "Ces signes précoces caractérisent la phase catarrhale. La phase catarrhale précède la phase paroxystique plus prolongée. La transmission est déjà importante avant les quintes caractéristiques.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 23, 24"
+ },
+ "pulm_bact_032": {
+  "question": "Quels éléments orientent vers une infection à Chlamydophila pneumoniae ?",
+  "choices": [
+   "Une exposition professionnelle à des oiseaux.",
+   "Un syndrome pseudo-grippal sans pneumonie de type fièvre de Pontiac.",
+   "Des quintes avec reprise inspiratoire bruyante.",
+   "Un réservoir humain et une transmission aérienne.",
+   "Une toux sèche persistante, parfois majorée la nuit, avec fièvre modérée."
+  ],
+  "rationales": [
+   "Ce contexte évoque l’ornithose à Chlamydophila psittaci.",
+   "Cette forme bénigne est liée à Legionella pneumophila.",
+   "Il s’agit de la présentation paroxystique de la coqueluche.",
+   "Chlamydophila pneumoniae circule entre êtres humains par voie aérienne.",
+   "Ce tableau est décrit pour la pneumonie atypique à Chlamydophila pneumoniae."
+  ],
+  "explanation": "Chlamydophila pneumoniae circule entre êtres humains par voie aérienne. Ce tableau est décrit pour la pneumonie atypique à Chlamydophila pneumoniae.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 17, 18, 24, 30, 31"
+ },
+ "pulm_bact_033": {
+  "question": "Quels indices orientent vers une ornithose à Chlamydophila psittaci ?",
+  "choices": [
+   "Une exposition professionnelle à des oiseaux.",
+   "Une pneumonie atypique fébrile avec myalgies et parfois troubles de conscience après exposition aviaire.",
+   "Un réservoir humain et une transmission aérienne.",
+   "Des quintes avec reprise inspiratoire bruyante.",
+   "Une infection liée aux réseaux d’eau."
+  ],
+  "rationales": [
+   "Ce contexte évoque l’ornithose à Chlamydophila psittaci.",
+   "La psittacose peut comporter des signes généraux marqués.",
+   "Chlamydophila pneumoniae circule entre êtres humains par voie aérienne.",
+   "Il s’agit de la présentation paroxystique de la coqueluche.",
+   "Le réservoir hydrique est typique de la légionellose."
+  ],
+  "explanation": "Ce contexte évoque l’ornithose à Chlamydophila psittaci. La psittacose peut comporter des signes généraux marqués.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 17, 18, 24, 30, 31"
+ },
+ "pulm_bact_034": {
+  "question": "Quelles caractéristiques sont mises en avant pour les infections à Mycoplasma pneumoniae ?",
+  "choices": [
+   "Une trachéobronchite fréquente et parfois une pneumonie interstitielle.",
+   "Une exposition professionnelle à des oiseaux.",
+   "Une fréquence particulière à partir de cinq ans et chez l’adulte jeune.",
+   "Un syndrome pseudo-grippal sans pneumonie de type fièvre de Pontiac.",
+   "Des quintes avec reprise inspiratoire bruyante."
+  ],
+  "rationales": [
+   "Ce spectre clinique caractérise les infections à Mycoplasma pneumoniae.",
+   "Ce contexte évoque l’ornithose à Chlamydophila psittaci.",
+   "Ces âges sont mis en avant pour les infections aiguës à Mycoplasma pneumoniae.",
+   "Cette forme bénigne est liée à Legionella pneumophila.",
+   "Il s’agit de la présentation paroxystique de la coqueluche."
+  ],
+  "explanation": "Ce spectre clinique caractérise les infections à Mycoplasma pneumoniae. Ces âges sont mis en avant pour les infections aiguës à Mycoplasma pneumoniae.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 17, 18, 24, 31, 32"
+ },
+ "pulm_bact_004": {
+  "question": "Quels micro-organismes peuvent faire partie de la flore oropharyngée habituelle ?",
+  "choices": [
+   "Streptococcus salivarius.",
+   "Le pneumocoque.",
+   "Des bactéries du genre Neisseria.",
+   "Bordetella pertussis.",
+   "Legionella pneumophila."
+  ],
+  "rationales": [
+   "Cette espèce appartient aux streptocoques cités dans la flore oropharyngée.",
+   "Le pneumocoque peut être porté au niveau oropharyngé.",
+   "Le genre Neisseria figure parmi les constituants possibles de cette flore.",
+   "Le cours distingue la coqueluche du portage oropharyngé habituel et ne décrit pas de porteur sain pour cet agent.",
+   "Cette bactérie est rattachée au réservoir hydrique environnemental."
+  ],
+  "explanation": "Cette espèce appartient aux streptocoques cités dans la flore oropharyngée. Le pneumocoque peut être porté au niveau oropharyngé. Le genre Neisseria figure parmi les constituants possibles de cette flore.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 6, 17, 23"
+ },
+ "pulm_bact_017": {
+  "question": "Quels liens entre vaccination antipneumococcique, sérotypes et résistance aux antibiotiques sont mis en avant ?",
+  "choices": [
+   "Le vaccin à treize sérotypes couvre la totalité des sérotypes capsulaires.",
+   "La vaccination peut cibler des sérotypes particulièrement résistants.",
+   "Le vaccin à sept sérotypes couvre plus de sérotypes que celui à treize.",
+   "La vaccination rétablit directement la sensibilité de la bactérie chez le malade.",
+   "La réduction des infections dues à ces sérotypes peut contribuer à faire baisser la résistance observée."
+  ],
+  "rationales": [
+   "Le cours dénombre plus de 90 sérotypes capsulaires.",
+   "La composition vaccinale permet de viser certains sérotypes parmi les nombreux types capsulaires.",
+   "Les nombres indiquent les valences et le vaccin à treize en couvre davantage.",
+   "L’effet décrit passe par la prévention des infections dues aux sérotypes ciblés.",
+   "Cet effet collectif s’ajoute à la protection contre les infections ciblées."
+  ],
+  "explanation": "La composition vaccinale permet de viser certains sérotypes parmi les nombreux types capsulaires. Cet effet collectif s’ajoute à la protection contre les infections ciblées.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 10, 13, 15"
+ },
+ "pulm_bact_035": {
+  "question": "Quelles bactéries sont mises au premier plan dans la synthèse sur les pneumonies communautaires graves chez l’adulte ?",
+  "choices": [
+   "Streptococcus pneumoniae.",
+   "Bordetella pertussis.",
+   "Chlamydophila psittaci.",
+   "Legionella pneumophila.",
+   "Mycoplasma pneumoniae."
+  ],
+  "rationales": [
+   "Le pneumocoque figure parmi les deux causes majeures mises en avant chez l’adulte.",
+   "La synthèse insiste sur la gravité de la coqueluche chez le nourrisson.",
+   "Le cours présente l’ornithose comme une infection humaine rare en lien avec les oiseaux.",
+   "La maladie des légionnaires peut provoquer une pneumonie grave de l’adulte.",
+   "L’accent est mis sur les trachéobronchites et les pneumonies atypiques du sujet jeune."
+  ],
+  "explanation": "Le pneumocoque figure parmi les deux causes majeures mises en avant chez l’adulte. La maladie des légionnaires peut provoquer une pneumonie grave de l’adulte.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 17, 23, 31, 32, 33"
+ },
+ "pulm_bact_036": {
+  "question": "Quelles dénominations correspondent à l’agent Mycobacterium tuberculosis ou à son groupe ?",
+  "choices": [
+   "Le bacille de Koch.",
+   "Le pneumocoque.",
+   "La légionelle responsable de la maladie des légionnaires.",
+   "La bactérie Bordetella pertussis.",
+   "Un membre du complexe Mycobacterium tuberculosis."
+  ],
+  "rationales": [
+   "Ce nom fait référence à la découverte de la bactérie par Robert Koch en 1882.",
+   "Ce terme désigne Streptococcus pneumoniae.",
+   "L’espèce présentée pour cette maladie est Legionella pneumophila.",
+   "Cette bactérie est responsable de la coqueluche.",
+   "L’espèce fait partie du complexe qui comprend aussi Mycobacterium bovis."
+  ],
+  "explanation": "Ce nom fait référence à la découverte de la bactérie par Robert Koch en 1882. L’espèce fait partie du complexe qui comprend aussi Mycobacterium bovis.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 10, 17, 23, 38"
+ },
+ "pulm_bact_037": {
+  "question": "Quel profil épidémiologique correspond à la tuberculose pulmonaire contagieuse due à Mycobacterium tuberculosis ?",
+  "choices": [
+   "Une exposition habituelle aux aérosols des réseaux d’eau.",
+   "Un réservoir principalement humain.",
+   "Une transmission essentiellement interhumaine.",
+   "Un passage par voie aérienne.",
+   "Une transmission professionnelle typique par les poussières aviaires."
+  ],
+  "rationales": [
+   "Ce contexte correspond à la légionellose.",
+   "L’être humain constitue le réservoir principal de cette espèce.",
+   "La forme pulmonaire active peut transmettre l’infection à d’autres personnes.",
+   "La voie respiratoire explique les précautions air en milieu de soins.",
+   "Cette exposition évoque surtout la psittacose."
+  ],
+  "explanation": "L’être humain constitue le réservoir principal de cette espèce. La forme pulmonaire active peut transmettre l’infection à d’autres personnes. La voie respiratoire explique les précautions air en milieu de soins.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 18, 31, 38, 41"
+ },
+ "pulm_bact_041": {
+  "question": "Quels ensembles de signes doivent faire évoquer une tuberculose pulmonaire évolutive ?",
+  "choices": [
+   "Un virage du test tuberculinique sans signe clinique comme tableau typique de maladie évolutive.",
+   "Un amaigrissement avec perte d’appétit et sueurs nocturnes.",
+   "Des quintes suivies d’une reprise inspiratoire bruyante caractéristique.",
+   "Une fièvre de Pontiac sans pneumonie.",
+   "Une toux avec fièvre persistante et parfois des crachats sanglants."
+  ],
+  "rationales": [
+   "Cette présentation évoque une infection tuberculeuse latente.",
+   "Ces manifestations générales sont décrites dans la tuberculose maladie.",
+   "Cette séquence est évocatrice de coqueluche.",
+   "Cette présentation est liée à une légionelle.",
+   "L’association de signes respiratoires et généraux oriente vers la forme active."
+  ],
+  "explanation": "Ces manifestations générales sont décrites dans la tuberculose maladie. L’association de signes respiratoires et généraux oriente vers la forme active.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 17, 24, 40, 41"
+ },
+ "pulm_bact_049": {
+  "question": "Quelles mesures hospitalières sont prévues dès la suspicion de tuberculose respiratoire contagieuse ?",
+  "choices": [
+   "Attendre la confirmation microbiologique pour instaurer les précautions air.",
+   "Installer le patient en chambre individuelle avec porte fermée.",
+   "Limiter les visites et les déplacements non indispensables.",
+   "Regrouper la personne avec un patient immunodéprimé sous surveillance.",
+   "Maintenir les déplacements habituels dès que la porte de la chambre reste fermée."
+  ],
+  "rationales": [
+   "La suspicion respiratoire suffit à déclencher les mesures.",
+   "La chambre individuelle fermée fait partie des précautions air.",
+   "La réduction des contacts limite les occasions de transmission croisée.",
+   "Les contacts avec les sujets immunodéprimés doivent être évités.",
+   "La fermeture de porte ne dispense pas de limiter les sorties."
+  ],
+  "explanation": "La chambre individuelle fermée fait partie des précautions air. La réduction des contacts limite les occasions de transmission croisée.",
+  "reviewSource": "B1 · Infections pulmonaires bactériennes · p. 52, 53"
+ },
+ "diagnostic_bacteriologie_b1_001": {
+  "question": "Un compte rendu respiratoire signale une bactérie pouvant faire partie de la flore oropharyngée. Quel rôle donner au résultat dans le raisonnement étiologique ?",
+  "choices": [
+   "Examiner si cet agent peut expliquer l’infection suspectée.",
+   "Conclure à une pneumonie sur le seul nom de la bactérie.",
+   "Tenir compte de la possibilité d’une contamination par la flore des voies supérieures.",
+   "Écarter une cause bactérienne puisque l’espèce appartient à la flore habituelle.",
+   "Attribuer au résultat la valeur d’un diagnostic de gravité."
+  ],
+  "rationales": [
+   "La démarche vise à identifier la cause possible de l’infection.",
+   "Le même organisme peut être commensal ou pathogène selon le contexte.",
+   "Des bactéries oropharyngées peuvent être retrouvées sans être responsables de la pneumonie.",
+   "Certains commensaux peuvent aussi provoquer une infection respiratoire.",
+   "L’identification d’un agent et l’appréciation de la gravité répondent à deux questions différentes."
+  ],
+  "explanation": "La démarche vise à identifier la cause possible de l’infection. Des bactéries oropharyngées peuvent être retrouvées sans être responsables de la pneumonie.",
+  "reviewSource": "B1 · R. Bonnin, Bases du diagnostic en bactériologie p. 3 · Infections pulmonaires bactériennes · p. 6, 9"
+ },
+ "diagnostic_bacteriologie_b1_010": {
+  "question": "Comment distinguer portage oropharyngé et contamination d’un échantillon respiratoire par la flore oropharyngée ?",
+  "choices": [
+   "Le portage décrit la présence d’une bactérie chez la personne sans manifestation attribuée à celle-ci.",
+   "La contamination pose la question de l’origine réelle de la bactérie retrouvée dans l’échantillon.",
+   "Le portage correspond à un défaut de qualité de l’échantillon.",
+   "La contamination démontre l’existence d’une infection du poumon.",
+   "Un même pneumocoque ne peut pas être commensal et devenir pathogène."
+  ],
+  "rationales": [
+   "Le pneumocoque peut notamment être présent dans l’oropharynx en dehors d’une maladie.",
+   "La flore des voies supérieures peut être retrouvée dans un échantillon destiné à renseigner sur les voies inférieures.",
+   "Le portage décrit la relation entre le micro-organisme et l’hôte.",
+   "Une bactérie provenant de la flore des voies supérieures peut brouiller l’interprétation du résultat.",
+   "Le pneumocoque fait partie des espèces qui peuvent jouer les deux rôles."
+  ],
+  "explanation": "Le pneumocoque peut notamment être présent dans l’oropharynx en dehors d’une maladie. La flore des voies supérieures peut être retrouvée dans un échantillon destiné à renseigner sur les voies inférieures.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso, Physiopathologie des infections p. 7–8 · Infections pulmonaires bactériennes · p. 6, 9, 10"
+ },
+ "diagnostic_bacteriologie_b1_033": {
+  "question": "Une bactérie multirésistante (BMR) est signalée chez un patient sans signe infectieux. Quelles interprétations sont compatibles avec un portage ?",
+  "choices": [
+   "La résistance bactérienne établit à elle seule une maladie symptomatique.",
+   "Une colonisation asymptomatique est possible.",
+   "Les mesures de prévention dépendent exclusivement de la présence de fièvre.",
+   "La présence de la bactérie impose des gants dès l’entrée dans la chambre.",
+   "Les précautions d’hygiène restent pertinentes."
+  ],
+  "rationales": [
+   "La résistance caractérise la bactérie et ne décrit pas l’état clinique du patient.",
+   "L’hébergement d’une bactérie peut se faire sans manifestation clinique.",
+   "Le portage constitue déjà une situation de prévention des transmissions croisées.",
+   "Le port de gants reste fonction du risque lié au geste pour ce portage.",
+   "Les précautions contact peuvent s’appliquer aux porteurs de BMR en l’absence de symptômes."
+  ],
+  "explanation": "L’hébergement d’une bactérie peut se faire sans manifestation clinique. Les précautions contact peuvent s’appliquer aux porteurs de BMR en l’absence de symptômes.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso, Physiopathologie des infections p. 8 · M. Lepainteur, Prévention de l’infection · p. 110, 111"
+ },
+ "diagnostic_bacteriologie_b1_039": {
+  "question": "Quelles précautions constituent le socle commun pour tous les patients en attendant un résultat bactériologique ?",
+  "choices": [
+   "Entrer dans chaque chambre avec des gants de soins.",
+   "Placer toute personne prélevée en précautions air.",
+   "Appliquer les précautions standard quel que soit le lieu du soin.",
+   "Pratiquer une hygiène des mains aux moments indiqués.",
+   "Instaurer des précautions contact renforcées pour toute attente de résultat."
+  ],
+  "rationales": [
+   "Les indications du gantage dépendent du risque d’exposition.",
+   "Ces mesures sont associées à des situations respiratoires définies, dès la suspicion si nécessaire.",
+   "Leur mise en œuvre ne dépend pas de la confirmation microbiologique d’une infection.",
+   "Elle limite les transmissions croisées entre les patients.",
+   "Les mesures complémentaires dépendent du risque identifié et non du délai de rendu."
+  ],
+  "explanation": "Leur mise en œuvre ne dépend pas de la confirmation microbiologique d’une infection. Elle limite les transmissions croisées entre les patients.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso, Physiopathologie des infections p. 8 · M. Lepainteur, Prévention de l’infection · p. 12, 15, 30, 105, 125"
+ },
+ "diagnostic_bacteriologie_b1_048": {
+  "question": "Dans une équipe de soins, quelles limites respecter pour partager un résultat bactériologique confidentiel ?",
+  "choices": [
+   "Restreindre le contenu à ce qui est strictement nécessaire au suivi ou aux soins.",
+   "Tenir compte des missions des destinataires et informer le patient de ses droits.",
+   "Diffuser le résultat à tous les professionnels du bâtiment qui travaillent le même jour.",
+   "Communiquer le dossier complet dès lors qu’un élément est utile à un collègue.",
+   "Considérer que l’appartenance à l’équipe supprime l’information du patient."
+  ],
+  "rationales": [
+   "Le partage doit être justifié par les besoins de prise en charge du patient.",
+   "Le périmètre des missions et le droit d’opposition du patient encadrent le partage.",
+   "La présence dans le même établissement ne suffit pas à justifier l’accès.",
+   "La nécessité s’apprécie pour les informations effectivement transmises.",
+   "Le patient doit être informé de ses droits, notamment de la possibilité de s’opposer."
+  ],
+  "explanation": "Le partage doit être justifié par les besoins de prise en charge du patient. Le périmètre des missions et le droit d’opposition du patient encadrent le partage.",
+  "reviewSource": "A2 · Droits des patients · Respect de la vie privée et partage entre professionnels · p. 38, 39"
+ },
+ "v820_ias_004": {
+  "question": "Comment décrire le portage bactérien asymptomatique ?",
+  "choices": [
+   "Il peut correspondre à une colonisation.",
+   "Il suffit à établir une infection symptomatique.",
+   "La bactérie est présente sans manifestation clinique qui lui soit attribuée.",
+   "Il correspond à l’absence de micro-organisme chez la personne.",
+   "Il exclut une infection ultérieure d’origine endogène."
+  ],
+  "rationales": [
+   "La présence d’une bactérie chez un hôte peut relever du portage sans maladie déclarée.",
+   "La présence du micro-organisme ne suffit pas pour conclure à une maladie clinique.",
+   "L’absence de symptômes est compatible avec une colonisation.",
+   "Le portage suppose au contraire qu’un micro-organisme soit présent.",
+   "Chez un hôte fragilisé, des micro-organismes commensaux peuvent être à l’origine d’une infection."
+  ],
+  "explanation": "La présence d’une bactérie chez un hôte peut relever du portage sans maladie déclarée. L’absence de symptômes est compatible avec une colonisation.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Physiopathologie des infections · p. 7, 8, 40"
+ },
+ "v820_ias_002": {
+  "question": "Quels éléments de structure permettent de caractériser les virus ?",
+  "choices": [
+   "Le génome viral peut être constitué d’ADN ou d’ARN.",
+   "Une enveloppe est indispensable à toute particule virale.",
+   "L’enveloppe remplace la capside chez les virus enveloppés.",
+   "Une capside protège le génome viral.",
+   "Le génome de chaque virus est composé simultanément d’ADN et d’ARN."
+  ],
+  "rationales": [
+   "Le type de matériel génétique varie selon le virus.",
+   "La présence de l’enveloppe varie selon le virus.",
+   "La présence d’une enveloppe ne supprime pas la capside qui protège le génome.",
+   "La capside est un constituant de la particule virale même lorsqu’une enveloppe est absente.",
+   "La classification distingue les génomes à ADN des génomes à ARN."
+  ],
+  "explanation": "Le type de matériel génétique varie selon le virus. La capside est un constituant de la particule virale même lorsqu’une enveloppe est absente.",
+  "reviewSource": "B1 · A.-M. Roque-Afonso · Écologie microbienne, les virus · p. 4, 15"
+ },
+ "pssm_p02_q029": {
+  "question": "Quelles associations entre manifestation et catégorie de signe précoce de détresse psychique sont exactes ?",
+  "choices": [
+   "Un retrait social comme modification comportementale.",
+   "Une variation pondérale classée parmi les pensées.",
+   "Des pensées obsédantes comme modification du contenu des pensées.",
+   "Une tachycardie classée parmi les modifications du comportement social.",
+   "Des troubles du sommeil comme retentissement physique."
+  ],
+  "rationales": [
+   "La réduction des contacts avec les autres est un changement de comportement observable.",
+   "La perte ou la prise de poids relève du retentissement physique.",
+   "Elles relèvent des changements touchant les pensées et les émotions.",
+   "L’accélération du rythme cardiaque est une manifestation physique.",
+   "La perturbation du sommeil figure parmi les manifestations physiques."
+  ],
+  "explanation": "La réduction des contacts avec les autres est un changement de comportement observable. Elles relèvent des changements touchant les pensées et les émotions. La perturbation du sommeil figure parmi les manifestations physiques.",
+  "reviewSource": "B3 · TD 1 · Repérage précoce des signes de souffrance psychique · p. 21, 22, 23"
+ },
+ "pssm_p02_q026": {
+  "question": "Une étudiante dit aller bien, mais elle s’isole et dort mal. Quels éléments permettent d’apprécier la portée de ces observations sans poser de diagnostic ?",
+  "choices": [
+   "Attendre une verbalisation explicite avant de tenir compte des signes.",
+   "Comparer la situation avec son fonctionnement habituel.",
+   "Déduire un trouble précis du seul changement de sommeil.",
+   "Préciser la durée et l’accumulation des manifestations.",
+   "Explorer le retentissement sur les études et les relations."
+  ],
+  "rationales": [
+   "Une souffrance peut rester inexprimée malgré les changements constatés.",
+   "Un changement par rapport à l’état antérieur est un repère d’alerte.",
+   "Un trouble du sommeil est un signe de retentissement physique qui ne fournit pas à lui seul un diagnostic.",
+   "La persistance et la coexistence de plusieurs signes renforcent l’attention à leur porter.",
+   "Les répercussions dans la vie quotidienne participent à l’appréciation de la situation."
+  ],
+  "explanation": "Un changement par rapport à l’état antérieur est un repère d’alerte. La persistance et la coexistence de plusieurs signes renforcent l’attention à leur porter. Les répercussions dans la vie quotidienne participent à l’appréciation de la situation.",
+  "reviewSource": "B3 · TD 1 · Repérage précoce des signes de souffrance psychique · p. 21, 22, 23"
+ },
  "ist_hors_vih_017": {
   "question": "Quels signes sont classés parmi les manifestations masculines des infections sexuellement transmissibles (IST), hors manifestations communes aux deux sexes ?",
   "choices": [
@@ -55614,7 +57134,7 @@ async function loadCalculsResources(){if(calculsResourcesPromise)return calculsR
  if(!Array.isArray(data?.sheets)||!Array.isArray(data?.infographics))throw Error('Catalogue de calculs invalide');
  return data})().catch(error=>{calculsResourcesPromise=null;throw error});
  return calculsResourcesPromise;}
-async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8554-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8554"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
+async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8555-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8555"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
 // Generated by node tools/build-offline-media.mjs.
 const MEDIA_DIGESTS = {
   "./assets/anatomy/micro/micro_bact_13.webp": "XZdqK5Kt+QzAqlC2hDWcesi9GsKS4lsy+VdI40iVJN8=",
@@ -56017,7 +57537,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"3wNYtfMIkDee48h5qSY6i/d7KgA4fjpwl4iQBTqLiH4=","./v8554-changelog.js":"jhmqWvCPM4i5BJG916XLx/JUGC0ns7ler3jjqaFT41c=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"P5mGZ6ertyAzFuZozeZ/3YR+l3Pb4YgCjKn6j+0Nd4E=","./index.html":"P5mGZ6ertyAzFuZozeZ/3YR+l3Pb4YgCjKn6j+0Nd4E=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"DG3HhpfywB0aEVpNZpejO0a5hImj668/6eEd66zY9jw=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"wHKc63I9do65OrAB92HMtt+FpyZTm8M4MMAAQs06Bok=","./resource-audit-v821.json":"4YI81gwcQfAnuJeYHgIWqzkUA2FsA4rWqlXe8vCZKfA=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"0j4RD/43BNe/xWhvJRpXWP0fu/zlvxhJXZ8YNsrZwoM=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"WjkBCiW53y/FZQ4yoWszRU/D4CxUONOVFE6rVAMp2yQ=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"HdBZZAz+Ckw25MBpYWViSb9I3GN9UfLLB5prZH1nCl4=","./v8555-changelog.js":"T/jKaUgtGGZbTPYdL/Fi0/kmHaMkrTRvVkNtBV/DykM=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"1FCO4LXUS1b7ApJKY+XJYbGmXFl6cwaQk55g0d42KtY=","./index.html":"1FCO4LXUS1b7ApJKY+XJYbGmXFl6cwaQk55g0d42KtY=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"cweraJl4lbG+nxtKPlMlCaP27iewQntvT+21pyRQpKQ=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"l5pkfOR7FI8wuTW087H94j1I7yGkM7IHihDLfmZQbEk=","./resource-audit-v821.json":"3W627e9qVHR58/ZrN/i/lRMTVomfaFDeihZFLz6QsuA=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"dqhRMHK0lyHeeV0+fnzG341sKsX0pwIgvXWf2G7pc8k=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"ydxYIsePCy7ecg/NHYDNvZl7H5OXhsyKlY48E3TFbSQ=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;
