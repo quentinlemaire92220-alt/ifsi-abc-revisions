@@ -187,7 +187,7 @@ function saveResume(nextIndex){
   if(!session?.length)return;
   const idx=Math.max(0,Math.min(nextIndex,session.length));
   if(idx>=session.length){setResume(null);refreshResumeUI();return}
-  setResume({ids:session.map(q=>q.id),index:idx,results:[...res],savedAt:Date.now()});
+  setResume({ids:session.map(q=>q.id),index:idx,...($('choices').oneDraft?{mode:'one',oneDraft:idx===i?$('choices').oneDraft:null}:{}),results:[...res],savedAt:Date.now()});
   refreshResumeUI();
 }
 function refreshResumeUI(){
@@ -211,6 +211,7 @@ function resumeSession(){
   res=Array.isArray(r.results)?r.results.slice(0,i):[];
   done=false;
   show('quiz');
+  $('choices').restoreOne=r.oneDraft;
   draw();
   saveResume(i);
   window.IFSI_V77?.qcmStart?.(session,{resume:true});
@@ -225,7 +226,7 @@ draw=function(){
   document.getElementById('quiz')?.classList.remove('qr-reviewed');
   document.getElementById('exp')?.replaceChildren();
   polishQuestion(currentQuestion());originalDraw();
-  if(window.IFSI_PROGRESS_STORAGE?.getItem('ifsiabc_v7_mode')!=='exam'){
+  {
     document.querySelectorAll('#choices .choice span > b:first-child').forEach((el,j)=>{
       el.classList.remove('qcm-source-letter');
       el.textContent=String.fromCharCode(65+j)+'.';
@@ -240,9 +241,11 @@ validateQ=function(){
   if(done)return;
   const q=session[i];
   const sel=[...document.querySelectorAll('#choices input:checked')].map(x=>+x.value);
-  if(!sel.length)return alert('Choisis au moins une réponse.');
+  const draft=$('choices').oneDraft;
+  if(draft&&draft.values.includes(null))return;
+  if(!draft&&!sel.length)return alert('Choisis au moins une réponse.');
   done=true;
-  const ok=same(sel,q.answers);
+  const ok=!draft?.values.includes('?')&&same(sel,q.answers);
   q.choices.forEach((_,j)=>{
     const e=$('c'+j);
     if(q.answers.includes(j))e.classList.add(sel.includes(j)?'good':'miss');

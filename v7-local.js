@@ -18,7 +18,7 @@ const writeResume=v=>{if(v)progressStorage.setItem(RESUME_KEY,JSON.stringify(v))
 function addStyles(){
   if(document.getElementById('v7css'))return;
   const s=document.createElement('style');s.id='v7css';s.textContent=`
-  .v7-mode{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#f6f3fc;border:1px solid #e6e0ef;border-radius:16px;padding:6px}
+  .v7-mode{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;background:#f6f3fc;border:1px solid #e6e0ef;border-radius:16px;padding:6px}
   .v7-mode button{border:0;border-radius:12px;padding:10px 8px;background:transparent;color:#6c6878;font-weight:850;cursor:pointer}
   .v7-mode button.on{background:#fff;color:#6941c6;box-shadow:0 4px 12px #31235318}
   .v7-mode-note{font-size:12px;color:#6c6878;line-height:1.4;margin-top:-2px}
@@ -40,9 +40,9 @@ function injectUI(){
   const stack=document.querySelector('#home .card.stack');
   if(stack&&!document.getElementById('v7Mode')){
     const mode=document.createElement('div');mode.id='v7Mode';
-    mode.innerHTML=`<div class="v7-mode"><button id="v7Train" type="button">📘 Entraînement</button><button id="v7Exam" type="button">🎓 Examen</button></div><div id="v7ModeNote" class="v7-mode-note"></div>`;
+    mode.innerHTML=`<div class="v7-mode"><button id="v7Train" type="button">Correction ciblée</button><button id="v7One" type="button">Une par une</button><button id="v7Exam" type="button">🎓 Examen</button></div><div id="v7ModeNote" class="v7-mode-note"></div>`;
     stack.insertBefore(mode,stack.firstChild);
-    document.getElementById('v7Train').onclick=()=>setMode('train');
+    document.getElementById('v7One').onclick=()=>setMode('one');document.getElementById('v7Train').onclick=()=>setMode('train');
     document.getElementById('v7Exam').onclick=()=>setMode('exam');
     const smart=document.createElement('button');smart.id='v7Smart';smart.className='btn full v7-smart';smart.textContent='🧠 Révision ciblée intelligente';smart.onclick=startSmart;
     const launch=[...stack.querySelectorAll('button')].find(b=>b.textContent.trim()==='Lancer');
@@ -69,8 +69,8 @@ function injectUI(){
 }
 
 function syncModeUI(){
-  const m=getMode(),a=document.getElementById('v7Train'),b=document.getElementById('v7Exam'),note=document.getElementById('v7ModeNote');
-  a?.classList.toggle('on',m==='train');b?.classList.toggle('on',m==='exam');
+  const m=progressStorage.getItem(MODE_KEY)||'train',a=document.getElementById('v7Train'),b=document.getElementById('v7Exam'),note=document.getElementById('v7ModeNote');
+  document.getElementById('v7One')?.classList.toggle('on',m==='one');a?.classList.toggle('on',m==='train');b?.classList.toggle('on',m==='exam');
   if(note)note.textContent=m==='exam'?'Mode examen : aucune correction pendant la série. Le score et le corrigé complet apparaissent seulement à la fin.':'Mode entraînement : correction argumentée immédiatement après chaque question.';
 }
 
@@ -189,7 +189,7 @@ showProgress=function(){
 const prevResume=window.resumeSession;
 function resumeV7(){
   const r=resume();
-  if(!r||r.mode!=='exam'){if(typeof prevResume==='function')return prevResume();return}
+  if(!r||r.mode!=='exam'){activeMode='train';setMode(r?.mode==='one'?'one':'train');if(typeof prevResume==='function')return prevResume();return}
   const byId=new Map(Q.map(q=>[q.id,q])),rebuilt=(r.ids||[]).map(id=>byId.get(id)).filter(Boolean);if(!rebuilt.length){writeResume(null);return alert('Cette série n’est plus disponible.')}
   activeMode='exam';setMode('exam');session=rebuilt;i=Math.min(r.index||0,session.length-1);res=[];done=false;examAnswers=window.IFSI_VOCAB?.examAnswerIndices?.(r.examAnswers,session,false)??r.examAnswers??{};examStartedAt=r.examStartedAt||Date.now();show('quiz');draw();saveExamResume();window.IFSI_V77?.qcmStart?.(session,{resume:true});
 }

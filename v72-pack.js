@@ -3,7 +3,7 @@
 const progressStorage=window.IFSI_PROGRESS_STORAGE||globalThis.localStorage;
 const VERSION='7.2';
 const K={difficulty:'ifsiabc_v72_difficulty',timer:'ifsiabc_v72_timer',timerStart:'ifsiabc_v72_timer_start',history:'ifsiabc_v72_history',dark:'ifsiabc_v72_dark',resume:'ifsiabc_resume_v1',favs:'ifsiabc_favorites_v1'};
-let examAnswers={},sessionStartedAt=0,lastHistoryKey='';
+let examMarks=new Set(),examAnswers={},sessionStartedAt=0,lastHistoryKey='';
 const $72=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const readJSON=(k,d)=>{try{return JSON.parse(progressStorage.getItem(k)||JSON.stringify(d))}catch{return d}};
@@ -60,12 +60,82 @@ function smartPick(pool,count){pool=window.IFSI_QCM_SERIES?.distinct(pool)??pool
 function startSmartV72(){let pool=Array.isArray(Q)?Q:[];const c=$72('course')?.value;if(c)pool=pool.filter(q=>(q.course||q.theme)===c);pool=filterDifficulty(pool);const count=Math.min(n===999?50:n,pool.length);const a=smartPick(pool,count);if(!a.length)return alert('Aucune question disponible avec ces filtres.');begin(a)}
 
 function saveCurrentExam(allowEmpty=true){const q=currentQ();if(!q)return false;const sel=[...document.querySelectorAll('#choices input:checked')].map(x=>+x.value);if(!allowEmpty&&!sel.length)return false;examAnswers[q.id]=sel;saveExamResume();return true}
-function saveExamResume(){if(!isExam()||!session?.length)return;progressStorage.setItem(K.resume,JSON.stringify({ids:session.map(q=>q.id),index:i,results:[],savedAt:Date.now(),mode:'exam',examAnswers:window.IFSI_VOCAB?.examAnswerIndices?.(examAnswers,session,true)??examAnswers,examStartedAt:sessionStartedAt||Date.now()}))}
+function saveExamResume(){if(!isExam()||!session?.length)return;progressStorage.setItem(K.resume,JSON.stringify({ids:session.map(q=>q.id),index:i,results:[],savedAt:Date.now(),mode:'exam',examMarks:[...examMarks],examAnswers:window.IFSI_VOCAB?.examAnswerIndices?.(examAnswers,session,true)??examAnswers,examStartedAt:sessionStartedAt||Date.now()}))}
 function examGo(delta){if(!isExam())return;saveCurrentExam(true);const ni=Math.max(0,Math.min(session.length-1,i+delta));if(ni===i)return;i=ni;done=false;draw();saveExamResume()}
 function recordExamResult(q,ok){const x=st();x.errors=Array.isArray(x.errors)?x.errors:[];x.reviewStreaks=x.reviewStreaks||{};x.themes=x.themes||{};x.v7QuestionStats=x.v7QuestionStats||{};const was=x.errors.includes(q.id)||Object.prototype.hasOwnProperty.call(x.reviewStreaks,q.id);x.answered=(x.answered||0)+1;if(ok)x.correct=(x.correct||0)+1;if(ok&&was){const streak=(x.reviewStreaks[q.id]||0)+1;if(streak>=2){x.errors=x.errors.filter(v=>v!==q.id);delete x.reviewStreaks[q.id]}else{x.reviewStreaks[q.id]=streak;if(!x.errors.includes(q.id))x.errors.push(q.id)}}else if(!ok){if(!x.errors.includes(q.id))x.errors.push(q.id);x.reviewStreaks[q.id]=0}const k=(q.course||'')+' — '+q.theme;x.themes[k]??={answered:0,correct:0};x.themes[k].answered++;if(ok)x.themes[k].correct++;const s=x.v7QuestionStats[q.id]||{answered:0,correct:0};s.answered++;if(ok)s.correct++;s.last=Date.now();x.v7QuestionStats[q.id]=s;save(x)}
 function letters(a){return (a||[]).map(j=>'ABCDE'[j]).join(', ')||'Aucune'}
 function finishExamV72(){saveCurrentExam(true);const unanswered=session.filter(q=>!(q.id in examAnswers)||!examAnswers[q.id].length).length;if(unanswered&&!confirm(`${unanswered} question${unanswered>1?'s':''} sans réponse. Terminer quand même ?`))return;const oks=session.map(q=>same(examAnswers[q.id]||[],q.answers));oks.forEach((ok,j)=>recordExamResult(session[j],ok));res=oks;progressStorage.removeItem(K.resume);const c=oks.filter(Boolean).length;show('result');window.IFSI_V77?.qcmFinish?.();$72('score').textContent=Math.round(c/session.length*100)+'%';$72('detail').textContent=c+' / '+session.length+' bonnes réponses';renderExamReviewV72();try{fill()}catch{}stopTimer(false)}
-function renderExamReviewV72(){const box=$72('v7ExamReview');if(!box)return;box.classList.remove('hidden');box.innerHTML='<h3 style="margin:12px 0 6px">Corrigé détaillé</h3><div class="small">Correction affichée uniquement après la fin de l’examen.</div>'+session.map((q,j)=>{const u=examAnswers[q.id]||[],ok=same(u,q.answers);return `<details><summary class="${ok?'ok':'bad'}">${ok?'✅':'❌'} Q${q.number||j+1} — ${esc(q.course||q.theme||'')}</summary><div class="v7-answer"><b>Ta réponse :</b> ${esc(window.IFSI_QCM_FEEDBACK?.reviewChoices?.(q,u,Q)??letters(u))}<br><b>Bonne réponse :</b> ${esc(window.IFSI_QCM_FEEDBACK?.reviewChoices?.(q,q.answers,Q)??letters(q.answers))}</div><div class="v7-expl">${esc(window.IFSI_QCM_FEEDBACK?.summary?.(q)??q.explanation??'')}${window.IFSI_QCM_FEEDBACK?.html(q,u)||''}</div></details>`}).join('')}
+function renderExamReviewV72(){const box=$72('v7ExamReview');if(!box)return;box.classList.remove('hidden');box.innerHTML='<h3 style="margin:12px 0 6px">Corrigé détaillé</h3><div class="small">Correction affichée uniquement après la fin de l’examen.</div>'+session.map((q,j)=>{const u=examAnswers[q.id]||[],ok=same(u,q.answers);return `<details><summary class="${ok?'ok':'bad'}">${ok?'✅':'❌'} Q${j+1}${examMarks.has(q.id)?' ⚑':''} — ${esc(q.course||q.theme||'')}</summary><p>${esc(q.question)}</p><div class="v7-answer"><b>Ta réponse :</b> ${esc(window.IFSI_QCM_FEEDBACK?.reviewChoices?.(q,u,Q)??letters(u))}<br><b>Bonne réponse :</b> ${esc(window.IFSI_QCM_FEEDBACK?.reviewChoices?.(q,q.answers,Q)??letters(q.answers))}</div><div class="v7-expl">${esc(window.IFSI_QCM_FEEDBACK?.summary?.(q)??q.explanation??'')}${window.IFSI_QCM_FEEDBACK?.html(q,u,Q)||''}</div></details>`}).join('')}
+function setupQuestionMode(q){
+ const box=$72('choices'),quiz=$72('quiz'),valid=$72('valid');
+ const exam=isExam(),one=!exam&&progressStorage.getItem('ifsiabc_v7_mode')==='one';
+ const saved=box.restoreOne;
+ delete box.restoreOne;
+ delete box.oneDraft;
+ box.examMode=exam;
+ box.onchange=null;
+ valid.disabled=false;
+ $72('qrOne')?.remove();
+ $72('examTools')?.remove();
+ quiz.classList.toggle('qr-one',one);
+ quiz.classList.toggle('qr-exam',exam);
+ if(!one&&!exam)return;
+ const inputs=[...box.querySelectorAll('input')];
+ inputs.forEach(el=>{el.type='checkbox';el.removeAttribute('name')});
+ $72('qtext').textContent=q.question.replace(/\s*\(\s*\d+\s+(?:bonnes?\s+)?réponses?(?:\s+(?:exactes?|attendues?|correctes?))?\s*\)/gi,'');
+ const panel=document.createElement('div');
+ box.insertAdjacentElement('afterend',panel);
+ if(exam){
+  $72('expected').textContent='Une ou plusieurs réponses possibles';
+  panel.id='examTools';
+  panel.innerHTML='<button id="examFlag" type="button"></button><div id="examMap" aria-label="Questions"></div>';
+  const flag=$72('examFlag'),map=$72('examMap');
+  function update(){
+   const marked=examMarks.has(q.id);
+   flag.textContent=marked?'⚑ Retirer le repère':'⚐ À revoir';
+   flag.setAttribute('aria-pressed',String(marked));
+   map.innerHTML=session.map((item,k)=>{
+    const answered=!!examAnswers[item.id]?.length,marked=examMarks.has(item.id);
+    return '<button type="button" aria-current="'+(k===i?'step':'false')+'" aria-label="Question '+(k+1)+(answered?', répondue':', sans réponse')+(marked?', à revoir':'')+'">'+(k+1)+(marked?' ⚑':answered?' ✓':'')+'</button>';
+   }).join('');
+   const current=map.children[i];
+   map.scrollLeft=current.offsetLeft-(map.clientWidth-current.clientWidth)/2;
+  }
+  flag.onclick=()=>{if(examMarks.has(q.id))examMarks.delete(q.id);else examMarks.add(q.id);saveCurrentExam();update()};
+  map.onclick=e=>{if(e.target.tagName==='BUTTON')examGo([...map.children].indexOf(e.target)-i)};
+  box.onchange=()=>{saveCurrentExam();update()};
+  update();
+  return;
+ }
+ panel.id='qrOne';
+ const order=inputs.map(el=>+el.value);
+ const draft=box.oneDraft=saved?.id===q.id&&Array.isArray(saved.values)&&saved.values.length===inputs.length&&
+  saved.values.every(v=>[null,'V','F','?'].includes(v))&&order.includes(saved.at)?saved:{id:q.id,at:0,values:inputs.map(()=>null)};
+ function render(){
+  const {values,at}=draft;
+  inputs.forEach(el=>el.checked=values[+el.value]==='V');
+  valid.disabled=values.includes(null);
+  panel.innerHTML='<div class="qrSteps">'+order.map((j,k)=>'<button data-step="'+k+'" aria-current="'+(at===k?'step':'false')+'">'+'ABCDE'[k]+(values[j]?' · '+values[j]:'')+'</button>').join('')+'</div>'+
+   '<p aria-live="polite"><b>'+'ABCDE'[at]+'.</b> '+esc(q.choices[order[at]])+'</p>'+
+   '<div class="qrSteps">'+[['V','Vrai'],['?','Je doute'],['F','Faux']].map(([value,label])=>'<button data-vote="'+value+'" aria-pressed="'+(values[order[at]]===value)+'">'+label+'</button>').join('')+'</div>'+
+   '<p class="small">'+(valid.disabled?'Un doute reste à revoir et ne rapporte pas de point.':'Tu peux encore modifier tes choix avant de valider.')+'</p>';
+ }
+ panel.onclick=e=>{
+  const {step,vote}=e.target.dataset;
+  if(step!==undefined)draft.at=+step;
+  else if(vote){
+   draft.values[order[draft.at]]=vote;
+   const next=order.findIndex(j=>draft.values[j]===null);
+   if(next>=0)draft.at=next;
+  }else return;
+  render();
+  const r=readJSON(K.resume,null);
+  if(r?.ids?.[i]===q.id)writeJSON(K.resume,{...r,mode:'one',oneDraft:draft});
+  panel.querySelector('[aria-current="step"]').focus({preventScroll:true});
+ };
+ render();
+}
+
 function setupExamNav(){let box=$72('v72ExamNav');if(!box){box=document.createElement('div');box.id='v72ExamNav';box.className='v72-exam-nav';box.innerHTML='<button id="v72Prev" class="btn outline" type="button">← Précédente</button><button id="v72Forward" class="btn primary" type="button">Suivante →</button>';$72('choices')?.insertAdjacentElement('afterend',box);$72('v72Prev').onclick=()=>examGo(-1);$72('v72Forward').onclick=()=>examGo(1)}box.classList.toggle('hidden',!isExam());if(isExam()){$72('v72Prev').disabled=i===0;$72('v72Forward').classList.toggle('hidden',i>=session.length-1);const valid=$72('valid');if(valid){valid.textContent='Terminer l’examen';valid.classList.toggle('hidden',i<session.length-1)}$72('next')?.classList.add('hidden')}}
 
 function startTimer(){sessionStartedAt=Date.now();progressStorage.setItem(K.timerStart,String(sessionStartedAt));updateTimerUI()}
@@ -93,9 +163,9 @@ window.startCustom=function(){let a=Q.filter(q=>(q.course||q.theme)===$72('cours
 window.startSmart=startSmartV72;
 
 const prevBegin=begin;
-begin=function(a){examAnswers={};sessionStartedAt=Date.now();progressStorage.setItem(K.timerStart,String(sessionStartedAt));prevBegin(a);if(isExam())saveExamResume();updateTimerUI()};
+begin=function(a){examMarks.clear();examAnswers={};sessionStartedAt=Date.now();progressStorage.setItem(K.timerStart,String(sessionStartedAt));prevBegin(a);if(isExam())saveExamResume();updateTimerUI()};
 const prevDraw=draw;
-draw=function(){prevDraw();const q=currentQ();if(q){$72('v72QuestionMeta')?.remove();const d=pedagogicDifficulty(q),p=personalStatus(q),x=document.createElement('div');x.id='v72QuestionMeta';x.className='v72-row';x.style.marginTop='8px';x.innerHTML=`<span class="v72-diff ${d==='easy'?'v72-easy':d==='medium'?'v72-mid':'v72-hard'}">${diffLabel(d)}</span>${p?`<span class="v72-diff v72-personal">${esc(p)}</span>`:''}`;$72('expected')?.insertAdjacentElement('afterend',x)}setupExamNav();if(isExam()){const sel=examAnswers[q?.id]||[];document.querySelectorAll('#choices input').forEach(inp=>inp.checked=sel.includes(+inp.value))}updateTimerUI()};
+draw=function(){prevDraw();const q=currentQ();if(q){$72('v72QuestionMeta')?.remove();const d=pedagogicDifficulty(q),p=personalStatus(q),x=document.createElement('div');x.id='v72QuestionMeta';x.className='v72-row';x.style.marginTop='8px';x.innerHTML=`<span class="v72-diff ${d==='easy'?'v72-easy':d==='medium'?'v72-mid':'v72-hard'}">${diffLabel(d)}</span>${p?`<span class="v72-diff v72-personal">${esc(p)}</span>`:''}`;$72('expected')?.insertAdjacentElement('afterend',x)}setupExamNav();setupQuestionMode(q);if(isExam()){const sel=examAnswers[q?.id]||[];document.querySelectorAll('#choices input').forEach(inp=>inp.checked=sel.includes(+inp.value))}updateTimerUI()};
 const prevValidate=validateQ;
 validateQ=function(){if(!isExam())return prevValidate();if(i<session.length-1){saveCurrentExam(true);return examGo(1)}finishExamV72()};
 const prevResume=window.resumeSession;
@@ -103,7 +173,7 @@ window.resumeSession=function(){
  if(window.IFSI_QCM_LOAD?.status==='loading'&&window.IFSI_QCM_WHEN_READY)return window.IFSI_QCM_WHEN_READY(resumeLoadedSession);
  return resumeLoadedSession();
 };
-function resumeLoadedSession(){const r=readJSON(K.resume,null);const exam=r?.mode==='exam';const out=typeof prevResume==='function'?prevResume():undefined;if(exam){examAnswers=window.IFSI_VOCAB?.examAnswerIndices?.(r.examAnswers,session,false)??r.examAnswers??{};sessionStartedAt=r.examStartedAt||Date.now();progressStorage.setItem(K.timerStart,String(sessionStartedAt));setTimeout(()=>{draw();saveExamResume()},0)}return out}
+function resumeLoadedSession(){const r=readJSON(K.resume,null);const exam=r?.mode==='exam';const out=typeof prevResume==='function'?prevResume():undefined;if(exam){examMarks=new Set(Array.isArray(r.examMarks)?r.examMarks:[]);examAnswers=window.IFSI_VOCAB?.examAnswerIndices?.(r.examAnswers,session,false)??r.examAnswers??{};sessionStartedAt=r.examStartedAt||Date.now();progressStorage.setItem(K.timerStart,String(sessionStartedAt));setTimeout(()=>{draw();saveExamResume()},0)}return out}
 
 function observeResults(){const r=$72('result');if(!r||r.dataset.v72obs)return;r.dataset.v72obs='1';new MutationObserver(()=>{if(!r.classList.contains('hidden'))setTimeout(recordHistory,30)}).observe(r,{attributes:true,attributeFilter:['class']})}
 function setVersion(){const u=$72('update');if(u&&Array.isArray(Q)&&Q.length)u.textContent='Application prête • V7.2 locale : examen navigable, difficultés, historique, feedback et TNR.';const b=u?.parentElement?.querySelector('b');if(b)b.textContent='V7.2 local'}
