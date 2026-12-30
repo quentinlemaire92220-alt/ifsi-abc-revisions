@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8536Change",
+    "date": "2026-12-30",
+    "title": "V8.30.236 — Introduction au droit",
+    "copy": "28 questions de droit bénéficient de cinq explications et de renvois aux pages du support de cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8535Change",
     "date": "2026-12-30",
     "title": "V8.30.235 — Corrigé simplifié",
