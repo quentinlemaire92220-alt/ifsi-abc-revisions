@@ -1,7 +1,7 @@
-// V8.30.251 build 8551 — Catalogue étudiant et révisions
-const BUILD='8551';
-const CACHE='ifsi-abc-v8-30-251-local-revisions';
-const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8551-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
+// V8.30.252 build 8552 — Catalogue étudiant et révisions
+const BUILD='8552';
+const CACHE='ifsi-abc-v8-30-252-local-revisions';
+const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8552-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
 let extraPromise=null,calculsResourcesPromise=null;
 const LEGACY_EXTRA_NAMES=[...Array.from({length:7},(_,i)=>'./qextra-'+String(i+1).padStart(2,'0')+'.txt'),'./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-46.txt','./qextra-50.txt','./qextra-51.txt','./qextra-53.txt','./qextra-54.txt','./qextra-55.txt','./qextra-60.txt'];
 const OVERRIDE_EXTRA_NAMES=['./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-52.txt','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./qextra-61.txt','./qextra-62.txt','./qextra-63.txt','./qextra-64.txt'];
@@ -1700,6 +1700,1488 @@ const correctedSummaries = {
  "v820_digest1_024": "Le rectum mesure environ 15 à 18 cm et sert de réservoir entre le côlon sigmoïde et le canal anal."
 };
 const editorialReview = {
+ "v820_a1p3_001": {
+  "question": "Quels sont les quatre piliers du métaparadigme infirmier ?",
+  "choices": [
+   "Être humain, environnement, santé et activités infirmières.",
+   "Personne, santé, qualité de vie et soins.",
+   "Personne, environnement, rétablissement et soins.",
+   "Humanisation, environnement, santé et soins.",
+   "Personne, environnement, santé et choix."
+  ],
+  "rationales": [
+   "Ces quatre dimensions dessinent le cadre commun de la discipline.",
+   "La qualité de vie est une visée du soin et ne remplace pas l’environnement.",
+   "Le rétablissement relève des visées de la discipline, la dimension attendue est la santé.",
+   "L’humanisation est une manière de reconnaître l’être humain qui constitue ici le pilier manquant.",
+   "Le choix appartient au centre d’intérêt et ne remplace pas les activités infirmières."
+  ],
+  "explanation": "Ces quatre dimensions dessinent le cadre commun de la discipline.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 3, 4"
+ },
+ "v820_a1p3_002": {
+  "question": "Quel rôle le métaparadigme joue-t-il pour les différentes théories infirmières ?",
+  "choices": [
+   "Fournir un cadre partagé à la discipline.",
+   "Imposer à toutes les théories un angle clinique identique.",
+   "Classer les données d’un patient en problèmes et risques.",
+   "Fixer les interventions à réaliser pour chaque symptôme.",
+   "Permettre à chaque théorie de préciser son angle d’analyse."
+  ],
+  "rationales": [
+   "Les théories ont en commun les mêmes grandes dimensions du soin.",
+   "Les théories peuvent privilégier des aspects différents du même cadre.",
+   "Ce classement relève d’un modèle clinique plus contextualisé.",
+   "Ce degré de précision dépasse le rôle d’un cadre disciplinaire général.",
+   "La focale particulière d’une théorie se situe dans ce cadre général."
+  ],
+  "explanation": "Les théories ont en commun les mêmes grandes dimensions du soin. La focale particulière d’une théorie se situe dans ce cadre général.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 3, 4, 18, 19"
+ },
+ "v820_a1p3_003": {
+  "question": "Quelles visées relèvent du centre d’intérêt infirmier, à distinguer des quatre piliers du métaparadigme ?",
+  "choices": [
+   "L’humanisation.",
+   "L’environnement.",
+   "La qualité de vie.",
+   "Les activités infirmières.",
+   "La signifiance."
+  ],
+  "rationales": [
+   "Reconnaître la personne telle qu’elle est constitue une des visées de la discipline.",
+   "Il est un pilier du métaparadigme plutôt qu’une finalité à promouvoir.",
+   "Le centre d’intérêt comprend la valeur accordée par la personne à sa vie.",
+   "Elles constituent la dimension du soin parmi les quatre piliers.",
+   "La recherche de sens est une finalité de la discipline infirmière."
+  ],
+  "explanation": "Reconnaître la personne telle qu’elle est constitue une des visées de la discipline. Le centre d’intérêt comprend la valeur accordée par la personne à sa vie. La recherche de sens est une finalité de la discipline infirmière.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 3"
+ },
+ "v820_a1p3_005": {
+  "question": "Quels repères caractérisent le courant de la transformation en sciences infirmières ?",
+  "choices": [
+   "Prendre comme point de départ la recherche du facteur causal de la maladie.",
+   "Partir de l’expérience singulière de la personne ou du groupe.",
+   "Assimiler les croyances du patient à des facteurs étrangers à l’analyse.",
+   "Fonder l’action sur une réflexion critique autour du vécu.",
+   "Réduire l’engagement dans le traitement à la seule nature de l’infection."
+  ],
+  "rationales": [
+   "La recherche d’un facteur causal caractérise la catégorisation.",
+   "Cette expérience constitue le point de départ de l’action dans la transformation.",
+   "Le vécu singulier inclut les valeurs, les connaissances et les croyances.",
+   "Il s’agit de comprendre ce que la situation représente dans cette expérience unique.",
+   "Le suivi du traitement dépend également du point de vue de la personne."
+  ],
+  "explanation": "Cette expérience constitue le point de départ de l’action dans la transformation. Il s’agit de comprendre ce que la situation représente dans cette expérience unique.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 5"
+ },
+ "v820_a1p3_006": {
+  "question": "Quelle école prend pour question centrale les activités spécifiques des infirmières en réponse aux besoins de la personne ?",
+  "choices": [
+   "L’école des besoins.",
+   "L’école de l’interaction.",
+   "L’école des effets souhaités.",
+   "L’école de l’apprentissage de la santé.",
+   "L’école des patterns."
+  ],
+  "rationales": [
+   "Elle décrit les besoins des personnes et les activités infirmières qui y répondent.",
+   "Elle privilégie l’échange entre la personne en demande d’aide et l’infirmière.",
+   "Sa question porte sur l’équilibre ou l’adaptation recherchés.",
+   "Elle s’intéresse à l’appropriation de nouvelles façons de vivre et d’agir.",
+   "Elle part d’une conception globale de l’être humain unitaire."
+  ],
+  "explanation": "Elle décrit les besoins des personnes et les activités infirmières qui y répondent.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 6, 12"
+ },
+ "v820_a1p3_007": {
+  "question": "Qu’est-ce qui distingue l’école de l’interaction dans sa conception du soin ?",
+  "choices": [
+   "La recherche d’un équilibre face aux stimuli comme point central.",
+   "La description des fonctions à suppléer comme principe organisateur.",
+   "La conception unitaire de la personne comme critère distinctif.",
+   "Un engagement thérapeutique de l’infirmière.",
+   "Une relation entre la personne en demande d’aide et l’infirmière."
+  ],
+  "rationales": [
+   "L’équilibre recherché caractérise l’école des effets souhaités.",
+   "La suppléance renvoie à une approche centrée sur les besoins.",
+   "L’holisme unitaire caractérise ici l’école des patterns.",
+   "La professionnelle s’engage dans la relation pour offrir une aide adaptée.",
+   "Le processus interactif est au cœur de cette école."
+  ],
+  "explanation": "La professionnelle s’engage dans la relation pour offrir une aide adaptée. Le processus interactif est au cœur de cette école.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 12, 16"
+ },
+ "v820_a1p3_009": {
+  "question": "Quels principes caractérisent l’école de l’apprentissage de la santé ?",
+  "choices": [
+   "La substitution durable aux décisions de la personne.",
+   "La restauration d’un équilibre face aux stimuli comme finalité distinctive.",
+   "L’autodétermination de la personne.",
+   "La participation active à sa santé.",
+   "Un accompagnement éducatif favorisant l’autonomie."
+  ],
+  "rationales": [
+   "Cette substitution contredit l’acquisition de responsabilités personnelles.",
+   "Cette finalité relève plutôt des effets souhaités et du modèle adaptatif.",
+   "L’apprentissage reconnaît sa capacité à orienter ses décisions de santé.",
+   "La personne développe sa capacité à prendre des responsabilités.",
+   "Le soutien à l’apprentissage aide à adopter de nouvelles habitudes."
+  ],
+  "explanation": "L’apprentissage reconnaît sa capacité à orienter ses décisions de santé. La personne développe sa capacité à prendre des responsabilités. Le soutien à l’apprentissage aide à adopter de nouvelles habitudes.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 12, 16, 17"
+ },
+ "v820_a1p3_019": {
+  "question": "Si une théorie est comparée à un mur dans lequel un ciment logique relie des briques, que représentent les briques ?",
+  "choices": [
+   "Les propositions.",
+   "Les relations logiques.",
+   "Le phénomène étudié.",
+   "Les concepts.",
+   "La théorie complète."
+  ],
+  "rationales": [
+   "Dans cette analogie elles servent de ciment logique entre les concepts.",
+   "Elles assurent la cohérence entre les unités de base déjà définies.",
+   "Il correspond à la réalité que la construction cherche à représenter.",
+   "Ce sont les unités que les propositions relient dans une théorie.",
+   "Le mur assemblé représente l’ensemble théorique, pas une brique."
+  ],
+  "explanation": "Ce sont les unités que les propositions relient dans une théorie.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 13"
+ },
+ "v820_a1p3_022": {
+  "question": "Quel exemple illustre la fonction prescriptive d’une théorie infirmière dans la classification par fonction ?",
+  "choices": [
+   "La théorie des symptômes déplaisants.",
+   "La théorie des relations interpersonnelles.",
+   "La théorie de la résilience.",
+   "La théorie des interventions chronothérapeutiques sur la douleur postopératoire.",
+   "Le modèle clinique trifocal."
+  ],
+  "rationales": [
+   "Elle illustre la fonction descriptive de nomination et de classement.",
+   "Elle illustre ici une théorie qui suggère des actions en fonction des résultats visés.",
+   "Cet exemple illustre la clarification de relations par une théorie explicative.",
+   "Cet exemple vise à prévoir un résultat en fonction du contexte.",
+   "Il organise le jugement clinique et ne correspond pas à l’exemple de théorie prescriptive."
+  ],
+  "explanation": "Elle illustre ici une théorie qui suggère des actions en fonction des résultats visés.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 14, 19"
+ },
+ "v820_a1p3_023": {
+  "question": "Quel ordre va du plus abstrait au plus contextualisé, en omettant certains niveaux intermédiaires ?",
+  "choices": [
+   "Modèle conceptuel, philosophie, théorie intermédiaire, modèle clinique.",
+   "Philosophie, théorie intermédiaire, modèle conceptuel, modèle clinique.",
+   "Philosophie, modèle clinique, modèle conceptuel, théorie intermédiaire.",
+   "Philosophie, modèle conceptuel, théorie intermédiaire, modèle clinique.",
+   "Théorie intermédiaire, modèle clinique, philosophie, modèle conceptuel."
+  ],
+  "rationales": [
+   "La philosophie est plus abstraite que le modèle conceptuel.",
+   "Le modèle conceptuel précède la théorie intermédiaire dans ce classement.",
+   "Le modèle clinique est le terme le plus contextualisé de la série.",
+   "Cette progression va des orientations générales à un outil situé dans la pratique.",
+   "Cette suite revient à des niveaux abstraits après avoir atteint la pratique clinique."
+  ],
+  "explanation": "Cette progression va des orientations générales à un outil situé dans la pratique.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 18"
+ },
+ "v820_a1p3_024": {
+  "question": "À quel niveau se situe la théorie de gestion des symptômes ?",
+  "choices": [
+   "Une théorie intermédiaire.",
+   "Une philosophie de la discipline.",
+   "Un modèle conceptuel.",
+   "Une grande théorie.",
+   "Un modèle clinique."
+  ],
+  "rationales": [
+   "Elle éclaire un phénomène ciblé, le vécu et la gestion des symptômes.",
+   "La philosophie se situe au niveau général des orientations de la discipline.",
+   "Le modèle des quatorze besoins illustre ce niveau plus abstrait.",
+   "La gestion des symptômes est classée à un niveau plus ciblé que la grande théorie.",
+   "Le modèle trifocal est l’exemple d’organisation du jugement clinique."
+  ],
+  "explanation": "Elle éclaire un phénomène ciblé, le vécu et la gestion des symptômes.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 18, 19"
+ },
+ "v820_a1p3_027": {
+  "question": "À quoi sert un modèle clinique comme le modèle trifocal ?",
+  "choices": [
+   "Définir les quatre piliers de la discipline.",
+   "Formuler une philosophie générale du soin.",
+   "Structurer le jugement face à une situation concrète.",
+   "Nommer et classer un phénomène en tant que théorie descriptive.",
+   "Prévoir un résultat dans un contexte en tant que théorie prédictive."
+  ],
+  "rationales": [
+   "Cette fonction générale revient au métaparadigme.",
+   "Le modèle clinique est situé à l’autre extrémité de l’échelle d’abstraction.",
+   "Le modèle clinique fournit une méthode pour ordonner les données de la situation.",
+   "La classification théorique se distingue de l’organisation du jugement en situation.",
+   "La prédiction décrit une fonction théorique et non la mission du modèle trifocal."
+  ],
+  "explanation": "Le modèle clinique fournit une méthode pour ordonner les données de la situation.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 3, 14, 18, 19"
+ },
+ "v820_a1p3_012": {
+  "question": "Quelles écoles appartiennent au courant de l’intégration ?",
+  "choices": [
+   "Besoins.",
+   "Interaction.",
+   "Apprentissage de la santé.",
+   "Patterns.",
+   "Effets souhaités."
+  ],
+  "rationales": [
+   "Cette école privilégie les activités répondant aux besoins et relève de l’intégration.",
+   "Cette école privilégie le processus relationnel d’aide et relève de l’intégration.",
+   "Cette école privilégie le développement de responsabilités par apprentissage et relève de la transformation.",
+   "Cette école privilégie la personne envisagée comme un tout unitaire et relève de la transformation.",
+   "Cette école privilégie l’adaptation et l’équilibre recherchés et relève de l’intégration."
+  ],
+  "explanation": "Cette école privilégie les activités répondant aux besoins et relève de l’intégration. Cette école privilégie le processus relationnel d’aide et relève de l’intégration. Cette école privilégie l’adaptation et l’équilibre recherchés et relève de l’intégration.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 12, 20"
+ },
+ "v820_a1p3_013": {
+  "question": "Quelles écoles appartiennent au courant de la transformation ?",
+  "choices": [
+   "Apprentissage de la santé.",
+   "Interaction.",
+   "Patterns.",
+   "Effets souhaités.",
+   "Caring."
+  ],
+  "rationales": [
+   "Cette école privilégie le développement de responsabilités par apprentissage et relève de la transformation.",
+   "Cette école privilégie le processus relationnel d’aide et relève de l’intégration.",
+   "Cette école privilégie la personne envisagée comme un tout unitaire et relève de la transformation.",
+   "Cette école privilégie l’adaptation et l’équilibre recherchés et relève de l’intégration.",
+   "Cette école privilégie le potentiel de soin et ses dimensions culturelles et relève de la transformation."
+  ],
+  "explanation": "Cette école privilégie le développement de responsabilités par apprentissage et relève de la transformation. Cette école privilégie la personne envisagée comme un tout unitaire et relève de la transformation. Cette école privilégie le potentiel de soin et ses dimensions culturelles et relève de la transformation.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 12, 20"
+ },
+ "v820_a1p4_002": {
+  "question": "Quel cadre se situe au niveau le plus contextualisé pour organiser directement le jugement clinique ?",
+  "choices": [
+   "Le modèle conceptuel de Virginia Henderson.",
+   "La théorie de gestion des symptômes.",
+   "Une philosophie du soin.",
+   "Une grande théorie infirmière.",
+   "Le modèle clinique trifocal."
+  ],
+  "rationales": [
+   "Il constitue un cadre général pour penser les besoins et l’indépendance.",
+   "Elle explique un phénomène clinique au niveau intermédiaire.",
+   "La philosophie se situe au niveau le plus abstrait de la hiérarchie.",
+   "Elle est moins contextualisée qu’une théorie intermédiaire ou un modèle clinique.",
+   "Il traduit les concepts en démarche clinique pour une situation précise."
+  ],
+  "explanation": "Il traduit les concepts en démarche clinique pour une situation précise.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 3, 4, 30"
+ },
+ "v820_a1p4_005": {
+  "question": "Quels éléments sont des besoins fondamentaux de Virginia Henderson plutôt que des ressources pour les satisfaire ?",
+  "choices": [
+   "Disposer de la force physique nécessaire.",
+   "Boire et manger.",
+   "Posséder la volonté d’agir.",
+   "Éliminer.",
+   "Respirer."
+  ],
+  "rationales": [
+   "Le manque de force explique une difficulté à satisfaire un besoin.",
+   "L’hydratation et l’alimentation sont réunies dans un même besoin.",
+   "Le défaut de volonté est une source de difficulté et non un besoin distinct.",
+   "L’élimination est identifiée séparément des apports alimentaires.",
+   "La respiration figure au début de la liste des besoins fondamentaux."
+  ],
+  "explanation": "L’hydratation et l’alimentation sont réunies dans un même besoin. L’élimination est identifiée séparément des apports alimentaires. La respiration figure au début de la liste des besoins fondamentaux.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 6, 7"
+ },
+ "v820_a1p4_006": {
+  "question": "Quel élément figure parmi les quatorze besoins de Virginia Henderson ?",
+  "choices": [
+   "Rétablir l’indépendance.",
+   "Renforcer les capacités de la personne.",
+   "Compléter l’action de la personne.",
+   "Disposer de connaissances suffisantes pour chaque soin.",
+   "Pratiquer sa religion."
+  ],
+  "rationales": [
+   "L’indépendance est une finalité de la suppléance pour les différents besoins.",
+   "Renforcer décrit une intervention de suppléance.",
+   "Compléter est une modalité d’assistance lorsque la personne ne peut agir seule.",
+   "Le manque de connaissances est une source de difficulté, à distinguer du besoin d’apprendre.",
+   "Henderson identifie explicitement la pratique religieuse dans les besoins."
+  ],
+  "explanation": "Henderson identifie explicitement la pratique religieuse dans les besoins.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 6, 7"
+ },
+ "v820_a1p4_008": {
+  "question": "Quels verbes décrivent des modes de suppléance dans le modèle de Henderson ?",
+  "choices": [
+   "Communiquer.",
+   "Apprendre.",
+   "Compléter.",
+   "Ajouter.",
+   "Renforcer."
+  ],
+  "rationales": [
+   "Ce verbe désigne un besoin fondamental dans la liste de Henderson.",
+   "L’apprentissage est un besoin de la personne dans cette classification.",
+   "La suppléance peut couvrir la part d’activité que la personne ne réalise pas.",
+   "L’aide peut apporter ce qui manque pour satisfaire le besoin.",
+   "Soutenir une capacité existante fait partie des modes de suppléance."
+  ],
+  "explanation": "La suppléance peut couvrir la part d’activité que la personne ne réalise pas. L’aide peut apporter ce qui manque pour satisfaire le besoin. Soutenir une capacité existante fait partie des modes de suppléance.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 6, 7"
+ },
+ "v820_a1p4_012": {
+  "question": "Mme L. réduit ses activités physiques car elle est essoufflée à l’effort et se réveille épuisée malgré sept heures de sommeil. Quels besoins sont directement perturbés parmi ceux proposés ?",
+  "choices": [
+   "Se mouvoir et maintenir une bonne posture.",
+   "Se vêtir et se dévêtir.",
+   "Boire et manger.",
+   "Dormir et se reposer.",
+   "Éliminer."
+  ],
+  "rationales": [
+   "L’essoufflement à l’effort limite les activités physiques habituelles.",
+   "La situation ne décrit aucune difficulté particulière d’habillage.",
+   "Aucune limitation des apports ou de la prise des repas n’est rapportée.",
+   "Le sommeil de sept heures ne permet pas une récupération suffisante.",
+   "Les données ne décrivent aucun trouble d’élimination."
+  ],
+  "explanation": "L’essoufflement à l’effort limite les activités physiques habituelles. Le sommeil de sept heures ne permet pas une récupération suffisante.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 8, 9"
+ },
+ "v820_a1p4_015": {
+  "question": "Dans la hiérarchie des savoirs, comment classer la théorie de gestion des symptômes ?",
+  "choices": [
+   "Une philosophie des soins.",
+   "Un modèle conceptuel des besoins.",
+   "Un modèle de classement trifocal.",
+   "Une grande théorie de toute la discipline.",
+   "Une théorie de moyenne portée."
+  ],
+  "rationales": [
+   "L’étude du vécu des symptômes est plus ciblée qu’une orientation philosophique générale.",
+   "L’analyse de l’indépendance face aux besoins relève du modèle de Henderson.",
+   "Le classement en problèmes, réactions et risques sert à structurer le jugement clinique.",
+   "Le phénomène étudié est limité à l’expérience et à la gestion des symptômes.",
+   "Elle met en relation des concepts pour comprendre un phénomène clinique ciblé."
+  ],
+  "explanation": "Elle met en relation des concepts pour comprendre un phénomène clinique ciblé.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 3, 4, 30"
+ },
+ "v820_a1p4_018": {
+  "question": "Quelles dimensions structurent la théorie de gestion des symptômes ?",
+  "choices": [
+   "La satisfaction des quatorze besoins.",
+   "La classification des risques potentiels comme axe trifocal.",
+   "L’expérience du symptôme.",
+   "La suppléance en cas de manque de force.",
+   "Les stratégies de gestion."
+  ],
+  "rationales": [
+   "Ce découpage appartient au modèle conceptuel de Henderson.",
+   "Cet axe sert à organiser le jugement avec le modèle trifocal.",
+   "Elle associe perception du symptôme, évaluation et réponse de la personne.",
+   "Cette modalité d’assistance appartient au modèle des besoins.",
+   "Elles correspondent aux efforts entrepris pour prévenir ou limiter le symptôme."
+  ],
+  "explanation": "Elle associe perception du symptôme, évaluation et réponse de la personne. Elles correspondent aux efforts entrepris pour prévenir ou limiter le symptôme.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 7, 13, 28"
+ },
+ "v820_a1p4_021": {
+  "question": "Dans la théorie de gestion des symptômes, quels éléments du contexte relèvent de l’environnement externe ?",
+  "choices": [
+   "L’âge de la personne.",
+   "Le rythme de travail de la personne.",
+   "La pathologie à l’origine du suivi.",
+   "Les relations familiales et sociales.",
+   "La capacité individuelle à s’adapter."
+  ],
+  "rationales": [
+   "L’âge caractérise la personne et non son environnement externe.",
+   "Le rythme professionnel fait partie du contexte où se vivent les symptômes.",
+   "La maladie relève de la dimension santé et maladie du contexte.",
+   "La vie de couple et le milieu social appartiennent à l’environnement.",
+   "Cette ressource est rattachée à la personne plutôt qu’au milieu extérieur."
+  ],
+  "explanation": "Le rythme professionnel fait partie du contexte où se vivent les symptômes. La vie de couple et le milieu social appartiennent à l’environnement.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 14, 23"
+ },
+ "v820_a1p4_022": {
+  "question": "Comment intégrer les préférences d’une personne lorsqu’on construit avec elle une stratégie de gestion de ses symptômes ?",
+  "choices": [
+   "Les déduire du nom de la maladie.",
+   "Les explorer avec la personne pour définir la stratégie.",
+   "Les recueillir après avoir arrêté le plan de soin définitif.",
+   "Les assimiler aux résultats mesurés après intervention.",
+   "Les remplacer par l’appréciation de l’entourage."
+  ],
+  "rationales": [
+   "Deux vécus différents ne se laissent pas déduire du seul diagnostic.",
+   "La démarche associe le vécu, le contexte et ce qui peut être fait avec la personne.",
+   "Le vécu éclaire le choix de la stratégie dès sa construction.",
+   "Une préférence guide le choix tandis que le résultat permet d’évaluer ses effets.",
+   "L’environnement éclaire la situation sans remplacer la perception du patient."
+  ],
+  "explanation": "La démarche associe le vécu, le contexte et ce qui peut être fait avec la personne.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 13, 22, 23"
+ },
+ "v820_a1p4_023": {
+  "question": "Que désigne le terme anglais « cluster » dans la théorie de gestion des symptômes ?",
+  "choices": [
+   "Une succession de soins planifiés.",
+   "Une mesure de gravité d’un symptôme.",
+   "Un ensemble de symptômes liés entre eux.",
+   "Un groupe de personnes ayant le même diagnostic.",
+   "Un ensemble de facteurs environnementaux."
+  ],
+  "rationales": [
+   "La planification concerne les interventions et non le regroupement des manifestations.",
+   "L’évaluation d’une intensité ne décrit pas les relations entre plusieurs manifestations.",
+   "Les symptômes peuvent interagir au lieu de survenir isolément.",
+   "Le regroupement porte ici sur des symptômes chez une personne.",
+   "Le contexte influence le vécu sans constituer lui-même le groupe symptomatique."
+  ],
+  "explanation": "Les symptômes peuvent interagir au lieu de survenir isolément.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 13, 20, 23"
+ },
+ "v820_a1p4_025": {
+  "question": "Après une infection, une patiente décrit ses sensations, s’inquiète pour son emploi et limite ses sorties. Quelles données relèvent directement de la perception des symptômes ?",
+  "choices": [
+   "Le souffle court lors d’un effort habituel.",
+   "La crainte de ne plus assurer son travail.",
+   "L’impression de penser au ralenti.",
+   "Une fatigue inhabituelle.",
+   "La décision de réduire ses sorties."
+  ],
+  "rationales": [
+   "La personne décrit directement une sensation respiratoire.",
+   "Cette crainte reflète l’évaluation du retentissement professionnel.",
+   "Cette perception exprime la difficulté cognitive ressentie.",
+   "L’épuisement perçu fait partie de l’expérience immédiate de la personne.",
+   "La réduction volontaire des activités constitue une réponse au symptôme."
+  ],
+  "explanation": "La personne décrit directement une sensation respiratoire. Cette perception exprime la difficulté cognitive ressentie. L’épuisement perçu fait partie de l’expérience immédiate de la personne.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 13, 23"
+ },
+ "v820_a1p4_027": {
+  "question": "Depuis une infection, Mme L. s’épuise vite, peine à se concentrer et manque de souffle à la marche. Elle vit en couple et travaille. Quelles données constituent le groupe de symptômes ?",
+  "choices": [
+   "Le rythme professionnel.",
+   "Les difficultés cognitives.",
+   "La fatigue persistante.",
+   "L’essoufflement à l’effort.",
+   "La vie en couple."
+  ],
+  "rationales": [
+   "Le rythme de travail décrit le contexte d’apparition et non une manifestation.",
+   "La concentration réduite s’associe ici aux manifestations physiques.",
+   "L’épuisement est l’un des symptômes qui se renforcent dans cette situation.",
+   "La gêne à l’effort accompagne la fatigue et les difficultés cognitives.",
+   "Cette donnée décrit le milieu de vie de la personne."
+  ],
+  "explanation": "La concentration réduite s’associe ici aux manifestations physiques. L’épuisement est l’un des symptômes qui se renforcent dans cette situation. La gêne à l’effort accompagne la fatigue et les difficultés cognitives.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 20, 23"
+ },
+ "v820_a1p4_029": {
+  "question": "Quelles catégories de données structurent une analyse clinique trifocale ?",
+  "choices": [
+   "Les stratégies de gestion comme dimension autonome.",
+   "La situation de santé et les manifestations de la pathologie.",
+   "La satisfaction des quatorze besoins comme dimension autonome.",
+   "Les réactions humaines actuelles.",
+   "Les risques à anticiper."
+  ],
+  "rationales": [
+   "Ce découpage est celui de la théorie de gestion des symptômes.",
+   "Ce premier angle identifie le problème de santé présent.",
+   "Ce cadre organise l’analyse selon Henderson et non les trois axes trifocaux.",
+   "Le raisonnement prend en compte les réponses déjà observées chez la personne.",
+   "Ce volet distingue les problèmes potentiels des réactions déjà présentes."
+  ],
+  "explanation": "Ce premier angle identifie le problème de santé présent. Le raisonnement prend en compte les réponses déjà observées chez la personne. Ce volet distingue les problèmes potentiels des réactions déjà présentes.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 25, 27, 28"
+ },
+ "v820_a1p4_030": {
+  "question": "Quelle est la fonction du modèle clinique trifocal face à une situation de soin ?",
+  "choices": [
+   "Organiser le jugement en distinguant situation, réactions et risques.",
+   "Évaluer l’indépendance pour chacun des quatorze besoins.",
+   "Expliquer la façon dont la personne vit et gère ses symptômes.",
+   "Définir une philosophie générale de la discipline.",
+   "Hiérarchiser les besoins selon le manque de force ou de volonté."
+  ],
+  "rationales": [
+   "Le modèle clinique structure les données pour soutenir la décision soignante.",
+   "Ce regard répond à la finalité du modèle conceptuel de Henderson.",
+   "Ce phénomène est la cible de la théorie de gestion des symptômes.",
+   "Le modèle clinique se situe au contraire au niveau de la situation concrète.",
+   "Ces sources de difficulté relèvent de l’approche par suppléance."
+  ],
+  "explanation": "Le modèle clinique structure les données pour soutenir la décision soignante.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 4, 25, 28, 30"
+ },
+ "v820_a1p4_032": {
+  "question": "Mme L. présente un COVID long. Elle se dit épuisée, peine à se concentrer et s’inquiète pour son emploi. Quelles données relèvent des réactions humaines actuelles dans le modèle trifocal ?",
+  "choices": [
+   "L’inquiétude devant les conséquences professionnelles.",
+   "Les difficultés de concentration.",
+   "La fatigue persistante.",
+   "Le diagnostic de COVID long.",
+   "Une aggravation fonctionnelle future redoutée."
+  ],
+  "rationales": [
+   "La patiente exprime déjà cette inquiétude dans son vécu actuel.",
+   "La gêne cognitive est éprouvée au présent et non simplement redoutée.",
+   "Cette réaction est déjà observable dans la vie quotidienne.",
+   "Le diagnostic relève de la situation médicale dans la lecture trifocale.",
+   "Cette évolution éventuelle se classe parmi les risques à anticiper."
+  ],
+  "explanation": "La patiente exprime déjà cette inquiétude dans son vécu actuel. La gêne cognitive est éprouvée au présent et non simplement redoutée. Cette réaction est déjà observable dans la vie quotidienne.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 27, 28"
+ },
+ "v820_a1p4_033": {
+  "question": "Après cinq mois de COVID long, Mme L. limite ses activités en raison de sa fatigue et de ses difficultés de concentration. Quelle évolution relève du risque à anticiper ?",
+  "choices": [
+   "La fatigue qui persiste depuis cinq mois.",
+   "L’intolérance actuellement ressentie à l’effort.",
+   "Les difficultés de concentration déjà rapportées.",
+   "L’inquiétude actuelle liée à l’emploi.",
+   "Une désadaptation au quotidien avec aggravation des limitations."
+  ],
+  "rationales": [
+   "L’épuisement est déjà présent et ne constitue pas un risque futur dans cette question.",
+   "La limitation actuelle est une réaction humaine observée.",
+   "La plainte cognitive appartient aux manifestations existantes.",
+   "La crainte est ressentie aujourd’hui, même si son objet concerne l’avenir.",
+   "Il s’agit d’une évolution possible si le retentissement fonctionnel augmente."
+  ],
+  "explanation": "Il s’agit d’une évolution possible si le retentissement fonctionnel augmente.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 27, 28"
+ },
+ "v820_a1p4_035": {
+  "question": "Quelle question guide l’analyse d’une situation avec la théorie de gestion des symptômes ?",
+  "choices": [
+   "Comment la personne vit-elle ses symptômes et comment y répond-elle ?",
+   "Quels besoins fondamentaux sont perturbés ?",
+   "Comment organiser les problèmes actuels, les réactions et les risques ?",
+   "À quel niveau d’abstraction se situe la théorie mobilisée ?",
+   "Quelle cause médicale explique à elle seule les manifestations ?"
+  ],
+  "rationales": [
+   "Cette question explore l’expérience et les stratégies de gestion des symptômes.",
+   "C’est la question du modèle de Henderson pour apprécier l’indépendance dans la vie quotidienne.",
+   "Cette question reprend les trois angles du jugement clinique trifocal.",
+   "Il s’agit d’une question de classification des savoirs plutôt que d’analyse de la personne.",
+   "La recherche d’une cause ne décrit ni le vécu, ni les besoins, ni le jugement dans son ensemble."
+  ],
+  "explanation": "Cette question explore l’expérience et les stratégies de gestion des symptômes.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 22, 28, 30"
+ },
+ "v820_a1p4_036": {
+  "question": "Quelle question guide l’analyse de la situation d’une personne avec le modèle de Henderson ?",
+  "choices": [
+   "Comment organiser les problèmes actuels, les réactions et les risques ?",
+   "Comment la personne vit-elle ses symptômes et comment y répond-elle ?",
+   "Quelle cause médicale explique à elle seule les manifestations ?",
+   "Quels besoins fondamentaux sont perturbés ?",
+   "À quel niveau d’abstraction se situe la théorie mobilisée ?"
+  ],
+  "rationales": [
+   "Cette question reprend les trois angles du jugement clinique trifocal.",
+   "Cette question explore l’expérience et les stratégies de gestion des symptômes.",
+   "La recherche d’une cause ne décrit ni le vécu, ni les besoins, ni le jugement dans son ensemble.",
+   "C’est la question du modèle de Henderson pour apprécier l’indépendance dans la vie quotidienne.",
+   "Il s’agit d’une question de classification des savoirs plutôt que d’analyse de la personne."
+  ],
+  "explanation": "C’est la question du modèle de Henderson pour apprécier l’indépendance dans la vie quotidienne.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 9, 28, 30"
+ },
+ "v820_a1p4_037": {
+  "question": "Quelle question traduit la fonction du modèle clinique trifocal ?",
+  "choices": [
+   "Comment la personne vit-elle ses symptômes et comment y répond-elle ?",
+   "Comment organiser les problèmes actuels, les réactions et les risques ?",
+   "Quels besoins fondamentaux sont perturbés ?",
+   "À quel niveau d’abstraction se situe la théorie mobilisée ?",
+   "Quelle cause médicale explique à elle seule les manifestations ?"
+  ],
+  "rationales": [
+   "Cette question explore l’expérience et les stratégies de gestion des symptômes.",
+   "Cette question reprend les trois angles du jugement clinique trifocal.",
+   "C’est la question du modèle de Henderson pour apprécier l’indépendance dans la vie quotidienne.",
+   "Il s’agit d’une question de classification des savoirs plutôt que d’analyse de la personne.",
+   "La recherche d’une cause ne décrit ni le vécu, ni les besoins, ni le jugement dans son ensemble."
+  ],
+  "explanation": "Cette question reprend les trois angles du jugement clinique trifocal.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 25, 28, 30"
+ },
+ "v820_epist_002": {
+  "question": "Quelle place une intuition clinique peut-elle prendre dans la construction d’un savoir scientifique ?",
+  "choices": [
+   "Elle peut faire émerger une question issue du terrain.",
+   "Elle tient lieu de résultat de recherche si le soignant est expérimenté.",
+   "Elle rend superflue l’évaluation de l’action entreprise.",
+   "Elle doit être confrontée à une analyse critique.",
+   "Elle doit être écartée avant même de formuler une question."
+  ],
+  "rationales": [
+   "Une observation de pratique peut conduire à rechercher des connaissances.",
+   "L’expérience nourrit le questionnement sans dispenser de chercher des données.",
+   "La démarche se poursuit par l’examen des effets sur la pratique.",
+   "La démarche scientifique exige de mettre à l’épreuve ce que suggère l’expérience.",
+   "Une intuition peut précisément amorcer une démarche de recherche."
+  ],
+  "explanation": "Une observation de pratique peut conduire à rechercher des connaissances. La démarche scientifique exige de mettre à l’épreuve ce que suggère l’expérience.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 4, 5, 6"
+ },
+ "v820_epist_006": {
+  "question": "Quelles démarches contribuent à la production d’un savoir infirmier ?",
+  "choices": [
+   "La recherche.",
+   "La pratique réflexive.",
+   "La reproduction d’un geste sans en examiner les effets.",
+   "L’analyse critique.",
+   "La validation d’une idée par sa seule ancienneté."
+  ],
+  "rationales": [
+   "Elle apporte des connaissances à confronter aux situations du terrain.",
+   "Un retour sur l’action transforme l’expérience en matière à réflexion.",
+   "La répétition seule ne produit pas l’analyse de l’expérience attendue.",
+   "Elle aide à juger la pertinence des connaissances mobilisées.",
+   "Une habitude acquise doit elle aussi pouvoir être questionnée."
+  ],
+  "explanation": "Elle apporte des connaissances à confronter aux situations du terrain. Un retour sur l’action transforme l’expérience en matière à réflexion. Elle aide à juger la pertinence des connaissances mobilisées.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 4, 5"
+ },
+ "v820_epist_007": {
+  "question": "Après un soin, quelles actions relèvent d’une pratique réflexive ?",
+  "choices": [
+   "Interroger une action déjà réalisée.",
+   "Examiner les effets de ses décisions.",
+   "En tirer des changements pour les soins futurs.",
+   "Considérer la conformité du geste comme preuve de son efficacité.",
+   "Attendre une erreur pour questionner ses pratiques."
+  ],
+  "rationales": [
+   "Une situation vécue constitue le point de départ de la réflexion.",
+   "L’évaluation permet de repérer ce qui mérite d’être ajusté.",
+   "Le retour sur l’expérience vise à faire évoluer la pratique.",
+   "Le respect d’une procédure ne renseigne pas à lui seul sur les effets pour la personne.",
+   "La démarche part d’une question de terrain sans exiger d’incident."
+  ],
+  "explanation": "Une situation vécue constitue le point de départ de la réflexion. L’évaluation permet de repérer ce qui mérite d’être ajusté. Le retour sur l’expérience vise à faire évoluer la pratique.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 4, 5"
+ },
+ "v820_epist_009": {
+  "question": "Une infirmière a recherché et analysé des connaissances pour répondre à une question de pratique. Comment poursuivre la démarche ?",
+  "choices": [
+   "Sélectionner les connaissances pertinentes pour la situation.",
+   "Appliquer tous les résultats sans tenir compte de la situation.",
+   "Mettre en œuvre le soin auprès de la personne.",
+   "Évaluer les effets afin d’ajuster la pratique.",
+   "Clore la démarche une fois l’intervention choisie."
+  ],
+  "rationales": [
+   "L’intégration suppose de choisir ce qui répond à la question de départ.",
+   "La pertinence pour la personne guide la sélection des connaissances.",
+   "L’action traduit les connaissances retenues en pratique clinique.",
+   "Le suivi permet de réviser la manière de faire si nécessaire.",
+   "La mise en pratique et l’évaluation restent à réaliser."
+  ],
+  "explanation": "L’intégration suppose de choisir ce qui répond à la question de départ. L’action traduit les connaissances retenues en pratique clinique. Le suivi permet de réviser la manière de faire si nécessaire.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 5"
+ },
+ "v820_epist_013": {
+  "question": "Dans la distinction de Walter Hesbeen entre « le soin » et « les soins », à quoi correspond le pluriel ?",
+  "choices": [
+   "Une tâche réalisée auprès d’une personne.",
+   "Une technique mise en œuvre.",
+   "Le souci porté à autrui en tant que disposition.",
+   "Un ensemble d’activités organisées.",
+   "L’intérêt pour quelqu’un indépendamment du geste réalisé."
+  ],
+  "rationales": [
+   "Le pluriel renvoie à ce que le soignant fait concrètement.",
+   "Le geste technique fait partie des activités de soins.",
+   "Cette attention caractérise le soin au singulier dans la distinction proposée.",
+   "Le pluriel comprend aussi l’organisation des interventions.",
+   "Cette intention exprime la dimension du prendre soin au singulier."
+  ],
+  "explanation": "Le pluriel renvoie à ce que le soignant fait concrètement. Le geste technique fait partie des activités de soins. Le pluriel comprend aussi l’organisation des interventions.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 8"
+ },
+ "v820_epist_016": {
+  "question": "Comment définir un paradigme lorsqu’on analyse une même situation avec différents cadres de pensée ?",
+  "choices": [
+   "Un protocole détaillant les étapes d’une technique.",
+   "Une manière de penser une réalité.",
+   "Un angle de lecture qui peut varier entre observateurs.",
+   "Le résultat clinique obtenu après une intervention.",
+   "Une activité technique réalisée par un infirmier."
+  ],
+  "rationales": [
+   "Un mode opératoire décrit une action et non une perspective de pensée.",
+   "Le paradigme fournit une perspective à partir de laquelle la situation est envisagée.",
+   "Plusieurs regards peuvent porter sur la même situation.",
+   "Le résultat constitue une donnée à interpréter à travers un cadre.",
+   "Le geste est un objet de la réflexion et non le regard lui-même."
+  ],
+  "explanation": "Le paradigme fournit une perspective à partir de laquelle la situation est envisagée. Plusieurs regards peuvent porter sur la même situation.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 8, 9, 15"
+ },
+ "v820_epist_017": {
+  "question": "Que désigne le métaparadigme infirmier ?",
+  "choices": [
+   "Un plan de soins individuel.",
+   "Un ensemble de concepts clés partagés.",
+   "Une méthode qui impose la même décision à chaque soignant.",
+   "Une perspective commune à une communauté professionnelle.",
+   "Une liste de techniques classées selon leur fréquence."
+  ],
+  "rationales": [
+   "Le plan concerne une personne alors que le cadre est disciplinaire.",
+   "Il fournit des repères communs à la discipline infirmière.",
+   "Le cadre partagé n’efface pas les particularités des situations.",
+   "Une diversité de pratiques peut s’inscrire dans la même perspective.",
+   "Les concepts fondamentaux dépassent l’inventaire des actes."
+  ],
+  "explanation": "Il fournit des repères communs à la discipline infirmière. Une diversité de pratiques peut s’inscrire dans la même perspective.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 9, 10"
+ },
+ "v820_epist_023": {
+  "question": "Comment s’articulent les quatre piliers du métaparadigme infirmier ?",
+  "choices": [
+   "La personne interagit en permanence avec son environnement.",
+   "Le soin peut modifier la dynamique entre personne, milieu et santé.",
+   "Les quatre dimensions se succèdent dans un ordre chronologique.",
+   "La santé s’étudie ici indépendamment de l’environnement.",
+   "Les activités infirmières excluent les résultats obtenus."
+  ],
+  "rationales": [
+   "Les milieux de vie et les relations entourant la personne participent à sa situation de santé.",
+   "Les interventions visent des changements de santé avec ou pour les personnes.",
+   "Il s’agit de dimensions en interaction et non d’étapes successives.",
+   "Le milieu physique et social intervient dans la situation de santé.",
+   "La dimension du soin comprend les actions, leurs objectifs et leurs effets."
+  ],
+  "explanation": "Les milieux de vie et les relations entourant la personne participent à sa situation de santé. Les interventions visent des changements de santé avec ou pour les personnes.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 10, 13, 14, 15"
+ },
+ "v820_epist_026": {
+  "question": "Comment définir l’objectif central et unificateur de la discipline infirmière ?",
+  "choices": [
+   "Il désigne le centre d’intérêt de la discipline.",
+   "Il se confond avec le résultat attendu d’un soin technique.",
+   "Il s’inscrit sur l’ensemble de la vie jusqu’à la mort.",
+   "Il s’arrête lorsque le rétablissement n’est plus possible.",
+   "Il désigne le classement des modèles par niveau d’abstraction."
+  ],
+  "rationales": [
+   "Les finalités partagées donnent une orientation commune aux soins infirmiers.",
+   "Une finalité disciplinaire dépasse l’objectif particulier d’une intervention.",
+   "Sa portée dépasse les épisodes aigus et les périodes d’hospitalisation.",
+   "Le respect des choix et de la qualité de vie garde un sens jusqu’à la mort.",
+   "Le centre d’intérêt définit ce que la discipline veut promouvoir."
+  ],
+  "explanation": "Les finalités partagées donnent une orientation commune aux soins infirmiers. Sa portée dépasse les épisodes aigus et les périodes d’hospitalisation.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 11"
+ },
+ "v820_epist_027": {
+  "question": "Quelles formulations définissent spécifiquement l’humanisation parmi les finalités de la discipline ?",
+  "choices": [
+   "Identifier la valeur que la personne attribue à sa vie.",
+   "Donner sens à une expérience par la compréhension.",
+   "Reconnaître l’être humain sans condition.",
+   "Accueillir la personne telle qu’elle est.",
+   "Retrouver un sentiment de plénitude et d’intégrité."
+  ],
+  "rationales": [
+   "Cette formulation définit plus précisément la qualité de vie.",
+   "Cette dimension correspond à la signifiance.",
+   "La reconnaissance ne dépend pas de la conformité de la personne à une attente.",
+   "La singularité de la personne est le point de départ de cette reconnaissance.",
+   "Il s’agit de la visée de rétablissement dans ses différentes dimensions."
+  ],
+  "explanation": "La reconnaissance ne dépend pas de la conformité de la personne à une attente. La singularité de la personne est le point de départ de cette reconnaissance.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 11"
+ },
+ "v820_epist_028": {
+  "question": "Quels exemples illustrent spécifiquement la signifiance dans l’accompagnement infirmier ?",
+  "choices": [
+   "Aider la personne à comprendre un changement vécu.",
+   "Rechercher ce que la situation représente pour la personne.",
+   "Relier une explication à ce qui fait sens pour le patient.",
+   "Exercer la capacité de prendre une décision personnelle.",
+   "Estimer la valeur que chacun accorde à sa propre vie."
+  ],
+  "rationales": [
+   "La compréhension permet de construire le sens de ce qui arrive.",
+   "La signifiance concerne le sens donné à une expérience singulière.",
+   "La transmission d’information vise ici une compréhension porteuse de sens.",
+   "La décision relève du choix parmi les finalités de la discipline.",
+   "Cette appréciation renvoie à la qualité de vie."
+  ],
+  "explanation": "La compréhension permet de construire le sens de ce qui arrive. La signifiance concerne le sens donné à une expérience singulière. La transmission d’information vise ici une compréhension porteuse de sens.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 11"
+ },
+ "v820_epist_035": {
+  "question": "Comment le pilier « santé » est-il envisagé dans le métaparadigme infirmier ?",
+  "choices": [
+   "Un état réservé aux personnes sans maladie.",
+   "Un processus qui accompagne l’existence jusqu’à la mort.",
+   "Une dimension en relation avec l’environnement.",
+   "La somme des actes organisés par les professionnels.",
+   "Le milieu physique et les relations sociales de la personne."
+  ],
+  "rationales": [
+   "La discipline s’intéresse aux personnes malades comme aux personnes en bonne santé.",
+   "La santé est envisagée dans une perspective dynamique tout au long de la vie.",
+   "Les conditions de vie entrent en interaction avec la personne et sa santé.",
+   "Cette définition vise les soins au pluriel plutôt que la santé.",
+   "Ces éléments appartiennent au pilier environnement."
+  ],
+  "explanation": "La santé est envisagée dans une perspective dynamique tout au long de la vie. Les conditions de vie entrent en interaction avec la personne et sa santé.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 8, 12, 13, 14, 15"
+ },
+ "v820_epist_040": {
+  "question": "Quelles caractéristiques définissent la discipline infirmière en tant que science professionnelle ?",
+  "choices": [
+   "La discipline est structurée autour du métaparadigme.",
+   "Elle s’est constituée en discipline professionnelle.",
+   "Elle se confond avec un catalogue d’actes techniques.",
+   "Elle s’appuie sur des fondements théoriques.",
+   "Son cadre commun empêche l’élaboration de modèles distincts."
+  ],
+  "rationales": [
+   "Les concepts clés en forment le cadre de référence partagé.",
+   "Son histoire articule le développement des savoirs et les pratiques du métier.",
+   "La discipline comprend aussi la construction des savoirs et leur analyse.",
+   "Ces repères soutiennent le jugement, la recherche et l’évaluation.",
+   "Les mêmes dimensions peuvent guider le développement de plusieurs modèles."
+  ],
+  "explanation": "Les concepts clés en forment le cadre de référence partagé. Son histoire articule le développement des savoirs et les pratiques du métier. Ces repères soutiennent le jugement, la recherche et l’évaluation.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 16, 17, 18"
+ },
+ "v820_epist_041": {
+  "question": "Quelles activités illustrent l’articulation des savoirs infirmiers avec la pratique et la recherche ?",
+  "choices": [
+   "Remplacer l’évaluation par la reproduction de routines.",
+   "Formuler des questions pertinentes pour la recherche.",
+   "Évaluer les interventions infirmières.",
+   "Structurer le jugement clinique.",
+   "Séparer la recherche des interrogations du terrain."
+  ],
+  "rationales": [
+   "L’évaluation des interventions est au contraire une activité explicite de la discipline.",
+   "Le cadre disciplinaire aide à délimiter les phénomènes à étudier.",
+   "L’examen de leurs effets participe au développement des connaissances.",
+   "Les fondements théoriques organisent l’interprétation des situations de soin.",
+   "Les questions issues de la pratique alimentent la recherche."
+  ],
+  "explanation": "Le cadre disciplinaire aide à délimiter les phénomènes à étudier. L’examen de leurs effets participe au développement des connaissances. Les fondements théoriques organisent l’interprétation des situations de soin.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 4, 5, 17"
+ },
+ "v820_epist_011": {
+  "question": "À quoi sert le savoir scientifique infirmier face à une situation clinique ?",
+  "choices": [
+   "Évaluer les données de la situation.",
+   "Comprendre la situation pour décider.",
+   "Agir auprès de la personne.",
+   "Transformer une habitude en preuve par la répétition.",
+   "Remplacer le recueil de données par la connaissance théorique."
+  ],
+  "rationales": [
+   "Le savoir fournit des repères pour apprécier ce qui est observé.",
+   "L’interprétation des données oriente le choix d’une intervention.",
+   "La connaissance est mobilisée dans le soin puis confrontée à ses effets.",
+   "La démarche requiert une analyse critique au-delà de la fréquence du geste.",
+   "La théorie éclaire l’évaluation de la situation sans s’y substituer."
+  ],
+  "explanation": "Le savoir fournit des repères pour apprécier ce qui est observé. L’interprétation des données oriente le choix d’une intervention. La connaissance est mobilisée dans le soin puis confrontée à ses effets.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 4, 5, 6"
+ },
+ "v820_epist_021": {
+  "question": "Quelle liste présente les quatre dimensions du métaparadigme infirmier ?",
+  "choices": [
+   "Personne, environnement, santé, soin.",
+   "Personne, entourage, environnement, santé.",
+   "Individu, famille, santé, soin.",
+   "Personne, environnement, actions, résultats.",
+   "Personne, santé, soins, objectifs de soin."
+  ],
+  "rationales": [
+   "Les actions de soin modulent les interactions entre la personne, sa santé et son milieu.",
+   "L’entourage est déjà inclus dans l’environnement et le soin manque.",
+   "Individu et famille sont deux niveaux du pilier personne et le milieu manque.",
+   "Les actions et leurs résultats relèvent du soin et la santé manque.",
+   "Les objectifs relèvent des soins et ne remplacent pas le pilier environnement."
+  ],
+  "explanation": "Les actions de soin modulent les interactions entre la personne, sa santé et son milieu.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 10, 12, 13, 14, 15"
+ },
+ "v820_epist_018": {
+  "question": "Deux équipes, à domicile et à l’hôpital, disent regarder les soins avec les « mêmes lunettes ». Quelles conclusions peut-on tirer de cette analogie du métaparadigme ?",
+  "choices": [
+   "Elles peuvent partager les mêmes repères malgré la différence de lieux.",
+   "Elles emploient nécessairement le même modèle conceptuel.",
+   "Elles doivent obtenir les mêmes résultats pour tout problème analogue.",
+   "Elles peuvent analyser les liens entre personne, milieu, santé et soin.",
+   "Elles peuvent négliger les différences entre les lieux de vie."
+  ],
+  "rationales": [
+   "Le cadre disciplinaire commun s’applique à des contextes de pratique différents.",
+   "Plusieurs modèles distincts peuvent s’appuyer sur ces dimensions communes.",
+   "Le cadre partagé ne détermine pas les effets d’une intervention individuelle.",
+   "Ces concepts et leurs relations fondent la perspective infirmière commune.",
+   "Le milieu fait partie des dimensions à considérer dans les deux contextes."
+  ],
+  "explanation": "Le cadre disciplinaire commun s’applique à des contextes de pratique différents. Ces concepts et leurs relations fondent la perspective infirmière commune.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 9, 10, 16"
+ },
+ "v820_epist_045": {
+  "question": "Un soin s’est bien déroulé. Que peut apporter une analyse de pratique menée après ce soin ?",
+  "choices": [
+   "Reconstituer les décisions prises à partir de la situation vécue.",
+   "Établir la validité générale de la méthode à partir de ce cas.",
+   "Confronter ces choix aux connaissances pertinentes.",
+   "Identifier des éléments à conserver ou à améliorer.",
+   "Remplacer toute recherche ultérieure par le récit de la réussite."
+  ],
+  "rationales": [
+   "Le retour sur l’expérience permet d’interroger les choix effectués.",
+   "Un résultat favorable isolé ne démontre pas à lui seul la portée générale du geste.",
+   "L’analyse critique met en relation les savoirs disponibles et la pratique observée.",
+   "L’évaluation permet de faire évoluer les interventions futures même après une réussite.",
+   "Le récit peut susciter de nouvelles questions à explorer dans les connaissances disponibles."
+  ],
+  "explanation": "Le retour sur l’expérience permet d’interroger les choix effectués. L’analyse critique met en relation les savoirs disponibles et la pratique observée. L’évaluation permet de faire évoluer les interventions futures même après une réussite.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 4, 5"
+ },
+ "v820_epist_046": {
+  "question": "Comment les fondements de la discipline infirmière contribuent-ils à son développement scientifique ?",
+  "choices": [
+   "Les observations de terrain alimentent le questionnement.",
+   "Les concepts communs orientent l’élaboration de théories.",
+   "Les indicateurs de recherche sont élaborés indépendamment des concepts.",
+   "Les interventions peuvent être évaluées dans un cadre théorique.",
+   "La professionnalisation rend l’analyse critique facultative dans la production des savoirs."
+  ],
+  "rationales": [
+   "L’expérience peut conduire à formuler une question de recherche pertinente.",
+   "Les dimensions du métaparadigme guident le développement de modèles et de théories.",
+   "Les dimensions fondamentales orientent également le choix des indicateurs.",
+   "La discipline relie la pratique professionnelle à des connaissances structurées.",
+   "L’analyse critique reste un moyen de produire et de faire évoluer les savoirs."
+  ],
+  "explanation": "L’expérience peut conduire à formuler une question de recherche pertinente. Les dimensions du métaparadigme guident le développement de modèles et de théories. La discipline relie la pratique professionnelle à des connaissances structurées.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 4, 16, 17, 18"
+ },
+ "v820_epist_025": {
+  "question": "Quels développements peuvent être guidés par les quatre dimensions du métaparadigme infirmier ?",
+  "choices": [
+   "L’élaboration de modèles conceptuels.",
+   "La construction de théories infirmières.",
+   "L’imposition d’un modèle unique à chaque équipe.",
+   "La définition d’indicateurs de recherche.",
+   "La séparation de la personne et de son milieu en deux domaines indépendants."
+  ],
+  "rationales": [
+   "Un modèle peut organiser les concepts fondamentaux selon un angle particulier.",
+   "Les liens entre concepts peuvent être développés pour expliquer des phénomènes.",
+   "Un cadre partagé permet le développement de différentes conceptions du soin.",
+   "Les dimensions étudiées orientent ce que les chercheurs chercheront à observer.",
+   "La perspective infirmière repose justement sur l’interaction entre ces dimensions."
+  ],
+  "explanation": "Un modèle peut organiser les concepts fondamentaux selon un angle particulier. Les liens entre concepts peuvent être développés pour expliquer des phénomènes. Les dimensions étudiées orientent ce que les chercheurs chercheront à observer.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 10, 16"
+ },
+ "v820_epist_015": {
+  "question": "Une personne hésite à suivre un traitement. Quelles données complètent une analyse centrée sur la seule maladie ?",
+  "choices": [
+   "Ses croyances et ses valeurs.",
+   "Le facteur causal de l’infection pris isolément.",
+   "Son milieu de vie et ses relations sociales.",
+   "Son expérience singulière et ses connaissances.",
+   "La réponse présumée à partir du diagnostic commun à plusieurs patients."
+  ],
+  "rationales": [
+   "Le sens attribué au traitement peut influencer son engagement.",
+   "Cette information reste centrée sur la cause de la maladie.",
+   "La personne interagit avec un environnement qui influence ses réponses.",
+   "Le vécu de la situation éclaire la participation de la personne à son traitement.",
+   "Un diagnostic partagé ne permet pas de déduire une expérience individuelle."
+  ],
+  "explanation": "Le sens attribué au traitement peut influencer son engagement. La personne interagit avec un environnement qui influence ses réponses. Le vécu de la situation éclaire la participation de la personne à son traitement.",
+  "reviewSource": "A1 · S. Pierre · CM 3 Fondements et modèles · p. 5, 12, 17"
+ },
+ "v820_epist_043": {
+  "question": "Une patiente se dit épuisée et réduit ses activités après une infection. Quelles opérations illustrent un raisonnement clinique à partir de ses propos ?",
+  "choices": [
+   "Relier l’essoufflement rapporté à la limitation des déplacements.",
+   "Explorer le caractère réparateur du sommeil malgré sa durée.",
+   "Déduire que tous ses besoins sont perturbés du fait du diagnostic.",
+   "Distinguer ce qui est déjà observé de ce qui pourrait s’aggraver.",
+   "Classer comme réalisée toute complication jugée possible."
+  ],
+  "rationales": [
+   "Cette relation aide à comprendre comment les manifestations touchent un besoin.",
+   "La durée seule ne suffit pas pour apprécier si le besoin de repos est satisfait.",
+   "L’examen recherche les besoins effectivement concernés chez cette personne.",
+   "La séparation des réactions et des risques structure l’analyse de la situation.",
+   "Un risque ne devient un problème actuel que si la situation apporte des éléments en ce sens."
+  ],
+  "explanation": "Cette relation aide à comprendre comment les manifestations touchent un besoin. La durée seule ne suffit pas pour apprécier si le besoin de repos est satisfait. La séparation des réactions et des risques structure l’analyse de la situation.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 8, 9, 23, 27, 28"
+ },
+ "v820_epist_044": {
+  "question": "Une patiente décrit une fatigue persistante et des difficultés de concentration. Son activité diminue. Quelles formulations témoignent d’un jugement clinique structuré plutôt que d’une simple liste de données ?",
+  "choices": [
+   "La patiente mentionne de la fatigue et des difficultés de concentration.",
+   "La fatigue s’accompagne d’un retentissement actuel sur ses activités.",
+   "La réduction des activités expose à une désadaptation à anticiper.",
+   "La plainte cognitive constitue une réaction déjà exprimée.",
+   "Le dossier contient la date de l’infection et la durée des symptômes."
+  ],
+  "rationales": [
+   "Cette phrase restitue les plaintes sans proposer de relation ni de classement.",
+   "La conclusion relie les symptômes aux conséquences déjà observées.",
+   "Ce raisonnement distingue le risque futur des difficultés présentes.",
+   "Cette formulation classe un élément recueilli dans la catégorie des réactions actuelles.",
+   "Ce relevé chronologique constitue un matériau de départ pour le jugement."
+  ],
+  "explanation": "La conclusion relie les symptômes aux conséquences déjà observées. Ce raisonnement distingue le risque futur des difficultés présentes. Cette formulation classe un élément recueilli dans la catégorie des réactions actuelles.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 25, 27, 28"
+ },
+ "v820_a1p4_011": {
+  "question": "Une personne autonome à domicile ne parvient plus à satisfaire un besoin dans sa chambre d’hôpital. Quelle interprétation est cohérente avec le modèle de Henderson ?",
+  "choices": [
+   "L’autonomie antérieure exclut un besoin actuel de suppléance.",
+   "Le changement de lieu suffit à conclure à un manque de volonté.",
+   "Le nouvel environnement peut modifier les conditions de son indépendance.",
+   "La difficulté constatée impose de remplacer tous les gestes de la personne.",
+   "La dépendance dans un besoin établit la dépendance dans les treize autres."
+  ],
+  "rationales": [
+   "L’analyse porte sur ce que la personne peut accomplir dans les conditions présentes.",
+   "Il faut distinguer volonté, connaissances, force disponible et conditions du milieu.",
+   "Agir sur le milieu peut aider la personne à retrouver une capacité de satisfaire son besoin.",
+   "L’aide peut compléter ou renforcer une capacité sans prendre en charge chaque fonction.",
+   "Chaque besoin est analysé à partir de ses propres éléments cliniques."
+  ],
+  "explanation": "Agir sur le milieu peut aider la personne à retrouver une capacité de satisfaire son besoin.",
+  "reviewSource": "A1 · S. Pierre · CM 4 La théorie dans la pratique · p. 6, 7, 9"
+ },
+ "v820_epist_014": {
+  "question": "Quelle association entre un auteur et la distinction « le soin » et « les soins » est exacte ?",
+  "choices": [
+   "Walter Hesbeen associe le singulier à la technique et le pluriel à l’intention.",
+   "Jacqueline Fawcett oppose la tâche technique au souci de l’autre dans cette distinction.",
+   "Walter Hesbeen distingue au singulier le soin individuel et au pluriel le soin collectif.",
+   "Walter Hesbeen distingue l’attention portée à autrui des activités organisées.",
+   "Jacqueline Fawcett distingue le singulier du pluriel selon le lieu de soin."
+  ],
+  "rationales": [
+   "Cette proposition attribue les deux sens dans l’ordre inverse.",
+   "La contribution de Fawcett mobilisée ici concerne les relations entre les concepts du métaparadigme.",
+   "La distinction porte sur l’intention et l’activité, non sur le nombre de bénéficiaires.",
+   "Chez Hesbeen, le singulier exprime le souci d’autrui tandis que le pluriel renvoie aux actes.",
+   "Le milieu fait partie du métaparadigme et ne détermine pas le sens du mot soin."
+  ],
+  "explanation": "Chez Hesbeen, le singulier exprime le souci d’autrui tandis que le pluriel renvoie aux actes.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 8, 10"
+ },
+ "v820_epist_038": {
+  "question": "Quelles situations illustrent une influence du milieu de vie sur la santé plutôt qu’une action du soignant ou une caractéristique individuelle ?",
+  "choices": [
+   "Les conditions matérielles du domicile compliquent le suivi d’une personne.",
+   "Une infirmière réalise un soin et en évalue les résultats.",
+   "Une personne exprime son souhait de participer à une décision.",
+   "Un changement du soutien des proches modifie les habitudes de santé.",
+   "Le soignant définit un objectif avec la personne et suit son évolution."
+  ],
+  "rationales": [
+   "Les conditions matérielles du milieu de vie peuvent modifier la possibilité de se faire suivre.",
+   "L’exemple décrit une activité infirmière sans préciser d’effet du milieu.",
+   "La volonté exprimée caractérise ici la personne et ne décrit pas une influence extérieure.",
+   "L’entourage significatif fait partie de l’environnement social de la personne.",
+   "La formulation d’objectifs et leur suivi relèvent des activités de soin."
+  ],
+  "explanation": "Les conditions matérielles du milieu de vie peuvent modifier la possibilité de se faire suivre. L’entourage significatif fait partie de l’environnement social de la personne.",
+  "reviewSource": "A1 · S. Pierre · CM 2 Épistémologie et évolution des savoirs · p. 10, 13, 14, 15"
+ },
+ "v820_brules_004": {
+  "question": "Quels éléments relèvent de la gravité propre d’une brûlure, indépendamment de l’organisation du centre ?",
+  "choices": [
+   "La disponibilité d’un lit spécialisé.",
+   "L’âge de la personne.",
+   "Le nombre de secteurs du centre d’accueil.",
+   "La répartition de la charge de travail entre équipes.",
+   "La proportion de surface corporelle atteinte."
+  ],
+  "rationales": [
+   "Elle influence l’orientation possible mais ne modifie pas la gravité intrinsèque de la lésion.",
+   "Le terrain lié à l’âge intervient dans l’appréciation de la gravité.",
+   "L’organisation du service renseigne sur les moyens de prise en charge.",
+   "Elle guide l’organisation des soins et non la gravité propre à la brûlure.",
+   "L’étendue est un facteur distinct de la profondeur et de la localisation."
+  ],
+  "explanation": "Le terrain lié à l’âge intervient dans l’appréciation de la gravité. L’étendue est un facteur distinct de la profondeur et de la localisation.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 6, 8, 19, 20"
+ },
+ "v820_brules_007": {
+  "question": "Quels repères permettent d’estimer la surface corporelle brûlée chez l’adulte ?",
+  "choices": [
+   "La règle des neuf attribue des multiples de neuf à de grandes régions corporelles.",
+   "Les organes génitaux externes représentent un pour cent dans cette répartition.",
+   "La main du soignant fournit le repère individuel de référence.",
+   "La répartition adulte est transposable telle quelle au jeune enfant.",
+   "La main du patient peut servir de repère rapide pour une petite zone."
+  ],
+  "rationales": [
+   "La méthode de Wallace additionne des fractions estimées pour les segments atteints.",
+   "Cette petite région est l’exception au découpage par multiples de neuf.",
+   "Le repère retenu est la main du patient qui reflète sa propre morphologie.",
+   "La règle adulte présentée ne tient pas compte des proportions pédiatriques.",
+   "La référence palmaire individuelle facilite une estimation rapide de l’étendue."
+  ],
+  "explanation": "La méthode de Wallace additionne des fractions estimées pour les segments atteints. Cette petite région est l’exception au découpage par multiples de neuf. La référence palmaire individuelle facilite une estimation rapide de l’étendue.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 12"
+ },
+ "v820_brules_009": {
+  "question": "Quels enjeux sont particulièrement liés à une brûlure de la face et du cou ?",
+  "choices": [
+   "Une compression des loges de l’avant-bras liée à cette localisation.",
+   "Une obstruction respiratoire liée à l’œdème.",
+   "Des lésions d’inhalation associées.",
+   "Un retentissement esthétique.",
+   "Un œdème des organes génitaux externes lié à cette localisation."
+  ],
+  "rationales": [
+   "Le risque de compression du membre se rattache à une brûlure circulaire du membre concerné.",
+   "Le gonflement de cette région peut compromettre la liberté des voies aériennes.",
+   "Une atteinte faciale en contexte d’incendie conduit à rechercher des signes respiratoires.",
+   "La localisation visible du visage expose à des séquelles esthétiques.",
+   "Ce risque local correspond à une atteinte périnéale."
+  ],
+  "explanation": "Le gonflement de cette région peut compromettre la liberté des voies aériennes. Une atteinte faciale en contexte d’incendie conduit à rechercher des signes respiratoires. La localisation visible du visage expose à des séquelles esthétiques.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 8, 13, 14"
+ },
+ "v820_brules_011": {
+  "question": "Après un incendie en milieu clos, quels éléments orientent vers une lésion d’inhalation ?",
+  "choices": [
+   "Un aspect cutané sec et cartonné d’une main.",
+   "Une toux apparue après exposition aux fumées.",
+   "Une modification de la voix.",
+   "Des suies dans les expectorations.",
+   "Une perte d’élasticité cutanée sur le tronc."
+  ],
+  "rationales": [
+   "Cet aspect oriente vers la profondeur cutanée de la brûlure de la main.",
+   "La toux fait partie des manifestations d’appel bronchiques après inhalation.",
+   "Une dysphonie est un indice d’atteinte des voies aériennes.",
+   "La présence de suies dans les sécrétions témoigne du passage de fumées.",
+   "Elle renseigne sur l’atteinte de la peau et non directement sur l’inhalation."
+  ],
+  "explanation": "La toux fait partie des manifestations d’appel bronchiques après inhalation. Une dysphonie est un indice d’atteinte des voies aériennes. La présence de suies dans les sécrétions témoigne du passage de fumées.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 11, 15"
+ },
+ "v820_brules_014": {
+  "question": "Comment s’articulent les grandes phases du parcours d’un grand brûlé ?",
+  "choices": [
+   "La kinésithérapie débute au transfert en rééducation spécialisée.",
+   "La réanimation domine la phase initiale.",
+   "La chirurgie occupe une place centrale dans la couverture des lésions profondes.",
+   "Une couverture temporaire marque la fin de la phase chirurgicale.",
+   "La récupération fonctionnelle se poursuit en rééducation spécialisée."
+  ],
+  "rationales": [
+   "Le travail moteur est déjà engagé précocement dans le centre de traitement.",
+   "La prise en charge des défaillances vitales est la première priorité du parcours.",
+   "L’excision et la couverture s’inscrivent dans la phase chirurgicale.",
+   "Une couverture provisoire peut préparer une greffe définitive ultérieure.",
+   "La prévention des rétractions peut commencer dans le service et se prolonger après le séjour."
+  ],
+  "explanation": "La prise en charge des défaillances vitales est la première priorité du parcours. L’excision et la couverture s’inscrivent dans la phase chirurgicale. La prévention des rétractions peut commencer dans le service et se prolonger après le séjour.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 16, 47, 48, 51"
+ },
+ "v820_brules_016": {
+  "question": "Dans le repère des « cinq tuyaux » utilisé au sas de Percy pour une surface brûlée supérieure à 40 %, quels dispositifs figurent sur la liste ?",
+  "choices": [
+   "Un cathéter veineux central.",
+   "Un cathéter artériel.",
+   "Une sonde d’intubation orotrachéale.",
+   "Un fibroscope bronchique.",
+   "Une canule de trachéotomie."
+  ],
+  "rationales": [
+   "La voie centrale permet notamment l’administration des médicaments d’urgence.",
+   "Cette voie permet une surveillance continue et des prélèvements répétés.",
+   "Elle correspond au volet respiratoire du repère utilisé au sas de Percy.",
+   "La fibroscopie est un examen complémentaire et ne constitue pas un des cinq dispositifs du repère.",
+   "La trachéotomie est envisagée séparément du groupe initial des cinq dispositifs."
+  ],
+  "explanation": "La voie centrale permet notamment l’administration des médicaments d’urgence. Cette voie permet une surveillance continue et des prélèvements répétés. Elle correspond au volet respiratoire du repère utilisé au sas de Percy.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 18"
+ },
+ "v820_brules_017": {
+  "question": "Dans le parcours d’accueil des grands brûlés à Percy, quels usages ou contextes de pose concernent la sonde gastrique ?",
+  "choices": [
+   "Suivre la diurèse pendant le remplissage.",
+   "Permettre une alimentation entérale précoce.",
+   "Permettre des prélèvements artériels répétés.",
+   "Participer à la prise en charge en cas de vomissements.",
+   "Assurer la liberté des voies aériennes supérieures."
+  ],
+  "rationales": [
+   "Le suivi du volume urinaire relève de la sonde vésicale.",
+   "La voie gastrique offre un accès pour les apports nutritionnels précoces.",
+   "Ces prélèvements utilisent le cathéter artériel.",
+   "Les vomissements font partie des situations de pose envisagées au sas.",
+   "La protection des voies aériennes est une fonction de l’intubation trachéale."
+  ],
+  "explanation": "La voie gastrique offre un accès pour les apports nutritionnels précoces. Les vomissements font partie des situations de pose envisagées au sas.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 18, 43"
+ },
+ "v820_brules_019": {
+  "question": "Quels objectifs cliniques figurent parmi les six axes de prise en charge du centre des brûlés de Percy ?",
+  "choices": [
+   "Lutter contre l’infection.",
+   "Organiser la répartition des lits entre secteurs.",
+   "Prévenir l’hypothermie.",
+   "Prendre en charge la douleur.",
+   "Répartir la charge de travail entre les équipes."
+  ],
+  "rationales": [
+   "La perte de la barrière cutanée explique la place de la prévention infectieuse.",
+   "Cette tâche relève du fonctionnement du service et non des six axes cliniques.",
+   "Les troubles de thermorégulation et les soins exposent à une perte thermique.",
+   "La lutte contre la douleur figure aux côtés des défaillances vitales.",
+   "La répartition est une mesure d’organisation des effectifs."
+  ],
+  "explanation": "La perte de la barrière cutanée explique la place de la prévention infectieuse. Les troubles de thermorégulation et les soins exposent à une perte thermique. La lutte contre la douleur figure aux côtés des défaillances vitales.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 19, 20, 21, 23, 41"
+ },
+ "v820_brules_021": {
+  "question": "Avant compensation des pertes, quelles conséquences peut avoir la réaction inflammatoire initiale d’une brûlure grave ?",
+  "choices": [
+   "Une fuite de plasma vers les tissus.",
+   "Un œdème tissulaire.",
+   "Une baisse initiale de la perméabilité capillaire.",
+   "Une hémoconcentration.",
+   "Une expansion du volume circulant par la fuite plasmatique."
+  ],
+  "rationales": [
+   "La perméabilité capillaire augmente précocement et favorise la sortie de plasma.",
+   "Le passage de liquide hors du secteur vasculaire entraîne un gonflement tissulaire.",
+   "La fuite plasmatique est liée à une augmentation de cette perméabilité.",
+   "La perte de plasma concentre les éléments restant dans le sang.",
+   "Le liquide quitte les vaisseaux et la volémie diminue malgré les œdèmes."
+  ],
+  "explanation": "La perméabilité capillaire augmente précocement et favorise la sortie de plasma. Le passage de liquide hors du secteur vasculaire entraîne un gonflement tissulaire. La perte de plasma concentre les éléments restant dans le sang.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 23, 24, 25"
+ },
+ "v820_brules_022": {
+  "question": "Quelles conséquences viscérales peuvent résulter du choc hypovolémique après une brûlure grave ?",
+  "choices": [
+   "Une insuffisance rénale initialement fonctionnelle.",
+   "Une amélioration de la perfusion colique.",
+   "Une ischémie gastrique.",
+   "Une vasodilatation cutanée protégeant les tissus lésés.",
+   "Une augmentation de la volémie liée à la plasmorragie."
+  ],
+  "rationales": [
+   "L’atteinte de la perfusion rénale peut évoluer vers une atteinte organique.",
+   "Le côlon est au contraire exposé à une ischémie en phase de choc.",
+   "L’hypovolémie compromet également la perfusion digestive.",
+   "La vasoconstriction cutanée peut aggraver la profondeur des lésions.",
+   "La perte de plasma est précisément un mécanisme de l’hypovolémie."
+  ],
+  "explanation": "L’atteinte de la perfusion rénale peut évoluer vers une atteinte organique. L’hypovolémie compromet également la perfusion digestive.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 24, 25"
+ },
+ "v820_brules_023": {
+  "question": "Quelles évolutions caractérisent la phase métabolique du grand brûlé ?",
+  "choices": [
+   "Une augmentation globale des dépenses métaboliques.",
+   "Une augmentation des hormones de stress.",
+   "Une fonte musculaire avec pertes caloriques.",
+   "Une baisse des besoins liée au ralentissement du métabolisme.",
+   "Une amélioration des défenses immunitaires par le stress."
+  ],
+  "rationales": [
+   "La phase métabolique se caractérise par un hypermétabolisme généralisé.",
+   "Le cortisol et l’adrénaline participent à cette réponse de stress.",
+   "Le catabolisme peut compromettre les capacités de cicatrisation.",
+   "L’augmentation des dépenses explique au contraire l’attention portée aux apports.",
+   "Une dépression immunitaire accompagne la phase métabolique décrite."
+  ],
+  "explanation": "La phase métabolique se caractérise par un hypermétabolisme généralisé. Le cortisol et l’adrénaline participent à cette réponse de stress. Le catabolisme peut compromettre les capacités de cicatrisation.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 26, 43"
+ },
+ "v820_brules_027": {
+  "question": "Chez un grand brûlé sans amélioration hémodynamique malgré le remplissage, quelle hypothèse évoquer devant un hématocrite normal ou en baisse ?",
+  "choices": [
+   "Une hémoconcentration croissante isolée.",
+   "Un remplissage efficace confirmé par l’hématocrite seul.",
+   "Une lésion d’inhalation confirmée.",
+   "Une lésion interne associée.",
+   "Le début certain de la phase de rééducation."
+  ],
+  "rationales": [
+   "L’évolution mesurée va dans le sens opposé à une concentration croissante.",
+   "L’absence de réponse clinique empêche de conclure à l’efficacité sur ce seul résultat.",
+   "Les signes respiratoires et la fibroscopie orientent le diagnostic d’inhalation.",
+   "L’absence de réponse avec un hématocrite normal ou en baisse motive cette suspicion dans le cas étudié.",
+   "L’instabilité persistante relève encore de l’évaluation hémodynamique."
+  ],
+  "explanation": "L’absence de réponse avec un hématocrite normal ou en baisse motive cette suspicion dans le cas étudié.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 15, 23, 28"
+ },
+ "v820_brules_031": {
+  "question": "Chez un patient stable, quelles situations peuvent faire discuter une balnéothérapie au centre des brûlés de Percy ?",
+  "choices": [
+   "Une infection documentée durant le séjour.",
+   "Une instabilité hémodynamique comme indication prioritaire du bain.",
+   "Une hypothermie à traiter par la balnéothérapie.",
+   "Une suspicion d’infection avant une intervention.",
+   "Un accueil après un séjour prolongé dans une unité à risque infectieux."
+  ],
+  "rationales": [
+   "Ce contexte peut conduire l’équipe à envisager un bain en fonction de la stabilité.",
+   "La stabilité est un élément préalable de la décision et non un bénéfice acquis du bain.",
+   "L’hypothermie constitue un risque de cette technique et non son objectif.",
+   "Une indication préopératoire peut être discutée dans cette situation précise.",
+   "Le parcours hospitalier antérieur fait partie des circonstances examinées à l’arrivée."
+  ],
+  "explanation": "Ce contexte peut conduire l’équipe à envisager un bain en fonction de la stabilité. Une indication préopératoire peut être discutée dans cette situation précise. Le parcours hospitalier antérieur fait partie des circonstances examinées à l’arrivée.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 35"
+ },
+ "v820_brules_033": {
+  "question": "Que peut permettre la fibroscopie bronchique chez un grand brûlé ?",
+  "choices": [
+   "Examiner l’évolution des lésions respiratoires.",
+   "Mesurer en continu la pression artérielle.",
+   "Dégager une obstruction de l’arbre bronchique.",
+   "Effectuer des prélèvements bronchiques.",
+   "Assurer une ventilation mécanique prolongée."
+  ],
+  "rationales": [
+   "La visualisation bronchique permet de surveiller les brûlures des voies respiratoires.",
+   "Cette surveillance invasive repose sur le cathéter artériel.",
+   "Un bouchon peut justifier une désobstruction sous contrôle endoscopique.",
+   "L’examen permet de recueillir des échantillons respiratoires à visée diagnostique.",
+   "L’endoscope explore les bronches tandis que la ventilation repose sur une assistance dédiée."
+  ],
+  "explanation": "La visualisation bronchique permet de surveiller les brûlures des voies respiratoires. Un bouchon peut justifier une désobstruction sous contrôle endoscopique. L’examen permet de recueillir des échantillons respiratoires à visée diagnostique.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 18, 38, 39"
+ },
+ "v820_brules_035": {
+  "question": "Quels objectifs expliquent le recours précoce à la nutrition entérale chez le grand brûlé ?",
+  "choices": [
+   "Limiter l’hypercatabolisme.",
+   "Participer à la prévention de l’ulcère de stress.",
+   "Soutenir la cicatrisation.",
+   "Restaurer directement la volémie pendant le choc.",
+   "Assurer la désobstruction bronchique."
+  ],
+  "rationales": [
+   "Les apports précoces répondent aux pertes énergétiques de la phase métabolique.",
+   "La protection digestive fait partie des objectifs de la nutrition entérale précoce.",
+   "La disponibilité des apports nutritionnels favorise la réparation des tissus.",
+   "Le déficit circulant relève du remplissage vasculaire et non de la nutrition.",
+   "Celle-ci peut relever de la fibroscopie et non de la voie entérale."
+  ],
+  "explanation": "Les apports précoces répondent aux pertes énergétiques de la phase métabolique. La protection digestive fait partie des objectifs de la nutrition entérale précoce. La disponibilité des apports nutritionnels favorise la réparation des tissus.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 26, 28, 39, 43"
+ },
+ "v820_brules_037": {
+  "question": "Quelles propositions décrivent le parcours chirurgical des brûlures profondes ?",
+  "choices": [
+   "Retirer les tissus nécrotiques au début du parcours chirurgical.",
+   "Utiliser une couverture temporaire avant la greffe définitive.",
+   "Classer la peau d’origine porcine parmi les autogreffes.",
+   "Utiliser une autogreffe pour la couverture définitive.",
+   "Considérer une allogreffe cutanée comme la couverture définitive habituelle du parcours décrit."
+  ],
+  "rationales": [
+   "L’excision ou l’avulsion prépare la zone à couvrir.",
+   "Une protection provisoire permet de préparer le support de la future greffe.",
+   "Une peau provenant d’une autre espèce constitue une xénogreffe.",
+   "La peau prélevée chez le patient constitue une solution définitive.",
+   "Cette couverture provenant d’un autre individu figure dans les solutions temporaires."
+  ],
+  "explanation": "L’excision ou l’avulsion prépare la zone à couvrir. Une protection provisoire permet de préparer le support de la future greffe. La peau prélevée chez le patient constitue une solution définitive.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 47, 48, 49"
+ },
+ "v820_brules_038": {
+  "question": "Quelles caractéristiques concernent le substitut dermique Integra utilisé dans le parcours chirurgical des brûlés ?",
+  "choices": [
+   "Un prélèvement de peau saine sur le patient comme origine du substitut.",
+   "Une couverture par peau d’une autre espèce.",
+   "Une utilisation sur des zones fonctionnelles.",
+   "La recherche d’un derme de qualité et élastique.",
+   "Une vigilance particulière face au risque infectieux."
+  ],
+  "rationales": [
+   "Le produit est une peau artificielle à distinguer d’une autogreffe.",
+   "Une telle couverture est une xénogreffe et non le substitut artificiel considéré.",
+   "La recherche de propriétés mécaniques adaptées motive cette utilisation.",
+   "L’élasticité est un avantage recherché avec ce substitut dermique.",
+   "La sensibilité à l’infection est une limite de cette couverture."
+  ],
+  "explanation": "La recherche de propriétés mécaniques adaptées motive cette utilisation. L’élasticité est un avantage recherché avec ce substitut dermique. La sensibilité à l’infection est une limite de cette couverture.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 48, 49"
+ },
+ "v820_brules_024": {
+  "question": "Quel intervalle de diurèse horaire, rapporté au poids, sert de repère de surveillance du remplissage dans le protocole pédagogique de Percy ?",
+  "choices": [
+   "0,1 à 0,2 mL/kg/h.",
+   "0,25 à 0,5 mL/kg/h.",
+   "1 à 1,5 mL/kg/h.",
+   "0,5 à 1 mL/kg/h.",
+   "1,5 à 2 mL/kg/h."
+  ],
+  "rationales": [
+   "Même la borne haute est inférieure au seuil bas de 0,5 mL/kg/h du tableau.",
+   "L’intervalle est décalé vers le bas et se termine au début de la plage étudiée.",
+   "La borne basse de cette proposition est déjà la limite supérieure du repère présenté.",
+   "Le tableau de surveillance rapporte le volume urinaire de chaque heure au poids du patient.",
+   "Les deux valeurs dépassent la plage de surveillance indiquée pour ce cas."
+  ],
+  "explanation": "Le tableau de surveillance rapporte le volume urinaire de chaque heure au poids du patient.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 28"
+ },
+ "v820_brules_025": {
+  "question": "Quels éléments font partie des repères de suivi du remplissage du grand brûlé au centre de Percy ?",
+  "choices": [
+   "Une diurèse comprise entre 0,5 et 1 mL/kg/h.",
+   "Une stabilité du pouls et de la pression artérielle.",
+   "Une surveillance de l’hématocrite ou de l’hémoglobine.",
+   "Une diminution persistante du débit urinaire comme signe de réponse favorable.",
+   "Un hématocrite normal considéré comme rassurant malgré l’absence de réponse clinique."
+  ],
+  "rationales": [
+   "Cette mesure tient compte du poids et du temps de recueil des urines.",
+   "Ces deux constantes aident à apprécier la réponse circulatoire.",
+   "Ces données biologiques complètent la surveillance clinique du remplissage.",
+   "Une baisse persistante ne garantit pas le maintien de la diurèse dans la plage recherchée.",
+   "La discordance entre le résultat biologique et la réponse clinique fait rechercher une lésion associée."
+  ],
+  "explanation": "Cette mesure tient compte du poids et du temps de recueil des urines. Ces deux constantes aident à apprécier la réponse circulatoire. Ces données biologiques complètent la surveillance clinique du remplissage.",
+  "reviewSource": "J. François · Centre de traitement des brûlés de Percy · p. 28, 30"
+ },
  "stoma_p01_003": {
   "question": "Quels constats sont habituels au contact d’une stomie digestive saine ?",
   "choices": [
@@ -31174,12 +32656,6 @@ const editorialReview = {
  "v820_ias_081": {
   "question": "Quelles techniques de prévention des infections concernent le matériel et l’environnement de soins ?"
  },
- "v820_epist_009": {
-  "question": "Après avoir recherché et analysé les connaissances disponibles, comment les intégrer à la pratique infirmière ?"
- },
- "v820_epist_006": {
-  "question": "Quels éléments participent à la production du savoir infirmier ?"
- },
  "psydev_q053": {
   "question": "Un objet se déplace sur un support qui peut lui-même avancer ou reculer. Dans le modèle INRC de Piaget, quelles affirmations sont exactes ?"
  },
@@ -43532,36 +45008,6 @@ const editorialReview = {
    "Une prise en charge urgente de la compression vise à éviter cette séquelle. POIGNET": "Une prise en charge urgente de la compression vise à éviter cette séquelle."
   }
  },
- "v820_brules_004": {
-  "replace": {
-   "La profession du patient. Profondeur": "La profession du patient."
-  }
- },
- "v820_brules_014": {
-  "replace": {
-   "Absence de suivi après la cicatrisation. SAS urgences": "Absence de suivi après la cicatrisation."
-  }
- },
- "v820_brules_027": {
-  "replace": {
-   "Une absence de traumatisme associé. Infection": "Une absence de traumatisme associé."
-  }
- },
- "v820_brules_031": {
-  "replace": {
-   "Sans risque d’hypothermie. Respiration": "Sans risque d’hypothermie."
-  }
- },
- "v820_brules_035": {
-  "replace": {
-   "Remplacer la surveillance hémodynamique. Douleur": "Remplacer la surveillance hémodynamique."
-  }
- },
- "v820_brules_038": {
-  "replace": {
-   "Il s’agit d’une autogreffe prélevée sur le patient. Greffes": "Il s’agit d’une autogreffe prélevée sur le patient."
-  }
- },
  "c11_s1_q001": {
   "rationales": [
    "La santé ne se comprend pas sans son environnement.",
@@ -44330,10 +45776,6 @@ const editorialReview = {
   ],
   "question": "Quels signes orientent vers une pédiculose du cuir chevelu ?"
  },
- "v820_epist_046": {
- "explanation": "La conclusion relie exactement savoir, cadre universel et science professionnelle.",
- "question": "Quels énoncés décrivent la discipline infirmière et ses fondements scientifiques ?"
-},
 };
 const shortenReviewLabels = new Set(["v820_cut_017", "v820_cut_044", "plaies_p1_045", "droit_intro_018", "droit_intro_031", "homeostasie_038", "immunitaire_006", "immunitaire_018", "v820_rhuminf_003"]);
 function cleanReviewLabel(q){
@@ -50907,7 +52349,7 @@ async function loadCalculsResources(){if(calculsResourcesPromise)return calculsR
  if(!Array.isArray(data?.sheets)||!Array.isArray(data?.infographics))throw Error('Catalogue de calculs invalide');
  return data})().catch(error=>{calculsResourcesPromise=null;throw error});
  return calculsResourcesPromise;}
-async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8551-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8551"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
+async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8552-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8552"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
 // Generated by node tools/build-offline-media.mjs.
 const MEDIA_DIGESTS = {
   "./assets/anatomy/micro/micro_bact_13.webp": "XZdqK5Kt+QzAqlC2hDWcesi9GsKS4lsy+VdI40iVJN8=",
@@ -51310,7 +52752,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"pwipkiHHmtwUDF+6Uw8rLHHtRE5GJZf2HMPgnY6XtZ0=","./v8551-changelog.js":"bsNnD2Zy9y4RCJ9W24+CPWwbyeeB9Foha0ZraCZ8mEc=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"RNthLLOqGStDG6/9Pibqc8LbdCy/wxz55ODOHnlMjtY=","./index.html":"RNthLLOqGStDG6/9Pibqc8LbdCy/wxz55ODOHnlMjtY=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"yYG7vOO+LS8+ev99gA5dPDVH2gy7YEw9BMpOVkH8LOc=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"LQ3kKpzC8JBFAgW1m9guhR+FjYWodZBwtpAcZAIs0YE=","./resource-audit-v821.json":"4mQfAmYdJbdIuWlwBxesAIKGK/z75XHhEIAbI7TD5X0=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"HyOJeik5ada7z+CSIxXexY6p0DEonQbrUTlafHfgicU=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"Dkbl1Yvhqe2XxxfFuOWc6KUhXlEKftTj4dPlCQVhZPE=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"ytnKvNU6y70fVtiM1QYX71HbkHho9p5JFSiGBeJijmk=","./v8552-changelog.js":"visQ0mp/BfGyN8RcusrzvGqiYGT+oBJnSDTGdgwF890=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"rZjS203vHVI+mhgyyMziO47K0IBV2aBBmzBbHv+q+Aw=","./index.html":"rZjS203vHVI+mhgyyMziO47K0IBV2aBBmzBbHv+q+Aw=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"gc+ehGnT8KNssN9SZMzWDiste/XuEhYUXnKerl/B78E=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"c1KBwdCPDWx8qLKxuwKXhheVElETp/4/n8ox4a2Hkj0=","./resource-audit-v821.json":"8ueT591p+p16u5Pdr2PzAYa7SUjcsUpdPZrvDjfpyEg=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"ToOTnVnA6OHw6OWe4FJ0ip5qMqCYmPFOoTXiEH5Og4E=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"A9klmWissPtv66QM7PphFcEsvDjiSgkcTqBNCYKgBoE=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;
