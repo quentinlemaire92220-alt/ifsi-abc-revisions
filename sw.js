@@ -1,7 +1,7 @@
-// V8.30.240 build 8540 — Catalogue étudiant et révisions
-const BUILD='8540';
-const CACHE='ifsi-abc-v8-30-240-local-revisions';
-const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8540-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
+// V8.30.241 build 8541 — Catalogue étudiant et révisions
+const BUILD='8541';
+const CACHE='ifsi-abc-v8-30-241-local-revisions';
+const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8541-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
 let extraPromise=null,calculsResourcesPromise=null;
 const LEGACY_EXTRA_NAMES=[...Array.from({length:7},(_,i)=>'./qextra-'+String(i+1).padStart(2,'0')+'.txt'),'./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-46.txt','./qextra-50.txt','./qextra-51.txt','./qextra-53.txt','./qextra-54.txt','./qextra-55.txt','./qextra-60.txt'];
 const OVERRIDE_EXTRA_NAMES=['./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-52.txt','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./qextra-61.txt','./qextra-62.txt','./qextra-63.txt','./qextra-64.txt'];
@@ -1700,6 +1700,826 @@ const correctedSummaries = {
  "v820_digest1_024": "Le rectum mesure environ 15 à 18 cm et sert de réservoir entre le côlon sigmoïde et le canal anal."
 };
 const editorialReview = {
+ "repro_001": {
+  "question": "Pourquoi le testicule est-il qualifié de glande mixte ?",
+  "choices": [
+   "Il stocke les gamètes après leur formation.",
+   "Il produit les spermatozoïdes.",
+   "Il produit le mucus lubrifiant l’urètre.",
+   "Il produit le liquide prostatique.",
+   "Il sécrète de la testostérone."
+  ],
+  "rationales": [
+   "Ce stockage initial revient à l’épididyme qui longe le testicule.",
+   "La production de gamètes constitue sa fonction exocrine.",
+   "Le mucus urétral provient des glandes bulbo-urétrales de Cowper.",
+   "Le liquide blanchâtre qui contribue à la couleur du sperme provient de la prostate.",
+   "La sécrétion de cette hormone constitue sa fonction endocrine."
+  ],
+  "explanation": "La production de gamètes constitue sa fonction exocrine. La sécrétion de cette hormone constitue sa fonction endocrine.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 7, 11, 16, 19",
+  "difficulty": "easy"
+ },
+ "repro_002": {
+  "question": "Quelles associations décrivent la formation et la maturation des spermatozoïdes dans le testicule ?",
+  "choices": [
+   "Tubes séminifères contournés et production des gamètes",
+   "Cellules de Leydig et fabrication des gamètes",
+   "Cellules de Sertoli et maturation des cellules germinales",
+   "Albuginée et maturation des cellules germinales",
+   "Tubes droits et début de la spermatogenèse"
+  ],
+  "rationales": [
+   "La synthèse des spermatozoïdes a lieu dans ces tubes regroupés en lobules.",
+   "Les cellules de Leydig assurent la production hormonale de testostérone.",
+   "Ces cellules accompagnent la maturation dans les tubes séminifères.",
+   "L’albuginée constitue une enveloppe fibreuse résistante du testicule.",
+   "Les tubes droits recueillent le contenu des tubes contournés où se forment les gamètes."
+  ],
+  "explanation": "La synthèse des spermatozoïdes a lieu dans ces tubes regroupés en lobules. Ces cellules accompagnent la maturation dans les tubes séminifères.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 8, 9",
+  "difficulty": "medium"
+ },
+ "repro_003": {
+  "question": "Quel conduit longe le testicule et stocke les spermatozoïdes à leur sortie de celui-ci ?",
+  "choices": [
+   "Le tube séminifère contourné",
+   "Le canal déférent",
+   "L’ampoule déférentielle",
+   "L’épididyme",
+   "Le canal éjaculateur"
+  ],
+  "rationales": [
+   "Ce tube est situé dans un lobule testiculaire où les gamètes sont produits.",
+   "Il prend la suite du conduit de stockage initial et assure le transport vers le canal éjaculateur.",
+   "Ce réservoir est la dilatation terminale du canal déférent, plus loin sur le trajet.",
+   "Ce long conduit fin longe le testicule dans le scrotum et reçoit les gamètes nouvellement formés.",
+   "Ce conduit court traverse la prostate avant de déboucher dans l’urètre."
+  ],
+  "explanation": "Ce long conduit fin longe le testicule dans le scrotum et reçoit les gamètes nouvellement formés.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 8, 11, 12, 13, 14",
+  "difficulty": "easy"
+ },
+ "repro_004": {
+  "question": "Quel trajet suit un spermatozoïde entre son premier lieu de stockage et l’urètre prostatique ?",
+  "choices": [
+   "Épididyme → canal déférent → canal éjaculateur → urètre",
+   "Canal déférent → épididyme → canal éjaculateur → urètre",
+   "Épididyme → canal éjaculateur → canal déférent → urètre",
+   "Épididyme → canal déférent → urètre → canal éjaculateur",
+   "Canal éjaculateur → canal déférent → épididyme → urètre"
+  ],
+  "rationales": [
+   "Le déférent prolonge l’épididyme et rejoint le canal éjaculateur qui débouche dans l’urètre.",
+   "Le stockage épididymaire précède le transport déférentiel.",
+   "Le canal éjaculateur se forme en aval de la terminaison du déférent.",
+   "L’urètre reçoit le contenu des canaux éjaculateurs après leur trajet prostatique.",
+   "L’épididyme est le point de départ de ce trajet et ne s’abouche pas directement dans l’urètre."
+  ],
+  "explanation": "Le déférent prolonge l’épididyme et rejoint le canal éjaculateur qui débouche dans l’urètre.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 11, 12, 13, 14",
+  "difficulty": "medium"
+ },
+ "repro_005": {
+  "question": "Quels repères permettent de reconnaître le canal déférent et sa terminaison ?",
+  "choices": [
+   "Il débouche directement dans l’urètre prostatique.",
+   "Il prolonge l’épididyme.",
+   "Sa partie terminale se dilate en ampoule.",
+   "Sa dilatation précède l’entrée dans l’épididyme.",
+   "Il mesure environ six mètres de long."
+  ],
+  "rationales": [
+   "Un canal éjaculateur s’interpose entre la terminaison déférentielle et l’urètre.",
+   "Le canal déférent conduit les spermatozoïdes depuis leur lieu de stockage initial.",
+   "L’ampoule déférentielle sert de réservoir entre les éjaculations.",
+   "La dilatation se situe à la fin du déférent, en aval de l’épididyme.",
+   "Les six mètres concernent le conduit épididymaire, le déférent mesure environ 40 cm."
+  ],
+  "explanation": "Le canal déférent conduit les spermatozoïdes depuis leur lieu de stockage initial. L’ampoule déférentielle sert de réservoir entre les éjaculations.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 11, 12, 13, 14",
+  "difficulty": "medium"
+ },
+ "repro_006": {
+  "question": "Quelles caractéristiques distinguent les canaux éjaculateurs des autres voies génitales masculines ?",
+  "choices": [
+   "Ils se terminent dans l’urètre spongieux.",
+   "Ils se forment à la jonction du testicule et de l’épididyme.",
+   "Ils se dilatent pour former les ampoules déférentielles.",
+   "Ils traversent la prostate.",
+   "Ils débouchent dans l’urètre prostatique."
+  ],
+  "rationales": [
+   "La portion spongieuse se situe plus loin que le débouché prostatique.",
+   "Leur origine se situe à la réunion des voies déférentielle et séminale.",
+   "L’ampoule termine le déférent et précède la formation du conduit éjaculateur.",
+   "Les deux conduits pénètrent dans la glande avant leur ouverture urétrale.",
+   "Cette portion initiale de l’urètre reçoit leur contenu."
+  ],
+  "explanation": "Les deux conduits pénètrent dans la glande avant leur ouverture urétrale. Cette portion initiale de l’urètre reçoit leur contenu.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 13, 14, 15",
+  "difficulty": "medium"
+ },
+ "repro_007": {
+  "question": "Quelles portions de l’urètre masculin distingue la description anatomique en trois segments ?",
+  "choices": [
+   "La portion prostatique",
+   "La portion ampullaire",
+   "La portion membraneuse",
+   "La portion éjaculatrice",
+   "La portion spongieuse"
+  ],
+  "rationales": [
+   "La première portion est entourée par la prostate et reçoit les conduits éjaculateurs.",
+   "L’ampoule désigne la dilatation terminale du canal déférent dans ce trajet.",
+   "Ce segment est situé entre les portions prostatique et spongieuse.",
+   "Les canaux éjaculateurs s’ouvrent dans l’urètre mais en restent anatomiquement distincts.",
+   "Le segment spongieux prolonge la partie membraneuse vers l’extrémité de la verge."
+  ],
+  "explanation": "La première portion est entourée par la prostate et reçoit les conduits éjaculateurs. Ce segment est situé entre les portions prostatique et spongieuse. Le segment spongieux prolonge la partie membraneuse vers l’extrémité de la verge.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 13, 14, 15",
+  "difficulty": "easy"
+ },
+ "repro_008": {
+  "question": "Quelle structure située sous la prostate produit un mucus lubrifiant l’urètre et l’extrémité du pénis ?",
+  "choices": [
+   "Les vésicules séminales",
+   "Les glandes de Cowper",
+   "La prostate",
+   "Les testicules",
+   "Les épididymes"
+  ],
+  "rationales": [
+   "Leur sécrétion riche en glucides participe à la nutrition des spermatozoïdes.",
+   "Les glandes bulbo-urétrales, dites de Cowper, sécrètent ce mucus lubrifiant.",
+   "Sa sécrétion aqueuse et alcaline contribue notamment à la mobilité des gamètes.",
+   "Ces gonades produisent les spermatozoïdes et la testostérone.",
+   "Ces conduits accolés aux testicules assurent le stockage initial des gamètes."
+  ],
+  "explanation": "Les glandes bulbo-urétrales, dites de Cowper, sécrètent ce mucus lubrifiant.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 7, 11, 16, 18, 19",
+  "difficulty": "easy"
+ },
+ "repro_009": {
+  "question": "Quelles associations entre glande annexe et rôle de sa sécrétion sont exactes ?",
+  "choices": [
+   "Prostate et mucus de lubrification urétrale",
+   "Prostate et soutien de la mobilité des spermatozoïdes",
+   "Vésicules séminales et mucus lubrifiant le pénis",
+   "Vésicules séminales et apport nutritif aux gamètes",
+   "Glandes de Cowper et coloration blanchâtre du sperme"
+  ],
+  "rationales": [
+   "La lubrification urétrale par un mucus relève des glandes de Cowper.",
+   "La sécrétion alcaline prostatique favorise la mobilité et contribue à neutraliser l’acidité vaginale.",
+   "Leur contribution décrite est nutritive, le mucus vient des glandes bulbo-urétrales.",
+   "Leurs sécrétions glucidiques participent au liquide séminal et à la nutrition des gamètes.",
+   "La coloration est associée au liquide prostatique et non au mucus de Cowper."
+  ],
+  "explanation": "La sécrétion alcaline prostatique favorise la mobilité et contribue à neutraliser l’acidité vaginale. Leurs sécrétions glucidiques participent au liquide séminal et à la nutrition des gamètes.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 16, 18, 19",
+  "difficulty": "medium"
+ },
+ "repro_011": {
+  "question": "Quels éléments sont classés parmi les organes génitaux internes féminins ?",
+  "choices": [
+   "Les ovaires",
+   "Les trompes utérines",
+   "Les petites lèvres",
+   "Le clitoris",
+   "Le vestibule vulvaire"
+  ],
+  "rationales": [
+   "Ces gonades siègent dans le bassin de part et d’autre de l’utérus.",
+   "Ces voies génitales internes relient la région des ovaires à l’utérus.",
+   "Ces replis font partie de la vulve, ensemble génital externe.",
+   "Cet organe érectile appartient aux structures vulvaires externes.",
+   "Cette région externe contient notamment l’orifice vaginal."
+  ],
+  "explanation": "Ces gonades siègent dans le bassin de part et d’autre de l’utérus. Ces voies génitales internes relient la région des ovaires à l’utérus.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 27, 29, 30, 36, 37",
+  "difficulty": "easy"
+ },
+ "repro_012": {
+  "question": "Dans quelle région se trouvent les follicules ovariens ?",
+  "choices": [
+   "La médulla ovarienne",
+   "L’endomètre",
+   "Le cortex ovarien",
+   "Le myomètre",
+   "L’isthme utérin"
+  ],
+  "rationales": [
+   "La médulla correspond à la zone centrale vascularisée de la gonade.",
+   "Cette muqueuse appartient à la paroi utérine et reçoit le jeune embryon.",
+   "Cette zone périphérique de l’ovaire contient les follicules.",
+   "Cette couche musculaire de l’utérus intervient dans les contractions.",
+   "L’isthme est une partie de l’utérus entre corps et col, distincte de l’ovaire."
+  ],
+  "explanation": "Cette zone périphérique de l’ovaire contient les follicules.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 28, 30, 32",
+  "difficulty": "easy"
+ },
+ "repro_013": {
+  "question": "Quelles fonctions sont assurées par les trompes utérines ?",
+  "choices": [
+   "Capter l’ovocyte après l’ovulation.",
+   "Produire les ovocytes à partir des cellules germinales.",
+   "Recevoir le blastocyste lors de la nidation normale.",
+   "Recevoir le sperme lors du rapport sexuel.",
+   "Transporter l’œuf fécondé vers l’utérus."
+  ],
+  "rationales": [
+   "Le pavillon frangé est placé du côté ovarien pour recueillir l’ovocyte.",
+   "La production des gamètes féminins est une fonction de l’ovaire.",
+   "Le site d’implantation habituel est la muqueuse utérine appelée endomètre.",
+   "Le vagin reçoit le sperme avant la remontée des spermatozoïdes.",
+   "Le trajet tubaire conduit le nouvel œuf vers la cavité utérine."
+  ],
+  "explanation": "Le pavillon frangé est placé du côté ovarien pour recueillir l’ovocyte. Le trajet tubaire conduit le nouvel œuf vers la cavité utérine.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 27, 29, 32, 33",
+  "difficulty": "medium"
+ },
+ "repro_014": {
+  "question": "Quelles régions constituent les trois parties anatomiques de l’utérus ?",
+  "choices": [
+   "L’ampoule tubaire",
+   "Le corps utérin",
+   "L’isthme utérin",
+   "Le col utérin",
+   "Le myomètre"
+  ],
+  "rationales": [
+   "L’ampoule est un segment de la trompe de Fallope.",
+   "Le corps forme la partie de l’utérus située au-dessus de l’isthme.",
+   "Cette région intermédiaire sépare le corps du col.",
+   "La portion inférieure de l’utérus s’ouvre dans le vagin.",
+   "Le myomètre est une couche de la paroi et non une région de l’organe."
+  ],
+  "explanation": "Le corps forme la partie de l’utérus située au-dessus de l’isthme. Cette région intermédiaire sépare le corps du col. La portion inférieure de l’utérus s’ouvre dans le vagin.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 29, 30, 32",
+  "difficulty": "easy"
+ },
+ "repro_015": {
+  "question": "En parcourant la trompe utérine depuis l’utérus vers l’ovaire, quelles associations sont exactes ?",
+  "choices": [
+   "La partie interstitielle correspond au segment intramural.",
+   "L’ampoule précède l’isthme en partant de l’utérus.",
+   "Le pavillon se situe entre l’isthme et l’ampoule.",
+   "Le pavillon porte des franges.",
+   "L’isthme tubaire correspond au col utérin."
+  ],
+  "rationales": [
+   "Les termes interstitiel et intramural désignent le premier segment de la trompe.",
+   "Dans ce sens de parcours, l’isthme est rencontré avant l’ampoule.",
+   "Le pavillon vient après l’ampoule au bout de la trompe.",
+   "La présence de franges caractérise l’extrémité proche de l’ovaire.",
+   "Le premier appartient à la trompe tandis que le col est la partie utérine ouverte dans le vagin."
+  ],
+  "explanation": "Les termes interstitiel et intramural désignent le premier segment de la trompe. La présence de franges caractérise l’extrémité proche de l’ovaire.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 29, 30",
+  "difficulty": "medium"
+ },
+ "repro_018": {
+  "question": "Quels rôles du vagin concernent le rapport sexuel et l’accouchement ?",
+  "choices": [
+   "Capter l’ovocyte après la rupture folliculaire.",
+   "Recevoir le sperme lors du rapport.",
+   "Assurer les contractions du myomètre pendant l’expulsion.",
+   "Guider la descente du fœtus lors de l’accouchement.",
+   "Fournir la muqueuse d’implantation de l’embryon."
+  ],
+  "rationales": [
+   "La captation a lieu au niveau du pavillon de la trompe.",
+   "Le vagin est le conduit dans lequel sont déposés les spermatozoïdes.",
+   "Le myomètre est la couche musculaire de la paroi utérine.",
+   "Le canal vaginal participe au passage du fœtus depuis le col vers la vulve.",
+   "La nidation normale se déroule dans l’endomètre et non dans la muqueuse vaginale."
+  ],
+  "explanation": "Le vagin est le conduit dans lequel sont déposés les spermatozoïdes. Le canal vaginal participe au passage du fœtus depuis le col vers la vulve.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 29, 32, 33",
+  "difficulty": "easy"
+ },
+ "repro_019": {
+  "question": "Quel ordre anatomique retrouve-t-on de l’avant vers l’arrière dans le bassin féminin, au niveau de l’utérus ?",
+  "choices": [
+   "Utérus, vessie, rectum",
+   "Vessie, utérus, rectum",
+   "Vessie, rectum, utérus",
+   "Rectum, utérus, vessie",
+   "Utérus, rectum, vessie"
+  ],
+  "rationales": [
+   "La vessie précède l’utérus en allant de l’avant vers l’arrière.",
+   "La vessie est en avant de l’utérus et le rectum en arrière.",
+   "Le rectum est postérieur à l’utérus et ne s’interpose pas entre vessie et utérus.",
+   "Cette succession correspond au parcours inverse, de l’arrière vers l’avant.",
+   "Cette disposition place à tort la vessie derrière le rectum."
+  ],
+  "explanation": "La vessie est en avant de l’utérus et le rectum en arrière.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 27, 30, 33, 38",
+  "difficulty": "medium"
+ },
+ "repro_020": {
+  "question": "Quels repères permettent de distinguer les voies urinaires et génitales au niveau de la vulve ?",
+  "choices": [
+   "Le vestibule contient le méat urinaire.",
+   "Le méat urinaire s’ouvre dans le col utérin.",
+   "L’orifice vaginal se trouve dans le vestibule.",
+   "Les deux orifices correspondent à des conduits distincts.",
+   "Le clitoris assure la communication entre les deux conduits."
+  ],
+  "rationales": [
+   "Le méat est l’ouverture urinaire individualisée dans le vestibule.",
+   "Le col communique avec le vagin alors que le méat se situe dans le vestibule.",
+   "Le vestibule comporte également l’ouverture de la voie génitale.",
+   "Leur voisinage anatomique n’implique pas de conduit terminal commun chez la femme.",
+   "Le clitoris est un organe érectile et non un conduit d’évacuation."
+  ],
+  "explanation": "Le méat est l’ouverture urinaire individualisée dans le vestibule. Le vestibule comporte également l’ouverture de la voie génitale. Leur voisinage anatomique n’implique pas de conduit terminal commun chez la femme.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 33, 36, 37, 38",
+  "difficulty": "medium"
+ },
+ "repro_010": {
+  "question": "Sur une coupe du bassin masculin, quelles associations permettent de situer les glandes et les voies génitales ?",
+  "choices": [
+   "Ampoule déférentielle le long du testicule dans le scrotum",
+   "Canal éjaculateur traversant la portion spongieuse de l’urètre",
+   "Prostate autour de la portion initiale de l’urètre",
+   "Vésicules séminales en avant du rectum",
+   "Glandes bulbo-urétrales sous la prostate"
+  ],
+  "rationales": [
+   "Cette position est celle de l’épididyme, l’ampoule siège à la terminaison du déférent.",
+   "Il traverse la prostate et s’abouche dans l’urètre prostatique avant le segment spongieux.",
+   "La prostate se trouve sous la vessie et entoure l’urètre prostatique.",
+   "Elles sont situées sous la vessie, entre la région vésicale et le rectum.",
+   "Les glandes de Cowper sont deux petites glandes en position sous-prostatique."
+  ],
+  "explanation": "La prostate se trouve sous la vessie et entoure l’urètre prostatique. Elles sont situées sous la vessie, entre la région vésicale et le rectum. Les glandes de Cowper sont deux petites glandes en position sous-prostatique.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 11, 13, 14, 16, 18, 19",
+  "difficulty": "hard"
+ },
+ "repro_021": {
+  "question": "Comment nomme-t-on l’ensemble des étapes de formation et de maturation du gamète féminin ?",
+  "choices": [
+   "La folliculogenèse",
+   "L’ovogenèse",
+   "L’ovulation",
+   "La fécondation",
+   "La nidation"
+  ],
+  "rationales": [
+   "Elle concerne le développement de la structure qui entoure l’ovocyte.",
+   "Ce processus ovarien débute à partir des cellules germinales appelées ovogonies.",
+   "Cet événement désigne la libération de l’ovocyte par le follicule mûr.",
+   "La fécondation correspond à la fusion des deux gamètes déjà formés.",
+   "Cette étape concerne l’implantation du jeune embryon dans l’utérus."
+  ],
+  "explanation": "Ce processus ovarien débute à partir des cellules germinales appelées ovogonies.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 42, 43, 48, 62, 64",
+  "difficulty": "easy"
+ },
+ "repro_022": {
+  "question": "Quels éléments retrouve-t-on dans le follicule ovarien primordial ?",
+  "choices": [
+   "Une chambre folliculaire",
+   "Plusieurs couches de cellules de la granuleuse",
+   "Un ovocyte primaire",
+   "Un corps jaune",
+   "Des cellules folliculaires"
+  ],
+  "rationales": [
+   "La cavité apparaît plus tard au stade de follicule tertiaire.",
+   "Cet épaississement caractérise une étape ultérieure du développement folliculaire.",
+   "La cellule germinale du follicule primordial est un ovocyte primaire en prophase I.",
+   "Le corps jaune résulte de la transformation du follicule après l’ovulation.",
+   "Une couche de cellules folliculaires entoure l’ovocyte à ce stade."
+  ],
+  "explanation": "La cellule germinale du follicule primordial est un ovocyte primaire en prophase I. Une couche de cellules folliculaires entoure l’ovocyte à ce stade.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 44, 46, 47, 49",
+  "difficulty": "easy"
+ },
+ "repro_023": {
+  "question": "Quelle structure se rompt au moment où l’ovocyte quitte l’ovaire ?",
+  "choices": [
+   "Le follicule de De Graaf",
+   "Le follicule primordial",
+   "Le follicule primaire",
+   "Le follicule secondaire",
+   "Le corps jaune"
+  ],
+  "rationales": [
+   "Le follicule mûr appuie sur la paroi ovarienne puis se rompt et libère l’ovocyte.",
+   "Ce stade initial ne comporte encore qu’une couche de cellules autour de l’ovocyte.",
+   "Le follicule primaire est une étape de croissance antérieure à la maturité ovulatoire.",
+   "La multiplication des couches folliculaires précède la formation du follicule mûr.",
+   "Sa formation suit la rupture du follicule et la libération de l’ovocyte."
+  ],
+  "explanation": "Le follicule mûr appuie sur la paroi ovarienne puis se rompt et libère l’ovocyte.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 44, 45, 46, 48, 49",
+  "difficulty": "easy"
+ },
+ "repro_024": {
+  "question": "Quelles transformations accompagnent la croissance du follicule ovarien avant l’ovulation ?",
+  "choices": [
+   "La formation du corps jaune avant le stade tertiaire.",
+   "La libération de l’ovocyte dès le stade primaire.",
+   "La multiplication des couches de cellules folliculaires.",
+   "L’apparition d’une cavité au stade tertiaire.",
+   "La disparition de la granuleuse lors du passage au stade secondaire."
+  ],
+  "rationales": [
+   "Le corps jaune provient du follicule mûr après sa rupture.",
+   "L’ovocyte reste dans le follicule jusqu’à la rupture du follicule de De Graaf.",
+   "Le follicule secondaire comporte plusieurs épaisseurs de cellules formant la granuleuse.",
+   "La chambre folliculaire devient visible lors du passage au stade tertiaire.",
+   "La granuleuse se développe précisément au cours de cette transition."
+  ],
+  "explanation": "Le follicule secondaire comporte plusieurs épaisseurs de cellules formant la granuleuse. La chambre folliculaire devient visible lors du passage au stade tertiaire.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 44, 45, 46, 47, 48, 49",
+  "difficulty": "medium"
+ },
+ "repro_026": {
+  "question": "Après la libération de l’ovocyte, en quoi le follicule de De Graaf se transforme-t-il ?",
+  "choices": [
+   "En follicule primaire",
+   "En follicule tertiaire",
+   "En corps jaune",
+   "En ovocyte primaire",
+   "En blastocyste"
+  ],
+  "rationales": [
+   "Le follicule primaire précède la maturation et ne résulte pas de la rupture.",
+   "Le stade tertiaire précède celui de De Graaf dans la progression folliculaire.",
+   "La structure folliculaire rompue se remanie en corps jaune après l’ovulation.",
+   "L’ovocyte est la cellule contenue dans le follicule, distincte de son enveloppe.",
+   "Le blastocyste dérive de l’œuf fécondé et non du follicule ovarien rompu."
+  ],
+  "explanation": "La structure folliculaire rompue se remanie en corps jaune après l’ovulation.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 45, 47, 48, 49, 64",
+  "difficulty": "easy"
+ },
+ "repro_028": {
+  "question": "Quels repères relient correctement le développement des follicules à la chronologie de la vie ovarienne ?",
+  "choices": [
+   "La chambre folliculaire est déjà constituée dans le follicule primordial.",
+   "Des ovocytes primaires sont présents dans les follicules primordiaux dès la naissance.",
+   "À partir de la puberté, plusieurs follicules entrent en croissance au cours d’un cycle.",
+   "Le corps jaune libère l’ovocyte à la fin de sa dégénérescence.",
+   "La rupture du follicule mûr précède la formation du corps jaune."
+  ],
+  "rationales": [
+   "La cavité caractérise un stade tertiaire bien plus avancé que le follicule primordial.",
+   "La réserve ovarienne initiale contient des ovocytes au stade de prophase I.",
+   "La maturation concerne initialement un groupe de follicules avant la prédominance d’un follicule.",
+   "L’expulsion a lieu avant la transformation en corps jaune et non pendant sa régression.",
+   "La structure qui reste après l’expulsion de l’ovocyte se transforme en corps jaune."
+  ],
+  "explanation": "La réserve ovarienne initiale contient des ovocytes au stade de prophase I. La maturation concerne initialement un groupe de follicules avant la prédominance d’un follicule. La structure qui reste après l’expulsion de l’ovocyte se transforme en corps jaune.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 44, 45, 46, 47, 48, 49",
+  "difficulty": "hard"
+ },
+ "repro_029": {
+  "question": "Quel événement sert de repère pour compter le premier jour du cycle menstruel ?",
+  "choices": [
+   "La fin des règles",
+   "Le début de la phase proliférative",
+   "La libération de l’ovocyte",
+   "Le début des règles",
+   "Le début de la phase sécrétoire"
+  ],
+  "rationales": [
+   "Le saignement s’étend sur plusieurs jours déjà comptés dans le cycle.",
+   "La phase de reconstitution de l’endomètre suit la phase menstruelle.",
+   "L’ovulation se situe vers le milieu du cycle théorique de 28 jours.",
+   "Le premier jour du saignement menstruel est le jour 1 du cycle.",
+   "Cette phase intervient après l’ovulation dans le modèle de 28 jours."
+  ],
+  "explanation": "Le premier jour du saignement menstruel est le jour 1 du cycle.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 51, 52, 53",
+  "difficulty": "easy"
+ },
+ "repro_030": {
+  "question": "Quelles modifications appartiennent à la phase menstruelle du cycle utérin ?",
+  "choices": [
+   "La couche basale est éliminée avec les règles.",
+   "La couche fonctionnelle de l’endomètre se détache.",
+   "La glaire devient moins visqueuse à l’approche de l’ovulation.",
+   "La progestérone augmente pour préparer l’implantation.",
+   "Les taux d’œstrogènes et de progestérone sont bas."
+  ],
+  "rationales": [
+   "La desquamation concerne la couche fonctionnelle de la muqueuse.",
+   "La desquamation de cette couche provoque le saignement menstruel.",
+   "Cette modification est décrite pendant la phase proliférative qui suit les règles.",
+   "L’augmentation de progestérone est un repère de la phase sécrétoire après l’ovulation.",
+   "Le début du cycle correspond à des concentrations basses de ces hormones ovariennes."
+  ],
+  "explanation": "La desquamation de cette couche provoque le saignement menstruel. Le début du cycle correspond à des concentrations basses de ces hormones ovariennes.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 32, 51, 52, 53",
+  "difficulty": "medium"
+ },
+ "repro_031": {
+  "question": "Quelle hormone hypophysaire présente le pic déclenchant l’ovulation ?",
+  "choices": [
+   "L’hormone lutéinisante (LH)",
+   "L’hormone folliculo-stimulante (FSH)",
+   "La progestérone",
+   "Les œstrogènes",
+   "La gonadolibérine (GnRH)"
+  ],
+  "rationales": [
+   "La libération de LH par l’antéhypophyse provoque la rupture du follicule mûr.",
+   "La FSH agit sur les follicules, le pic déclencheur retenu est celui de LH.",
+   "Sa production ovarienne augmente après l’ovulation pendant la phase sécrétoire.",
+   "Ces hormones ovariennes interviennent dans la phase proliférative et ne sont pas le signal hypophysaire demandé.",
+   "Ce signal provient de l’hypothalamus et agit en amont de l’hypophyse."
+  ],
+  "explanation": "La libération de LH par l’antéhypophyse provoque la rupture du follicule mûr.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 51, 52, 53, 54",
+  "difficulty": "easy"
+ },
+ "repro_035": {
+  "question": "Quelles associations entre une structure et sa production hormonale sont correctes dans l’axe ovarien ?",
+  "choices": [
+   "Hypothalamus et gonadolibérine (GnRH)",
+   "Follicule ovarien et hormone folliculo-stimulante (FSH)",
+   "Hypothalamus et œstrogènes folliculaires",
+   "Antéhypophyse et hormone lutéinisante (LH)",
+   "Corps jaune et progestérone"
+  ],
+  "rationales": [
+   "La GnRH constitue le signal hypothalamique reçu par l’antéhypophyse.",
+   "Le follicule répond à la FSH qui est sécrétée par l’antéhypophyse.",
+   "Ces œstrogènes proviennent de l’ovaire tandis que l’hypothalamus produit la GnRH.",
+   "La LH est libérée par le lobe antérieur de l’hypophyse et agit sur l’ovaire.",
+   "Après l’ovulation, le corps jaune sécrète de la progestérone et des œstrogènes."
+  ],
+  "explanation": "La GnRH constitue le signal hypothalamique reçu par l’antéhypophyse. La LH est libérée par le lobe antérieur de l’hypophyse et agit sur l’ovaire. Après l’ovulation, le corps jaune sécrète de la progestérone et des œstrogènes.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 27, 52, 53, 54",
+  "difficulty": "medium"
+ },
+ "repro_036": {
+  "question": "Dans le modèle d’un cycle de 28 jours, quels événements s’enchaînent autour de l’ovulation vers le quatorzième jour ?",
+  "choices": [
+   "Une décharge d’hormone lutéinisante (LH).",
+   "La rupture du follicule de De Graaf.",
+   "L’expulsion de l’ovocyte hors de l’ovaire.",
+   "La régression du corps jaune du cycle en cours.",
+   "Le début de la desquamation menstruelle."
+  ],
+  "rationales": [
+   "La décharge hypophysaire de LH est le signal qui déclenche l’ovulation.",
+   "Le follicule mûr se rompt au contact de la paroi de l’ovaire.",
+   "L’ovocyte libéré peut alors être recueilli par la trompe utérine.",
+   "Le corps jaune de ce cycle commence à se former après la rupture folliculaire.",
+   "Le début des règles sert de point de départ au cycle et précède cette période."
+  ],
+  "explanation": "La décharge hypophysaire de LH est le signal qui déclenche l’ovulation. Le follicule mûr se rompt au contact de la paroi de l’ovaire. L’ovocyte libéré peut alors être recueilli par la trompe utérine.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 29, 48, 49, 51, 52, 53",
+  "difficulty": "medium"
+ },
+ "repro_037": {
+  "question": "Quelle succession décrit correctement les signaux reliant l’hypothalamus, l’antéhypophyse, l’ovaire et l’endomètre ?",
+  "choices": [
+   "Gonadolibérine hypothalamique → gonadotrophines hypophysaires → hormones ovariennes → modifications de l’endomètre",
+   "Gonadotrophines hypothalamiques → gonadolibérine hypophysaire → hormones ovariennes → modifications de l’endomètre",
+   "Gonadolibérine hypothalamique → œstrogènes hypophysaires → gonadotrophines ovariennes → modifications de l’endomètre",
+   "Gonadolibérine hypothalamique → gonadotrophines hypophysaires → progestérone utérine → modifications des follicules",
+   "Gonadolibérine ovarienne → gonadotrophines hypophysaires → hormones hypothalamiques → modifications de l’endomètre"
+  ],
+  "rationales": [
+   "La gonadolibérine stimule le lobe antérieur de l’hypophyse dont les hormones agissent sur les ovaires, puis les sécrétions ovariennes modifient la muqueuse utérine.",
+   "Les origines des deux premiers signaux sont inversées, la gonadolibérine provient de l’hypothalamus.",
+   "L’antéhypophyse produit les gonadotrophines alors que les follicules ovariens produisent les œstrogènes.",
+   "Le corps jaune ovarien sécrète la progestérone qui prépare l’endomètre.",
+   "La gonadolibérine est d’origine hypothalamique et les hormones qui modifient l’endomètre sont ovariennes."
+  ],
+  "explanation": "La gonadolibérine stimule le lobe antérieur de l’hypophyse dont les hormones agissent sur les ovaires, puis les sécrétions ovariennes modifient la muqueuse utérine.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 50, 52, 53, 54",
+  "difficulty": "hard"
+ },
+ "repro_038": {
+  "question": "Où se déroule la spermatogenèse ?",
+  "choices": [
+   "Dans le conduit épididymaire",
+   "Dans le canal déférent",
+   "Dans l’ampoule déférentielle",
+   "Dans le canal éjaculateur",
+   "Dans les tubes séminifères"
+  ],
+  "rationales": [
+   "L’épididyme reçoit les spermatozoïdes après leur production testiculaire.",
+   "Le déférent transporte les spermatozoïdes déjà formés depuis l’épididyme.",
+   "L’ampoule assure un rôle de réservoir sur le trajet des gamètes.",
+   "Ce canal transporte le contenu des voies génitales vers l’urètre prostatique.",
+   "Les tubes séminifères des lobules testiculaires sont le siège de la production des gamètes mâles."
+  ],
+  "explanation": "Les tubes séminifères des lobules testiculaires sont le siège de la production des gamètes mâles.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 8, 11, 12, 13, 14, 55",
+  "difficulty": "easy"
+ },
+ "repro_039": {
+  "question": "Quels éléments sont des constituants du spermatozoïde mature ?",
+  "choices": [
+   "Une cellule de Sertoli entourant la tête.",
+   "Une spermatide fixée à la queue.",
+   "Un acrosome coiffant le noyau.",
+   "Une pièce intermédiaire riche en mitochondries.",
+   "Une cellule de Leydig dans la pièce intermédiaire."
+  ],
+  "rationales": [
+   "La cellule de Sertoli accompagne la maturation dans le testicule et ne fait pas partie du gamète.",
+   "La spermatide est le précurseur qui se différencie en spermatozoïde.",
+   "L’acrosome se situe au niveau de la tête du spermatozoïde.",
+   "Les mitochondries de cette région fournissent l’énergie du mouvement.",
+   "Les cellules de Leydig sont des cellules testiculaires sécrétrices de testostérone."
+  ],
+  "explanation": "L’acrosome se situe au niveau de la tête du spermatozoïde. Les mitochondries de cette région fournissent l’énergie du mouvement.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 9, 56, 57",
+  "difficulty": "medium"
+ },
+ "repro_040": {
+  "question": "Quelles transitions respectent l’ordre de différenciation des cellules germinales masculines ?",
+  "choices": [
+   "Les spermatocytes II donnent des spermatogonies.",
+   "Le spermatocyte I donne des spermatocytes II.",
+   "Les spermatides se différencient en spermatozoïdes.",
+   "Les spermatides donnent des spermatocytes I.",
+   "Les spermatogonies deviennent directement des spermatides."
+  ],
+  "rationales": [
+   "Les spermatogonies sont des précurseurs situés en amont des deux stades de spermatocytes.",
+   "La première division méiotique conduit du spermatocyte I aux spermatocytes II.",
+   "La spermiogenèse transforme les spermatides en gamètes à la morphologie mature.",
+   "Les spermatides apparaissent après les divisions méiotiques des spermatocytes.",
+   "Les stades de spermatocyte I et II s’intercalent entre ces deux types cellulaires."
+  ],
+  "explanation": "La première division méiotique conduit du spermatocyte I aux spermatocytes II. La spermiogenèse transforme les spermatides en gamètes à la morphologie mature.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 56, 57",
+  "difficulty": "medium"
+ },
+ "repro_041": {
+  "question": "Quelle structure du spermatozoïde fournit l’énergie nécessaire au mouvement du flagelle ?",
+  "choices": [
+   "Les enzymes de l’acrosome",
+   "Le noyau de la tête",
+   "Les microtubules de la queue",
+   "La membrane de la tête",
+   "Les mitochondries de la pièce intermédiaire"
+  ],
+  "rationales": [
+   "Ces enzymes facilitent la pénétration dans le gamète féminin.",
+   "Le noyau contient l’ADN compact du gamète et ne fournit pas l’énergie motrice.",
+   "Ces éléments participent à la structure du flagelle et sont entourés de mitochondries dans la pièce intermédiaire.",
+   "L’apport énergétique décrit provient des mitochondries situées en arrière de la tête.",
+   "Elles sont disposées autour des microtubules et assurent l’apport énergétique du mouvement."
+  ],
+  "explanation": "Elles sont disposées autour des microtubules et assurent l’apport énergétique du mouvement.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 57",
+  "difficulty": "easy"
+ },
+ "repro_043": {
+  "question": "Quels liens entre hormone, cellule cible et fonction sont corrects dans la régulation testiculaire ?",
+  "choices": [
+   "La gonadolibérine (GnRH) est sécrétée par les cellules de Leydig.",
+   "L’hormone lutéinisante (LH) stimule les cellules de Leydig.",
+   "Les cellules de Sertoli sont la source testiculaire de la LH.",
+   "L’hormone folliculo-stimulante (FSH) intervient auprès des cellules de Sertoli.",
+   "La testostérone participe au rétrocontrôle de l’axe hormonal."
+  ],
+  "rationales": [
+   "Le signal GnRH part de l’hypothalamus et rejoint l’antéhypophyse.",
+   "La stimulation par la LH favorise la sécrétion de testostérone par ces cellules interstitielles.",
+   "La LH est une hormone hypophysaire, les cellules de Sertoli sont des cellules cibles de la FSH.",
+   "Les cellules de Sertoli du tube séminifère participent au soutien de la spermatogenèse sous l’action de la FSH.",
+   "Le rétrocontrôle correspond à l’effet inhibiteur de la testostérone sur les centres de commande."
+  ],
+  "explanation": "La stimulation par la LH favorise la sécrétion de testostérone par ces cellules interstitielles. Les cellules de Sertoli du tube séminifère participent au soutien de la spermatogenèse sous l’action de la FSH. Le rétrocontrôle correspond à l’effet inhibiteur de la testostérone sur les centres de commande.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 9, 58",
+  "difficulty": "hard"
+ },
+ "repro_044": {
+  "question": "Comment nomme-t-on la fusion de l’ovocyte et du spermatozoïde ?",
+  "choices": [
+   "L’ovulation",
+   "La nidation",
+   "La fécondation",
+   "La spermiogenèse",
+   "La méiose"
+  ],
+  "rationales": [
+   "La sortie de l’ovocyte de l’ovaire précède la rencontre des gamètes.",
+   "L’implantation dans la muqueuse utérine intervient plusieurs jours après la fusion.",
+   "La réunion des gamètes féminin et masculin forme la cellule-œuf.",
+   "Ce terme désigne la différenciation finale du gamète masculin.",
+   "Cette division intervient pendant la formation des gamètes et se distingue de leur fusion."
+  ],
+  "explanation": "La réunion des gamètes féminin et masculin forme la cellule-œuf.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 48, 56, 62, 64",
+  "difficulty": "easy"
+ },
+ "repro_045": {
+  "question": "Quels ordres de grandeur de survie des gamètes Vanessa Petit retient-elle pour comparer les deux gamètes humains ?",
+  "choices": [
+   "Une durée maximale de 24 à 48 heures pour l’ovocyte après l’ovulation.",
+   "Une durée de trois jours pour l’ovocyte après l’ovulation.",
+   "Une durée maximale de 24 heures pour les spermatozoïdes.",
+   "Une durée de trois jours pour les spermatozoïdes.",
+   "Une durée identique pour les deux types de gamètes."
+  ],
+  "rationales": [
+   "Le repère donné pour l’ovocyte correspond à un à deux jours après sa libération.",
+   "Les trois jours sont le repère associé aux gamètes masculins.",
+   "Ce plafond est plus court que les trois jours retenus pour les spermatozoïdes.",
+   "Dans la comparaison enseignée, les gamètes masculins conservent une durée de vie plus longue.",
+   "Le support distingue la survie plus brève de l’ovocyte de celle des spermatozoïdes."
+  ],
+  "explanation": "Le repère donné pour l’ovocyte correspond à un à deux jours après sa libération. Dans la comparaison enseignée, les gamètes masculins conservent une durée de vie plus longue.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 62",
+  "difficulty": "medium"
+ },
+ "repro_046": {
+  "question": "Quels trajets peuvent conduire à la rencontre des gamètes après l’ovulation ?",
+  "choices": [
+   "Les spermatozoïdes remontent du vagin vers l’utérus en passant par le col.",
+   "Les spermatozoïdes abordent le pavillon avant la cavité utérine.",
+   "L’ovocyte rejoint la trompe par sa portion intramurale à sa sortie de l’ovaire.",
+   "Les gamètes se rejoignent dans le follicule avant sa rupture.",
+   "L’ovocyte est recueilli du côté du pavillon de la trompe."
+  ],
+  "rationales": [
+   "Le col relie le vagin à la cavité utérine sur le trajet ascendant des gamètes masculins.",
+   "Depuis le vagin, ils traversent d’abord le col puis l’utérus pour atteindre une trompe.",
+   "Le segment intramural se situe du côté utérin, à l’opposé de l’extrémité de captation.",
+   "La rencontre tubaire survient après l’expulsion de l’ovocyte hors de l’ovaire.",
+   "Le pavillon constitue l’extrémité tubaire proche de l’ovaire qui vient de libérer l’ovocyte."
+  ],
+  "explanation": "Le col relie le vagin à la cavité utérine sur le trajet ascendant des gamètes masculins. Le pavillon constitue l’extrémité tubaire proche de l’ovaire qui vient de libérer l’ovocyte.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 29, 33, 62, 63",
+  "difficulty": "medium"
+ },
+ "repro_047": {
+  "question": "Quelle chronologie situe correctement les premières divisions de l’œuf et son implantation lors d’une grossesse intra-utérine habituelle ?",
+  "choices": [
+   "Fusion dans la trompe → arrivée dans l’utérus → premières divisions → implantation endométriale",
+   "Fusion dans l’utérus → divisions dans la trompe → retour dans l’utérus → implantation endométriale",
+   "Fusion dans la trompe → migration dans l’utérus → implantation endométriale → premières divisions",
+   "Fusion dans la trompe → divisions pendant la migration → arrivée dans l’utérus → implantation endométriale",
+   "Fusion dans la trompe → divisions pendant la migration → implantation tubaire → arrivée dans l’utérus"
+  ],
+  "rationales": [
+   "Les premières divisions sont déjà engagées au cours du trajet dans la trompe.",
+   "La rencontre des gamètes se produit habituellement dans la trompe avant le déplacement vers l’utérus.",
+   "Au moment de la nidation, plusieurs divisions ont déjà permis d’atteindre le stade de blastocyste.",
+   "La cellule-œuf se divise au fil du trajet tubaire puis le blastocyste s’implante dans la muqueuse utérine.",
+   "La nidation décrite dans une grossesse intra-utérine se produit dans l’endomètre après l’arrivée dans l’utérus."
+  ],
+  "explanation": "La cellule-œuf se divise au fil du trajet tubaire puis le blastocyste s’implante dans la muqueuse utérine.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 29, 62, 63, 64",
+  "difficulty": "hard"
+ },
+ "repro_048": {
+  "question": "Quel événement définit la nidation lors d’une grossesse intra-utérine ?",
+  "choices": [
+   "La libération de l’ovocyte par le follicule.",
+   "L’implantation du blastocyste dans l’endomètre.",
+   "La rencontre et la fusion des gamètes dans la trompe.",
+   "La première division de la cellule-œuf.",
+   "L’entrée de l’œuf dans la cavité utérine."
+  ],
+  "rationales": [
+   "Cette rupture folliculaire correspond à l’ovulation.",
+   "L’embryon au stade de blastocyste se fixe dans la muqueuse de l’utérus.",
+   "Cette étape forme la cellule-œuf lors de la fécondation.",
+   "Cette division précoce commence avant l’implantation utérine.",
+   "L’arrivée dans la cavité précède la fixation du blastocyste dans la muqueuse."
+  ],
+  "explanation": "L’embryon au stade de blastocyste se fixe dans la muqueuse de l’utérus.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 32, 48, 62, 63, 64",
+  "difficulty": "easy"
+ },
+ "repro_050": {
+  "question": "Quelles associations entre événement et localisation décrivent le début habituel d’une grossesse intra-utérine ?",
+  "choices": [
+   "Ovulation et surface de l’ovaire",
+   "Fécondation et trompe utérine",
+   "Captation de l’ovocyte et col utérin",
+   "Nidation et endomètre",
+   "Implantation du blastocyste et myomètre"
+  ],
+  "rationales": [
+   "Le follicule mûr se rompt au niveau de la paroi ovarienne et libère l’ovocyte.",
+   "C’est dans la trompe que les gamètes se rejoignent après leur migration.",
+   "La captation a lieu à l’autre extrémité du trajet, au niveau du pavillon tubaire.",
+   "La muqueuse interne de l’utérus accueille le blastocyste lors de son implantation.",
+   "La couche musculaire assure les contractions tandis que l’implantation concerne la muqueuse."
+  ],
+  "explanation": "Le follicule mûr se rompt au niveau de la paroi ovarienne et libère l’ovocyte. C’est dans la trompe que les gamètes se rejoignent après leur migration. La muqueuse interne de l’utérus accueille le blastocyste lors de son implantation.",
+  "reviewSource": "B1 · V. Petit · Système reproducteur · diap. 29, 32, 48, 63, 64",
+  "difficulty": "medium"
+ },
  "a21_resp_p01_001": {
   "question": "Quelles activités figurent dans les missions infirmières présentées par Timothy James ?",
   "choices": [
@@ -40399,7 +41219,7 @@ async function loadCalculsResources(){if(calculsResourcesPromise)return calculsR
  if(!Array.isArray(data?.sheets)||!Array.isArray(data?.infographics))throw Error('Catalogue de calculs invalide');
  return data})().catch(error=>{calculsResourcesPromise=null;throw error});
  return calculsResourcesPromise;}
-async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8540-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8540"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
+async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8541-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8541"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
 // Generated by node tools/build-offline-media.mjs.
 const MEDIA_DIGESTS = {
   "./assets/anatomy/micro/micro_bact_13.webp": "XZdqK5Kt+QzAqlC2hDWcesi9GsKS4lsy+VdI40iVJN8=",
@@ -40802,7 +41622,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"oy154hrzjbSnZPi1S0A81+grDoeVZtaCi0nrdAp9ymE=","./v8540-changelog.js":"gZRCguD65xseyrWy9WigqQNmpQDuBMR2BJZOeQDMpeE=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"MXG0AvDmz2wk8HzEjgP5lpmhTllh0m9VSjujYYl14I4=","./index.html":"MXG0AvDmz2wk8HzEjgP5lpmhTllh0m9VSjujYYl14I4=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"/IxrPFZQzp6V7n8Rip9aJJhrXVlGz46i7cwLrr/+HdU=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"XeprRrWAIrsjzekbEBV4vCoErUa+q+CS8WkK/sp3DWE=","./resource-audit-v821.json":"07Nyw3XeZd4apPU2q/taG1kGCMfIQOgX9YsY+jwHxos=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"HYBx9yw4NbFZ0dW4SVxz2VzMHz3ppBwooeqZ5iTgqTM=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"LzlTPA/pjhNNA5jCVzptd9/LF8xVJshOZtZ+MhZ4S1Y=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"vwF3qmOQ6c9ccfDQB+j1xwKM3tScvncM0OyU/9MOriA=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"9WNMc4rvf3QTnJN4WFdiWxPnxWtyi7dri2PW89DoW+Q=","./v8541-changelog.js":"1+nZIb3/EldJLOVhXrI9Nb37YEAR8pdkFesnWXsCrTo=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"4u8vC0EkYp6EwF46uC2uDw2hedShedJFWi1k4w/vD6s=","./index.html":"4u8vC0EkYp6EwF46uC2uDw2hedShedJFWi1k4w/vD6s=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"XbY7g5wTq20eMY3Y5fB+mPYK5gAqV1PsN/4iwcYCFgk=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"TSErgO/CQPdr4nCA0DKqFVd4m5dMftPbWj24Wu074o4=","./resource-audit-v821.json":"MKKcDgCu/zTwvXWUO+oT3k/ebVYCJTwnpmEmCjnVhCg=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"/rtZfYkW6bLDUxTwO3HPUQxHKo5g1aBdybrwQUxG05U=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"LzlTPA/pjhNNA5jCVzptd9/LF8xVJshOZtZ+MhZ4S1Y=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"99ZGl1mNDsQfR1GDO4pq480KE3/2ieX5KnIg7gG1Sio=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;

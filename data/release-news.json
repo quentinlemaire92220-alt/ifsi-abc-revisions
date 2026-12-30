@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8541Change",
+    "date": "2026-12-30",
+    "title": "V8.30.241 — Système reproducteur",
+    "copy": "41 QCM sur le système reproducteur proposent une explication par choix et renvoient aux diapositives du cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8540Change",
     "date": "2026-12-30",
     "title": "V8.30.240 — Responsabilité infirmière",
