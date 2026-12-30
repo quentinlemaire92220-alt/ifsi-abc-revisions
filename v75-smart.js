@@ -3,12 +3,7 @@
 const VERSION='7.5';
 const REVIEW_KEY='ifsiabc_v75_review_v1';
 const DAY=86400000;
-const SEQ={
-  guess:[1,1,3,7,14],
-  hesitant:[1,3,7,14,30],
-  sure:[3,7,14,30,60]
-};
-let sessionConfidence={};
+const SEQ=[1,3,7,14,30];
 let sessionStartedAtV75=0;
 let examRecorded=false;
 const $75=id=>document.getElementById(id);
@@ -26,55 +21,26 @@ function addStyles(){
   .v75-today{border:1px solid #b9e5df;background:linear-gradient(135deg,#f0fbf9,#faf8ff)}
   .v75-today h3{margin:0 0 5px}.v75-today-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:11px 0}
   .v75-mini{border:1px solid #dceeea;background:#fff;border-radius:12px;padding:9px;text-align:center}.v75-mini b{display:block;font-size:19px;color:#087a75}.v75-mini span{font-size:10px;color:#6c6878}
-  .v75-confidence{border:1px solid #ded5ef;border-radius:14px;padding:10px 11px;margin-top:10px;background:#faf8ff}
-  .v75-confidence-title{font-size:12px;font-weight:900;color:#5e4b8a;margin-bottom:7px}.v75-confidence-row{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
-  .v75-conf{border:1px solid #d9cfef;background:#fff;border-radius:11px;padding:9px 6px;font-weight:800;color:#5f5670;cursor:pointer}.v75-conf.on{background:#eee8fb;border-color:#9b82d5;color:#4f319f;box-shadow:0 0 0 2px #eee8fb inset}.v75-conf:disabled{cursor:not-allowed;opacity:.68}
   .v75-next{margin-top:10px;padding:9px 10px;border-radius:10px;background:#eef9ff;color:#245675;font-size:12px;font-weight:800}
-  body.v72-dark .v75-today,body.v72-dark .v75-confidence,body.v72-dark .v75-mini{background:#211e2a;color:#f4f0fb;border-color:#3b3548}body.v72-dark .v75-conf{background:#2b2638;color:#ddd4ea;border-color:#4a405c}body.v72-dark .v75-conf.on{background:#3a3150;color:#eee8ff}
-  @media(max-width:520px){.v75-today-grid{grid-template-columns:repeat(2,1fr)}.v75-confidence-row{grid-template-columns:1fr}.v75-conf{padding:8px}}
+  body.v72-dark .v75-today,body.v72-dark .v75-mini{background:#211e2a;color:#f4f0fb;border-color:#3b3548}
+  @media(max-width:520px){.v75-today-grid{grid-template-columns:repeat(2,1fr)}}
   `;document.head.appendChild(s);
 }
 
 function reviewState(){return readJSON(REVIEW_KEY,{})}
 function saveReviewState(v){writeJSON(REVIEW_KEY,v)}
-function confidenceForCurrent(){const q=currentQ();return q?(sessionConfidence[q.id]||'hesitant'):'hesitant'}
-function setConfidence(v){
-  if($75('v75Confidence')?.dataset.frozen==='1')return;
-  if(!['guess','hesitant','sure'].includes(v))return;
-  const q=currentQ();if(!q)return;sessionConfidence[q.id]=v;
-  document.querySelectorAll('#v75Confidence .v75-conf').forEach(b=>b.classList.toggle('on',b.dataset.conf===v));
-}
-
-function injectConfidence(){
-  const choices=$75('choices');if(!choices)return;
-  $75('v75Confidence')?.remove();
-  const q=currentQ();if(!q)return;
-  if(!sessionConfidence[q.id])sessionConfidence[q.id]='hesitant';
-  const box=document.createElement('div');box.id='v75Confidence';box.className='v75-confidence';
-  box.innerHTML='<div class="v75-confidence-title">🧠 Ton niveau de confiance avant la correction</div><div class="v75-confidence-row"><button type="button" class="v75-conf" data-conf="guess">🎲 Au hasard</button><button type="button" class="v75-conf" data-conf="hesitant">🤔 Hésitant</button><button type="button" class="v75-conf" data-conf="sure">✅ Sûr de moi</button></div>';
-  choices.insertAdjacentElement('afterend',box);
-  box.querySelectorAll('.v75-conf').forEach(b=>b.onclick=()=>setConfidence(b.dataset.conf));
-  setConfidence(sessionConfidence[q.id]);
-}
-function freezeConfidence(){
-  const box=$75('v75Confidence');if(!box)return;
-  box.dataset.frozen='1';
-  box.querySelectorAll('.v75-conf').forEach(b=>{b.disabled=true;b.setAttribute('aria-disabled','true')});
-}
-
-function recordReview(q,ok,confidence){
+function recordReview(q,ok){
   if(!q?.id)return null;
-  const all=reviewState(),prev=all[q.id]||{},conf=['guess','hesitant','sure'].includes(confidence)?confidence:'hesitant';
+  const all=reviewState(),prev=all[q.id]||{};
   let streak=ok?(Number(prev.streak||0)+1):0;
   let days=1;
-  if(ok){const seq=SEQ[conf];days=seq[Math.min(Math.max(streak-1,0),seq.length-1)]}
+  if(ok){days=SEQ[Math.min(Math.max(streak-1,0),SEQ.length-1)]}
   all[q.id]={
     due:Date.now()+days*DAY,
     intervalDays:days,
     streak,
     last:Date.now(),
-    lastCorrect:!!ok,
-    confidence:conf
+    lastCorrect:!!ok
   };
   saveReviewState(all);
   return all[q.id];
@@ -151,7 +117,7 @@ function refreshTodayCard(){
 function recordExamAtEnd(){
   if(examRecorded||mode()!=='exam'||!Array.isArray(session)||!session.length||!Array.isArray(res)||res.length!==session.length)return;
   examRecorded=true;
-  session.forEach((q,j)=>recordReview(q,!!res[j],sessionConfidence[q.id]||'hesitant'));
+  session.forEach((q,j)=>recordReview(q,!!res[j]));
   refreshTodayCard();
 }
 function observeResult(){
@@ -162,14 +128,12 @@ function observeResult(){
 function patchRuntime(){
   if(window.__IFSI_V75_PATCHED)return;window.__IFSI_V75_PATCHED=true;
   const prevBegin=begin;
-  begin=function(a){sessionConfidence={};sessionStartedAtV75=Date.now();examRecorded=false;prevBegin(a)};
-  const prevDraw=draw;
-  draw=function(){prevDraw();injectConfidence()};
+  begin=function(a){sessionStartedAtV75=Date.now();examRecorded=false;prevBegin(a)};
   const prevValidate=validateQ;
   validateQ=function(){
-    const q=currentQ(),before=Array.isArray(res)?res.length:0,wasExam=mode()==='exam',conf=confidenceForCurrent();
+    const q=currentQ(),before=Array.isArray(res)?res.length:0,wasExam=mode()==='exam';
     const out=prevValidate();
-    if(!wasExam&&q&&Array.isArray(res)&&res.length>before){freezeConfidence();const r=recordReview(q,!!res[res.length-1],conf);showNextReview(r);refreshTodayCard()}
+    if(!wasExam&&q&&Array.isArray(res)&&res.length>before){const r=recordReview(q,!!res[res.length-1]);showNextReview(r);refreshTodayCard()}
     return out;
   };
 }
@@ -179,7 +143,7 @@ function enhanceChangelog(){
   if(card.querySelector('#v81Change')||card.querySelector('#v75Change'))return true;
   const badge=card.querySelector('.badge');if(badge)badge.textContent='V7.5';
   const content=card.querySelector('details .small');if(content){
-    const marker='<span id="v75Change"><b>V7.5 — Révision intelligente</b><br>• Niveau de confiance : sûr, hésitant ou au hasard.<br>• Répétition espacée avec prochaine révision calculée automatiquement.<br>• Session « À faire aujourd’hui » mêlant révisions dues, erreurs, points faibles et questions jamais vues.<br><br></span>';
+    const marker='<span id="v75Change"><b>V7.5 — Révision intelligente</b><br>• Répétition espacée avec prochaine révision calculée automatiquement.<br>• Session « À faire aujourd’hui » mêlant révisions dues, erreurs, points faibles et questions jamais vues.<br><br></span>';
     content.insertAdjacentHTML('afterbegin',marker);
   }
   return true;

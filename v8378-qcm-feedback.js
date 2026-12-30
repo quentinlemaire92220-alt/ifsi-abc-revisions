@@ -421,8 +421,8 @@ function html(q,selected,catalogue){
   const choice=q.choices[i];
   const expected=q.answers.includes(i),picked=selected.includes(i);
   const kind=expected?(picked?'correct':'missed'):(picked?'incorrect':'excluded');
-  const label=expected?(picked?'Bien cochée':'À cocher • oubliée'):(picked?'Cochée à tort':'Écartée à juste titre');
-  return '<li class="'+kind+'"><strong>'+String.fromCharCode(65+k)+' · '+label+'</strong><div>'+esc(choice)+'</div>'+
+  const label=expected===picked?'':expected?' · Oubli':' · Erreur';
+  return '<li class="'+kind+'"><strong>'+String.fromCharCode(65+k)+label+'</strong><div>'+esc(choice)+'</div>'+
     (why?'<p>'+esc(why[i])+'</p>':'')+'</li>';
  });
  return '<div class="ifsi-qcm-personalized"><b>'+(why?'Pourquoi chaque choix ?':'Détail de ta réponse')+'</b><ul>'+rows.join('')+'</ul>'+reference(q)+glossaryHtml(q,true)+'</div>';
@@ -449,10 +449,11 @@ function training(host,q,selected,reviewMsg,source){
    const unsure=doubts[j]==='?';
    const state=right?(chosen?'correct':'missed'):(chosen?'incorrect':'excluded');
    const open=unsure||chosen!==right;
-   const verdict=unsure?'Doute · '+(right?'Vrai':'Faux'):right?(chosen?'✓ Bien cochée':'À cocher'):(chosen?'✕ À écarter':'Écartée');
+   const verdict=unsure?'Doute · '+(right?'Vrai':'Faux'):open?(right?'Oubli':'Erreur'):'';
+   const detail=why?'<button type="button" class="qr-detail" aria-label="Explication '+letter(i)+'" aria-controls="reason-'+i+'" aria-expanded="'+open+'"></button>':'';
    return '<li class="'+state+'"><b class="qr-letter">'+letter(i)+'</b><div>'+esc(q.choices[j])+
-    (why?'<p id="reason-'+i+'" '+(open?'':'hidden')+'>'+esc(why[j])+'</p>':'')+'</div><strong>'+
-     (why?'<button class="qr-detail" aria-controls="reason-'+i+'" aria-expanded="'+open+'">'+verdict+'</button>':verdict)+'</strong></li>';
+    (why?'<p id="reason-'+i+'" '+(open?'':'hidden')+'>'+esc(why[j])+'</p>':'')+'</div>'+
+    (detail||verdict?'<strong>'+verdict+detail+'</strong>':'')+'</li>';
   }).join('');
   const headline=success?'✓ Bonne réponse':'À revoir';
   host.innerHTML='<div class="qr-status '+(success?'right':'wrong')+'" role="status"><b>'+
@@ -523,18 +524,17 @@ body.v72-dark #quiz{--qr-green:#83e5c4;--qr-red:#ffc2ac;--qr-mute:#c8c3d6;--qr-a
 #quiz .choice:has(input:checked){border-color:var(--qr-accent);background:color-mix(in srgb,#9065e5 12%,var(--card))}
 #quiz .choice:focus-within{outline:2px solid var(--qr-accent)}
 #quiz .choice input{accent-color:#7951db}
-#quiz .v75-confidence-title{color:var(--qr-mute)}
-#quiz .qr-detail{color:inherit;font:inherit;background:none;border:none;padding:4px;cursor:pointer}
-#quiz .qr-detail:after{content:' ＋'}
-#quiz .qr-detail[aria-expanded=true]:after{content:' −'}
-#quiz #exp p[hidden],#quiz.qr-one :is(#choices,#expected,#v75Confidence),#quiz.qr-exam :is(#v72QuestionMeta,#v75Confidence),#quiz.qr-reviewed #qrOne{display:none!important}
+#quiz .qr-detail{color:inherit;font:inherit;background:none;border:none;min-width:32px;min-height:32px;cursor:pointer}
+#quiz .qr-detail:after{content:'＋'}
+#quiz .qr-detail[aria-expanded=true]:after{content:'−'}
+#quiz #exp p[hidden],#quiz.qr-one :is(#choices,#expected),#quiz.qr-exam :is(#v72QuestionMeta),#quiz.qr-reviewed #qrOne{display:none!important}
 #quiz .qrSteps,#examMap{position:relative;display:flex;gap:5px;margin:12px 0;overflow:auto}
 #quiz .qrSteps button,#examTools button{border:1px solid var(--line);border-radius:11px;background:var(--card);color:var(--ink);font-weight:bold;cursor:pointer;padding:5px;min-height:44px;min-width:40px}
 #quiz .qrSteps button{flex:1}
 #quiz #examFlag{padding:8px 14px}
 #quiz :is(.qrSteps,#examTools) button:is([aria-current=step],[aria-pressed=true]){background:#6543bf;color:white}
 #quiz #valid:disabled{opacity:.55}
-#quiz.qr-reviewed :is(#choices,#v75Confidence){display:none!important}
+#quiz.qr-reviewed :is(#choices){display:none!important}
 #quiz.qr-reviewed #exp:not(.hidden){background:none;border:0;padding:0;margin:0;color:var(--ink)}
 #quiz .qr-status,#quiz .qr-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 #quiz .qr-status{padding:8px 14px;border-radius:12px;min-height:48px}
@@ -559,11 +559,10 @@ body.v72-dark #quiz{--qr-green:#83e5c4;--qr-red:#ffc2ac;--qr-mute:#c8c3d6;--qr-a
 @media(max-width:620px){
 #quiz #meta{flex-basis:72%}
 #quiz .ifsi-qcm-personalized li{grid-template-columns:26px minmax(0,1fr);gap:6px 10px;padding:11px;font-size:15px}
-#quiz #exp li strong{grid-column:2}
+#quiz .ifsi-qcm-personalized li{grid-template-columns:26px minmax(0,1fr) auto}
+#quiz #exp li strong{display:flex;flex-direction:column;align-items:center;font-size:12px;max-width:60px}
 #quiz .qr-status{font-size:14px}
 #quiz .qr-toggle{padding:4px 0}
-#quiz .v75-confidence-row{display:flex;flex-wrap:wrap}
-#quiz .v75-conf{flex:1 1 85px}
 }
 `;
  style.textContent+=`
