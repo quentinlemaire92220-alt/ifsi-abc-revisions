@@ -1,7 +1,7 @@
-// V8.30.247 build 8547 — Catalogue étudiant et révisions
-const BUILD='8547';
-const CACHE='ifsi-abc-v8-30-247-local-revisions';
-const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8547-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
+// V8.30.250 build 8550 — Catalogue étudiant et révisions
+const BUILD='8550';
+const CACHE='ifsi-abc-v8-30-250-local-revisions';
+const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8550-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
 let extraPromise=null,calculsResourcesPromise=null;
 const LEGACY_EXTRA_NAMES=[...Array.from({length:7},(_,i)=>'./qextra-'+String(i+1).padStart(2,'0')+'.txt'),'./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-46.txt','./qextra-50.txt','./qextra-51.txt','./qextra-53.txt','./qextra-54.txt','./qextra-55.txt','./qextra-60.txt'];
 const OVERRIDE_EXTRA_NAMES=['./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-52.txt','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./qextra-61.txt','./qextra-62.txt','./qextra-63.txt','./qextra-64.txt'];
@@ -1700,6 +1700,2406 @@ const correctedSummaries = {
  "v820_digest1_024": "Le rectum mesure environ 15 à 18 cm et sert de réservoir entre le côlon sigmoïde et le canal anal."
 };
 const editorialReview = {
+ "v820_ethique_006": {
+  "question": "Quels exemples illustrent la dimension normative de l’éthique du soin ?",
+  "choices": [
+   "Une discussion sur le sens d’un geste habituel.",
+   "Un effort pour rester fidèle à ses valeurs au quotidien.",
+   "Un interdit formulé dans une charte hospitalière.",
+   "Une obligation inscrite au code de déontologie.",
+   "Un principe de respect inscrit dans la loi."
+  ],
+  "rationales": [
+   "Interroger le sens du geste relève du questionnement éthique.",
+   "La mise en pratique des valeurs caractérise ici l’engagement.",
+   "Une charte peut énoncer les limites à respecter dans les soins.",
+   "Le code formalise des devoirs qui orientent l’action professionnelle.",
+   "Une valeur éthique peut se traduire par une règle de droit."
+  ],
+  "explanation": "Une charte peut énoncer les limites à respecter dans les soins. Le code formalise des devoirs qui orientent l’action professionnelle. Une valeur éthique peut se traduire par une règle de droit.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 4, 5, 6, 7",
+  "difficulty": "medium"
+ },
+ "v820_ethique_007": {
+  "question": "Quelles démarches illustrent le questionnement éthique face à un dilemme de soin ?",
+  "choices": [
+   "Recopier les obligations d’une charte dans un protocole.",
+   "Examiner le sens du geste envisagé.",
+   "Consigner le déroulement chronologique du soin.",
+   "Se demander individuellement comment bien agir.",
+   "Confronter en équipe la valeur des options possibles."
+  ],
+  "rationales": [
+   "La transcription de règles restitue le cadre normatif sans analyser le dilemme.",
+   "La réflexion porte sur ce que le geste représente pour les personnes concernées.",
+   "Le récit établit les faits sans encore interroger la valeur des actes.",
+   "Le questionnement peut commencer par une réflexion personnelle du soignant.",
+   "La discussion entre professions permet de réfléchir ensemble à la conduite à tenir."
+  ],
+  "explanation": "La réflexion porte sur ce que le geste représente pour les personnes concernées. Le questionnement peut commencer par une réflexion personnelle du soignant. La discussion entre professions permet de réfléchir ensemble à la conduite à tenir.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 5, 6, 7",
+  "difficulty": "easy"
+ },
+ "v820_ethique_008": {
+  "question": "Comment se manifeste l’engagement éthique dans les gestes de soin ?",
+  "choices": [
+   "Traduire une valeur en une manière concrète de soigner.",
+   "Dresser la liste des textes qui encadrent le geste.",
+   "Agir collectivement pour atteindre un but au bénéfice d’autrui.",
+   "Préserver la dignité de la personne pendant le soin.",
+   "Comparer en réunion les arguments en faveur de deux gestes."
+  ],
+  "rationales": [
+   "L’engagement se reconnaît à la mise en pratique des valeurs.",
+   "Ce recensement décrit le cadre normatif qui orientera l’action.",
+   "L’investissement pour autrui peut être porté par toute une équipe.",
+   "Reconnaître la dignité d’autrui prend sens jusque dans les gestes quotidiens.",
+   "La délibération relève du questionnement préalable à l’action."
+  ],
+  "explanation": "L’engagement se reconnaît à la mise en pratique des valeurs. L’investissement pour autrui peut être porté par toute une équipe. Reconnaître la dignité d’autrui prend sens jusque dans les gestes quotidiens.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 5, 6, 7",
+  "difficulty": "medium"
+ },
+ "v820_ethique_009": {
+  "question": "Une résidente désorientée crie lorsqu’on tente de la maintenir. Que signifie reconnaître sa dignité inaliénable ?",
+  "choices": [
+   "Sa dignité demeure malgré les troubles cognitifs.",
+   "Son opposition comportementale mérite d’être entendue.",
+   "La famille détermine le degré de dignité préservé.",
+   "La perte de discernement suspend le respect de ses préférences.",
+   "La souffrance liée au maintien doit entrer dans la réflexion."
+  ],
+  "rationales": [
+   "La dignité appartient à la personne indépendamment de ses facultés de décision.",
+   "Les cris peuvent exprimer sa volonté même si le dialogue est difficile.",
+   "L’appréciation des proches ne confère ni ne retire sa dignité à la résidente.",
+   "L’altération du discernement laisse subsister des capacités d’expression de la volonté.",
+   "Une mesure de protection peut elle-même porter atteinte à la dignité."
+  ],
+  "explanation": "La dignité appartient à la personne indépendamment de ses facultés de décision. Les cris peuvent exprimer sa volonté même si le dialogue est difficile. Une mesure de protection peut elle-même porter atteinte à la dignité.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 7, 27, 28",
+  "difficulty": "medium"
+ },
+ "v820_ethique_010": {
+  "question": "Quelles dimensions de l’éthique associent règles, réflexion et action dans les soins ?",
+  "choices": [
+   "Un contrôle disciplinaire des professionnels.",
+   "Un cadre normatif qui oriente les pratiques.",
+   "Un questionnement sur ce qu’il convient de faire.",
+   "Un arbitrage judiciaire des désaccords.",
+   "Un engagement concret auprès de la personne."
+  ],
+  "rationales": [
+   "La sanction disciplinaire relève de l’Ordre et de la déontologie.",
+   "Les obligations et les interdits donnent des repères pour agir.",
+   "Le dilemme invite à examiner le sens et la valeur des options.",
+   "La résolution judiciaire relève du droit et de ses sanctions.",
+   "Agir pour autrui donne une réalité aux valeurs défendues."
+  ],
+  "explanation": "Les obligations et les interdits donnent des repères pour agir. Le dilemme invite à examiner le sens et la valeur des options. Agir pour autrui donne une réalité aux valeurs défendues.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 4, 5, 6, 7",
+  "difficulty": "easy"
+ },
+ "v820_ethique_011": {
+  "question": "Quelles actions visent directement l’autonomie décisionnelle du patient ?",
+  "choices": [
+   "Vérifier sa capacité à discerner les enjeux d’un choix.",
+   "Préserver son indépendance pour les déplacements.",
+   "Répartir le temps de soin selon les besoins.",
+   "L’aider à exprimer ses préférences et ses refus.",
+   "Limiter la souffrance provoquée par un soin."
+  ],
+  "rationales": [
+   "Le discernement permet d’apprécier si la personne peut décider pour elle-même.",
+   "L’indépendance fonctionnelle relève ici du bien-être visé par la bienfaisance.",
+   "La répartition équitable des ressources met en jeu la justice.",
+   "Le soutien à la décision donne une place effective aux valeurs du patient.",
+   "La prévention d’un dommage lié au geste relève de la non-malfaisance."
+  ],
+  "explanation": "Le discernement permet d’apprécier si la personne peut décider pour elle-même. Le soutien à la décision donne une place effective aux valeurs du patient.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 10",
+  "difficulty": "medium"
+ },
+ "v820_ethique_012": {
+  "question": "Quels éléments rechercher pour apprécier si une décision de soin est libre et éclairée ?",
+  "choices": [
+   "Une préférence partagée par les proches.",
+   "Un discernement suffisant pour prendre la décision.",
+   "La compréhension des conséquences du choix.",
+   "Une décision prise sans pression extérieure.",
+   "Une concordance avec le traitement jugé le plus efficace."
+  ],
+  "rationales": [
+   "Un désaccord familial reste compatible avec une décision personnelle libre.",
+   "La capacité de décider doit être appréciée pour le choix envisagé.",
+   "L’information doit permettre au patient de mesurer la portée de sa décision.",
+   "La liberté suppose que le choix ne soit pas imposé par un tiers.",
+   "L’efficacité attendue relève du bénéfice du traitement et ne prouve pas le consentement."
+  ],
+  "explanation": "La capacité de décider doit être appréciée pour le choix envisagé. L’information doit permettre au patient de mesurer la portée de sa décision. La liberté suppose que le choix ne soit pas imposé par un tiers.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 10, 17, 18",
+  "difficulty": "easy"
+ },
+ "v820_ethique_015": {
+  "question": "Quelles situations mettent directement en jeu le principe de justice dans les soins ?",
+  "choices": [
+   "Répartir équitablement le temps infirmier disponible.",
+   "Maintenir la même qualité de soins quelles que soient les convictions.",
+   "Garantir un même droit à l’information quel que soit l’âge.",
+   "Évaluer le discernement avant de recueillir un refus.",
+   "Rechercher le traitement qui soulage le mieux une douleur."
+  ],
+  "rationales": [
+   "La justice porte sur le partage des ressources entre patients.",
+   "L’égalité de traitement exclut de pénaliser une croyance.",
+   "Une fragilité présumée liée à l’âge ne justifie pas une différence de droits.",
+   "Cette vérification vise la capacité du patient à décider librement.",
+   "Le bénéfice individuel attendu relève ici de la bienfaisance."
+  ],
+  "explanation": "La justice porte sur le partage des ressources entre patients. L’égalité de traitement exclut de pénaliser une croyance. Une fragilité présumée liée à l’âge ne justifie pas une différence de droits.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 10, 19, 28, 37",
+  "difficulty": "medium"
+ },
+ "v820_ethique_017": {
+  "question": "Quel usage faire des quatre principes éthiques lorsqu’ils conduisent à des options opposées ?",
+  "choices": [
+   "Appliquer leur ordre de présentation comme ordre de priorité.",
+   "Retenir l’option soutenue par le plus grand nombre de principes.",
+   "Identifier les exigences qui entrent en tension.",
+   "Argumenter leur poids relatif dans la situation étudiée.",
+   "Déduire la décision du premier principe examiné."
+  ],
+  "rationales": [
+   "La démarche exclut une hiérarchie fixée avant l’examen du cas.",
+   "Une pondération argumentée ne se réduit pas au nombre de principes favorables.",
+   "Les principes permettent de formuler le dilemme au-delà du simple désaccord.",
+   "La priorité dépend des faits et doit être justifiée pour chaque cas.",
+   "L’analyse porte sur chaque principe avant de proposer une décision."
+  ],
+  "explanation": "Les principes permettent de formuler le dilemme au-delà du simple désaccord. La priorité dépend des faits et doit être justifiée pour chaque cas.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 10, 12",
+  "difficulty": "medium"
+ },
+ "v820_ethique_018": {
+  "question": "Que faut-il établir lors de la première étape d’une analyse éthique en quatre temps ?",
+  "choices": [
+   "Les faits cliniques pertinents.",
+   "Le poids relatif des principes en conflit.",
+   "Les acteurs et leurs positions respectives.",
+   "Les actions découlant de l’option retenue.",
+   "Le cadre légal applicable à la situation."
+  ],
+  "rationales": [
+   "La situation doit être décrite avant d’en dégager les tensions.",
+   "Cette appréciation appartient à l’analyse argumentée qui suit la formulation du dilemme.",
+   "Identifier qui est concerné permet de distinguer les points de vue.",
+   "La traduction pratique vient après le choix d’une décision argumentée.",
+   "Le droit fait partie du contexte initial à préciser."
+  ],
+  "explanation": "La situation doit être décrite avant d’en dégager les tensions. Identifier qui est concerné permet de distinguer les points de vue. Le droit fait partie du contexte initial à préciser.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 12, 14, 15",
+  "difficulty": "easy"
+ },
+ "v820_ethique_019": {
+  "question": "Un patient lucide refuse une transfusion jugée bénéfique. Quels éléments relèvent de la formulation du dilemme, après le recueil des faits ?",
+  "choices": [
+   "Mettre en balance le respect du refus et la protection de la vie.",
+   "Nommer la tension entre autonomie et bienfaisance.",
+   "Vérifier la chronologie de la baisse de l’hémoglobine.",
+   "Distinguer le désaccord avec l’épouse du conflit principal.",
+   "Planifier les transmissions entre équipes de jour et de nuit."
+  ],
+  "rationales": [
+   "Cette formulation fait apparaître les deux exigences difficiles à concilier.",
+   "La deuxième étape identifie les principes qui soutiennent les options opposées.",
+   "La chronologie clinique appartient au recueil initial des faits.",
+   "La demande contraire d’un proche ajoute une tension distincte du bénéfice médical.",
+   "Ces transmissions traduisent une décision en actions concrètes lors de la dernière étape."
+  ],
+  "explanation": "Cette formulation fait apparaître les deux exigences difficiles à concilier. La deuxième étape identifie les principes qui soutiennent les options opposées. La demande contraire d’un proche ajoute une tension distincte du bénéfice médical.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 12, 16",
+  "difficulty": "medium"
+ },
+ "v820_ethique_020": {
+  "question": "Quels éléments appartiennent à la conclusion opérationnelle d’une analyse éthique en quatre temps ?",
+  "choices": [
+   "Énoncer la conduite retenue.",
+   "Recenser les personnes impliquées dans le désaccord.",
+   "Formuler les options opposées sans les départager.",
+   "Justifier le choix au regard des tensions analysées.",
+   "Préciser les interventions infirmières qui en découlent."
+  ],
+  "rationales": [
+   "La dernière étape doit déboucher sur une décision identifiable.",
+   "Le repérage des acteurs appartient à la présentation initiale.",
+   "L’énoncé du dilemme précède l’analyse puis la décision.",
+   "L’argumentation explique pourquoi cette option est privilégiée dans ce contexte.",
+   "Les actions prévues rendent la décision applicable auprès du patient."
+  ],
+  "explanation": "La dernière étape doit déboucher sur une décision identifiable. L’argumentation explique pourquoi cette option est privilégiée dans ce contexte. Les actions prévues rendent la décision applicable auprès du patient.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 12, 20, 21",
+  "difficulty": "easy"
+ },
+ "v820_ethique_021": {
+  "question": "Un adulte hospitalisé pour hémorragie refuse une transfusion malgré la demande contraire de son épouse. Quels constats étayent le caractère personnel et réfléchi de son refus ?",
+  "choices": [
+   "Le patient est orienté et lucide lors de l’entretien.",
+   "La transfusion est envisagée en cas d’aggravation.",
+   "Le refus exprimé oralement concorde avec un écrit signé.",
+   "Il maintient librement sa décision après information.",
+   "Son épouse indique qu’elle souhaite la transfusion."
+  ],
+  "rationales": [
+   "La lucidité est un indice favorable au discernement qu’il faut encore apprécier.",
+   "Cette condition renseigne sur la prescription et le délai disponible pour agir.",
+   "La concordance entre deux expressions de sa volonté renforce sa constance.",
+   "La persistance du choix éclairé sans pression soutient son autonomie.",
+   "Cette déclaration décrit le souhait du tiers et ne prouve pas la volonté du patient."
+  ],
+  "explanation": "La lucidité est un indice favorable au discernement qu’il faut encore apprécier. La concordance entre deux expressions de sa volonté renforce sa constance. La persistance du choix éclairé sans pression soutient son autonomie.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 14, 15, 18, 20",
+  "difficulty": "medium"
+ },
+ "v820_ethique_023": {
+  "question": "Un adulte présente une carte de refus de transfusion. Que faut-il encore vérifier auprès de lui pour apprécier l’autonomie de sa décision ?",
+  "choices": [
+   "Sa capacité actuelle à se prononcer.",
+   "Sa compréhension des conséquences du refus.",
+   "Sa liberté de décision lors d’un échange individuel.",
+   "La conformité de sa décision aux usages de sa communauté.",
+   "La concordance du refus avec l’avis de son conjoint."
+  ],
+  "rationales": [
+   "Un écrit antérieur ne renseigne pas à lui seul sur le discernement actuel.",
+   "Une information sur les risques permet un choix éclairé dans la situation présente.",
+   "Un entretien seul à seul aide à repérer une éventuelle pression.",
+   "Une norme collective ne permet pas de déduire la liberté du choix individuel.",
+   "Le désaccord d’un proche n’invalide pas la capacité du patient à décider."
+  ],
+  "explanation": "Un écrit antérieur ne renseigne pas à lui seul sur le discernement actuel. Une information sur les risques permet un choix éclairé dans la situation présente. Un entretien seul à seul aide à repérer une éventuelle pression.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 17, 18, 21",
+  "difficulty": "medium"
+ },
+ "v820_ethique_024": {
+  "question": "Un adulte lucide refuse une transfusion malgré une hémorragie. Quels éléments relèvent de la non-malfaisance dans cette situation ?",
+  "choices": [
+   "Les complications possibles en l’absence de transfusion.",
+   "L’atteinte à l’intégrité qu’entraînerait un geste imposé.",
+   "La surveillance rapprochée pour repérer une aggravation.",
+   "L’égalité du droit de refuser entre patients de convictions différentes.",
+   "La vérification du discernement lors de la décision."
+  ],
+  "rationales": [
+   "Le dommage redouté peut aller jusqu’au décès en cas d’aggravation.",
+   "Une intervention contrainte peut léser la personne physiquement et moralement.",
+   "Le suivi permet de limiter le risque de laisser évoluer une complication inaperçue.",
+   "Cette égalité de droits relève directement du principe de justice.",
+   "La capacité à décider est un critère d’autonomie dans cette analyse."
+  ],
+  "explanation": "Le dommage redouté peut aller jusqu’au décès en cas d’aggravation. Une intervention contrainte peut léser la personne physiquement et moralement. Le suivi permet de limiter le risque de laisser évoluer une complication inaperçue.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 19, 20",
+  "difficulty": "medium"
+ },
+ "v820_ethique_026": {
+  "question": "Un patient informé maintient son refus de transfusion. Quelles actions infirmières accompagnent cette décision ?",
+  "choices": [
+   "Transmettre rapidement le refus au médecin.",
+   "Repérer avec le patient les alternatives qu’il accepte.",
+   "Attendre la réitération du refus pour prévenir le médecin.",
+   "Tracer les échanges et suivre les signes de dégradation clinique.",
+   "Étendre le refus aux autres moyens de limiter le saignement."
+  ],
+  "rationales": [
+   "L’équipe médicale doit connaître le choix du patient pour adapter la prise en charge.",
+   "Un refus ciblé laisse ouverte la recherche de soins compatibles avec ses valeurs.",
+   "La transmission initiale est immédiate et les confirmations sont ensuite consignées.",
+   "La continuité repose sur les transmissions et la surveillance des signes de choc.",
+   "Le périmètre des soins acceptés doit être précisé avec le patient."
+  ],
+  "explanation": "L’équipe médicale doit connaître le choix du patient pour adapter la prise en charge. Un refus ciblé laisse ouverte la recherche de soins compatibles avec ses valeurs. La continuité repose sur les transmissions et la surveillance des signes de choc.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 20, 21",
+  "difficulty": "medium"
+ },
+ "v820_ethique_029": {
+  "question": "Un adulte capable refuse un traitement et ce refus met sa vie en danger. Quels éléments préserver dans la démarche de consentement ?",
+  "choices": [
+   "Une confirmation du refus par la famille au nom du patient.",
+   "Une interruption du suivi dès confirmation du refus.",
+   "Une information sur la gravité des conséquences.",
+   "Une réitération de la décision dans un délai raisonnable.",
+   "Une trace de la procédure dans le dossier médical."
+  ],
+  "rationales": [
+   "La personne capable réitère elle-même sa décision.",
+   "Le refus du traitement laisse subsister l’accompagnement et le suivi.",
+   "La personne doit pouvoir apprécier le risque lié à son choix.",
+   "La confirmation du refus est prévue dans cette situation de mise en danger.",
+   "La documentation permet de retrouver les informations et la décision réitérée."
+  ],
+  "explanation": "La personne doit pouvoir apprécier le risque lié à son choix. La confirmation du refus est prévue dans cette situation de mise en danger. La documentation permet de retrouver les informations et la décision réitérée.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 17, 18, 20, 21",
+  "difficulty": "medium"
+ },
+ "v820_ethique_030": {
+  "question": "Un patient refuse une transfusion pour des raisons religieuses. Quels arguments invoquent directement la justice ?",
+  "choices": [
+   "Garantir la même qualité de soins que pour les autres patients.",
+   "Reconnaître le même droit au refus à tout adulte capable.",
+   "Vérifier que le patient a compris les risques.",
+   "Prévenir les effets d’une aggravation de l’hémorragie.",
+   "Rechercher le meilleur soin compatible avec ses valeurs."
+  ],
+  "rationales": [
+   "La qualité de l’accompagnement ne dépend pas des convictions.",
+   "La justice suppose une égalité de droits au-delà des motifs du refus.",
+   "La compréhension conditionne l’autonomie de la décision.",
+   "La prévention du dommage relève ici de la non-malfaisance.",
+   "La formulation vise le bien propre du patient et relève de la bienfaisance."
+  ],
+  "explanation": "La qualité de l’accompagnement ne dépend pas des convictions. La justice suppose une égalité de droits au-delà des motifs du refus.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 18, 19",
+  "difficulty": "medium"
+ },
+ "v820_ethique_032": {
+  "question": "Une résidente déambule la nuit après deux chutes. Hors urgence, quelle démarche situe correctement la contention dans les soins ?",
+  "choices": [
+   "Programmer une mesure nocturne dès la seconde chute et en évaluer ensuite les causes.",
+   "Fonder la décision sur la demande écrite du proche et la tracer au dossier.",
+   "Envisager en dernier recours une mesure prescrite, limitée et réévaluée.",
+   "Adapter la durée du maintien aux effectifs prévus sur le poste de nuit.",
+   "Reconduire la mesure tant que la déambulation persiste sans nouvel examen."
+  ],
+  "rationales": [
+   "Le nombre de chutes invite à évaluer le risque et les causes avant de limiter les mouvements.",
+   "La demande familiale appelle un dialogue et ne tient pas lieu de prescription médicale.",
+   "La recherche d’alternatives précède une éventuelle prescription motivée avec surveillance.",
+   "La réduction des libertés ne doit pas servir à compenser l’organisation du service.",
+   "La réévaluation régulière porte sur la nécessité de poursuivre la mesure."
+  ],
+  "explanation": "La recherche d’alternatives précède une éventuelle prescription motivée avec surveillance.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 24, 28, 29",
+  "difficulty": "medium"
+ },
+ "v820_ethique_033": {
+  "question": "Quels dispositifs peuvent constituer une contention physique lorsqu’ils empêchent une personne de se déplacer librement ?",
+  "choices": [
+   "Des barrières de lit empêchant la sortie.",
+   "Une sangle maintenant la personne au lit.",
+   "Une ceinture empêchant le lever du fauteuil.",
+   "Un détecteur de mouvement près du lit.",
+   "Un tapis de réception au sol."
+  ],
+  "rationales": [
+   "Dans cet usage, les barrières restreignent la liberté de quitter le lit.",
+   "La sangle impose mécaniquement une limite aux mouvements.",
+   "L’empêchement du lever par la ceinture caractérise la restriction physique.",
+   "Le détecteur signale le mouvement sans le bloquer.",
+   "Le tapis vise à atténuer les conséquences d’une chute sans entraver le lever."
+  ],
+  "explanation": "Dans cet usage, les barrières restreignent la liberté de quitter le lit. La sangle impose mécaniquement une limite aux mouvements. L’empêchement du lever par la ceinture caractérise la restriction physique.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 24, 31",
+  "difficulty": "easy"
+ },
+ "v820_ethique_035": {
+  "question": "Chez une personne âgée qui déambule, quels effets indésirables peuvent accompagner une contention prolongée ?",
+  "choices": [
+   "Une aggravation de l’agitation et de la confusion.",
+   "Une diminution du risque d’escarre par réduction des mouvements.",
+   "Une perte musculaire avec dégradation de la marche.",
+   "Une chute plus grave en tentant de franchir une barrière.",
+   "Une amélioration de la continence par limitation des levers."
+  ],
+  "rationales": [
+   "La contrainte peut accentuer les troubles qu’elle cherche à contenir.",
+   "Le maintien expose aux lésions de pression et impose une prévention adaptée.",
+   "L’immobilisation peut compromettre les capacités motrices.",
+   "L’obstacle peut aggraver les conséquences d’une tentative de sortie.",
+   "L’incontinence figure parmi les complications possibles de la contention."
+  ],
+  "explanation": "La contrainte peut accentuer les troubles qu’elle cherche à contenir. L’immobilisation peut compromettre les capacités motrices. L’obstacle peut aggraver les conséquences d’une tentative de sortie.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 28, 31",
+  "difficulty": "medium"
+ },
+ "v820_ethique_037": {
+  "question": "Une résidente désorientée déambule la nuit et chute. Quelles alternatives à la contention peut-on proposer ?",
+  "choices": [
+   "Relever les barrières pour empêcher la sortie du lit.",
+   "Installer un lit bas et un tapis de réception.",
+   "Prévoir un accompagnement régulier aux toilettes.",
+   "Aménager un circuit éclairé de déambulation sécurisée.",
+   "Proposer une ceinture de maintien empêchant le lever au fauteuil."
+  ],
+  "rationales": [
+   "L’obstacle utilisé pour empêcher le lever constitue déjà une restriction physique.",
+   "L’aménagement réduit la hauteur et les conséquences possibles d’une chute.",
+   "Le besoin d’éliminer peut expliquer certains levers nocturnes.",
+   "Le trajet adapté permet de préserver la mobilité en limitant le danger.",
+   "Changer de mobilier ne retire pas à la ceinture son rôle de contention."
+  ],
+  "explanation": "L’aménagement réduit la hauteur et les conséquences possibles d’une chute. Le besoin d’éliminer peut expliquer certains levers nocturnes. Le trajet adapté permet de préserver la mobilité en limitant le danger.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 27, 30, 31",
+  "difficulty": "easy"
+ },
+ "v820_ethique_039": {
+  "question": "Avant l’annonce médicale, un patient demande pendant la toilette si sa maladie est grave et s’il va s’en sortir. Son fils souhaite lui cacher le diagnostic. Que peut-on déduire des paroles du patient ?",
+  "choices": [
+   "Il souhaite que son fils filtre les informations.",
+   "Il demande une appréciation de la gravité de son état.",
+   "Il s’interroge sur l’évolution possible de sa maladie.",
+   "Il connaît déjà le diagnostic précis.",
+   "Il sollicite une annonce exhaustive pendant le soin."
+  ],
+  "rationales": [
+   "La demande de dissimulation vient du fils et non du patient.",
+   "La première question exprime directement un besoin d’information sur sa situation.",
+   "La question sur ses chances de s’en sortir porte sur le pronostic.",
+   "Une interrogation sur la gravité ne permet pas de savoir ce qui a été compris.",
+   "Il faut explorer la portée de la demande avant de présumer le niveau de détail attendu."
+  ],
+  "explanation": "La première question exprime directement un besoin d’information sur sa situation. La question sur ses chances de s’en sortir porte sur le pronostic.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 32, 33, 34",
+  "difficulty": "medium"
+ },
+ "v820_ethique_040": {
+  "question": "Un adulte capable demande à connaître son état mais sa famille souhaite lui épargner l’annonce. Comment respecter son autonomie ?",
+  "choices": [
+   "Explorer ce qu’il souhaite réellement savoir.",
+   "Confier à la famille le choix du contenu à communiquer.",
+   "Reconnaître son droit à l’information malgré la demande familiale.",
+   "Lui permettre de participer aux décisions sur ses traitements.",
+   "Interpréter son âge avancé comme un souhait de ne pas savoir."
+  ],
+  "rationales": [
+   "La quantité d’information souhaitée se précise avec la personne concernée.",
+   "Les préférences du patient priment sur la sélection proposée par ses proches.",
+   "Le souhait protecteur des proches ne leur donne pas un pouvoir de veto.",
+   "Connaître sa situation lui donne les moyens de prendre part aux choix.",
+   "L’âge ne permet pas de déduire les préférences d’information."
+  ],
+  "explanation": "La quantité d’information souhaitée se précise avec la personne concernée. Le souhait protecteur des proches ne leur donne pas un pouvoir de veto. Connaître sa situation lui donne les moyens de prendre part aux choix.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 33, 36, 38",
+  "difficulty": "medium"
+ },
+ "v820_ethique_041": {
+  "question": "Pendant la toilette, un patient demande à l’infirmière si sa maladie est grave. L’annonce médicale reste à faire. Quelles réponses sont adaptées ?",
+  "choices": [
+   "Accueillir son inquiétude sans promettre une issue favorable.",
+   "Lui communiquer seul à seul le diagnostic et le pronostic lus au dossier.",
+   "Lui demander ce qu’il a compris et ce qu’il aimerait savoir.",
+   "Organiser rapidement un entretien avec le médecin et y participer.",
+   "Attendre que son fils accepte l’annonce pour solliciter le médecin."
+  ],
+  "rationales": [
+   "Reconnaître la peur maintient le dialogue sans produire de fausse assurance.",
+   "La responsabilité de cette annonce revient au médecin dans cette situation.",
+   "Explorer ses connaissances permet d’adapter la suite de l’échange.",
+   "L’annonce médicale et l’accompagnement infirmier ont des rôles complémentaires.",
+   "La demande familiale ne conditionne pas l’accès du patient à l’information."
+  ],
+  "explanation": "Reconnaître la peur maintient le dialogue sans produire de fausse assurance. Explorer ses connaissances permet d’adapter la suite de l’échange. L’annonce médicale et l’accompagnement infirmier ont des rôles complémentaires.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 34, 37, 38",
+  "difficulty": "medium"
+ },
+ "v820_ethique_042": {
+  "question": "Lorsqu’un patient demande des informations sur une maladie grave, quelles conduites risquent de lui nuire ?",
+  "choices": [
+   "Adapter progressivement les explications à ce qu’il souhaite entendre.",
+   "Présenter brutalement le pronostic sans évaluer sa disponibilité.",
+   "Donner une assurance rassurante que l’on sait fausse.",
+   "Préparer avec le patient les questions à poser au médecin.",
+   "Organiser la dissimulation malgré ses demandes répétées."
+  ],
+  "rationales": [
+   "L’information progressive tient compte de ce que la personne peut recevoir.",
+   "Une révélation trop brusque peut blesser une personne peu préparée.",
+   "Le mensonge peut installer une méfiance durable envers les soignants.",
+   "Cette démarche soutient l’expression des besoins en vue de l’entretien médical.",
+   "Le silence concerté peut isoler le patient et entraver les échanges avec ses proches."
+  ],
+  "explanation": "Une révélation trop brusque peut blesser une personne peu préparée. Le mensonge peut installer une méfiance durable envers les soignants. Le silence concerté peut isoler le patient et entraver les échanges avec ses proches.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 36, 37, 38",
+  "difficulty": "medium"
+ },
+ "v820_ethique_044": {
+  "question": "Un patient vivant avec le virus de l’immunodéficience humaine (VIH) refuse d’informer sa partenaire exposée. Quels repères distinguent les responsabilités des deux personnes, soignant et patient ?",
+  "choices": [
+   "L’infirmière reste tenue au secret envers la partenaire.",
+   "Le projet d’enfant autorise l’infirmière à révéler le diagnostic sans accord.",
+   "La confidence transfère au soignant la responsabilité de la transmission.",
+   "Le secret exclut une notification accompagnée acceptée par le patient.",
+   "Une transmission en connaissance de cause peut engager la responsabilité pénale du patient."
+  ],
+  "rationales": [
+   "L’existence d’une exposition ne suffit pas à autoriser une révélation unilatérale.",
+   "La perspective d’une grossesse renforce l’enjeu de prévention sans créer la dérogation envisagée.",
+   "Le devoir d’accompagnement ne transfère pas la responsabilité personnelle du patient.",
+   "Avec son accord, l’équipe peut l’aider à informer sa partenaire.",
+   "Cette responsabilité éventuelle concerne le patient et doit être abordée avec lui."
+  ],
+  "explanation": "L’existence d’une exposition ne suffit pas à autoriser une révélation unilatérale. Cette responsabilité éventuelle concerne le patient et doit être abordée avec lui.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 42, 47, 48",
+  "difficulty": "medium"
+ },
+ "v820_ethique_045": {
+  "question": "Un patient refuse de révéler sa séropositivité au VIH à sa partenaire exposée. Quels enjeux expliquent le dilemme éthique ?",
+  "choices": [
+   "La priorité à donner au projet parental sur le choix de la partenaire.",
+   "La protection de la vie privée et de la confiance dans le soin.",
+   "La prévention d’un dommage chez une partenaire non informée.",
+   "La prise en compte équitable des intérêts des deux personnes.",
+   "La nécessité de soumettre la poursuite du suivi à une annonce préalable."
+  ],
+  "rationales": [
+   "Le projet d’enfant rend son choix éclairé important sans le remplacer.",
+   "Une rupture de confidentialité risque de compromettre le suivi du patient.",
+   "La non-malfaisance s’étend à la personne exposée au risque.",
+   "La justice invite à considérer les intérêts de chacun dans la décision.",
+   "Une rupture de suivi pourrait accroître le risque et compromettre la prévention."
+  ],
+  "explanation": "Une rupture de confidentialité risque de compromettre le suivi du patient. La non-malfaisance s’étend à la personne exposée au risque. La justice invite à considérer les intérêts de chacun dans la décision.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 43, 44, 46",
+  "difficulty": "medium"
+ },
+ "v820_ethique_046": {
+  "question": "Un patient vient d’apprendre sa séropositivité au VIH et craint d’en parler à sa partenaire. Quelles actions peuvent l’aider ?",
+  "choices": [
+   "Explorer ses craintes de rejet ou de violence.",
+   "Proposer une consultation à deux avec son accord.",
+   "Organiser plusieurs entretiens rapprochés avec l’équipe de soins.",
+   "Attendre que sa partenaire l’interroge pour aborder la prévention.",
+   "Inviter sa partenaire en lui précisant le diagnostic sans en parler au patient."
+  ],
+  "rationales": [
+   "Identifier ses peurs permet de comprendre les obstacles à l’annonce.",
+   "L’entretien accompagné lui offre un appui concret pour informer sa partenaire.",
+   "Le refus initial peut évoluer si le dialogue se poursuit après le choc de l’annonce.",
+   "L’exposition actuelle justifie un accompagnement rapide dès la confidence.",
+   "L’aide à l’annonce suppose d’associer le patient et de respecter la confidentialité."
+  ],
+  "explanation": "Identifier ses peurs permet de comprendre les obstacles à l’annonce. L’entretien accompagné lui offre un appui concret pour informer sa partenaire. Le refus initial peut évoluer si le dialogue se poursuit après le choc de l’annonce.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 45, 48, 49",
+  "difficulty": "medium"
+ },
+ "v820_ethique_048": {
+  "question": "Un patient vivant avec le VIH ne souhaite pas informer sa partenaire exposée. Quelle conduite concilie confidentialité et prévention ?",
+  "choices": [
+   "Préserver le secret à l’égard de la partenaire.",
+   "Aider activement le patient à préparer l’annonce.",
+   "Accorder un délai au terme duquel l’équipe avertira la partenaire sans accord.",
+   "Coordonner l’accompagnement avec les soignants qui le suivent.",
+   "Reporter les propositions d’aide jusqu’à un changement spontané de décision."
+  ],
+  "rationales": [
+   "La protection du tiers ne justifie pas ici de révéler directement le diagnostic sans accord.",
+   "La prévention passe par un travail rapide avec lui sur les modalités de l’annonce.",
+   "Fixer une échéance ne crée pas une autorisation de divulgation.",
+   "Le partage au sein de l’équipe concernée permet de poursuivre les entretiens.",
+   "Le respect du secret reste compatible avec des propositions immédiates de soutien."
+  ],
+  "explanation": "La protection du tiers ne justifie pas ici de révéler directement le diagnostic sans accord. La prévention passe par un travail rapide avec lui sur les modalités de l’annonce. Le partage au sein de l’équipe concernée permet de poursuivre les entretiens.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 46, 47, 48, 49",
+  "difficulty": "medium"
+ },
+ "v820_ethique_049": {
+  "question": "La nuit, deux soignantes doivent répondre simultanément à une angoisse de fin de vie, à une douleur postopératoire et au risque d’arrachement d’une perfusion. Quelles contraintes fondent le dilemme ?",
+  "choices": [
+   "Le caractère palliatif des soins retire toute priorité à l’angoisse.",
+   "Chaque besoin expose à un préjudice s’il est négligé.",
+   "Une urgence vitale immédiate est établie pour les trois patients.",
+   "Les ressources disponibles imposent de répartir le temps de présence.",
+   "Les trois demandes nécessitent une intervention de même durée."
+  ],
+  "rationales": [
+   "La peur de mourir seule représente un besoin de présence à prendre en compte.",
+   "Détresse, douleur et risque de blessure constituent trois motifs légitimes d’intervention.",
+   "La situation décrit trois risques de préjudice sans urgence vitale immédiate identifiée.",
+   "Deux soignantes ne peuvent assurer simultanément trois présences individuelles.",
+   "L’équité demande d’évaluer les besoins propres à chacun et non de fixer des durées identiques."
+  ],
+  "explanation": "Détresse, douleur et risque de blessure constituent trois motifs légitimes d’intervention. Deux soignantes ne peuvent assurer simultanément trois présences individuelles.",
+  "reviewSource": "A2 · F. Gzil · Introduction à l’éthique infirmière · diap. 52, 55, 56",
+  "difficulty": "medium"
+ },
+ "cellules_001": {
+  "question": "Quel ordre de grandeur retient-on pour la taille d’une cellule eucaryote typique, malgré les variations entre types cellulaires ?",
+  "choices": [
+   "10 à 20 nanomètres",
+   "10 à 20 micromètres",
+   "100 à 200 nanomètres",
+   "1 à 2 micromètres",
+   "0,1 à 0,2 millimètre"
+  ],
+  "rationales": [
+   "Cet ordre de grandeur est plutôt celui d’un ribosome.",
+   "La dizaine de micromètres est le repère cellulaire retenu.",
+   "Cela représente 0,1 à 0,2 micromètre, bien en dessous du repère.",
+   "Cette gamme est dix fois inférieure au repère demandé.",
+   "Ces valeurs correspondent à 100 à 200 micromètres."
+  ],
+  "explanation": "La dizaine de micromètres est le repère cellulaire retenu.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 3, 24",
+  "difficulty": "easy"
+ },
+ "cellules_002": {
+  "question": "Quelles associations illustrent le lien entre forme cellulaire et fonction ?",
+  "choices": [
+   "Hématie biconcave et transport d’oxygène",
+   "Hématie fusiforme et transmission de l’influx",
+   "Cellule musculaire en fuseau et contraction",
+   "Neurone à prolongements et transmission de l’influx",
+   "Cellule musculaire biconcave et transport d’oxygène"
+  ],
+  "rationales": [
+   "Les deux faces concaves caractérisent le globule rouge.",
+   "L’hématie est un disque biconcave spécialisé dans le transport gazeux.",
+   "La forme fuselée est illustrée par une cellule contractile.",
+   "Les prolongements permettent la communication nerveuse.",
+   "Cette association décrit une hématie et non la cellule musculaire."
+  ],
+  "explanation": "Les deux faces concaves caractérisent le globule rouge. La forme fuselée est illustrée par une cellule contractile. Les prolongements permettent la communication nerveuse.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 3",
+  "difficulty": "easy"
+ },
+ "cellules_003": {
+  "question": "Quelles fonctions assure la membrane plasmique ?",
+  "choices": [
+   "Elle individualise la cellule.",
+   "Elle contrôle les échanges.",
+   "Elle capte des signaux externes.",
+   "Elle assure la réplication de l’ADN nucléaire.",
+   "Elle constitue le siège de la respiration mitochondriale."
+  ],
+  "rationales": [
+   "La membrane délimite la cellule par rapport au milieu extérieur.",
+   "Elle intervient dans l’entrée des nutriments et le rejet des déchets.",
+   "Elle permet des réponses aux changements de l’environnement.",
+   "La copie de ce matériel génétique se déroule dans le noyau.",
+   "Les membranes mitochondriales sont distinctes de la membrane plasmique."
+  ],
+  "explanation": "La membrane délimite la cellule par rapport au milieu extérieur. Elle intervient dans l’entrée des nutriments et le rejet des déchets. Elle permet des réponses aux changements de l’environnement.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 4, 6, 22, 23",
+  "difficulty": "easy"
+ },
+ "cellules_004": {
+  "question": "Quels composants retrouve-t-on dans la membrane plasmique ?",
+  "choices": [
+   "Des protéines",
+   "Du cholestérol",
+   "Des glucides associés à des lipides",
+   "Des ribosomes comme composants de la bicouche",
+   "Les microfilaments comme cœur hydrophobe de la membrane"
+  ],
+  "rationales": [
+   "Certaines sont insérées dans la bicouche lipidique.",
+   "Ce lipide s’insère entre les constituants de la bicouche.",
+   "Ces associations constituent les glycolipides membranaires.",
+   "Les ribosomes participent à la synthèse protéique en dehors de cette bicouche.",
+   "Le cytosquelette borde la membrane mais son cœur est lipidique."
+  ],
+  "explanation": "Certaines sont insérées dans la bicouche lipidique. Ce lipide s’insère entre les constituants de la bicouche. Ces associations constituent les glycolipides membranaires.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 4, 5, 6, 19, 24",
+  "difficulty": "easy"
+ },
+ "cellules_006": {
+  "question": "Que signifie la perméabilité sélective de la membrane plasmique ?",
+  "choices": [
+   "Les molécules hydrophiles volumineuses diffusent aussi facilement que les petites molécules liposolubles.",
+   "Certaines petites molécules peuvent diffuser directement.",
+   "Tout passage membranaire consomme de l’énergie cellulaire.",
+   "La bicouche freine le passage direct des ions.",
+   "La diffusion simple remonte le gradient de concentration."
+  ],
+  "rationales": [
+   "La bicouche oppose une barrière aux grosses molécules hydrophiles.",
+   "La diffusion simple permet leur passage selon le gradient.",
+   "La diffusion simple est un transport passif.",
+   "Le cœur hydrophobe constitue une barrière aux espèces chargées.",
+   "Le mouvement spontané net suit le gradient de concentration."
+  ],
+  "explanation": "La diffusion simple permet leur passage selon le gradient. Le cœur hydrophobe constitue une barrière aux espèces chargées.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 6, 7, 8, 12",
+  "difficulty": "medium"
+ },
+ "cellules_008": {
+  "question": "Une cellule est placée dans un milieu hypotonique. Quels mécanismes décrivent l’osmose ?",
+  "choices": [
+   "La cellule perd de l’eau et se rétracte.",
+   "L’eau entre globalement dans la cellule.",
+   "Le transport de l’eau est passif.",
+   "L’osmose désigne ici le déplacement des solutés.",
+   "Le volume reste stable comme en milieu isotonique."
+  ],
+  "rationales": [
+   "Une perte d’eau correspond au milieu extérieur hypertonique.",
+   "Le milieu extérieur est plus riche en eau disponible que le milieu intracellulaire.",
+   "La différence entre les milieux suffit à entraîner le mouvement net.",
+   "Le terme osmose désigne le mouvement de l’eau.",
+   "Le gain net d’eau augmente le volume cellulaire."
+  ],
+  "explanation": "Le milieu extérieur est plus riche en eau disponible que le milieu intracellulaire. La différence entre les milieux suffit à entraîner le mouvement net.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 8, 9, 10",
+  "difficulty": "medium"
+ },
+ "cellules_012": {
+  "question": "Comment fonctionne la pompe sodium-potassium pour un cycle de transport ?",
+  "choices": [
+   "Trois ions potassium sortent pour deux ions sodium entrants.",
+   "Trois ions sodium sont expulsés.",
+   "Les ions suivent leur gradient par diffusion simple.",
+   "Deux ions potassium entrent.",
+   "L’hydrolyse de l’ATP fournit l’énergie."
+  ],
+  "rationales": [
+   "Les espèces transportées dans chaque sens sont inversées.",
+   "Le sodium est transféré du cytosol vers le milieu extérieur.",
+   "Le transport actif s’oppose aux gradients grâce à une protéine membranaire.",
+   "La pompe ramène deux ions potassium dans le cytosol.",
+   "L’adénosine triphosphate permet ce transport actif."
+  ],
+  "explanation": "Le sodium est transféré du cytosol vers le milieu extérieur. La pompe ramène deux ions potassium dans le cytosol. L’adénosine triphosphate permet ce transport actif.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 8, 12, 13",
+  "difficulty": "medium"
+ },
+ "cellules_014": {
+  "question": "Quelles associations décrivent les transports vésiculaires ?",
+  "choices": [
+   "Endocytose et internalisation",
+   "Osmose et entrée par vésicules",
+   "Exocytose et libération vers l’extérieur",
+   "Diffusion simple et fusion vésiculaire",
+   "Endocytose et expulsion d’une sécrétion"
+  ],
+  "rationales": [
+   "La membrane entoure le contenu puis forme une vésicule interne.",
+   "L’osmose correspond à un mouvement passif de l’eau.",
+   "La vésicule fusionne avec la membrane pour libérer son contenu.",
+   "La diffusion simple ne nécessite pas de vésicule.",
+   "La libération d’une sécrétion par fusion est une exocytose."
+  ],
+  "explanation": "La membrane entoure le contenu puis forme une vésicule interne. La vésicule fusionne avec la membrane pour libérer son contenu.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 8, 9, 14, 19",
+  "difficulty": "medium"
+ },
+ "cellules_015": {
+  "question": "Quels processus mobilisent le cytosquelette ?",
+  "choices": [
+   "La traduction du message en acides aminés au site ribosomal",
+   "Le maintien de la forme cellulaire",
+   "Le déplacement des organites",
+   "La division cellulaire",
+   "La production respiratoire d’ATP"
+  ],
+  "rationales": [
+   "Le ribosome réalise directement cette synthèse.",
+   "Son réseau de fibres protéiques soutient la cellule.",
+   "Les fibres participent aux mouvements intracellulaires.",
+   "Le réseau intervient dans la réorganisation nécessaire à la division.",
+   "Cette production énergétique relève des mitochondries."
+  ],
+  "explanation": "Son réseau de fibres protéiques soutient la cellule. Les fibres participent aux mouvements intracellulaires. Le réseau intervient dans la réorganisation nécessaire à la division.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 14, 19, 22, 24",
+  "difficulty": "easy"
+ },
+ "cellules_017": {
+  "question": "Comment distinguer cytoplasme et cytosol dans une cellule nucléée ?",
+  "choices": [
+   "Le cytoplasme inclut le cytosol.",
+   "Le cytosol inclut par définition les organites entiers.",
+   "Les organites cytoplasmiques baignent dans le cytosol.",
+   "Le cytosol contient une forte proportion d’eau.",
+   "L’enveloppe nucléaire sépare le cytosol du milieu extracellulaire."
+  ],
+  "rationales": [
+   "Le cytosol représente la composante aqueuse du cytoplasme.",
+   "C’est le cytoplasme qui réunit cytosol et organites.",
+   "Le cytoplasme associe ces organites à leur milieu liquide.",
+   "L’eau en représente en moyenne environ 85 %.",
+   "Cette séparation externe revient à la membrane plasmique."
+  ],
+  "explanation": "Le cytosol représente la composante aqueuse du cytoplasme. Le cytoplasme associe ces organites à leur milieu liquide. L’eau en représente en moyenne environ 85 %.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 4, 16, 23",
+  "difficulty": "medium"
+ },
+ "cellules_018": {
+  "question": "Quels repères distinguent le réticulum endoplasmique granuleux ?",
+  "choices": [
+   "Il porte des ribosomes.",
+   "Il participe à la synthèse des protéines sécrétées.",
+   "Son aspect granuleux provient de gouttelettes lipidiques.",
+   "Sa fonction caractéristique est la synthèse lipidique du réticulum lisse.",
+   "Il est le centre de tri des protéines après leur synthèse."
+  ],
+  "rationales": [
+   "Les ribosomes fixés expliquent l’aspect rugueux.",
+   "Les ribosomes liés produisent notamment des protéines destinées à l’exportation.",
+   "Les grains visibles correspondent aux ribosomes membranaires.",
+   "La synthèse des lipides caractérise le compartiment lisse.",
+   "L’appareil de Golgi assure le tri des protéines reçues."
+  ],
+  "explanation": "Les ribosomes fixés expliquent l’aspect rugueux. Les ribosomes liés produisent notamment des protéines destinées à l’exportation.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 20, 21, 24",
+  "difficulty": "easy"
+ },
+ "cellules_019": {
+  "question": "Comment reconnaître le réticulum endoplasmique lisse ?",
+  "choices": [
+   "Il doit son nom à des ribosomes régulièrement espacés.",
+   "Il produit l’ATP de la respiration cellulaire.",
+   "Sa surface est dépourvue de ribosomes.",
+   "Il participe à la synthèse des lipides.",
+   "Il trie les protéines dans des sacs aplatis empilés."
+  ],
+  "rationales": [
+   "La présence de ribosomes donne au contraire l’aspect rugueux.",
+   "Cette fonction est caractéristique des mitochondries.",
+   "Cette absence le distingue du réticulum granuleux.",
+   "Cette fonction est associée au réseau de membranes lisses.",
+   "Cet ensemble de sacs correspond à l’appareil de Golgi."
+  ],
+  "explanation": "Cette absence le distingue du réticulum granuleux. Cette fonction est associée au réseau de membranes lisses.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 20, 21, 22, 24",
+  "difficulty": "easy"
+ },
+ "cellules_020": {
+  "question": "Quelles étapes du devenir des protéines relèvent de l’appareil de Golgi ?",
+  "choices": [
+   "La modification de protéines déjà synthétisées",
+   "Le tri des protéines",
+   "La concentration de protéines à exporter",
+   "La transcription de l’ADN nucléaire",
+   "L’assemblage initial des acides aminés sur le messager"
+  ],
+  "rationales": [
+   "Le Golgi intervient après la production par les ribosomes.",
+   "Les protéines sont orientées selon leur destination.",
+   "La concentration précède l’acheminement par des vésicules.",
+   "La transcription de cet ADN se déroule dans le noyau.",
+   "Ce travail de traduction est réalisé par les ribosomes."
+  ],
+  "explanation": "Le Golgi intervient après la production par les ribosomes. Les protéines sont orientées selon leur destination. La concentration précède l’acheminement par des vésicules.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 20, 21, 23, 24",
+  "difficulty": "medium"
+ },
+ "cellules_021": {
+  "question": "Quelles propriétés décrivent une mitochondrie ?",
+  "choices": [
+   "Elle possède deux membranes.",
+   "Elle participe à la respiration cellulaire.",
+   "Elle concentre les protéines de la voie de sécrétion.",
+   "Elle produit de l’ATP.",
+   "Elle contient le nucléole."
+  ],
+  "rationales": [
+   "L’organite est limité par une membrane externe et une interne.",
+   "Les transformations respiratoires contribuent à la production d’énergie.",
+   "Ce tri et cette concentration sont associés à l’appareil de Golgi.",
+   "L’adénosine triphosphate fournit de l’énergie utilisable à la cellule.",
+   "Le nucléole est une structure interne au noyau."
+  ],
+  "explanation": "L’organite est limité par une membrane externe et une interne. Les transformations respiratoires contribuent à la production d’énergie. L’adénosine triphosphate fournit de l’énergie utilisable à la cellule.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 20, 21, 22, 23",
+  "difficulty": "easy"
+ },
+ "cellules_022": {
+  "question": "Quels éléments caractérisent le noyau d’une cellule eucaryote ?",
+  "choices": [
+   "Il contient l’ADN nucléaire.",
+   "Il est entouré de deux membranes.",
+   "Il contient le nucléole.",
+   "Il trie les protéines destinées à l’exocytose.",
+   "Il constitue le siège de la respiration mitochondriale."
+  ],
+  "rationales": [
+   "L’enveloppe nucléaire isole ce matériel génétique du cytoplasme.",
+   "Ces membranes constituent ensemble l’enveloppe nucléaire.",
+   "Cette structure intervient dans la production des ribosomes.",
+   "Ce tri relève du Golgi dans la voie de sécrétion.",
+   "Les mitochondries assurent cette fonction hors du noyau."
+  ],
+  "explanation": "L’enveloppe nucléaire isole ce matériel génétique du cytoplasme. Ces membranes constituent ensemble l’enveloppe nucléaire. Cette structure intervient dans la production des ribosomes.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 21, 22, 23, 24",
+  "difficulty": "easy"
+ },
+ "cellules_023": {
+  "question": "Quelles destinations sont typiques des protéines produites par les ribosomes liés au réticulum rugueux ?",
+  "choices": [
+   "Le cytosol comme destination finale habituelle",
+   "La membrane cellulaire",
+   "Les lysosomes",
+   "Le milieu extracellulaire après sécrétion",
+   "La bicouche sous forme de lipides nouvellement synthétisés"
+  ],
+  "rationales": [
+   "Les protéines qui restent dans le cytosol sont typiquement produites par les ribosomes libres.",
+   "Les protéines membranaires peuvent emprunter cette voie de synthèse.",
+   "Les protéines destinées aux lysosomes figurent parmi ces productions.",
+   "Les protéines destinées à sortir passent par la voie sécrétoire.",
+   "Les ribosomes produisent des protéines et le réticulum lisse synthétise des lipides."
+  ],
+  "explanation": "Les protéines membranaires peuvent emprunter cette voie de synthèse. Les protéines destinées aux lysosomes figurent parmi ces productions. Les protéines destinées à sortir passent par la voie sécrétoire.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 20, 21, 24",
+  "difficulty": "medium"
+ },
+ "cellules_024": {
+  "question": "Quels éléments décrivent la structure et la localisation des ribosomes ?",
+  "choices": [
+   "Ils comportent deux sous-unités.",
+   "Ils sont délimités par une double membrane.",
+   "Ils correspondent aux sacs aplatis du Golgi.",
+   "Ils peuvent être libres dans le cytosol.",
+   "Ils peuvent être liés au réticulum granuleux."
+  ],
+  "rationales": [
+   "Les deux sous-unités s’associent pour la traduction.",
+   "Les ribosomes sont classés parmi les structures non membranaires.",
+   "Les ribosomes sont de petites particules de synthèse et non des sacs membraneux.",
+   "Ils y produisent notamment les protéines qui y demeurent.",
+   "Cette fixation caractérise la surface du réticulum rugueux."
+  ],
+  "explanation": "Les deux sous-unités s’associent pour la traduction. Ils y produisent notamment les protéines qui y demeurent. Cette fixation caractérise la surface du réticulum rugueux.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 17, 20, 21, 23, 24",
+  "difficulty": "medium"
+ },
+ "cellules_025": {
+  "question": "Quels mécanismes décrivent une communication chimique extracellulaire ?",
+  "choices": [
+   "Une cellule émettrice libère un messager.",
+   "La cible reconnaît spécifiquement le signal.",
+   "La cible peut être éloignée de l’émetteur.",
+   "Les deux cellules doivent être unies par des connexines.",
+   "Le messager doit rejoindre le sang avant d’atteindre la cible."
+  ],
+  "rationales": [
+   "Le messager transmet l’information dans le milieu extracellulaire.",
+   "La présence du récepteur adapté conditionne la réponse.",
+   "La voie endocrine utilise la circulation sanguine pour atteindre des cibles distantes.",
+   "Les connexines concernent les jonctions directes entre cellules proches.",
+   "Un signal paracrine peut atteindre une cellule voisine dans le milieu local."
+  ],
+  "explanation": "Le messager transmet l’information dans le milieu extracellulaire. La présence du récepteur adapté conditionne la réponse. La voie endocrine utilise la circulation sanguine pour atteindre des cibles distantes.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 29, 30, 32, 33, 34",
+  "difficulty": "medium"
+ },
+ "cellules_026": {
+  "question": "Quels traits distinguent les jonctions communicantes ?",
+  "choices": [
+   "Elles correspondent aux jonctions serrées à claudines.",
+   "Elles mettent en relation des cellules proches.",
+   "Elles mettent en jeu des connexines.",
+   "Elles permettent une transmission directe entre cellules.",
+   "Elles se définissent par l’adhérence assurée par les cadhérines."
+  ],
+  "rationales": [
+   "Les claudines sont associées aux jonctions serrées.",
+   "Le signal traverse une jonction entre cellules voisines.",
+   "Ces protéines caractérisent le dispositif de communication.",
+   "Le message passe par la jonction plutôt que par la circulation sanguine.",
+   "Cette fonction est celle des jonctions d’ancrage."
+  ],
+  "explanation": "Le signal traverse une jonction entre cellules voisines. Ces protéines caractérisent le dispositif de communication. Le message passe par la jonction plutôt que par la circulation sanguine.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 29, 32",
+  "difficulty": "medium"
+ },
+ "cellules_030": {
+  "question": "Que signifie une signalisation autocrine ?",
+  "choices": [
+   "La cellule émettrice est aussi une cible.",
+   "Un facteur de croissance peut en être le médiateur.",
+   "Une cytokine peut transmettre ce signal.",
+   "La cible doit être une autre cellule voisine.",
+   "Le passage sanguin vers une cible distante la définit."
+  ],
+  "rationales": [
+   "Le signal agit sur la cellule qui l’a produit.",
+   "Un tel facteur peut agir sur sa propre cellule productrice.",
+   "Certaines cytokines agissent sur la cellule qui les libère.",
+   "Une action locale sur une autre cellule correspond au mode paracrine.",
+   "Cette transmission à distance caractérise le mode endocrine."
+  ],
+  "explanation": "Le signal agit sur la cellule qui l’a produit. Un tel facteur peut agir sur sa propre cellule productrice. Certaines cytokines agissent sur la cellule qui les libère.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 30, 32, 33, 34",
+  "difficulty": "medium"
+ },
+ "cellules_031": {
+  "question": "Quelles étapes caractérisent la communication neurocrine chimique ?",
+  "choices": [
+   "Un neurotransmetteur est libéré.",
+   "Le messager rejoint sa cible par la circulation générale.",
+   "Le signal traverse la fente synaptique.",
+   "La polarisation postsynaptique peut changer.",
+   "Le signal passe directement par des connexines."
+  ],
+  "rationales": [
+   "La cellule présynaptique fournit le messager chimique.",
+   "La transmission considérée est locale au niveau de la synapse.",
+   "Il franchit l’espace séparant les deux cellules.",
+   "La réponse électrique apparaît sur la membrane qui reçoit le signal.",
+   "Ce passage direct relève d’une jonction communicante et non de la fente chimique."
+  ],
+  "explanation": "La cellule présynaptique fournit le messager chimique. Il franchit l’espace séparant les deux cellules. La réponse électrique apparaît sur la membrane qui reçoit le signal.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 29, 32, 35",
+  "difficulty": "medium"
+ },
+ "cellules_040": {
+  "question": "Quels repères distinguent le tissu conjonctif lâche ?",
+  "choices": [
+   "Il est relativement riche en cellules.",
+   "Il peut contenir des fibroblastes.",
+   "Il est caractérisé par des fibres très serrées et peu de cellules.",
+   "Il contribue à la cicatrisation.",
+   "Le tendon illustre sa disposition habituelle."
+  ],
+  "rationales": [
+   "Les cellules sont plus nombreuses par rapport aux fibres que dans le tissu dense.",
+   "Les fibroblastes figurent parmi ses cellules caractéristiques.",
+   "Ce rapport entre fibres et cellules caractérise le conjonctif dense.",
+   "Il intervient aussi dans le soutien et la nutrition des tissus.",
+   "Le tendon est un exemple de conjonctif dense riche en fibres."
+  ],
+  "explanation": "Les cellules sont plus nombreuses par rapport aux fibres que dans le tissu dense. Les fibroblastes figurent parmi ses cellules caractéristiques. Il intervient aussi dans le soutien et la nutrition des tissus.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 49, 50, 51",
+  "difficulty": "easy"
+ },
+ "cellules_041": {
+  "question": "Quels tissus font partie des conjonctifs spécialisés dans la classification distinguant lâches, denses et spécialisés ?",
+  "choices": [
+   "Le tissu tendineux",
+   "Le tissu osseux",
+   "Le tissu cartilagineux",
+   "Le tissu sanguin",
+   "Le tissu adipeux de réserve"
+  ],
+  "rationales": [
+   "Sa richesse en fibres le classe dans le conjonctif dense.",
+   "Les ostéocytes sont associés à une matrice solide.",
+   "Il comporte des chondrocytes au sein de sa matrice.",
+   "Les hématies et leucocytes figurent parmi ses éléments cellulaires.",
+   "Il est rattaché ici au groupe des tissus conjonctifs lâches."
+  ],
+  "explanation": "Les ostéocytes sont associés à une matrice solide. Il comporte des chondrocytes au sein de sa matrice. Les hématies et leucocytes figurent parmi ses éléments cellulaires.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 50, 51, 52",
+  "difficulty": "easy"
+ },
+ "cellules_043": {
+  "question": "Quelles associations décrivent les couches cutanées et sous-cutanées ?",
+  "choices": [
+   "Épiderme et épithélium de revêtement",
+   "Hypoderme et couche cornée",
+   "Derme et tissu conjonctif dense",
+   "Hypoderme et réserve énergétique",
+   "Épiderme et réseau de vaisseaux du derme"
+  ],
+  "rationales": [
+   "La couche superficielle protège grâce à plusieurs assises cellulaires.",
+   "La couche cornée siège en surface dans l’épiderme.",
+   "Ses fibres comprennent du collagène et des fibres élastiques.",
+   "Ce tissu conjonctif lâche constitue une interface avec les plans profonds.",
+   "Ce réseau sanguin et lymphatique se situe sous l’épiderme."
+  ],
+  "explanation": "La couche superficielle protège grâce à plusieurs assises cellulaires. Ses fibres comprennent du collagène et des fibres élastiques. Ce tissu conjonctif lâche constitue une interface avec les plans profonds.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 54, 55, 56",
+  "difficulty": "easy"
+ },
+ "cellules_045": {
+  "question": "Quelles fonctions sont assurées par la peau et ses récepteurs ?",
+  "choices": [
+   "La perception des variations de température",
+   "La protection contre le milieu extérieur",
+   "La participation à la synthèse de vitamine D",
+   "La production des lignées sanguines dans le derme",
+   "La formation des plaquettes dans l’hypoderme"
+  ],
+  "rationales": [
+   "Les thermorécepteurs renseignent sur la température.",
+   "L’épiderme forme un revêtement protecteur.",
+   "Une transformation cutanée intervient sous l’action du soleil.",
+   "L’hématopoïèse décrite se déroule dans la moelle osseuse.",
+   "Les plaquettes proviennent des mégacaryocytes médullaires."
+  ],
+  "explanation": "Les thermorécepteurs renseignent sur la température. L’épiderme forme un revêtement protecteur. Une transformation cutanée intervient sous l’action du soleil.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 54, 56, 58, 59, 68, 72",
+  "difficulty": "easy"
+ },
+ "cellules_046": {
+  "question": "Quels liens entre myocytes et fonction sont corrects ?",
+  "choices": [
+   "Myocytes striés squelettiques et motricité volontaire",
+   "Myocytes cardiaques et contraction involontaire",
+   "Myocytes lisses et motricité intestinale",
+   "Myocytes lisses et contraction volontaire des membres",
+   "Myocytes cardiaques et cellules fusiformes de la paroi intestinale"
+  ],
+  "rationales": [
+   "Ces cellules cylindriques participent aux mouvements du squelette.",
+   "Le muscle cardiaque est strié malgré son activité involontaire.",
+   "La musculeuse digestive comprend des cellules fusiformes.",
+   "Cette commande concerne les muscles striés squelettiques.",
+   "Les cellules intestinales citées sont lisses et les cellules cardiaques ramifiées."
+  ],
+  "explanation": "Ces cellules cylindriques participent aux mouvements du squelette. Le muscle cardiaque est strié malgré son activité involontaire. La musculeuse digestive comprend des cellules fusiformes.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 60",
+  "difficulty": "easy"
+ },
+ "cellules_050": {
+  "question": "Quels termes désignent les mêmes éléments sanguins ?",
+  "choices": [
+   "Hématie et érythrocyte",
+   "Leucocyte et globule blanc",
+   "Thrombocyte et plaquette",
+   "Monocyte et granulocyte",
+   "Mégacaryocyte et plaquette"
+  ],
+  "rationales": [
+   "Ces deux noms désignent le globule rouge.",
+   "Ce terme regroupe les différentes cellules blanches.",
+   "Les deux termes désignent le fragment issu du mégacaryocyte.",
+   "Le monocyte appartient aux agranulocytes.",
+   "Le mégacaryocyte donne naissance aux plaquettes mais en est distinct."
+  ],
+  "explanation": "Ces deux noms désignent le globule rouge. Ce terme regroupe les différentes cellules blanches. Les deux termes désignent le fragment issu du mégacaryocyte.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 65, 68, 69, 71, 72",
+  "difficulty": "easy"
+ },
+ "cellules_052": {
+  "question": "Quelles associations entre élément sanguin et fonction sont exactes ?",
+  "choices": [
+   "Leucocytes et transport par l’hémoglobine",
+   "Hématies et transport du dioxygène",
+   "Leucocytes et protection de l’organisme",
+   "Plaquettes et hémostase",
+   "Hématies et formation du clou plaquettaire par agrégation"
+  ],
+  "rationales": [
+   "Les globules blancs ne contiennent pas l’hémoglobine des hématies.",
+   "L’hémoglobine des globules rouges porte le dioxygène.",
+   "Ces cellules participent à la défense dans le sang et les tissus.",
+   "Les thrombocytes participent à l’arrêt du saignement.",
+   "Les plaquettes sont les éléments qui s’agrègent pour constituer ce clou."
+  ],
+  "explanation": "L’hémoglobine des globules rouges porte le dioxygène. Ces cellules participent à la défense dans le sang et les tissus. Les thrombocytes participent à l’arrêt du saignement.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 69, 70, 72, 74",
+  "difficulty": "medium"
+ },
+ "cellules_053": {
+  "question": "Quelles relations décrivent l’hématopoïèse dans la moelle osseuse ?",
+  "choices": [
+   "Des cellules souches donnent plusieurs lignées.",
+   "Le monocyte devient un globule rouge mature.",
+   "Le réticulocyte précède l’érythrocyte mature.",
+   "Le mégacaryocyte donne naissance aux plaquettes.",
+   "Le lymphocyte B est le précurseur des plaquettes."
+  ],
+  "rationales": [
+   "Les cellules souches hématopoïétiques sont à l’origine de précurseurs distincts.",
+   "La lignée monocytaire peut donner des macrophages et non des hématies.",
+   "Cette étape appartient à la lignée des globules rouges.",
+   "Sa fragmentation libère les thrombocytes.",
+   "Les plaquettes sont de lignée mégacaryocytaire et non lymphoïde."
+  ],
+  "explanation": "Les cellules souches hématopoïétiques sont à l’origine de précurseurs distincts. Cette étape appartient à la lignée des globules rouges. Sa fragmentation libère les thrombocytes.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 65, 68, 72",
+  "difficulty": "medium"
+ },
+ "cellules_054": {
+  "question": "Quels caractères décrivent le globule rouge mature humain ?",
+  "choices": [
+   "Il présente deux faces concaves.",
+   "Il est dépourvu de noyau.",
+   "Il contient de l’hémoglobine.",
+   "Il est moins abondant que les leucocytes.",
+   "Il résulte de la fragmentation du mégacaryocyte."
+  ],
+  "rationales": [
+   "Sa forme est celle d’un disque aplati biconcave.",
+   "L’hématie mature a perdu son noyau et ses organites.",
+   "Cette protéine assure sa fonction de transport gazeux.",
+   "Les hématies sont bien plus nombreuses que les globules blancs.",
+   "Cette origine correspond aux thrombocytes."
+  ],
+  "explanation": "Sa forme est celle d’un disque aplati biconcave. L’hématie mature a perdu son noyau et ses organites. Cette protéine assure sa fonction de transport gazeux.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 68, 69, 70, 72",
+  "difficulty": "easy"
+ },
+ "cellules_055": {
+  "question": "Quels repères distinguent les leucocytes des hématies matures ?",
+  "choices": [
+   "Ils possèdent un noyau.",
+   "Ils participent à la défense de l’organisme.",
+   "Ils comprennent des granulocytes et des agranulocytes.",
+   "Ils sont plus nombreux que les globules rouges.",
+   "Ils assurent le transport d’oxygène par leur hémoglobine."
+  ],
+  "rationales": [
+   "Le noyau est conservé dans les globules blancs.",
+   "Une partie de leur activité protectrice se déroule dans les tissus.",
+   "Cette classification distingue notamment neutrophiles et lymphocytes.",
+   "Les hématies constituent la population cellulaire majoritaire du sang.",
+   "Le leucocyte est dépourvu d’hémoglobine."
+  ],
+  "explanation": "Le noyau est conservé dans les globules blancs. Une partie de leur activité protectrice se déroule dans les tissus. Cette classification distingue notamment neutrophiles et lymphocytes.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 69, 70, 71",
+  "difficulty": "easy"
+ },
+ "cellules_056": {
+  "question": "Quelles populations appartiennent aux granulocytes ?",
+  "choices": [
+   "Les neutrophiles",
+   "Les basophiles",
+   "Les monocytes",
+   "Les éosinophiles",
+   "Les lymphocytes"
+  ],
+  "rationales": [
+   "Ces polynucléaires présentent des granulations cytoplasmiques.",
+   "Les basophiles font partie des trois catégories de polynucléaires.",
+   "Les monocytes figurent dans les agranulocytes.",
+   "Les éosinophiles sont classés avec les granulocytes.",
+   "Les lymphocytes appartiennent au même groupe agranulocytaire que les monocytes."
+  ],
+  "explanation": "Ces polynucléaires présentent des granulations cytoplasmiques. Les basophiles font partie des trois catégories de polynucléaires. Les éosinophiles sont classés avec les granulocytes.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 70, 71",
+  "difficulty": "easy"
+ },
+ "cellules_057": {
+  "question": "Quelles caractéristiques décrivent les plaquettes sanguines ?",
+  "choices": [
+   "Elles sont dépourvues de noyau.",
+   "Elles proviennent de mégacaryocytes.",
+   "Elles participent à la réparation des petites brèches vasculaires.",
+   "Leur durée de vie habituelle est de 120 jours.",
+   "Elles appartiennent aux globules blancs agranulaires."
+  ],
+  "rationales": [
+   "Il s’agit de fragments cellulaires anucléés.",
+   "Ces grandes cellules médullaires libèrent des fragments plaquettaires.",
+   "Elles s’accumulent au site de la lésion pour former un clou.",
+   "Cette durée correspond aux hématies, contre cinq à dix jours pour les plaquettes.",
+   "Les thrombocytes forment une catégorie distincte des leucocytes."
+  ],
+  "explanation": "Il s’agit de fragments cellulaires anucléés. Ces grandes cellules médullaires libèrent des fragments plaquettaires. Elles s’accumulent au site de la lésion pour former un clou.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 68, 69, 70, 72, 79",
+  "difficulty": "medium"
+ },
+ "cellules_059": {
+  "question": "Quels phénomènes appartiennent à l’hémostase primaire ?",
+  "choices": [
+   "La vasoconstriction locale",
+   "L’adhésion des plaquettes",
+   "L’agrégation des plaquettes",
+   "La dissolution du caillot",
+   "La coagulation de l’hémostase secondaire"
+  ],
+  "rationales": [
+   "Le vaisseau se contracte en réponse à la lésion.",
+   "Les plaquettes se fixent notamment au collagène exposé.",
+   "Leur accumulation aboutit au clou plaquettaire.",
+   "La fibrinolyse intervient après la constitution du caillot.",
+   "Cette étape suit la formation du clou de l’hémostase primaire."
+  ],
+  "explanation": "Le vaisseau se contracte en réponse à la lésion. Les plaquettes se fixent notamment au collagène exposé. Leur accumulation aboutit au clou plaquettaire.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 74, 75, 77, 78, 79",
+  "difficulty": "medium"
+ },
+ "cellules_060": {
+  "question": "Quelles associations décrivent la formation du clou plaquettaire ?",
+  "choices": [
+   "Fibrinolyse et fixation des premières plaquettes",
+   "Adhésion et contact avec le collagène exposé",
+   "Activation et libération du contenu des granules",
+   "Agrégation et accumulation de plaquettes",
+   "Vasoconstriction et augmentation du calibre du vaisseau"
+  ],
+  "rationales": [
+   "La fibrinolyse dissout le caillot et n’initie pas l’adhésion.",
+   "La brèche vasculaire rend accessibles les fibres auxquelles se fixent les plaquettes.",
+   "Les plaquettes activées émettent des prolongements et libèrent des médiateurs.",
+   "La liaison des plaquettes entre elles construit le clou.",
+   "La contraction du vaisseau réduit son calibre."
+  ],
+  "explanation": "La brèche vasculaire rend accessibles les fibres auxquelles se fixent les plaquettes. Les plaquettes activées émettent des prolongements et libèrent des médiateurs. La liaison des plaquettes entre elles construit le clou.",
+  "reviewSource": "B1 · V. Petit · La cellule, membranes et tissus (2026) · diap. 75, 77, 78, 79",
+  "difficulty": "medium"
+ },
+ "cellules_061": {
+  "question": "Quelles cellules sont les deux exemples de cellules excitables responsables de la transmission nerveuse ou de la contraction ?",
+  "choices": [
+   "Les oligodendrocytes",
+   "Les épendymocytes",
+   "Les neurones",
+   "Les myocytes",
+   "Les cellules microgliales"
+  ],
+  "rationales": [
+   "Leur rôle décrit est de former la myéline centrale.",
+   "Ils tapissent les ventricules cérébraux.",
+   "Une stimulation peut déclencher un potentiel d’action neuronal.",
+   "Les cellules musculaires sont excitables et contractiles.",
+   "La microglie intervient dans la défense immunitaire du tissu nerveux."
+  ],
+  "explanation": "Une stimulation peut déclencher un potentiel d’action neuronal. Les cellules musculaires sont excitables et contractiles.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 3, 19, 37, 38",
+  "difficulty": "easy"
+ },
+ "cellules_062": {
+  "question": "Quelles propriétés décrivent le potentiel de repos d’un neurone ?",
+  "choices": [
+   "Il correspond au sommet positif du potentiel d’action.",
+   "Il se mesure entre les deux faces de la membrane.",
+   "Le potentiel intérieur est inférieur au potentiel extérieur.",
+   "Une distribution inégale des ions y contribue.",
+   "Il traduit une disparition de la polarisation membranaire."
+  ],
+  "rationales": [
+   "Le pic positif est transitoire et succède à la dépolarisation.",
+   "La grandeur étudiée est une différence de potentiel transmembranaire.",
+   "La différence intérieur moins extérieur est négative au repos.",
+   "Les deux compartiments présentent des compositions ioniques différentes.",
+   "La membrane reste polarisée en dehors du potentiel d’action."
+  ],
+  "explanation": "La grandeur étudiée est une différence de potentiel transmembranaire. La différence intérieur moins extérieur est négative au repos. Les deux compartiments présentent des compositions ioniques différentes.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 3, 4, 5",
+  "difficulty": "medium"
+ },
+ "cellules_063": {
+  "question": "Comment sont répartis les ions dans le modèle d’un neurone au repos ?",
+  "choices": [
+   "Le sodium est plus concentré à l’extérieur.",
+   "Le sodium et le potassium présentent des gradients de même sens.",
+   "Le potassium est plus concentré à l’intérieur.",
+   "Des protéines chargées négativement sont présentes à l’intérieur.",
+   "Le potentiel intérieur moins extérieur est positif."
+  ],
+  "rationales": [
+   "La concentration extracellulaire de sodium dépasse la concentration interne.",
+   "Le sodium prédomine à l’extérieur et le potassium à l’intérieur.",
+   "Le compartiment cytoplasmique est particulièrement riche en potassium.",
+   "Elles contribuent avec les phosphates aux charges négatives intracellulaires.",
+   "La face interne est négative par rapport à la face externe au repos."
+  ],
+  "explanation": "La concentration extracellulaire de sodium dépasse la concentration interne. Le compartiment cytoplasmique est particulièrement riche en potassium. Elles contribuent avec les phosphates aux charges négatives intracellulaires.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 4",
+  "difficulty": "medium"
+ },
+ "cellules_065": {
+  "question": "Que prévoit la loi du tout ou rien pour un potentiel d’action isolé dans un même axone ?",
+  "choices": [
+   "Une stimulation sous le seuil peut rester sans potentiel d’action.",
+   "L’atteinte du seuil déclenche le potentiel d’action.",
+   "Une stimulation à mi-seuil produit un demi-potentiel d’action.",
+   "Une stimulation plus forte ne double pas l’amplitude du potentiel isolé.",
+   "L’amplitude du potentiel isolé augmente en proportion de l’intensité du stimulus."
+  ],
+  "rationales": [
+   "Un signal insuffisant ne déclenche pas la réponse complète.",
+   "Le franchissement du seuil engage la dépolarisation complète.",
+   "Une variation sous le seuil ne constitue pas un potentiel d’action partiel.",
+   "La réponse individuelle est stéréotypée une fois le seuil atteint.",
+   "La loi concerne le déclenchement de la réponse et non une amplitude graduée."
+  ],
+  "explanation": "Un signal insuffisant ne déclenche pas la réponse complète. Le franchissement du seuil engage la dépolarisation complète. La réponse individuelle est stéréotypée une fois le seuil atteint.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 5, 23",
+  "difficulty": "medium"
+ },
+ "cellules_066": {
+  "question": "Quelles étapes suivent le pic de dépolarisation d’un potentiel d’action neuronal typique ?",
+  "choices": [
+   "La repolarisation ramène le potentiel vers des valeurs négatives.",
+   "Une hyperpolarisation transitoire peut précéder le retour au repos.",
+   "Le potentiel se stabilise au sommet positif.",
+   "L’hyperpolarisation correspond à une nouvelle montée vers le pic positif.",
+   "La membrane se maintient à zéro millivolt après la repolarisation."
+  ],
+  "rationales": [
+   "La courbe redescend après le sommet de dépolarisation.",
+   "Le potentiel devient brièvement plus négatif que sa valeur initiale.",
+   "Le pic est transitoire et la cellule retrouve sa polarisation de repos.",
+   "Elle se situe au-dessous du niveau de repos sur la courbe.",
+   "Le potentiel de repos retrouvé est négatif."
+  ],
+  "explanation": "La courbe redescend après le sommet de dépolarisation. Le potentiel devient brièvement plus négatif que sa valeur initiale.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 4, 5, 23",
+  "difficulty": "medium"
+ },
+ "cellules_067": {
+  "question": "Quelles structures appartiennent au système nerveux central ?",
+  "choices": [
+   "Les voies périphériques somatiques",
+   "Le cervelet",
+   "Le tronc cérébral",
+   "La moelle épinière",
+   "Les fibres sympathiques périphériques"
+  ],
+  "rationales": [
+   "La division somatique appartient au système nerveux périphérique.",
+   "Il appartient à l’encéphale avec le cerveau et le tronc cérébral.",
+   "C’est une composante de l’encéphale et donc du système central.",
+   "Elle complète l’encéphale dans l’organisation centrale.",
+   "Elles relèvent du contingent autonome du système périphérique."
+  ],
+  "explanation": "Il appartient à l’encéphale avec le cerveau et le tronc cérébral. C’est une composante de l’encéphale et donc du système central. Elle complète l’encéphale dans l’organisation centrale.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 7, 10",
+  "difficulty": "easy"
+ },
+ "cellules_070": {
+  "question": "Quelles associations décrivent les parties d’un neurone ?",
+  "choices": [
+   "Dendrites et propagation principale du signal vers le bouton terminal",
+   "Dendrites et réception des stimuli",
+   "Soma et corps cellulaire",
+   "Axone et conduction du potentiel d’action",
+   "Axone et ensemble des prolongements récepteurs courts"
+  ],
+  "rationales": [
+   "Ce trajet vers la terminaison correspond à l’axone.",
+   "Ces prolongements ramifiés reçoivent des signaux dirigés vers le soma.",
+   "Le soma contient notamment les organites de la cellule.",
+   "Il propage le signal à partir du corps cellulaire.",
+   "Les multiples prolongements courts et ramifiés sont les dendrites."
+  ],
+  "explanation": "Ces prolongements ramifiés reçoivent des signaux dirigés vers le soma. Le soma contient notamment les organites de la cellule. Il propage le signal à partir du corps cellulaire.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 14, 17, 23",
+  "difficulty": "easy"
+ },
+ "cellules_072": {
+  "question": "Quelles caractéristiques décrivent la myéline des axones ?",
+  "choices": [
+   "Elle protège les axones qu’elle recouvre.",
+   "La microglie forme la gaine des axones périphériques.",
+   "Elle augmente la vitesse de propagation de l’influx.",
+   "Les oligodendrocytes participent à sa formation centrale.",
+   "Elle constitue le revêtement des ventricules cérébraux."
+  ],
+  "rationales": [
+   "La gaine enveloppe certains prolongements axonaux.",
+   "Cette fonction est assurée par les cellules de Schwann.",
+   "La conduction est plus rapide dans les fibres myélinisées.",
+   "Ces cellules gliales forment et maintiennent la gaine dans le système central.",
+   "Les épendymocytes assurent ce revêtement."
+  ],
+  "explanation": "La gaine enveloppe certains prolongements axonaux. La conduction est plus rapide dans les fibres myélinisées. Ces cellules gliales forment et maintiennent la gaine dans le système central.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 10, 19, 20, 24",
+  "difficulty": "medium"
+ },
+ "cellules_073": {
+  "question": "Quelles associations entre cellule gliale et rôle sont exactes ?",
+  "choices": [
+   "Astrocyte et soutien nutritif",
+   "Microglie et défense immunitaire",
+   "Cellule de Schwann et myéline centrale",
+   "Épendymocyte et paroi des ventricules",
+   "Oligodendrocyte et myéline périphérique"
+  ],
+  "rationales": [
+   "Les astrocytes participent au soutien et au développement des neurones.",
+   "Elle intervient dans la protection face aux micro-organismes.",
+   "Les cellules de Schwann myélinisent des axones périphériques.",
+   "Ces cellules bordent les cavités contenant le liquide cérébrospinal.",
+   "Les oligodendrocytes interviennent dans le système central."
+  ],
+  "explanation": "Les astrocytes participent au soutien et au développement des neurones. Elle intervient dans la protection face aux micro-organismes. Ces cellules bordent les cavités contenant le liquide cérébrospinal.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 10, 19, 20",
+  "difficulty": "easy"
+ },
+ "cellules_077": {
+  "question": "Quels enchaînements décrivent une synapse chimique ?",
+  "choices": [
+   "L’arrivée du potentiel présynaptique précède l’entrée de calcium.",
+   "L’entrée de calcium précède la libération vésiculaire.",
+   "La libération du messager précède sa liaison au récepteur.",
+   "La fixation au récepteur postsynaptique déclenche l’arrivée du premier potentiel présynaptique.",
+   "L’exocytose intervient avant l’ouverture des canaux calciques présynaptiques."
+  ],
+  "rationales": [
+   "Le signal électrique entraîne l’ouverture des canaux concernés.",
+   "Elle participe au déclenchement de l’exocytose du neurotransmetteur.",
+   "Le neurotransmetteur traverse la fente avant d’agir sur sa cible.",
+   "Le potentiel présynaptique est en amont de cette fixation.",
+   "L’entrée de calcium intervient avant la fusion des vésicules."
+  ],
+  "explanation": "Le signal électrique entraîne l’ouverture des canaux concernés. Elle participe au déclenchement de l’exocytose du neurotransmetteur. Le neurotransmetteur traverse la fente avant d’agir sur sa cible.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 27, 28, 30",
+  "difficulty": "medium"
+ },
+ "cellules_079": {
+  "question": "Quels types de tissu musculaire distingue-t-on par leur structure et leur commande ?",
+  "choices": [
+   "Le muscle strié squelettique",
+   "Le muscle lisse à sarcomères réguliers",
+   "Le muscle strié cardiaque",
+   "Le muscle lisse",
+   "Le muscle cardiaque non strié"
+  ],
+  "rationales": [
+   "Il participe notamment à la posture et à la motricité volontaire.",
+   "Le muscle lisse ne présente pas d’organisation en sarcomères.",
+   "Il présente une activité automatique malgré ses striations.",
+   "Il constitue notamment la paroi musculaire des viscères.",
+   "Le tissu contractile du cœur est strié et involontaire."
+  ],
+  "explanation": "Il participe notamment à la posture et à la motricité volontaire. Il présente une activité automatique malgré ses striations. Il constitue notamment la paroi musculaire des viscères.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 36, 37, 38, 39, 53",
+  "difficulty": "easy"
+ },
+ "cellules_080": {
+  "question": "Quelles caractéristiques décrivent le muscle squelettique strié ?",
+  "choices": [
+   "Il contribue à la posture.",
+   "Il peut se contracter sous commande volontaire.",
+   "Son activité est définie par l’automatisme régulier du cœur.",
+   "Ses fibres renferment des myofibrilles.",
+   "Ses filaments sont dépourvus d’organisation en sarcomères."
+  ],
+  "rationales": [
+   "Son action participe au maintien de la position du corps.",
+   "La mobilisation du squelette est une fonction de ce tissu.",
+   "Cet automatisme caractérise le muscle cardiaque.",
+   "Leurs sarcomères organisés expliquent l’aspect strié.",
+   "Cette absence caractérise les muscles lisses."
+  ],
+  "explanation": "Son action participe au maintien de la position du corps. La mobilisation du squelette est une fonction de ce tissu. Leurs sarcomères organisés expliquent l’aspect strié.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 37, 38, 39, 47, 53",
+  "difficulty": "easy"
+ },
+ "cellules_081": {
+  "question": "Qu’est-ce qui distingue le muscle cardiaque des autres muscles ?",
+  "choices": [
+   "Il est strié.",
+   "Son activité est involontaire.",
+   "Ses contractions se déclenchent de façon automatique.",
+   "Il appartient aux muscles squelettiques du fait de ses stries.",
+   "Il possède la même organisation sans sarcomères que le muscle intestinal."
+  ],
+  "rationales": [
+   "Ses filaments contractiles sont organisés en sarcomères.",
+   "La contraction n’attend pas une décision consciente.",
+   "L’automatisme permet la répétition régulière des contractions.",
+   "Le caractère strié est commun aux deux tissus mais le cœur est distinct.",
+   "Le muscle lisse intestinal se distingue du muscle cardiaque strié."
+  ],
+  "explanation": "Ses filaments contractiles sont organisés en sarcomères. La contraction n’attend pas une décision consciente. L’automatisme permet la répétition régulière des contractions.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 37, 38, 39, 53",
+  "difficulty": "easy"
+ },
+ "cellules_082": {
+  "question": "Quels traits décrivent le muscle lisse ?",
+  "choices": [
+   "Il participe à la paroi digestive.",
+   "Il assure les mouvements volontaires du squelette.",
+   "Il est présent dans la paroi vasculaire.",
+   "Ses filaments ne sont pas regroupés en sarcomères.",
+   "Il forme le tissu contractile strié du cœur."
+  ],
+  "rationales": [
+   "Ses contractions contribuent au déplacement du contenu digestif.",
+   "Ces mouvements dépendent du muscle strié squelettique.",
+   "La contraction des cellules lisses modifie le calibre vasculaire.",
+   "Cette organisation explique l’absence de striation régulière.",
+   "Le myocarde correspond à une catégorie musculaire distincte."
+  ],
+  "explanation": "Ses contractions contribuent au déplacement du contenu digestif. La contraction des cellules lisses modifie le calibre vasculaire. Cette organisation explique l’absence de striation régulière.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 37, 38, 39, 53",
+  "difficulty": "easy"
+ },
+ "cellules_083": {
+  "question": "Quelles successions vont de la structure la plus grande à la plus petite dans un muscle squelettique ?",
+  "choices": [
+   "Muscle, faisceau, fibre",
+   "Fibre, myofibrille, sarcomère",
+   "Myofibrille, sarcomère, myofilament",
+   "Faisceau, myofibrille, fibre",
+   "Fibre, sarcomère, myofibrille"
+  ],
+  "rationales": [
+   "Le muscle rassemble des faisceaux constitués de fibres.",
+   "Une fibre contient des myofibrilles constituées de sarcomères.",
+   "Le sarcomère comprend les filaments contractiles.",
+   "Les myofibrilles sont contenues dans la fibre et non l’inverse.",
+   "La myofibrille englobe une succession de sarcomères."
+  ],
+  "explanation": "Le muscle rassemble des faisceaux constitués de fibres. Une fibre contient des myofibrilles constituées de sarcomères. Le sarcomère comprend les filaments contractiles.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 43, 47",
+  "difficulty": "medium"
+ },
+ "cellules_084": {
+  "question": "Quels repères délimitent et organisent un sarcomère ?",
+  "choices": [
+   "Deux lignes M délimitent un sarcomère anatomique.",
+   "Deux stries Z en fixent les limites.",
+   "La bande A occupe la région centrale.",
+   "La ligne M se trouve au milieu de la région H.",
+   "Une bande A correspond à la totalité d’une myofibrille."
+  ],
+  "rationales": [
+   "La limite retenue est la strie Z de chaque côté.",
+   "Le segment entre deux stries Z constitue une unité contractile.",
+   "La bande sombre est centrée sur la région H.",
+   "La ligne M marque le centre du sarcomère.",
+   "La myofibrille résulte de la répétition de nombreuses unités."
+  ],
+  "explanation": "Le segment entre deux stries Z constitue une unité contractile. La bande sombre est centrée sur la région H. La ligne M marque le centre du sarcomère.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 43, 44, 47",
+  "difficulty": "medium"
+ },
+ "cellules_085": {
+  "question": "Quelles protéines participent à l’organisation des myofilaments ?",
+  "choices": [
+   "L’actine dans le filament fin",
+   "La myosine dans le filament épais",
+   "La troponine comme moteur du filament épais",
+   "La tropomyosine dans le filament fin",
+   "L’actine comme tête motrice de la myosine"
+  ],
+  "rationales": [
+   "L’actine constitue la trame du myofilament fin.",
+   "Les filaments de myosine sont les plus épais.",
+   "La troponine est associée au filament fin et les têtes motrices appartiennent à la myosine.",
+   "Elle est associée à l’actine et à la troponine.",
+   "L’actine présente des sites de liaison aux têtes de myosine."
+  ],
+  "explanation": "L’actine constitue la trame du myofilament fin. Les filaments de myosine sont les plus épais. Elle est associée à l’actine et à la troponine.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 44, 45",
+  "difficulty": "medium"
+ },
+ "cellules_086": {
+  "question": "Quelles propriétés caractérisent la jonction neuromusculaire du muscle squelettique ?",
+  "choices": [
+   "Elle unit un motoneurone et une fibre musculaire.",
+   "L’acétylcholine est libérée du côté nerveux.",
+   "Les récepteurs du messager sont sur la plaque motrice.",
+   "La fibre musculaire libère l’acétylcholine vers le motoneurone pour initier le mouvement.",
+   "La jonction est un contact direct entre filaments d’actine et axone."
+  ],
+  "rationales": [
+   "La terminaison motrice communique avec la cellule contractile.",
+   "Le messager provient des vésicules de la terminaison axonale.",
+   "La liaison du messager modifie la membrane musculaire.",
+   "Le signal moteur se dirige de la terminaison nerveuse vers le muscle.",
+   "Une fente synaptique sépare les membranes nerveuse et musculaire."
+  ],
+  "explanation": "La terminaison motrice communique avec la cellule contractile. Le messager provient des vésicules de la terminaison axonale. La liaison du messager modifie la membrane musculaire.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 30, 32, 48, 49",
+  "difficulty": "medium"
+ },
+ "cellules_088": {
+  "question": "Comment le sarcomère se raccourcit-il lors de la contraction ?",
+  "choices": [
+   "Les filaments d’actine se raccourcissent par disparition de leurs extrémités.",
+   "Les filaments fins glissent sur les filaments épais.",
+   "Les stries Z se rapprochent.",
+   "Les têtes de myosine exercent une traction sur l’actine.",
+   "Le chevauchement des deux types de filaments diminue."
+  ],
+  "rationales": [
+   "Le mécanisme représenté est un glissement des filaments existants.",
+   "Le déplacement relatif des filaments réduit la longueur de l’unité.",
+   "Ce sont les deux limites du sarcomère qui se raccourcit.",
+   "Le mouvement des têtes entraîne le filament fin vers le centre.",
+   "Le déplacement vers le centre augmente la zone de recouvrement."
+  ],
+  "explanation": "Le déplacement relatif des filaments réduit la longueur de l’unité. Ce sont les deux limites du sarcomère qui se raccourcit. Le mouvement des têtes entraîne le filament fin vers le centre.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 43, 44, 50, 52",
+  "difficulty": "medium"
+ },
+ "cellules_089": {
+  "question": "Quelles conditions permettent la poursuite du cycle de contraction dans une fibre musculaire striée ?",
+  "choices": [
+   "La disponibilité d’adénosine triphosphate (ATP)",
+   "La disparition du calcium sarcoplasmique",
+   "Un taux de calcium suffisant dans le sarcoplasme",
+   "L’interaction entre actine et myosine",
+   "Une fixation permanente des têtes de myosine sur l’actine"
+  ],
+  "rationales": [
+   "Le cycle mécanique des têtes de myosine nécessite de l’ATP.",
+   "Une baisse du calcium met fin aux conditions de maintien du cycle.",
+   "Le maintien du calcium disponible permet la poursuite du cycle.",
+   "Le contact des deux protéines permet de transmettre la force.",
+   "Les têtes doivent aussi se détacher pour recommencer le cycle."
+  ],
+  "explanation": "Le cycle mécanique des têtes de myosine nécessite de l’ATP. Le maintien du calcium disponible permet la poursuite du cycle. Le contact des deux protéines permet de transmettre la force.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 44, 45, 50, 52",
+  "difficulty": "medium"
+ },
+ "cellules_090": {
+  "question": "L’ATP désigne l’adénosine triphosphate. Quelles étapes expliquent le renouvellement des ponts entre actine et myosine ?",
+  "choices": [
+   "Une tête de myosine se fixe sur l’actine.",
+   "Le mouvement de la tête entraîne le filament fin.",
+   "Le filament épais fournit les sites d’actine sur lesquels se fixe la myosine.",
+   "La fixation d’un nouvel ATP permet le détachement.",
+   "L’hydrolyse de l’ATP maintient la tête dans un état de basse énergie."
+  ],
+  "rationales": [
+   "La liaison forme un pont entre filament épais et filament fin.",
+   "La tête transmet une force orientée vers le centre du sarcomère.",
+   "Les sites de liaison de l’actine sont portés par le filament fin.",
+   "L’adénosine triphosphate libère la tête du site de liaison à l’actine.",
+   "L’hydrolyse replace la tête de myosine dans sa configuration de haute énergie."
+  ],
+  "explanation": "La liaison forme un pont entre filament épais et filament fin. La tête transmet une force orientée vers le centre du sarcomère. L’adénosine triphosphate libère la tête du site de liaison à l’actine.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables (2025) · diap. 44, 45, 52",
+  "difficulty": "hard"
+ },
+ "cardio_001": {
+  "question": "Quels éléments forment ensemble le circuit cardiovasculaire sanguin ?",
+  "choices": [
+   "Les collecteurs lymphatiques",
+   "Le sang",
+   "Les vaisseaux sanguins",
+   "La lymphe",
+   "Le cœur"
+  ],
+  "rationales": [
+   "Ils transportent la lymphe dans un réseau distinct.",
+   "C’est le fluide qui véhicule les ressources et les déchets.",
+   "Ils constituent le réseau dans lequel circule le sang.",
+   "Ce liquide appartient à la circulation lymphatique.",
+   "Ses deux côtés propulsent le sang dans les deux circulations."
+  ],
+  "explanation": "C’est le fluide qui véhicule les ressources et les déchets. Ils constituent le réseau dans lequel circule le sang. Ses deux côtés propulsent le sang dans les deux circulations.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 3, 4, 114",
+  "difficulty": "easy"
+ },
+ "cardio_002": {
+  "question": "Quelles associations entre circuit et trajet du sang sont correctes ?",
+  "choices": [
+   "Petite circulation du ventricule gauche aux veines caves",
+   "Grande circulation des artères pulmonaires aux veines pulmonaires",
+   "Petite circulation du ventricule droit à l’oreillette gauche",
+   "Petite circulation de l’oreillette droite au ventricule droit",
+   "Grande circulation du ventricule gauche à l’oreillette droite"
+  ],
+  "rationales": [
+   "Ce trajet passe par les organes de la circulation systémique.",
+   "Ces deux réseaux appartiennent à la circulation pulmonaire.",
+   "Le sang traverse les poumons et revient par les veines pulmonaires.",
+   "Il s’agit du passage intracardiaque avant l’éjection pulmonaire.",
+   "L’aorte distribue le sang aux organes avant le retour cave."
+  ],
+  "explanation": "Le sang traverse les poumons et revient par les veines pulmonaires. L’aorte distribue le sang aux organes avant le retour cave.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 5, 6, 33, 34, 39",
+  "difficulty": "easy"
+ },
+ "cardio_005": {
+  "question": "En régime stable, quelles relations décrivent une circulation normale ?",
+  "choices": [
+   "Les deux ventricules ont le même débit moyen.",
+   "La volémie se mesure en litres par minute.",
+   "Les veines contiennent la plus petite fraction du volume sanguin.",
+   "Le retour veineux systémique égale en moyenne le débit aortique.",
+   "Les valves imposent un sens de passage."
+  ],
+  "rationales": [
+   "Les circuits en série transportent le même volume sur une durée suffisante.",
+   "La volémie est un volume en litres tandis que le débit rapporte ce volume au temps.",
+   "Elles renferment au contraire la majeure partie de la volémie.",
+   "Le volume éjecté vers les organes revient au cœur droit.",
+   "Leur fermeture limite le reflux lors des inversions de pression."
+  ],
+  "explanation": "Les circuits en série transportent le même volume sur une durée suffisante. Le volume éjecté vers les organes revient au cœur droit. Leur fermeture limite le reflux lors des inversions de pression.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 8, 27, 63, 73, 81",
+  "difficulty": "medium"
+ },
+ "cardio_009": {
+  "question": "Quels conduits débouchent directement dans l’oreillette droite ?",
+  "choices": [
+   "La veine pulmonaire supérieure droite",
+   "La veine pulmonaire inférieure gauche",
+   "La veine cave supérieure",
+   "La veine cave inférieure",
+   "Le sinus coronaire"
+  ],
+  "rationales": [
+   "Malgré son côté droit, elle se termine dans l’oreillette gauche.",
+   "Elle rejoint les autres veines pulmonaires dans l’oreillette gauche.",
+   "Elle ramène le sang des territoires situés au-dessus du diaphragme.",
+   "Elle draine les territoires situés sous le diaphragme.",
+   "Il collecte une grande partie du retour veineux du cœur."
+  ],
+  "explanation": "Elle ramène le sang des territoires situés au-dessus du diaphragme. Elle draine les territoires situés sous le diaphragme. Il collecte une grande partie du retour veineux du cœur.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 14, 24, 32, 33",
+  "difficulty": "easy"
+ },
+ "cardio_010": {
+  "question": "Quel ensemble apporte directement le sang à l’oreillette gauche dans l’anatomie habituelle ?",
+  "choices": [
+   "Les deux veines caves",
+   "Les branches de l’artère pulmonaire",
+   "Les branches de l’aorte",
+   "Les quatre veines pulmonaires",
+   "Le sinus coronaire"
+  ],
+  "rationales": [
+   "Elles conduisent le retour systémique à l’oreillette droite.",
+   "Elles dirigent le sang du cœur droit vers les poumons.",
+   "Elles distribuent le sang éjecté par le ventricule gauche aux organes.",
+   "Deux veines de chaque poumon rejoignent cette oreillette.",
+   "Ce collecteur se termine dans l’oreillette droite."
+  ],
+  "explanation": "Deux veines de chaque poumon rejoignent cette oreillette.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 24, 25, 32, 33",
+  "difficulty": "easy"
+ },
+ "cardio_011": {
+  "question": "Qu’est-ce qui distingue le ventricule gauche du ventricule droit ?",
+  "choices": [
+   "Il alimente directement le lit vasculaire à basse pression.",
+   "Sa paroi est plus épaisse.",
+   "Son éjection se fait dans l’aorte.",
+   "Son sang passe par la valve tricuspide lors du remplissage.",
+   "Il reçoit directement les veines pulmonaires."
+  ],
+  "rationales": [
+   "La circulation pulmonaire à basse pression dépend du ventricule droit.",
+   "Le circuit systémique exige une pression plus élevée.",
+   "Le sang franchit la valve aortique pour rejoindre les organes.",
+   "La valve mitrale relie l’oreillette et le ventricule gauches.",
+   "Elles débouchent d’abord dans l’oreillette gauche."
+  ],
+  "explanation": "Le circuit systémique exige une pression plus élevée. Le sang franchit la valve aortique pour rejoindre les organes.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 24, 25, 29, 34, 39",
+  "difficulty": "medium"
+ },
+ "cardio_012": {
+  "question": "Quelles affirmations décrivent l’irrigation artérielle du cœur ?",
+  "choices": [
+   "Le sinus coronaire fournit le sang artériel au myocarde.",
+   "L’interventriculaire antérieure naît habituellement de la coronaire droite.",
+   "Les coronaires apportent de l’oxygène au cœur.",
+   "Des branches septales irriguent les cloisons.",
+   "La circonflexe est une branche de la coronaire gauche."
+  ],
+  "rationales": [
+   "Le sinus est un collecteur du drainage veineux cardiaque.",
+   "Cette branche est issue de la coronaire gauche.",
+   "Elles fournissent au muscle cardiaque de l’oxygène et des nutriments.",
+   "Ces branches se distinguent des branches pariétales.",
+   "Elle partage cette origine avec l’interventriculaire antérieure."
+  ],
+  "explanation": "Elles fournissent au muscle cardiaque de l’oxygène et des nutriments. Ces branches se distinguent des branches pariétales. Elle partage cette origine avec l’interventriculaire antérieure.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 13, 14",
+  "difficulty": "medium"
+ },
+ "cardio_013": {
+  "question": "Quel collecteur assure l’essentiel du drainage veineux myocardique vers l’oreillette droite ?",
+  "choices": [
+   "Le sinus coronaire",
+   "La veine cave supérieure",
+   "La veine cave inférieure",
+   "L’artère circonflexe",
+   "Les veines pulmonaires"
+  ],
+  "rationales": [
+   "Il recueille le sang veineux cardiaque et rejoint l’oreillette droite.",
+   "Elle recueille le retour systémique supérieur et non le réseau coronaire principal.",
+   "Elle draine les régions sous-diaphragmatiques.",
+   "Cette branche coronaire apporte du sang au muscle cardiaque.",
+   "Leur sang provient des poumons et gagne l’oreillette gauche."
+  ],
+  "explanation": "Il recueille le sang veineux cardiaque et rejoint l’oreillette droite.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 13, 14, 24",
+  "difficulty": "medium"
+ },
+ "cardio_014": {
+  "question": "Quelles séparations sont assurées par les septums cardiaques ?",
+  "choices": [
+   "Entre oreillette droite et ventricule droit au passage du sang",
+   "Entre les deux oreillettes",
+   "Entre ventricule gauche et aorte à l’éjection",
+   "Entre les deux ventricules",
+   "Entre oreillette gauche et ventricule gauche au remplissage"
+  ],
+  "rationales": [
+   "Cette communication est contrôlée par la valve tricuspide.",
+   "Le septum interatrial sépare les cavités de réception.",
+   "La valve aortique se situe à cet orifice.",
+   "Le septum interventriculaire comprend une partie musculaire.",
+   "Le passage s’effectue par la valve mitrale."
+  ],
+  "explanation": "Le septum interatrial sépare les cavités de réception. Le septum interventriculaire comprend une partie musculaire.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 24, 25, 27, 29",
+  "difficulty": "easy"
+ },
+ "cardio_016": {
+  "question": "Quelles caractéristiques distinguent l’endocarde ?",
+  "choices": [
+   "Il revêt l’intérieur des cavités cardiaques.",
+   "Il assure l’essentiel de la force contractile.",
+   "Il forme le sac fibreux qui protège le cœur.",
+   "Il recouvre les valves.",
+   "Sa surface lisse limite les turbulences."
+  ],
+  "rationales": [
+   "Son endothélium est au contact du sang intracardiaque.",
+   "Le myocarde fournit le travail musculaire.",
+   "Ce sac appartient au péricarde externe.",
+   "Ce revêtement se prolonge sur les surfaces valvulaires.",
+   "La régularité de la surface facilite le passage sanguin."
+  ],
+  "explanation": "Son endothélium est au contact du sang intracardiaque. Ce revêtement se prolonge sur les surfaces valvulaires. La régularité de la surface facilite le passage sanguin.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 15, 16, 22",
+  "difficulty": "easy"
+ },
+ "cardio_017": {
+  "question": "Quels traits décrivent le myocarde ?",
+  "choices": [
+   "Il forme le revêtement endothélial des cavités.",
+   "Sa structure est striée.",
+   "Sa contraction est involontaire.",
+   "Il est constitué par le feuillet fibreux du péricarde.",
+   "Son excitation peut naître dans le cœur."
+  ],
+  "rationales": [
+   "Ce revêtement est assuré par l’endocarde.",
+   "Le tissu cardiaque est une forme particulière de muscle strié.",
+   "La commande volontaire ne déclenche pas chaque battement.",
+   "Le péricarde protège le muscle dont il reste distinct.",
+   "Le système nerveux module une activité intrinsèque."
+  ],
+  "explanation": "Le tissu cardiaque est une forme particulière de muscle strié. La commande volontaire ne déclenche pas chaque battement. Le système nerveux module une activité intrinsèque.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 15, 17, 21, 42",
+  "difficulty": "easy"
+ },
+ "cardio_018": {
+  "question": "Quels rôles jouent les disques intercalaires entre cardiomyocytes ?",
+  "choices": [
+   "Ils assurent une liaison mécanique.",
+   "Ils rattachent les valves aux muscles papillaires.",
+   "Ils isolent électriquement chaque fibre de ses voisines.",
+   "Ils favorisent le passage des ions entre cellules.",
+   "Ils constituent le revêtement lisse des ventricules."
+  ],
+  "rationales": [
+   "Les jonctions d’adhérence solidarisent les cellules voisines.",
+   "La stabilisation valvulaire fait intervenir les cordages tendineux.",
+   "Le couplage ionique permet au contraire une activité coordonnée.",
+   "Les nexus permettent la propagation de l’excitation.",
+   "La surface interne des ventricules est tapissée d’endocarde."
+  ],
+  "explanation": "Les jonctions d’adhérence solidarisent les cellules voisines. Les nexus permettent la propagation de l’excitation.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 16, 17, 18, 19, 28, 42",
+  "difficulty": "medium"
+ },
+ "cardio_019": {
+  "question": "Pourquoi parle-t-on de syncytium fonctionnel dans le myocarde ?",
+  "choices": [
+   "Les cardiomyocytes forment une seule cellule sans limites internes.",
+   "Les cardiomyocytes sont couplés par des jonctions.",
+   "Chaque cellule attend une commande nerveuse séparée.",
+   "Des ions peuvent circuler entre cellules voisines.",
+   "L’excitation peut se propager dans le tissu."
+  ],
+  "rationales": [
+   "Les disques intercalaires marquent les contacts entre cellules distinctes.",
+   "Les disques intercalaires relient des cellules distinctes.",
+   "Le tissu dispose d’une activité intrinsèque coordonnée.",
+   "Les jonctions communicantes assurent cette continuité fonctionnelle.",
+   "La propagation synchronise l’activité de plusieurs cellules."
+  ],
+  "explanation": "Les disques intercalaires relient des cellules distinctes. Les jonctions communicantes assurent cette continuité fonctionnelle. La propagation synchronise l’activité de plusieurs cellules.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 17, 18, 19, 21, 42",
+  "difficulty": "medium"
+ },
+ "cardio_020": {
+  "question": "Pourquoi la longue période réfractaire du myocarde est-elle importante ?",
+  "choices": [
+   "Elle limite la sommation des contractions.",
+   "Elle permet une contraction soutenue sur plusieurs cycles.",
+   "Elle se termine avant le début de la contraction.",
+   "Elle permet à la systole de remplacer la diastole.",
+   "Elle préserve la possibilité de remplissage."
+  ],
+  "rationales": [
+   "Elle couvre une grande part de la réponse mécanique et empêche la tétanisation.",
+   "Une contraction maintenue empêcherait l’alternance entre systole et diastole.",
+   "Elle recouvre au contraire une grande partie de la contraction cardiaque.",
+   "La systole assure l’éjection tandis que le remplissage requiert le relâchement.",
+   "Le ventricule doit se relâcher entre deux éjections."
+  ],
+  "explanation": "Elle couvre une grande part de la réponse mécanique et empêche la tétanisation. Le ventricule doit se relâcher entre deux éjections.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 21, 51, 52, 53",
+  "difficulty": "medium"
+ },
+ "cardio_021": {
+  "question": "Quelles propriétés décrivent les valves auriculo-ventriculaires ?",
+  "choices": [
+   "La tricuspide est située à droite.",
+   "Elles empêchent le retour de l’aorte vers le ventricule.",
+   "La mitrale est située à gauche.",
+   "Les cordages participent à leur stabilisation.",
+   "Elles s’ouvrent normalement pendant l’éjection ventriculaire."
+  ],
+  "rationales": [
+   "Elle contrôle le passage de l’oreillette droite vers le ventricule droit.",
+   "La valve aortique empêche ce reflux artériel.",
+   "Cette valve bicuspide est placée entre les deux cavités gauches.",
+   "Ils relient les valvules aux muscles papillaires.",
+   "Leur fermeture évite un reflux vers les oreillettes pendant l’éjection."
+  ],
+  "explanation": "Elle contrôle le passage de l’oreillette droite vers le ventricule droit. Cette valve bicuspide est placée entre les deux cavités gauches. Ils relient les valvules aux muscles papillaires.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 27, 28, 29",
+  "difficulty": "medium"
+ },
+ "cardio_022": {
+  "question": "Quelles affirmations décrivent les valves sigmoïdes ?",
+  "choices": [
+   "La valve pulmonaire est à la sortie du ventricule droit.",
+   "Elles sont maintenues par les cordages des muscles papillaires.",
+   "La valve aortique est à la sortie du ventricule gauche.",
+   "Elles limitent le retour du sang artériel vers les ventricules.",
+   "Elles séparent les oreillettes des ventricules."
+  ],
+  "rationales": [
+   "Elle commande le passage vers l’artère pulmonaire.",
+   "Ce dispositif stabilise les valves auriculo-ventriculaires.",
+   "Elle s’interpose entre ce ventricule et l’aorte.",
+   "Leur fermeture prévient un reflux après l’éjection.",
+   "Ces orifices sont occupés par la tricuspide et la mitrale."
+  ],
+  "explanation": "Elle commande le passage vers l’artère pulmonaire. Elle s’interpose entre ce ventricule et l’aorte. Leur fermeture prévient un reflux après l’éjection.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 27, 28, 29",
+  "difficulty": "medium"
+ },
+ "cardio_023": {
+  "question": "Quelles propriétés caractérisent les cellules du nœud sinusal ?",
+  "choices": [
+   "Elles se dépolarisent spontanément.",
+   "Elles produisent l’essentiel de la force d’éjection.",
+   "Elles donnent le rythme sinusal.",
+   "Elles attendent une impulsion vagale pour chaque battement.",
+   "Leur fréquence est modulée par le système autonome."
+  ],
+  "rationales": [
+   "Leur activité rythmique naît sans commande volontaire.",
+   "Les cellules contractiles fournissent le travail mécanique.",
+   "Le nœud sinusal joue normalement le rôle de centre rythmogène.",
+   "Le nerf vague freine un automatisme déjà présent.",
+   "Les voies sympathique et vagale modifient le rythme intrinsèque."
+  ],
+  "explanation": "Leur activité rythmique naît sans commande volontaire. Le nœud sinusal joue normalement le rôle de centre rythmogène. Les voies sympathique et vagale modifient le rythme intrinsèque.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 41, 42, 43, 48",
+  "difficulty": "medium"
+ },
+ "cardio_025": {
+  "question": "Quels repères permettent de situer le nœud sinusal ?",
+  "choices": [
+   "La paroi de l’oreillette gauche au contact des veines pulmonaires",
+   "La paroi de l’oreillette droite",
+   "Le voisinage de l’arrivée de la veine cave supérieure",
+   "La pointe du ventricule gauche",
+   "La partie musculaire du septum interventriculaire"
+  ],
+  "rationales": [
+   "Les veines pulmonaires rejoignent la cavité opposée au nœud sinusal.",
+   "Le centre du rythme sinusal se situe dans cette cavité de réception.",
+   "Cet abouchement sert de repère dans la partie haute de l’oreillette droite.",
+   "Le centre rythmogène est atrial et non apical.",
+   "Cette cloison est située en aval du centre sinusal auriculaire."
+  ],
+  "explanation": "Le centre du rythme sinusal se situe dans cette cavité de réception. Cet abouchement sert de repère dans la partie haute de l’oreillette droite.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 24, 43, 44, 45",
+  "difficulty": "medium"
+ },
+ "cardio_026": {
+  "question": "Quelles associations décrivent les événements électriques de l’électrocardiogramme ?",
+  "choices": [
+   "Onde P et dépolarisation des oreillettes",
+   "Complexe QRS et dépolarisation des ventricules",
+   "Segment PR et repolarisation ventriculaire",
+   "Onde P et dépolarisation des ventricules",
+   "Onde T et repolarisation des ventricules"
+  ],
+  "rationales": [
+   "Cette onde traduit l’activation électrique atriale.",
+   "Le QRS correspond à l’activation électrique ventriculaire.",
+   "Le segment PR renseigne sur la conduction auriculo-ventriculaire.",
+   "La dépolarisation ventriculaire correspond au complexe QRS.",
+   "L’onde T traduit la récupération électrique ventriculaire."
+  ],
+  "explanation": "Cette onde traduit l’activation électrique atriale. Le QRS correspond à l’activation électrique ventriculaire. L’onde T traduit la récupération électrique ventriculaire.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 47, 49",
+  "difficulty": "medium"
+ },
+ "cardio_027": {
+  "question": "Comment agit une stimulation parasympathique sur le cœur ?",
+  "choices": [
+   "Elle emprunte les nerfs vagues.",
+   "Elle utilise l’acétylcholine.",
+   "Elle accélère la conduction auriculo-ventriculaire.",
+   "Elle ralentit la fréquence cardiaque.",
+   "Elle agit par la noradrénaline des nerfs cardiaques."
+  ],
+  "rationales": [
+   "La commande vagale représente le frein parasympathique.",
+   "C’est le médiateur libéré dans la voie vagale cardiaque.",
+   "L’action parasympathique diminue la vitesse de conduction.",
+   "Cette baisse correspond à un effet chronotrope négatif.",
+   "La noradrénaline est associée à la stimulation sympathique."
+  ],
+  "explanation": "La commande vagale représente le frein parasympathique. C’est le médiateur libéré dans la voie vagale cardiaque. Cette baisse correspond à un effet chronotrope négatif.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 42, 60, 61, 62",
+  "difficulty": "easy"
+ },
+ "cardio_029": {
+  "question": "Quelles relations décrivent le cycle cardiaque ?",
+  "choices": [
+   "La contraction ventriculaire précède l’éjection.",
+   "Les deux ventricules alternent leurs phases d’éjection.",
+   "La diastole ventriculaire permet le remplissage.",
+   "La contraction des oreillettes suit immédiatement le début de l’éjection ventriculaire.",
+   "Le gradient de pression détermine le sens du flux."
+  ],
+  "rationales": [
+   "Une phase de contraction à volume constant précède la sortie du sang.",
+   "Le cœur gauche et le cœur droit fonctionnent de façon synchrone.",
+   "Le relâchement est suivi de l’entrée de sang dans les ventricules.",
+   "La contraction atriale complète le remplissage avant la systole ventriculaire.",
+   "Lorsque la valve est ouverte, le sang suit la différence de pression."
+  ],
+  "explanation": "Une phase de contraction à volume constant précède la sortie du sang. Le relâchement est suivi de l’entrée de sang dans les ventricules. Lorsque la valve est ouverte, le sang suit la différence de pression.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 52, 53, 54, 55",
+  "difficulty": "medium"
+ },
+ "cardio_030": {
+  "question": "Quels événements caractérisent la relaxation isovolumétrique du ventricule gauche ?",
+  "choices": [
+   "Le sang arrive de l’oreillette par la mitrale.",
+   "Elle débute après l’éjection.",
+   "Son volume reste constant.",
+   "La valve mitrale et la valve aortique sont fermées.",
+   "Le sang continue de sortir dans l’aorte."
+  ],
+  "rationales": [
+   "Cette entrée de sang marque la fin de la phase isovolumétrique.",
+   "Le relâchement commence après la fermeture de la valve aortique.",
+   "Le sang ne pénètre ni ne sort durant cet intervalle.",
+   "La mitrale ne s’ouvre qu’au début du remplissage.",
+   "Une éjection résiduelle ferait diminuer le volume ventriculaire."
+  ],
+  "explanation": "Le relâchement commence après la fermeture de la valve aortique. Le sang ne pénètre ni ne sort durant cet intervalle. La mitrale ne s’ouvre qu’au début du remplissage.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 27, 29, 53, 55, 56",
+  "difficulty": "hard"
+ },
+ "cardio_031": {
+  "question": "Quels liens décrivent le débit cardiaque moyen en régime stable ?",
+  "choices": [
+   "Il est le produit de la fréquence par le volume éjecté à chaque battement.",
+   "Il correspond au retour veineux systémique.",
+   "Il est égal à la somme des deux débits ventriculaires pour la circulation systémique.",
+   "Il est identique pour les deux ventricules.",
+   "Il diminue quand la fréquence augmente à volume d’éjection constant."
+  ],
+  "rationales": [
+   "Multiplier des battements par minute par un volume par battement donne un volume par minute.",
+   "Le retour moyen équilibre le volume propulsé dans le circuit.",
+   "Additionner les deux débits compterait deux fois le passage dans les circuits en série.",
+   "Les deux pompes sont disposées en série.",
+   "Le produit augmente proportionnellement à la fréquence si le volume éjecté est fixe."
+  ],
+  "explanation": "Multiplier des battements par minute par un volume par battement donne un volume par minute. Le retour moyen équilibre le volume propulsé dans le circuit. Les deux pompes sont disposées en série.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 8, 63",
+  "difficulty": "medium"
+ },
+ "cardio_032": {
+  "question": "À 75 battements par minute, un ventricule éjecte 100 mL par battement. Quel est son débit en litres par minute ?",
+  "choices": [
+   "7,5 L/min",
+   "0,75 L/min",
+   "15 L/min",
+   "75 L/min",
+   "1,25 L/min"
+  ],
+  "rationales": [
+   "Le produit de 75 par 100 donne 7 500 mL/min, soit 7,5 L/min.",
+   "Cela correspondrait à 750 mL/min, dix fois moins que le volume obtenu.",
+   "Cette valeur double le débit en additionnant les deux ventricules.",
+   "Ce résultat supposerait une éjection d’un litre à chaque battement.",
+   "À 75 battements par minute, ce débit correspondrait à environ 17 mL par battement."
+  ],
+  "explanation": "Le produit de 75 par 100 donne 7 500 mL/min, soit 7,5 L/min.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 63",
+  "difficulty": "medium"
+ },
+ "cardio_035": {
+  "question": "Quelles fonctions le sang assure-t-il dans l’organisme ?",
+  "choices": [
+   "Le transport des nutriments",
+   "La régulation acido-basique",
+   "La thermorégulation",
+   "La genèse du rythme sinusal",
+   "La contraction qui assure l’éjection"
+  ],
+  "rationales": [
+   "La circulation apporte les ressources nécessaires aux cellules.",
+   "L’équilibre entre dioxyde de carbone et bicarbonate participe au contrôle du pH.",
+   "Le débit sanguin cutané module les échanges de chaleur.",
+   "Cette activité spontanée est celle du nœud sinusal.",
+   "Le travail mécanique est fourni par les cellules du myocarde."
+  ],
+  "explanation": "La circulation apporte les ressources nécessaires aux cellules. L’équilibre entre dioxyde de carbone et bicarbonate participe au contrôle du pH. Le débit sanguin cutané module les échanges de chaleur.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 4, 41, 43, 71",
+  "difficulty": "easy"
+ },
+ "cardio_036": {
+  "question": "Quelles propriétés décrivent une hématie humaine mature ?",
+  "choices": [
+   "Elle provient de la fragmentation d’un mégacaryocyte.",
+   "Elle est biconcave.",
+   "Elle ne possède pas de noyau.",
+   "Elle contient de l’hémoglobine.",
+   "Elle appartient au groupe des granulocytes."
+  ],
+  "rationales": [
+   "Ce mécanisme produit les plaquettes et non les hématies.",
+   "Cette forme caractérise le globule rouge mature.",
+   "L’érythrocyte mature est une cellule anucléée.",
+   "La protéine assure notamment le transport de l’oxygène.",
+   "Les granulocytes sont des leucocytes distincts des globules rouges."
+  ],
+  "explanation": "Cette forme caractérise le globule rouge mature. L’érythrocyte mature est une cellule anucléée. La protéine assure notamment le transport de l’oxygène.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 64, 66, 68, 69",
+  "difficulty": "easy"
+ },
+ "cardio_038": {
+  "question": "Quels mécanismes décrivent les échanges d’oxygène entre poumons, sang et tissus ?",
+  "choices": [
+   "La fixation d’oxygène sur l’hémoglobine forme l’oxyhémoglobine.",
+   "Les veines pulmonaires conduisent le sang à réoxygéner vers les poumons.",
+   "Un pH tissulaire bas favorise la rétention de l’oxygène par l’hémoglobine.",
+   "Une molécule d’hémoglobine peut fixer quatre molécules de dioxygène.",
+   "Une faible pression partielle tissulaire en oxygène favorise sa libération."
+  ],
+  "rationales": [
+   "L’oxygène est transporté sous une forme liée réversible.",
+   "Elles ramènent le sang déjà réoxygéné vers l’oreillette gauche.",
+   "La baisse du pH facilite au contraire la libération de l’oxygène.",
+   "Le rapport maximal est de quatre molécules de dioxygène par hémoglobine.",
+   "L’oxygène se dissocie plus facilement dans les tissus qui en manquent."
+  ],
+  "explanation": "L’oxygène est transporté sous une forme liée réversible. Le rapport maximal est de quatre molécules de dioxygène par hémoglobine. L’oxygène se dissocie plus facilement dans les tissus qui en manquent.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 6, 33, 37, 67",
+  "difficulty": "medium"
+ },
+ "cardio_040": {
+  "question": "Quelles tuniques constituent la paroi d’une artère musculaire ?",
+  "choices": [
+   "Le myocarde",
+   "Le péricarde fibreux",
+   "L’intima",
+   "La média",
+   "L’adventice"
+  ],
+  "rationales": [
+   "Cette tunique musculaire constitue la paroi contractile du cœur.",
+   "Cette enveloppe protège le cœur et ne constitue pas une tunique artérielle.",
+   "Cette couche interne comprend l’endothélium vasculaire.",
+   "La couche intermédiaire contient des fibres musculaires et élastiques.",
+   "Le tissu conjonctif externe contribue à la résistance de la paroi."
+  ],
+  "explanation": "Cette couche interne comprend l’endothélium vasculaire. La couche intermédiaire contient des fibres musculaires et élastiques. Le tissu conjonctif externe contribue à la résistance de la paroi.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 15, 22, 77",
+  "difficulty": "easy"
+ },
+ "cardio_045": {
+  "question": "À fréquence habituelle, comment estimer la pression artérielle moyenne à partir des pressions systolique (PAS) et diastolique (PAD) ?",
+  "choices": [
+   "(2 × PAS + PAD) / 3",
+   "(PAS + PAD) / 2",
+   "(PAS + 2 × PAD) / 3",
+   "PAS − PAD",
+   "(PAS − PAD) / 3"
+  ],
+  "rationales": [
+   "Cette pondération donne à la systole le poids plus important de la diastole.",
+   "La moyenne simple attribue le même temps aux deux phases.",
+   "La diastole occupe environ deux tiers du cycle et reçoit donc un poids double.",
+   "Cette soustraction correspond à la pression pulsée.",
+   "Le tiers de la pression pulsée doit encore être ajouté à la PAD."
+  ],
+  "explanation": "La diastole occupe environ deux tiers du cycle et reçoit donc un poids double.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 53, 92, 95",
+  "difficulty": "medium"
+ },
+ "cardio_049": {
+  "question": "Quelles étapes décrivent la réponse rénine–angiotensine à une diminution de la perfusion rénale ?",
+  "choices": [
+   "Le foie libère la rénine qui active un précurseur rénal.",
+   "La sécrétion rénale de rénine augmente.",
+   "La réabsorption sodée diminue pour augmenter la volémie.",
+   "La rénine agit sur l’angiotensinogène hépatique.",
+   "L’angiotensine II favorise la vasoconstriction."
+  ],
+  "rationales": [
+   "Le foie fournit l’angiotensinogène tandis que le rein produit la rénine.",
+   "Le rein réagit à la baisse de pression dans les artérioles afférentes.",
+   "La rétention de sodium associée à une hausse de réabsorption favorise la remontée de la volémie.",
+   "Ce clivage produit de l’angiotensine I.",
+   "L’augmentation des résistances contribue à relever la pression artérielle."
+  ],
+  "explanation": "Le rein réagit à la baisse de pression dans les artérioles afférentes. Ce clivage produit de l’angiotensine I. L’augmentation des résistances contribue à relever la pression artérielle.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 97, 101, 102, 103",
+  "difficulty": "medium"
+ },
+ "cardio_050": {
+  "question": "Quelles caractéristiques décrivent la circulation pulmonaire ?",
+  "choices": [
+   "Ses artères transportent le sang qui vient d’être réoxygéné.",
+   "Elle débute à la sortie du ventricule droit.",
+   "Elle se termine par le retour des veines caves.",
+   "Elle aboutit à l’oreillette gauche.",
+   "Sa pression est plus faible que celle du circuit systémique."
+  ],
+  "rationales": [
+   "Les artères pulmonaires conduisent le sang vers les échanges pulmonaires.",
+   "Le sang franchit la valve pulmonaire avant de rejoindre les poumons.",
+   "Les veines caves terminent la circulation systémique dans l’oreillette droite.",
+   "Les veines pulmonaires y ramènent le sang oxygéné.",
+   "La petite circulation oppose une résistance plus faible à l’écoulement."
+  ],
+  "explanation": "Le sang franchit la valve pulmonaire avant de rejoindre les poumons. Les veines pulmonaires y ramènent le sang oxygéné. La petite circulation oppose une résistance plus faible à l’écoulement.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 6, 33, 37, 39",
+  "difficulty": "easy"
+ },
+ "cardio_051": {
+  "question": "Pour une pression artérielle de 120/80 mmHg, quelles affirmations décrivent la pression pulsée ?",
+  "choices": [
+   "Elle est voisine de 93 mmHg.",
+   "Elle vaut 100 mmHg.",
+   "Elle est égale à 40 mmHg.",
+   "Elle est égale à 80 mmHg.",
+   "Elle mesure l’écart systolo-diastolique."
+  ],
+  "rationales": [
+   "La valeur de 93 correspond à la moyenne pondérée des deux pressions.",
+   "Cent est la moyenne arithmétique et non la différence.",
+   "La différence entre 120 et 80 donne une amplitude de 40 mmHg.",
+   "Quatre-vingts est la pression diastolique qui doit être soustraite.",
+   "Elle correspond à la variation entre les pressions haute et basse du cycle."
+  ],
+  "explanation": "La différence entre 120 et 80 donne une amplitude de 40 mmHg. Elle correspond à la variation entre les pressions haute et basse du cycle.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 88, 92, 95",
+  "difficulty": "medium"
+ },
+ "cardio_053": {
+  "question": "Lors d’une baisse brusque de pression artérielle, quelles réponses du baroréflexe contribuent à la compenser ?",
+  "choices": [
+   "Une vasodilatation périphérique généralisée",
+   "Une augmentation de l’activité sympathique",
+   "Une diminution du frein vagal",
+   "Une augmentation de la fréquence cardiaque",
+   "Une diminution immédiate de la conduction par activation vagale"
+  ],
+  "rationales": [
+   "Une baisse des résistances accentuerait la chute de pression à débit identique.",
+   "Elle soutient la fréquence cardiaque et la réponse vasculaire.",
+   "Réduire le signal parasympathique limite le ralentissement cardiaque.",
+   "À volume d’éjection conservé, elle augmente le débit et soutient la pression.",
+   "L’activation vagale freine le cœur alors que la compensation mobilise la voie sympathique."
+  ],
+  "explanation": "Elle soutient la fréquence cardiaque et la réponse vasculaire. Réduire le signal parasympathique limite le ralentissement cardiaque. À volume d’éjection conservé, elle augmente le débit et soutient la pression.",
+  "reviewSource": "B1 · S. Dulong et C. Degerny · Système cardiovasculaire · diap. 61, 62, 90, 91, 97, 98, 99, 100",
+  "difficulty": "hard"
+ },
  "v820_digest1_001": {
   "question": "Quels éléments appartiennent à l’appareil digestif céphalique ?",
   "choices": [
@@ -39954,40 +42354,9 @@ const editorialReview = {
    "Elle correspond nécessairement à une crise de goutte.UE S1 B1 - Pathologies microcristallines - Ostéoporose | QCM": "Elle correspond nécessairement à une crise de goutte."
   }
  },
- "v820_ethique_006": {
-  "replace": {
-   "Un seul texte juridique unique.Introduction à l’éthique infirmière (1/2) - QCM": "Un seul texte juridique unique."
-  }
- },
- "v820_ethique_007": {
-  "explanation": "Le questionnement éthique naît souvent d'un dilemme et porte sur la manière d'agir au mieux, le sens et la valeur des actes. Il peut être individuel mais est souvent collégial et pluriprofessionnel."
- },
- "v820_ethique_010": {
-  "replace": {
-   "Prescription médicale. Principes et démarche d’analyse": "Prescription médicale."
-  }
- },
- "v820_ethique_020": {
-  "replace": {
-   "L'oubli volontaire du cadre légal.Introduction à l’éthique infirmière (1/2) - QCM Cas 1 - Refus de transfusion": "L'oubli volontaire du cadre légal."
-  }
- },
- "v820_ethique_023": {
-  "explanation": "Le support énumère trois conditions : capacité, information et absence de contrainte. L'accord d'un proche n'est pas une condition du choix du patient capable."
- },
  "v820_ethique_027": {
   "replace": {
    "Sa parole vise à témoigner de la volonté du patient lorsqu'il ne peut plus s'exprimer.Introduction à l’éthique infirmière (1/2) - QCM": "Sa parole vise à témoigner de la volonté du patient lorsqu'il ne peut plus s'exprimer."
-  }
- },
- "v820_ethique_030": {
-  "replace": {
-   "Considérer son refus de transfusion comme un refus de tout soin. Cas 2 - Contention en EHPAD": "Considérer son refus de transfusion comme un refus de tout soin."
-  }
- },
- "v820_ethique_041": {
-  "replace": {
-   "Organiser rapidement l'information médicale par le médecin.Introduction à l’éthique infirmière (1/2) - QCM": "Organiser rapidement l'information médicale par le médecin."
   }
  },
  "v820_trauma_023": {
@@ -47390,7 +49759,7 @@ async function loadCalculsResources(){if(calculsResourcesPromise)return calculsR
  if(!Array.isArray(data?.sheets)||!Array.isArray(data?.infographics))throw Error('Catalogue de calculs invalide');
  return data})().catch(error=>{calculsResourcesPromise=null;throw error});
  return calculsResourcesPromise;}
-async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8547-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8547"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
+async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8550-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8550"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
 // Generated by node tools/build-offline-media.mjs.
 const MEDIA_DIGESTS = {
   "./assets/anatomy/micro/micro_bact_13.webp": "XZdqK5Kt+QzAqlC2hDWcesi9GsKS4lsy+VdI40iVJN8=",
@@ -47793,7 +50162,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"IYbLnK2pGUB7LYtsBe0nCX/QxWM2wknIxRe5BjHEaAs=","./v8547-changelog.js":"7U8JhTFqNPSRdzuxkRCLcweCmLjoF3lM0hSn2ui0+Ds=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"onBcgw+QXBBEPV0kTGFw1ckzgB7UXGea+djlV7pJjcA=","./index.html":"onBcgw+QXBBEPV0kTGFw1ckzgB7UXGea+djlV7pJjcA=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"eHTCwZw+4k8re0NDhn54Lor7b02d58FgAZGONr1gCCM=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"GcqmCze3WB6vA1veFZhIfb1Q1EaiaEg7VXps6u8q5tU=","./resource-audit-v821.json":"kXHcZQEJZt8uF5qF6LYIziUHM2HbCoxL9NUrwhdhhcw=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"XOFk+H6p6RKoHTSmYTuTb4DpozfKZp1jwf5uVFwMWC4=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"ghbyK8oF4c24oGc3yFA1bTqYAHKWsXOXkZzBzChcXy8=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"GjGLJsYGIgLnkQU2xcT6ACvDvDO06XeCRT8mqxrzP8o=","./v8550-changelog.js":"Z8QYLghUKc0aCzvIh8Fn35T8+nfqyWi2TdHIm0YtDIM=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"5w4oJ3rWaJKsbDJuFF6u3ivfyyiIi+rHFIbVpteopLs=","./index.html":"5w4oJ3rWaJKsbDJuFF6u3ivfyyiIi+rHFIbVpteopLs=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"J3LIJVhm7/jb53M7APRnW0scnA17GrdMvhl0yQoFF1I=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"3FRZVIeOlfVp9WWSvZstHtk2iUb82kFYXLyQFxf6XtI=","./resource-audit-v821.json":"aQ9Srk30+HfakkGLUHOz01RgR1aSIRs3km8FcUJoQh8=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"61vosbGLNBw8gSxxCOruNbhIDGmg9KkzY+bCyAMxgGU=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"9j80LnWgs3tPhKCbYdZgXlQwt7MDdLus1suOLPYweVE=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;
