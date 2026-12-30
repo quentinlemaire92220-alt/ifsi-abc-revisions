@@ -1,0 +1,224 @@
+// Généré avec node tools/build-release-news.mjs depuis data/release-news.json.
+window.IFSI_RELEASE_NEWS = {
+  "entries": [
+    {
+      "id": "v8543Change",
+      "date": "2026-12-30",
+      "title": "V8.30.243 — Système endocrinien et génétique",
+      "copy": "60 QCM sur le système endocrinien et la génétique proposent une explication par choix et renvoient aux diapositives du cours.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8542Change",
+      "date": "2026-12-30",
+      "title": "V8.30.242 — Homéostasie et système urinaire",
+      "copy": "55 QCM sur l’homéostasie et le système urinaire proposent une explication par choix et renvoient aux diapositives du cours.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8541Change",
+      "date": "2026-12-30",
+      "title": "V8.30.241 — Système reproducteur",
+      "copy": "41 QCM sur le système reproducteur proposent une explication par choix et renvoient aux diapositives du cours.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8540Change",
+      "date": "2026-12-30",
+      "title": "V8.30.240 — Responsabilité infirmière",
+      "copy": "22 QCM sur l’exercice professionnel et la responsabilité infirmière proposent une explication par choix et renvoient aux diapositives du cours.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8539Change",
+      "date": "2026-12-30",
+      "title": "V8.30.239 — Droits des patients et révisions ciblées",
+      "copy": "37 QCM sur les droits des patients et 10 questions des domaines A et B proposent une explication par choix et renvoient aux diapositives du cours.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8538Change",
+      "date": "2026-12-30",
+      "title": "V8.30.238 — Histoire de la profession infirmière",
+      "copy": "25 QCM sur l’histoire de la profession infirmière proposent une explication par choix et renvoient aux diapositives du cours.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8537Change",
+      "date": "2026-12-30",
+      "title": "V8.30.237 — Rhumatologie et chirurgie orthopédique",
+      "copy": "71 QCM de rhumatologie et de chirurgie orthopédique proposent une explication par choix et renvoient aux diapositives du cours.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8536Change",
+      "date": "2026-12-30",
+      "title": "V8.30.236 — Introduction au droit",
+      "copy": "28 questions de droit bénéficient de cinq explications et de renvois aux pages du support de cours.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8535Change",
+      "date": "2026-12-30",
+      "title": "V8.30.235 — Corrigé simplifié",
+      "copy": "Seuls les oublis et les erreurs sont signalés dans la correction ciblée. Les révisions sont programmées selon les résultats, sans niveau de confiance à choisir.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8534Change",
+      "date": "2026-12-30",
+      "title": "V8.30.234 — Trois modes de QCM",
+      "copy": "Correction ciblée par défaut, propositions une par une ou examen blanc avec repères. Les références disponibles apparaissent dans le corrigé.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8533Change",
+      "date": "2026-12-29",
+      "title": "V8.30.233 — Infections respiratoires virales",
+      "copy": "25 QCM sur les infections respiratoires virales proposent désormais une explication pour chacun des cinq choix.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8532Change",
+      "date": "2026-12-29",
+      "title": "V8.30.232 — 332 QCM avec corrigés détaillés",
+      "copy": "332 QCM retravaillés en entraînement. Chaque proposition est expliquée, que tu l’aies cochée ou non.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8531Change",
+      "date": "2026-12-29",
+      "title": "V8.30.231 — Correction détaillée des QCM",
+      "copy": "En entraînement, retrouve les explications disponibles sous chaque proposition. Masque-les ou réessaie sans modifier ton score.",
+      "type": "app",
+      "badges": [
+        "QCM",
+        "Entraînement"
+      ]
+    },
+    {
+      "id": "v8530Change",
+      "date": "2026-12-27",
+      "title": "V8.30.230 — Statistiques anonymes fiabilisées",
+      "copy": "Statistiques anonymes plus précises : les parcours publics et les UE sont mieux identifiés. Le réglage de confidentialité reste disponible.",
+      "type": "app",
+      "badges": [
+        "Application",
+        "Confidentialité"
+      ]
+    },
+    {
+      "id": "v8529Change",
+      "date": "2026-12-27",
+      "title": "V8.30.229 — QCM par UE et sous-UE",
+      "copy": "Filtre tes QCM par UE et sous-UE. Retrouve 723 questions de nouveau accessibles, 10 entraînements B1 inspirés des annales et cinq propositions pour chaque question du cours Appareil locomoteur.",
+      "type": "app",
+      "badges": [
+        "QCM"
+      ]
+    },
+    {
+      "id": "v8528Change",
+      "date": "2026-12-27",
+      "title": "V8.30.228 — Mises à jour automatiques",
+      "copy": "Les mises à jour se téléchargent en arrière-plan. Elles s’appliquent sur l’accueil quand tu as terminé ta séance et fermé les autres onglets IFSI ABC.",
+      "type": "app",
+      "badges": [
+        "Application"
+      ]
+    },
+    {
+      "id": "v8527Change",
+      "date": "2026-12-27",
+      "title": "V8.30.227 — Santé mentale et dictionnaire médical",
+      "copy": "Deux TD de santé mentale en B3.2 avec fiches, QCM et flashcards. Le dictionnaire regroupe les termes par ordre alphabétique et conserve les définitions de chaque cours.",
+      "type": "resource",
+      "badges": [
+        "B3.2",
+        "Vocabulaire"
+      ]
+    },
+    {
+      "id": "v8526Change",
+      "date": "2026-12-27",
+      "title": "V8.30.226 — Cours par UE et sous-UE",
+      "copy": "Retrouve les infections en B1.3 et le stress en B3.2. Les anciens noms de cours restent utilisables dans la recherche. Méthodes de travail est accessible en bas du catalogue.",
+      "type": "app",
+      "badges": [
+        "Cours",
+        "Recherche"
+      ]
+    },
+    {
+      "id": "v8525Change",
+      "date": "2026-12-24",
+      "title": "V8.30.225 — Deux fiches illustrées en B1",
+      "copy": "Deux fiches illustrées en B1 pour réviser le diagnostic bactériologique et les infections urinaires. Retrouve les schémas, les pièges QCM et le lexique dans chaque PDF.",
+      "type": "resource",
+      "badges": [
+        "B1",
+        "Fiches"
+      ]
+    },
+    {
+      "id": "v8524Change",
+      "date": "2026-12-24",
+      "title": "V8.30.224 — 120 QCM en B1",
+      "copy": "En B1, retrouve 60 questions sur le diagnostic bactériologique et 60 sur les infections urinaires. Chaque série est aussi disponible en PDF avec ses corrigés argumentés.",
+      "type": "resource",
+      "badges": [
+        "B1",
+        "QCM"
+      ]
+    }
+  ],
+  "latestResourceId": "v8527Change"
+};
