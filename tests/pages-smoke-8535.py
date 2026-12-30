@@ -1,0 +1,57 @@
+"""Contrôle ponctuel de la version étudiante sur Pages, sans modification de données distantes."""
+import os
+from playwright.sync_api import sync_playwright
+site = 'https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/'
+with sync_playwright() as pw:
+    b = pw.chromium.launch(executable_path='/usr/bin/google-chrome', headless=True)
+    context = b.new_context(service_workers='allow', viewport={'width':390,'height':844})
+    context.route('**/*', lambda r: r.continue_() if r.request.url.startswith(site) or r.request.url.startswith('data:') else r.abort())
+    p = context.new_page()
+    context.on('requestfailed',lambda r:print('FAILED',r.url.split('?')[0],r.failure) if r.url.startswith(site) else None)
+    context.on('response', lambda r:print('HTTP',r.status,r.url.split('?')[0]) if r.status>=400 and r.url.startswith(site) else None)
+    p.on('pageerror',lambda e: print('ERROR',str(e)[:140]))
+    p.goto(site,wait_until='domcontentloaded')
+    p.wait_for_function("window.IFSI_APP_VERSION==='8.30.235'",timeout=30000)
+    print('VERSION 8.30.235')
+    p.wait_for_function('!!navigator.serviceWorker.controller',timeout=120000)
+    p.reload(wait_until='domcontentloaded')
+    p.wait_for_function('typeof IFSI_QCM_ENSURE==="function"')
+    p.evaluate('()=>IFSI_QCM_ENSURE()')
+    p.wait_for_function('Q.length===6568',timeout=40000)
+    assert p.evaluate('qcmOnHold.size===48 && !Q.some(q=>qcmOnHold.has(q.id))')
+    assert p.evaluate('Q.filter(q=>IFSI_QCM_FEEDBACK.reasons(q)?.length===5).length===5197')
+    context.set_offline(True)
+    p.evaluate("()=>begin([Q.find(q=>q.id==='droit_intro_003')])")
+    assert not p.locator('#v75Confidence').count()
+    p.locator('#choices input[value="2"]').check(force=True)
+    p.click('#valid')
+    assert p.locator('#exp li.missed strong').all_text_contents()==['Oubli']*3
+    assert p.locator('#exp li.incorrect strong').all_text_contents()==['Erreur']
+    assert not any(p.locator('#exp li.excluded strong').all_text_contents())
+    assert p.locator('#exp li p:visible').count()==4
+    assert p.evaluate("IFSI_V75.getReviewState()['droit_intro_003'].intervalDays===1")
+    print("CORRIGE SIMPLIFIE OK")
+    for key in ["resp_viral_002","resp_viral_008","resp_viral_009","resp_viral_010","resp_viral_012","resp_viral_015","resp_viral_016","resp_viral_020","resp_viral_022","resp_viral_023","resp_viral_024","resp_viral_025","resp_viral_026","resp_viral_027","resp_viral_029","resp_viral_030","resp_viral_031","resp_viral_032","resp_viral_033","resp_viral_046","resp_viral_047","resp_viral_048","resp_viral_050","resp_viral_003","resp_viral_004"]:
+        p.evaluate("id=>begin([Q.find(q=>q.id===id)])",key)
+        p.wait_for_function("document.querySelectorAll('#choices input').length===5")
+        p.evaluate("""()=>{for(const inp of document.querySelectorAll('#choices input')) if(session[0].answers.includes(+inp.value))inp.click();document.querySelector('#valid').click()}""")
+        assert 'Bonne réponse' in p.inner_text('.qr-status')
+        assert p.locator('#exp li p').count()==5
+    print('SMOKE_PAGES_PASS 8535 QCM 6568 JUSTIFICATIONS 5197 RESERVES 48 CORRECTION 25/25')
+    assert p.locator('#exp li p:visible').count()==0
+    p.click('.qr-toggle')
+    assert p.locator('#exp li p:visible').count()==5
+    p.evaluate("""()=>{IFSI_PROGRESS_STORAGE.setItem('ifsiabc_v7_mode','one');begin([Q.find(q=>q.id==='v820_cut_020')])}""")
+    for vote in ['?', 'V', 'F', 'F', 'V']:
+        p.click(f'[data-vote="{vote}"]')
+    p.click('#valid')
+    assert 'Doute' in p.inner_text('#exp')
+    p.evaluate("""()=>{IFSI_PROGRESS_STORAGE.setItem('ifsiabc_v7_mode','exam');begin(Q.slice(0,3))}""")
+    p.click('#examFlag')
+    p.click('#examMap button:nth-child(3)')
+    assert '⚑' in p.inner_text('#examMap') and p.is_hidden('#exp')
+    p.once('dialog',lambda d:d.accept())
+    p.click('#valid')
+    assert p.locator('#v7ExamReview li').count()==15
+    print('3 MODES OK')
+    b.close()
