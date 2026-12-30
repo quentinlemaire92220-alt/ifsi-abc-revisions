@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8544Change",
+    "date": "2026-12-30",
+    "title": "V8.30.244 — Système nerveux",
+    "copy": "40 QCM sur le système nerveux proposent une explication par choix et renvoient aux diapositives du cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8543Change",
     "date": "2026-12-30",
     "title": "V8.30.243 — Système endocrinien et génétique",
