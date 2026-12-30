@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8538Change",
+    "date": "2026-12-30",
+    "title": "V8.30.238 — Histoire de la profession infirmière",
+    "copy": "25 QCM sur l’histoire de la profession infirmière proposent une explication par choix et renvoient aux diapositives du cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8537Change",
     "date": "2026-12-30",
     "title": "V8.30.237 — Rhumatologie et chirurgie orthopédique",
