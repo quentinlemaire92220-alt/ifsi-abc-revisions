@@ -1,5 +1,38 @@
 [
   {
+    "id": "v8550Change",
+    "date": "2026-12-30",
+    "title": "V8.30.250 — Éthique infirmière",
+    "copy": "31 QCM sur l’éthique infirmière proposent une explication par choix et renvoient aux diapositives du cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
+    "id": "v8549Change",
+    "date": "2026-12-30",
+    "title": "V8.30.249 — Cellules et tissus",
+    "copy": "56 QCM sur les cellules et les tissus proposent une explication par choix et renvoient aux diapositives du cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
+    "id": "v8548Change",
+    "date": "2026-12-30",
+    "title": "V8.30.248 — Système cardiovasculaire",
+    "copy": "33 QCM sur le système cardiovasculaire proposent une explication par choix et renvoient aux diapositives du cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8547Change",
     "date": "2026-12-30",
     "title": "V8.30.247 — Système digestif",
