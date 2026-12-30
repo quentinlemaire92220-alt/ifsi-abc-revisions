@@ -1,7 +1,7 @@
-// V8.30.236 build 8536 — Catalogue étudiant et révisions
-const BUILD='8536';
-const CACHE='ifsi-abc-v8-30-236-local-revisions';
-const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8536-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
+// V8.30.237 build 8537 — Catalogue étudiant et révisions
+const BUILD='8537';
+const CACHE='ifsi-abc-v8-30-237-local-revisions';
+const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8537-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
 let extraPromise=null,calculsResourcesPromise=null;
 const LEGACY_EXTRA_NAMES=[...Array.from({length:7},(_,i)=>'./qextra-'+String(i+1).padStart(2,'0')+'.txt'),'./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-46.txt','./qextra-50.txt','./qextra-51.txt','./qextra-53.txt','./qextra-54.txt','./qextra-55.txt','./qextra-60.txt'];
 const OVERRIDE_EXTRA_NAMES=['./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-52.txt','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./qextra-61.txt','./qextra-62.txt','./qextra-63.txt','./qextra-64.txt'];
@@ -1700,6 +1700,966 @@ const correctedSummaries = {
  "v820_digest1_024": "Le rectum mesure environ 15 à 18 cm et sert de réservoir entre le côlon sigmoïde et le canal anal."
 };
 const editorialReview = {
+ "v820_arthrose_002": {
+  "question": "Dans une articulation synoviale, quelles associations entre structure et fonction sont exactes ?",
+  "choices": [
+   "Le cartilage amortit les contraintes.",
+   "La membrane synoviale produit le liquide articulaire.",
+   "La capsule assure la sécrétion du liquide synovial.",
+   "Le cartilage sert de point d’insertion aux tendons.",
+   "Les ligaments contribuent à la stabilité."
+  ],
+  "rationales": [
+   "Il recouvre les surfaces osseuses en contact et joue le rôle d’amortisseur.",
+   "Cette membrane tapisse l’intérieur de l’articulation et sécrète le liquide.",
+   "La capsule stabilise les os. La sécrétion relève de la synoviale.",
+   "Les tendons prennent insertion sur l’os, tissu de soutien.",
+   "Ils maintiennent les rapports entre les os avec la capsule."
+  ],
+  "explanation": "Il recouvre les surfaces osseuses en contact et joue le rôle d’amortisseur. Cette membrane tapisse l’intérieur de l’articulation et sécrète le liquide. Ils maintiennent les rapports entre les os avec la capsule.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 3",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_003": {
+  "question": "Quelles modifications du cartilage peuvent jalonner l’évolution de l’arthrose ?",
+  "choices": [
+   "Un œdème au stade initial",
+   "Une mise à nu locale de l’os au stade avancé",
+   "Des géodes dans l’épaisseur du cartilage",
+   "Un épaississement cartilagineux au stade final",
+   "Des fissures superficielles au stade intermédiaire"
+  ],
+  "rationales": [
+   "Le gonflement précède les fissures superficielles dans la séquence décrite.",
+   "L’amincissement peut aller jusqu’à exposer l’os sous-jacent.",
+   "Les géodes correspondent à des remaniements de l’os.",
+   "L’œdème est initial. Au stade final, le cartilage s’amincit.",
+   "Elles apparaissent entre l’œdème initial et l’amincissement avancé."
+  ],
+  "explanation": "Le gonflement précède les fissures superficielles dans la séquence décrite. L’amincissement peut aller jusqu’à exposer l’os sous-jacent. Elles apparaissent entre l’œdème initial et l’amincissement avancé.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 5",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_004": {
+  "question": "Quelles lésions correspondent à une réaction osseuse à l’usure du cartilage ?",
+  "choices": [
+   "Des fissures superficielles du cartilage",
+   "Des ostéophytes marginaux",
+   "Des géodes sous-chondrales",
+   "Un œdème initial du cartilage",
+   "Une condensation sous-chondrale"
+  ],
+  "rationales": [
+   "Cette altération porte sur le revêtement articulaire.",
+   "Ce sont des expansions osseuses en bordure de l’articulation.",
+   "Ces remaniements inconstants se voient au sein de l’os condensé.",
+   "Cette première modification concerne le cartilage lui-même.",
+   "L’os se densifie sous la zone de pincement."
+  ],
+  "explanation": "Ce sont des expansions osseuses en bordure de l’articulation. Ces remaniements inconstants se voient au sein de l’os condensé. L’os se densifie sous la zone de pincement.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 5, 20",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_006": {
+  "question": "Quels facteurs favorisent l’arthrose primitive, par opposition à une cause précise d’arthrose secondaire ?",
+  "choices": [
+   "La sédentarité",
+   "Une fracture articulaire ancienne",
+   "L’obésité",
+   "Le vieillissement",
+   "Les séquelles d’une polyarthrite rhumatoïde"
+  ],
+  "rationales": [
+   "Elle favorise la perte musculaire et réduit la stimulation mécanique.",
+   "La lésion traumatique fournit une cause locale d’arthrose secondaire.",
+   "Elle figure parmi les facteurs favorisants de la forme primitive.",
+   "Le risque augmente avec l’âge et le vieillissement articulaire.",
+   "La maladie articulaire préexistante explique ici une forme secondaire."
+  ],
+  "explanation": "Elle favorise la perte musculaire et réduit la stimulation mécanique. Elle figure parmi les facteurs favorisants de la forme primitive. Le risque augmente avec l’âge et le vieillissement articulaire.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 6, 7",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_008": {
+  "question": "Quels antécédents peuvent expliquer une arthrose secondaire de l’articulation concernée ?",
+  "choices": [
+   "Une prédisposition familiale sans lésion identifiée",
+   "Une fracture articulaire",
+   "Une sédentarité avec perte musculaire",
+   "Un traumatisme ayant lésé l’articulation",
+   "Un rhumatisme microcristallin de cette articulation"
+  ],
+  "rationales": [
+   "La prédisposition génétique est un facteur de la forme primitive.",
+   "L’atteinte traumatique de la surface articulaire peut accélérer son usure.",
+   "La sarcopénie liée à l’inactivité est classée parmi les facteurs favorisants de la forme primitive.",
+   "La lésion locale constitue une cause identifiable de dégradation secondaire.",
+   "La goutte est un exemple de maladie pouvant précéder l’arthrose secondaire."
+  ],
+  "explanation": "L’atteinte traumatique de la surface articulaire peut accélérer son usure. La lésion locale constitue une cause identifiable de dégradation secondaire. La goutte est un exemple de maladie pouvant précéder l’arthrose secondaire.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 6, 7, 30",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_011": {
+  "question": "Quels sont les deux problèmes principaux à rechercher chez une personne présentant une arthrose symptomatique ?",
+  "choices": [
+   "La gêne fonctionnelle",
+   "Les craquements",
+   "La douleur",
+   "La déformation des doigts",
+   "Le pseudo-blocage"
+  ],
+  "rationales": [
+   "Elle se manifeste par des limitations de marche ou de gestes quotidiens.",
+   "Ils peuvent être présents sans mesurer le handicap.",
+   "Son horaire et ses facteurs déclenchants orientent l’interrogatoire.",
+   "Elle concerne notamment l’arthrose digitale et ne résume pas le retentissement général.",
+   "Ce signe associé se distingue des deux axes principaux que sont douleur et fonction."
+  ],
+  "explanation": "Elle se manifeste par des limitations de marche ou de gestes quotidiens. Son horaire et ses facteurs déclenchants orientent l’interrogatoire.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 10, 42",
+  "difficulty": "easy"
+ },
+ "v820_arthrose_013": {
+  "question": "Quel profil évoque une douleur mécanique d’arthrose en dehors d’une poussée congestive ?",
+  "choices": [
+   "Des réveils spontanés en deuxième partie de nuit",
+   "Une intensité maximale en fin de journée",
+   "Une aggravation à l’activité",
+   "Un soulagement au repos",
+   "Un dérouillage matinal de quarante-cinq minutes"
+  ],
+  "rationales": [
+   "Les réveils spontanés orientent vers un horaire inflammatoire.",
+   "Les sollicitations de la journée majorent habituellement la douleur mécanique.",
+   "La sollicitation de l’articulation accentue ce type de douleur.",
+   "La diminution des contraintes apaise la douleur mécanique.",
+   "Cette durée dépasse le dérouillage bref du profil mécanique et évoque un horaire inflammatoire."
+  ],
+  "explanation": "Les sollicitations de la journée majorent habituellement la douleur mécanique. La sollicitation de l’articulation accentue ce type de douleur. La diminution des contraintes apaise la douleur mécanique.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 12, 16",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_015": {
+  "question": "Une personne arthrosique décrit une douleur nocturne spontanée avec un dérouillage de 45 minutes. Quelles interprétations sont compatibles avec ces données ?",
+  "choices": [
+   "L’horaire s’écarte du profil mécanique habituel.",
+   "La durée du dérouillage indique une arthrose primitive.",
+   "Le réveil spontané correspond au même signe qu’une douleur au changement de position.",
+   "Une poussée congestive est écartée par cet horaire.",
+   "Il faut envisager une douleur de rythme inflammatoire."
+  ],
+  "rationales": [
+   "Le profil mécanique comporte un dérouillage absent ou bref et peu de réveils spontanés.",
+   "L’horaire caractérise la douleur, sans établir la cause de l’arthrose.",
+   "Une douleur mécanique peut réveiller lors d’un mouvement. Ici le réveil est spontané.",
+   "Une poussée congestive peut elle-même donner une douleur d’horaire inflammatoire.",
+   "Le réveil spontané et le dérouillage supérieur à trente minutes vont dans ce sens."
+  ],
+  "explanation": "Le profil mécanique comporte un dérouillage absent ou bref et peu de réveils spontanés. Le réveil spontané et le dérouillage supérieur à trente minutes vont dans ce sens.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 11, 12, 16",
+  "difficulty": "hard"
+ },
+ "v820_arthrose_016": {
+  "question": "Quelles observations renseignent directement sur les limitations d’activité d’une personne atteinte de gonarthrose ?",
+  "choices": [
+   "L’intensité de la douleur sur une échelle de 0 à 10",
+   "La largeur de l’interligne sur la radiographie",
+   "La distance parcourue à pied avant un arrêt",
+   "La durée de marche tolérée",
+   "La capacité à descendre un escalier"
+  ],
+  "rationales": [
+   "Elle quantifie la douleur, sans décrire la tâche que la personne peut accomplir.",
+   "L’image décrit l’atteinte structurelle et peut différer du vécu fonctionnel.",
+   "Le périmètre de marche traduit la capacité à se déplacer.",
+   "Le temps de marche mesure une limitation dans une activité quotidienne.",
+   "La difficulté dans les escaliers illustre concrètement le handicap du genou."
+  ],
+  "explanation": "Le périmètre de marche traduit la capacité à se déplacer. Le temps de marche mesure une limitation dans une activité quotidienne. La difficulté dans les escaliers illustre concrètement le handicap du genou.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 10, 11, 27",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_019": {
+  "question": "Lors d’un premier épanchement du genou, quels éléments permettent de caractériser directement le liquide articulaire ?",
+  "choices": [
+   "Le dosage sanguin de protéine C-réactive",
+   "Une ponction articulaire pour prélever le liquide",
+   "La mesure du pincement radiographique",
+   "La recherche d’un horaire inflammatoire à l’interrogatoire",
+   "L’analyse de l’aspect et de la cellularité du prélèvement"
+  ],
+  "rationales": [
+   "Il recherche une inflammation systémique sans renseigner directement sur le liquide.",
+   "Elle fournit l’échantillon à examiner lors du premier épanchement.",
+   "Le pincement renseigne sur l’interligne et l’usure cartilagineuse.",
+   "Une poussée congestive peut avoir cet horaire malgré un liquide mécanique.",
+   "La clarté, la viscosité et le nombre d’éléments contribuent à caractériser le liquide."
+  ],
+  "explanation": "Elle fournit l’échantillon à examiner lors du premier épanchement. La clarté, la viscosité et le nombre d’éléments contribuent à caractériser le liquide.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 16, 17, 18, 19",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_021": {
+  "question": "Quel examen d’imagerie sert de référence pour une gonarthrose typique ?",
+  "choices": [
+   "Une imagerie par résonance magnétique du genou",
+   "Des radiographies du genou en charge",
+   "Un scanner du genou",
+   "Des radiographies du genou en position allongée",
+   "Un scanner du rachis lombaire"
+  ],
+  "rationales": [
+   "Elle peut détecter une atteinte précoce ou explorer un diagnostic différentiel.",
+   "La radiographie est l’examen de référence et les clichés du genou sont réalisés en charge.",
+   "L’imagerie en coupe a des indications ciblées dans l’arthrose des membres.",
+   "Pour la gonarthrose, les incidences de référence se réalisent en charge.",
+   "Cette exploration porte sur les structures rachidiennes et les racines."
+  ],
+  "explanation": "La radiographie est l’examen de référence et les clichés du genou sont réalisés en charge.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 20, 22, 29",
+  "difficulty": "easy"
+ },
+ "v820_arthrose_022": {
+  "question": "Quels signes radiographiques font partie des signes cardinaux de l’arthrose ?",
+  "choices": [
+   "Une condensation de l’os sous-chondral",
+   "Une fissuration superficielle du cartilage",
+   "Un pincement localisé de l’interligne",
+   "Des ostéophytes marginaux",
+   "Un élargissement localisé de l’interligne"
+  ],
+  "rationales": [
+   "La densification apparaît sous la zone de pincement.",
+   "Cette étape de l’évolution cartilagineuse ne fait pas partie des quatre signes radiographiques.",
+   "Le rétrécissement traduit indirectement la perte de cartilage.",
+   "Ces expansions osseuses se développent en bordure articulaire.",
+   "L’usure cartilagineuse entraîne au contraire un rapprochement des surfaces osseuses."
+  ],
+  "explanation": "La densification apparaît sous la zone de pincement. Le rétrécissement traduit indirectement la perte de cartilage. Ces expansions osseuses se développent en bordure articulaire.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 5, 20",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_023": {
+  "question": "Que peut-on déduire d’un pincement localisé de l’interligne sur une radiographie d’arthrose ?",
+  "choices": [
+   "Une augmentation du volume de liquide synovial",
+   "Une gêne fonctionnelle proportionnelle au pincement",
+   "Une origine traumatique de l’arthrose",
+   "Un amincissement du cartilage à cet endroit",
+   "Une réduction locale de l’espace entre les surfaces osseuses"
+  ],
+  "rationales": [
+   "La largeur de l’interligne ne mesure pas le volume d’un épanchement.",
+   "L’importance des anomalies radiographiques et celle des symptômes peuvent diverger.",
+   "La cause secondaire se recherche dans l’histoire articulaire. Le pincement seul ne la précise pas.",
+   "La perte d’épaisseur cartilagineuse rapproche les surfaces osseuses.",
+   "C’est la traduction radiographique du terme pincement."
+  ],
+  "explanation": "La perte d’épaisseur cartilagineuse rapproche les surfaces osseuses. C’est la traduction radiographique du terme pincement.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 5, 10, 20",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_025": {
+  "question": "En dehors d’une crise aiguë, quelle mesure aide à préserver la fonction articulaire dans la durée ?",
+  "choices": [
+   "Un repos relatif comme programme de fond",
+   "Une infiltration programmée en l’absence de gonflement",
+   "Une orientation prothétique dès le diagnostic",
+   "Un alitement pour limiter les sollicitations",
+   "Une rééducation avec activité physique adaptée"
+  ],
+  "rationales": [
+   "Le repos relatif est décrit pour une poussée congestive.",
+   "L’infiltration est évoquée lors d’un gonflement aigu.",
+   "La chirurgie se discute en cas d’évolution défavorable avec handicap persistant.",
+   "La prise en charge de fond encourage la mobilisation adaptée.",
+   "La kinésithérapie et l’activité régulière contribuent à maintenir les capacités."
+  ],
+  "explanation": "La kinésithérapie et l’activité régulière contribuent à maintenir les capacités.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 16, 23, 42",
+  "difficulty": "easy"
+ },
+ "v820_arthrose_026": {
+  "question": "Chez une personne en surpoids atteinte de gonarthrose, quelles mesures non médicamenteuses contribuent au traitement de fond ?",
+  "choices": [
+   "Prolonger l’alitement après la poussée",
+   "Mettre en place une kinésithérapie",
+   "Accompagner une perte de poids adaptée",
+   "Encourager une activité physique adaptée",
+   "Attendre la disparition des lésions avant de reprendre une activité"
+  ],
+  "rationales": [
+   "Le repos relatif d’une crise diffère d’un alitement prolongé.",
+   "La rééducation occupe une place centrale dans la prise en charge.",
+   "La réduction du surpoids fait partie des mesures envisagées.",
+   "Une activité régulière aide à préserver la fonction.",
+   "Les lésions structurales persistent, d’où l’intérêt d’adapter l’activité aux capacités."
+  ],
+  "explanation": "La rééducation occupe une place centrale dans la prise en charge. La réduction du surpoids fait partie des mesures envisagées. Une activité régulière aide à préserver la fonction.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 16, 23, 54",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_028": {
+  "question": "Quels principes décrivent le traitement symptomatique d’une poussée douloureuse d’arthrose ?",
+  "choices": [
+   "Un traitement anti-inflammatoire peut être envisagé pendant la crise.",
+   "La disparition de la douleur atteste une restauration du cartilage.",
+   "Les antalgiques peuvent soulager les épisodes douloureux.",
+   "La prise d’antalgiques remplace la rééducation entre les crises.",
+   "Une infiltration de corticoïdes peut se discuter en cas de gonflement aigu."
+  ],
+  "rationales": [
+   "La prise en charge aiguë distingue les traitements de crise de la rééducation au long cours.",
+   "Le soulagement peut survenir alors que les lésions structurales persistent.",
+   "Ils ciblent la douleur, particulièrement lors des crises.",
+   "Le contrôle des symptômes et le maintien de la fonction ont des objectifs complémentaires.",
+   "Le support associe cette option locale à une articulation gonflée en phase aiguë."
+  ],
+  "explanation": "La prise en charge aiguë distingue les traitements de crise de la rééducation au long cours. Ils ciblent la douleur, particulièrement lors des crises. Le support associe cette option locale à une articulation gonflée en phase aiguë.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 16, 23, 54",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_029": {
+  "question": "Quelles caractéristiques distinguent une infiltration intra-articulaire de corticoïdes d’une ponction à visée diagnostique ?",
+  "choices": [
+   "Elle vise à recueillir le liquide pour en mesurer la cellularité.",
+   "Elle peut être envisagée devant un gonflement aigu lié à l’arthrose.",
+   "Elle apporte un médicament dans l’articulation.",
+   "Son objectif est de rechercher des cristaux dans le liquide.",
+   "Elle permet de déterminer la viscosité du liquide."
+  ],
+  "rationales": [
+   "Le recueil d’un échantillon relève de la ponction diagnostique.",
+   "Cette situation est citée parmi les indications possibles du geste thérapeutique.",
+   "L’infiltration injecte le corticoïde alors que la ponction diagnostique retire du liquide.",
+   "La recherche de cristaux se fait sur le prélèvement articulaire.",
+   "La viscosité est appréciée lors de l’analyse du liquide prélevé."
+  ],
+  "explanation": "Cette situation est citée parmi les indications possibles du geste thérapeutique. L’infiltration injecte le corticoïde alors que la ponction diagnostique retire du liquide.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 18, 19, 23",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_030": {
+  "question": "Une personne présente une gonarthrose radiographique. Quels éléments guident la discussion d’un traitement chirurgical ?",
+  "choices": [
+   "Le pincement radiologique suffit à établir le handicap.",
+   "Une poussée douloureuse isolée justifie à elle seule une prothèse.",
+   "Le suivi de la fonction peut aider à décider d’un avis chirurgical.",
+   "La présence d’ostéophytes indique que le traitement médical a échoué.",
+   "Un handicap important persistant malgré le traitement médical motive la discussion."
+  ],
+  "rationales": [
+   "Le retentissement quotidien peut différer de l’importance des images.",
+   "Une poussée peut évoluer favorablement sous traitement médical.",
+   "L’indice de Lequesne suit le retentissement dans les activités quotidiennes.",
+   "Ces remaniements osseux ne mesurent pas la réponse au traitement.",
+   "La chirurgie est une option dans les formes évoluées et réfractaires."
+  ],
+  "explanation": "L’indice de Lequesne suit le retentissement dans les activités quotidiennes. La chirurgie est une option dans les formes évoluées et réfractaires.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 10, 23, 27, 42",
+  "difficulty": "hard"
+ },
+ "v820_arthrose_037": {
+  "question": "Quelles douleurs évoquent une atteinte radiculaire lombaire dans le cadre d’une arthrose du rachis ?",
+  "choices": [
+   "Une douleur antérieure du genou à la descente des escaliers",
+   "Une névralgie cervico-brachiale",
+   "Une douleur mécanique du pli de l’aine avec limitation de hanche",
+   "Une sciatique",
+   "Une cruralgie"
+  ],
+  "rationales": [
+   "Ce tableau évoque une atteinte fémoro-patellaire.",
+   "Cette irradiation correspond à une compression radiculaire cervicale.",
+   "Cette association oriente vers une coxarthrose.",
+   "La sciatique est une présentation de lomboradiculalgie.",
+   "Une compression radiculaire lombaire peut aussi se manifester par une cruralgie."
+  ],
+  "explanation": "La sciatique est une présentation de lomboradiculalgie. Une compression radiculaire lombaire peut aussi se manifester par une cruralgie.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 25, 31, 36",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_039": {
+  "question": "Quelles notions relient la définition, les localisations et l’imagerie de l’arthrose ?",
+  "choices": [
+   "L’atteinte est limitée au cartilage de surface.",
+   "Le genou et la hanche font partie des localisations habituelles.",
+   "L’arthrose est une maladie de l’articulation synoviale.",
+   "La guérison des lésions structurales est le critère attendu du traitement médical.",
+   "La radiographie est l’examen de référence pour l’arthrose des membres."
+  ],
+  "rationales": [
+   "L’os sous-chondral et la membrane synoviale participent aussi à la maladie.",
+   "La gonarthrose et la coxarthrose sont deux formes fréquentes des membres.",
+   "La définition inclut plusieurs tissus de cette articulation.",
+   "L’objectif porte sur les symptômes et la fonction malgré la persistance des lésions.",
+   "Le scanner et l’imagerie par résonance magnétique sont réservés à des indications plus ciblées."
+  ],
+  "explanation": "La gonarthrose et la coxarthrose sont deux formes fréquentes des membres. La définition inclut plusieurs tissus de cette articulation. Le scanner et l’imagerie par résonance magnétique sont réservés à des indications plus ciblées.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 4, 9, 20, 22, 23, 43",
+  "difficulty": "medium"
+ },
+ "v820_arthrose_040": {
+  "question": "Une personne reste active et peu gênée malgré une gonarthrose visible sur les clichés. Quelles conclusions sont justifiées ?",
+  "choices": [
+   "Une activité régulière adaptée conserve son intérêt.",
+   "La décision thérapeutique doit intégrer les limitations ressenties.",
+   "La persistance du pincement malgré une amélioration clinique indique un échec thérapeutique.",
+   "Les radiographies restent pertinentes pour caractériser les lésions.",
+   "La faible gêne impose une imagerie en coupe pour confirmer la gravité radiologique."
+  ],
+  "rationales": [
+   "L’activité contribue au maintien des capacités, y compris lorsque des lésions sont visibles.",
+   "Les symptômes et les anomalies du cliché ne progressent pas nécessairement ensemble.",
+   "La fonction peut s’améliorer sans réparation des lésions cartilagineuses.",
+   "Elles permettent de rechercher les signes structuraux de l’arthrose.",
+   "La discordance entre clinique et radiographie ne constitue pas à elle seule une indication de scanner."
+  ],
+  "explanation": "L’activité contribue au maintien des capacités, y compris lorsque des lésions sont visibles. Les symptômes et les anomalies du cliché ne progressent pas nécessairement ensemble. Elles permettent de rechercher les signes structuraux de l’arthrose.",
+  "reviewSource": "B1 · É. Portier · Arthrose · diap. 10, 20, 22, 23, 42",
+  "difficulty": "hard"
+ },
+ "v820_chirortho_001": {
+  "question": "Quelles propositions décrivent la coxarthrose et son traitement chirurgical ?",
+  "choices": [
+   "Elle touche la hanche.",
+   "Elle intéresse le compartiment fémoro-tibial.",
+   "Une prothèse totale de hanche peut être envisagée.",
+   "La présence de lésions radiologiques suffit à décider de l’intervention.",
+   "La prothèse remplace les surfaces du genou."
+  ],
+  "rationales": [
+   "Le terme désigne l’arthrose de l’articulation de la hanche.",
+   "Ce compartiment appartient au genou, siège de la gonarthrose.",
+   "En cas d’échec médical avec retentissement quotidien, elle remplace la tête fémorale et l’acétabulum.",
+   "La douleur, la gêne quotidienne et la réponse au traitement médical guident la discussion.",
+   "Le remplacement du genou concerne la gonarthrose."
+  ],
+  "explanation": "Le terme désigne l’arthrose de l’articulation de la hanche. En cas d’échec médical avec retentissement quotidien, elle remplace la tête fémorale et l’acétabulum.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 2, 3, 4",
+  "difficulty": "easy"
+ },
+ "v820_chirortho_002": {
+  "question": "Quelles propositions concernent la gonarthrose ?",
+  "choices": [
+   "Elle peut conduire à une prothèse totale de genou.",
+   "Elle concerne la base du pouce.",
+   "Elle concerne l’épaule.",
+   "Elle atteint le genou.",
+   "Elle correspond à l’atteinte de la hanche."
+  ],
+  "rationales": [
+   "La chirurgie peut être envisagée si la gêne persiste malgré les traitements médicaux.",
+   "Cette localisation correspond à la rhizarthrose.",
+   "L’arthrose de l’épaule est appelée omarthrose.",
+   "Cette localisation peut notamment entraîner des difficultés dans les escaliers.",
+   "Le terme désignant l’arthrose de la hanche est coxarthrose."
+  ],
+  "explanation": "La chirurgie peut être envisagée si la gêne persiste malgré les traitements médicaux. Cette localisation peut notamment entraîner des difficultés dans les escaliers.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 2, 10, 31",
+  "difficulty": "easy"
+ },
+ "v820_chirortho_003": {
+  "question": "Quelles propositions permettent de situer une omarthrose ?",
+  "choices": [
+   "Elle concerne l’articulation trapézo-métacarpienne.",
+   "Elle touche une articulation du membre supérieur.",
+   "Elle correspond à une atteinte du rachis cervical.",
+   "Elle correspond à l’arthrose de l’épaule.",
+   "Elle siège à la base du pouce."
+  ],
+  "rationales": [
+   "Cette articulation est située à la base du pouce.",
+   "La localisation à l’épaule situe cette arthrose au membre supérieur.",
+   "L’arthrose cervicale touche le rachis, même si une douleur peut irradier au membre supérieur.",
+   "Le préfixe de ce terme renvoie à la région de l’épaule.",
+   "L’atteinte de la base du pouce est la rhizarthrose."
+  ],
+  "explanation": "La localisation à l’épaule situe cette arthrose au membre supérieur. Le préfixe de ce terme renvoie à la région de l’épaule.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 2",
+  "difficulty": "easy"
+ },
+ "v820_chirortho_004": {
+  "question": "Quels repères localisent l’articulation atteinte dans une rhizarthrose ?",
+  "choices": [
+   "La tête fémorale et l’acétabulum",
+   "Le trapèze et le premier métacarpien",
+   "Le rachis à l’étage cervical",
+   "La base du pouce",
+   "Le genou au niveau fémoro-tibial"
+  ],
+  "rationales": [
+   "Ces surfaces appartiennent à la hanche.",
+   "Ces deux os forment l’articulation trapézo-métacarpienne.",
+   "Le terme rhizarthrose désigne une articulation de la main.",
+   "C’est à ce niveau que se situe l’articulation trapézo-métacarpienne.",
+   "L’arthrose du genou est une gonarthrose."
+  ],
+  "explanation": "Ces deux os forment l’articulation trapézo-métacarpienne. C’est à ce niveau que se situe l’articulation trapézo-métacarpienne.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 2",
+  "difficulty": "easy"
+ },
+ "v820_chirortho_005": {
+  "question": "Chez un patient atteint de coxarthrose, quels éléments appuient la discussion d’un traitement chirurgical ?",
+  "choices": [
+   "Une anomalie radiologique isolée chez un patient sans douleur",
+   "Des difficultés à enfiler ses chaussettes",
+   "Une réduction persistante du périmètre de marche",
+   "Une gêne initiale qui disparaît sous traitement médical",
+   "Une douleur persistante malgré antalgiques et rééducation"
+  ],
+  "rationales": [
+   "Le parcours présenté concerne une personne qui reste douloureuse.",
+   "L’enraidissement de hanche peut limiter des gestes quotidiens d’habillage.",
+   "La distance de marche limitée illustre le retentissement fonctionnel.",
+   "Cette amélioration indique une réponse au traitement de première intention.",
+   "La persistance des symptômes après traitement médical est un critère de discussion."
+  ],
+  "explanation": "L’enraidissement de hanche peut limiter des gestes quotidiens d’habillage. La distance de marche limitée illustre le retentissement fonctionnel. La persistance des symptômes après traitement médical est un critère de discussion.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 2, 3, 10",
+  "difficulty": "medium"
+ },
+ "v820_chirortho_008": {
+  "question": "Une coxarthrose limite la marche et gêne l’habillage. Quels objectifs peuvent être discutés avant une prothèse totale de hanche ?",
+  "choices": [
+   "Éviter la surveillance radiologique après la pose",
+   "Préserver la tête fémorale lors du remplacement total",
+   "Réduire les douleurs de hanche",
+   "Faciliter les gestes d’habillage limités par la hanche",
+   "Retrouver une marche moins limitée"
+  ],
+  "rationales": [
+   "Des contrôles cliniques et radiographiques restent prévus après la chirurgie.",
+   "La tête fémorale fait partie des surfaces remplacées.",
+   "La diminution des douleurs est le bénéfice mis en avant lors de la consultation.",
+   "Enfiler ses chaussettes est un exemple concret de gêne à prendre en compte.",
+   "Le périmètre de marche fait partie des limitations à discuter avec le chirurgien."
+  ],
+  "explanation": "La diminution des douleurs est le bénéfice mis en avant lors de la consultation. Enfiler ses chaussettes est un exemple concret de gêne à prendre en compte. Le périmètre de marche fait partie des limitations à discuter avec le chirurgien.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 3, 4, 6, 9",
+  "difficulty": "medium"
+ },
+ "v820_chirortho_011": {
+  "question": "Quelles complications d’une prothèse totale de hanche sont expliquées au patient avant la pose ?",
+  "choices": [
+   "Une luxation",
+   "Une infection",
+   "Un hématome",
+   "Une réduction de hauteur du disque lombaire",
+   "Un enraidissement préopératoire gênant l’hygiène des pieds"
+  ],
+  "rationales": [
+   "Le risque de déboîtement motive notamment l’apprentissage des positions à éviter.",
+   "Elle figure parmi les risques présentés à la consultation chirurgicale.",
+   "La surveillance clinique recherche notamment une collection de sang après la pose.",
+   "Cette modification décrit l’arthrose du rachis et non une complication de la pose à la hanche.",
+   "Cette difficulté est un retentissement de la coxarthrose déjà présent avant la pose."
+  ],
+  "explanation": "Le risque de déboîtement motive notamment l’apprentissage des positions à éviter. Elle figure parmi les risques présentés à la consultation chirurgicale. La surveillance clinique recherche notamment une collection de sang après la pose.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 3, 6, 8, 9",
+  "difficulty": "medium"
+ },
+ "v820_chirortho_014": {
+  "question": "Dans le parcours d’hospitalisation pour une prothèse de genou, à quoi correspond J0 ?",
+  "choices": [
+   "Au jour de la consultation d’anesthésie",
+   "Au jour du contrôle radiographique à six semaines",
+   "Au jour où la prothèse est posée",
+   "Au jour du premier lever avec appui dans le parcours décrit",
+   "Au premier jour qui suit la pose"
+  ],
+  "rationales": [
+   "Le choix de l’anesthésie se prépare avant l’intervention.",
+   "Ce rendez-vous appartient au suivi après la sortie.",
+   "La date opératoire sert d’origine au décompte des jours.",
+   "Le lever avec appui est prévu dès le jour de la chirurgie dans ce parcours.",
+   "Le lendemain de l’intervention correspond à J1."
+  ],
+  "explanation": "La date opératoire sert d’origine au décompte des jours. Le lever avec appui est prévu dès le jour de la chirurgie dans ce parcours.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 7, 9, 16",
+  "difficulty": "easy"
+ },
+ "v820_chirortho_018": {
+  "question": "Quels signes sont spécifiquement associés à la surveillance d’une embolie pulmonaire après une arthroplastie ?",
+  "choices": [
+   "Une désaturation",
+   "Une dyspnée",
+   "Une diminution isolée de l’hémoglobine",
+   "Une tachycardie",
+   "Un retard isolé de reprise de la miction"
+  ],
+  "rationales": [
+   "La baisse de la saturation fait partie des signes respiratoires recherchés.",
+   "Une difficulté respiratoire est un signe d’alerte cité dans cette surveillance.",
+   "Le dosage de l’hémoglobine sert ici à rechercher une anémie postopératoire.",
+   "Une accélération de la fréquence cardiaque peut accompagner les signes respiratoires.",
+   "La miction constitue un autre point de surveillance postopératoire."
+  ],
+  "explanation": "La baisse de la saturation fait partie des signes respiratoires recherchés. Une difficulté respiratoire est un signe d’alerte cité dans cette surveillance. Une accélération de la fréquence cardiaque peut accompagner les signes respiratoires.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 9, 16",
+  "difficulty": "medium"
+ },
+ "v820_chirortho_020": {
+  "question": "Après la pose d’une prothèse, quels éléments concernent le suivi biologique d’une éventuelle anémie par numération formule sanguine ?",
+  "choices": [
+   "L’alignement des composants prothétiques",
+   "La présence d’une luxation",
+   "La recherche d’une anémie",
+   "Le taux d’hémoglobine",
+   "Une baisse d’hémoglobine à rapprocher du contexte de saignement"
+  ],
+  "rationales": [
+   "La position des composants se contrôle par l’imagerie.",
+   "Le déplacement des surfaces articulaires ne se mesure pas sur la numération sanguine.",
+   "Elle constitue l’objectif du contrôle biologique indiqué.",
+   "Cette valeur de la numération est suivie pour repérer une anémie.",
+   "La valeur biologique complète la surveillance clinique du saignement sans en localiser la cause."
+  ],
+  "explanation": "Elle constitue l’objectif du contrôle biologique indiqué. Cette valeur de la numération est suivie pour repérer une anémie. La valeur biologique complète la surveillance clinique du saignement sans en localiser la cause.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 9, 16",
+  "difficulty": "medium"
+ },
+ "v820_chirortho_028": {
+  "question": "Une douleur part de la face antérieure de la cuisse et irradie vers le genou. Quelles propositions décrivent la cruralgie évoquée ?",
+  "choices": [
+   "Elle correspond à une compression cervicale.",
+   "C’est une douleur radiculaire.",
+   "Elle est rattachée aux racines L5 ou S1.",
+   "Elle est associée aux racines L3 ou L4.",
+   "Son trajet peut atteindre le genou par la face antérieure de la cuisse."
+  ],
+  "rationales": [
+   "L’atteinte cervicale donne une névralgie cervico-brachiale avec irradiation au membre supérieur.",
+   "Une racine nerveuse comprimée au niveau du rachis peut provoquer cette douleur.",
+   "Ces racines correspondent au trajet sciatique décrit jusqu’au pied.",
+   "Ce sont les niveaux lombaires associés à la cruralgie.",
+   "Cette irradiation antérieure la distingue du trajet latéral ou postérieur de la sciatique."
+  ],
+  "explanation": "Une racine nerveuse comprimée au niveau du rachis peut provoquer cette douleur. Ce sont les niveaux lombaires associés à la cruralgie. Cette irradiation antérieure la distingue du trajet latéral ou postérieur de la sciatique.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 33, 35, 36",
+  "difficulty": "medium"
+ },
+ "v820_chirortho_030": {
+  "question": "Après une laminectomie lombaire, quels signes font évoquer un hématome compressif postopératoire nécessitant un appel urgent au chirurgien ?",
+  "choices": [
+   "Une douleur postopératoire très intense",
+   "Des paresthésies des quatre membres expliquées par le seul niveau lombaire",
+   "Une irradiation ancienne de la cuisse, inchangée depuis avant l’opération",
+   "Un arrêt de l’écoulement dans les drains de Redon",
+   "Un déficit moteur nouveau des membres inférieurs"
+  ],
+  "rationales": [
+   "Une douleur marquée fait partie du tableau d’alerte, notamment si les drains cessent de donner.",
+   "La distribution aux quatre membres est décrite pour une atteinte cervicale.",
+   "Ce trajet stable décrit une douleur radiculaire antérieure au geste, sans aggravation nouvelle dans cette proposition.",
+   "L’arrêt du drainage associé à une douleur importante doit faire évoquer une compression.",
+   "La compression peut évoluer vers un déficit neurologique après les paresthésies."
+  ],
+  "explanation": "Une douleur marquée fait partie du tableau d’alerte, notamment si les drains cessent de donner. L’arrêt du drainage associé à une douleur importante doit faire évoquer une compression. La compression peut évoluer vers un déficit neurologique après les paresthésies.",
+  "reviewSource": "B1 · V. Molina · Traitement chirurgical de l’arthrose · diap. 36, 40",
+  "difficulty": "hard"
+ },
+ "v820_rhuminf_003": {
+  "question": "Quels signes locaux d’inflammation peut-on rechercher sans examen biologique ?",
+  "choices": [
+   "Une rougeur",
+   "Une chaleur locale",
+   "Une douleur",
+   "Une augmentation du nombre de leucocytes",
+   "Une élévation de la protéine C-réactive"
+  ],
+  "rationales": [
+   "La modification de couleur s’observe à l’inspection.",
+   "L’augmentation de température se recherche au niveau de la zone concernée.",
+   "Le patient peut décrire la douleur ressentie à cet endroit.",
+   "L’hyperleucocytose nécessite un comptage sanguin.",
+   "Cette modification se mesure sur un prélèvement sanguin."
+  ],
+  "explanation": "La modification de couleur s’observe à l’inspection. L’augmentation de température se recherche au niveau de la zone concernée. Le patient peut décrire la douleur ressentie à cet endroit.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 3",
+  "difficulty": "easy"
+ },
+ "v820_rhuminf_006": {
+  "question": "Quels mécanismes permettent de comprendre l’inflammation au cours d’une maladie auto-immune ?",
+  "choices": [
+   "Le système immunitaire prend pour cible des constituants du soi.",
+   "Une infection persistante est nécessaire pour entretenir la maladie.",
+   "La réponse immunitaire peut léser les tissus du patient.",
+   "La réponse s’achève avec la réparation d’une lésion aiguë.",
+   "L’inflammation peut persister des mois ou des années."
+  ],
+  "rationales": [
+   "Les cellules saines du patient sont reconnues à tort comme des cibles.",
+   "L’infection est un facteur possible parmi d’autres. L’auto-immunité peut entretenir l’inflammation.",
+   "Les défenses sont dirigées contre ses propres tissus.",
+   "Cette résolution caractérise plutôt une réponse aiguë normale.",
+   "La dérégulation de la réponse immunitaire explique son caractère chronique."
+  ],
+  "explanation": "Les cellules saines du patient sont reconnues à tort comme des cibles. Les défenses sont dirigées contre ses propres tissus. La dérégulation de la réponse immunitaire explique son caractère chronique.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 3, 4, 6, 7",
+  "difficulty": "medium"
+ },
+ "v820_rhuminf_009": {
+  "question": "Quels éléments orientent vers une douleur articulaire de rythme mécanique ?",
+  "choices": [
+   "Une prédominance diurne",
+   "Des réveils nocturnes spontanés",
+   "Une majoration à l’activité",
+   "Un soulagement au repos",
+   "Une amélioration au mouvement après un dérouillage de 45 minutes"
+  ],
+  "rationales": [
+   "Le maximum est généralement atteint en fin de journée.",
+   "Les réveils spontanés orientent plutôt vers une douleur inflammatoire.",
+   "Les contraintes mécaniques accentuent les symptômes.",
+   "La diminution des sollicitations soulage habituellement ce profil.",
+   "Un dérouillage prolongé avec amélioration à l’activité évoque le profil inflammatoire."
+  ],
+  "explanation": "Le maximum est généralement atteint en fin de journée. Les contraintes mécaniques accentuent les symptômes. La diminution des sollicitations soulage habituellement ce profil.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 8, 46",
+  "difficulty": "easy"
+ },
+ "v820_rhuminf_018": {
+  "question": "Quelles propositions permettent de distinguer une atteinte des enthèses d’une atteinte synoviale ?",
+  "choices": [
+   "Une enthèse est une zone d’ancrage sur l’os.",
+   "Une enthésite correspond à une inflammation de cette insertion.",
+   "Une atteinte des enthèses peut se manifester par une douleur du talon.",
+   "L’enthèse désigne la membrane synoviale articulaire.",
+   "L’enthésite est le nom de l’inflammation de la synoviale."
+  ],
+  "rationales": [
+   "C’est à cet endroit que s’insèrent des structures fibreuses.",
+   "La localisation à l’ancrage osseux distingue cette inflammation d’une synovite.",
+   "La talalgie à bascule illustre l’atteinte enthésitique des membres inférieurs.",
+   "La synoviale est une structure distincte de l’insertion d’un tendon ou d’un ligament.",
+   "Une inflammation centrée sur la synoviale est une synovite."
+  ],
+  "explanation": "C’est à cet endroit que s’insèrent des structures fibreuses. La localisation à l’ancrage osseux distingue cette inflammation d’une synovite. La talalgie à bascule illustre l’atteinte enthésitique des membres inférieurs.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 10, 19, 24",
+  "difficulty": "medium"
+ },
+ "v820_rhuminf_020": {
+  "question": "Quelles manifestations extra-articulaires peuvent être associées à une spondyloarthrite ?",
+  "choices": [
+   "Un psoriasis",
+   "Une maladie de Crohn",
+   "Une uvéite",
+   "Une ankylose rachidienne",
+   "Une destruction articulaire périphérique"
+  ],
+  "rationales": [
+   "Cette maladie cutanée fait partie des associations inflammatoires décrites.",
+   "Elle appartient aux maladies inflammatoires intestinales associées, avec la rectocolite hémorragique.",
+   "L’atteinte oculaire est une manifestation hors de l’appareil articulaire.",
+   "La raideur du rachis relève de l’atteinte axiale.",
+   "Elle concerne les articulations des membres et relève de l’atteinte périphérique."
+  ],
+  "explanation": "Cette maladie cutanée fait partie des associations inflammatoires décrites. Elle appartient aux maladies inflammatoires intestinales associées, avec la rectocolite hémorragique. L’atteinte oculaire est une manifestation hors de l’appareil articulaire.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 20, 21, 22, 23",
+  "difficulty": "medium"
+ },
+ "v820_rhuminf_021": {
+  "question": "Quelles caractéristiques décrivent le lupus érythémateux disséminé ?",
+  "choices": [
+   "Il s’agit d’une maladie auto-immune systémique.",
+   "Des anticorps antinucléaires peuvent être présents.",
+   "Il existe une nette prédominance féminine.",
+   "Une atteinte rénale nécessite des symptômes urinaires pour être suspectée.",
+   "Le facteur rhumatoïde est l’anticorps dirigé contre le noyau qui définit le lupus."
+  ],
+  "rationales": [
+   "L’atteinte peut concerner plusieurs organes, notamment le rein.",
+   "Ce sont des autoanticorps dirigés contre des composants du noyau cellulaire.",
+   "Le rapport présenté est de neuf femmes pour un homme.",
+   "L’atteinte glomérulaire peut être grave tout en restant asymptomatique.",
+   "Le support associe le facteur rhumatoïde à la polyarthrite rhumatoïde et les anticorps antinucléaires au lupus."
+  ],
+  "explanation": "L’atteinte peut concerner plusieurs organes, notamment le rein. Ce sont des autoanticorps dirigés contre des composants du noyau cellulaire. Le rapport présenté est de neuf femmes pour un homme.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 10, 27, 28, 30",
+  "difficulty": "medium"
+ },
+ "v820_rhuminf_026": {
+  "question": "Quels traitements sont classés parmi les traitements symptomatiques des poussées de rhumatisme inflammatoire ?",
+  "choices": [
+   "Les antalgiques",
+   "Le méthotrexate",
+   "Les anti-inflammatoires non stéroïdiens",
+   "L’hydroxychloroquine dans le lupus",
+   "Les corticoïdes en cures courtes"
+  ],
+  "rationales": [
+   "Leur objectif immédiat est le soulagement de la douleur.",
+   "Il appartient aux traitements de fond qui réduisent l’activité de la maladie.",
+   "Ils font partie des options anti-inflammatoires de crise.",
+   "Le support la classe parmi les traitements de fond du lupus.",
+   "Le cours distingue cet usage de crise des traitements de fond."
+  ],
+  "explanation": "Leur objectif immédiat est le soulagement de la douleur. Ils font partie des options anti-inflammatoires de crise. Le cours distingue cet usage de crise des traitements de fond.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 33",
+  "difficulty": "easy"
+ },
+ "v820_rhuminf_028": {
+  "question": "Quels objectifs distinguent le traitement de fond du traitement symptomatique d’un rhumatisme inflammatoire ?",
+  "choices": [
+   "Obtenir une analgésie dans les heures suivant chaque prise",
+   "Réduire l’activité de la maladie",
+   "Limiter les destructions articulaires",
+   "Viser une rémission",
+   "Limiter le traitement aux périodes de douleur aiguë"
+  ],
+  "rationales": [
+   "Le soulagement immédiat est l’objectif d’un antalgique de crise.",
+   "Le traitement de fond agit sur l’évolution du processus inflammatoire.",
+   "La préservation structurale des articulations est un objectif à long terme.",
+   "Le contrôle durable de la maladie dépasse le soulagement ponctuel d’une crise.",
+   "Le contrôle de fond se distingue de la prise en charge ponctuelle des poussées."
+  ],
+  "explanation": "Le traitement de fond agit sur l’évolution du processus inflammatoire. La préservation structurale des articulations est un objectif à long terme. Le contrôle durable de la maladie dépasse le soulagement ponctuel d’une crise.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 33, 48",
+  "difficulty": "medium"
+ },
+ "v820_rhuminf_029": {
+  "question": "Quels repères correspondent aux traitements de fond présentés en rhumatologie inflammatoire ?",
+  "choices": [
+   "L’hydroxychloroquine est citée dans le lupus.",
+   "Le méthotrexate peut être utilisé par voie sous-cutanée.",
+   "Le rythme présenté pour le méthotrexate en rhumatologie est hebdomadaire.",
+   "Le passage à la voie orale transforme ce rythme en prise quotidienne.",
+   "Les biothérapies décrites sont administrées par voie orale."
+  ],
+  "rationales": [
+   "Elle figure parmi les traitements de fond de cette maladie auto-immune.",
+   "Le support présente la voie sous-cutanée et la voie orale.",
+   "Le repère à retenir dans ce contexte est une prise par semaine.",
+   "Le rythme hebdomadaire présenté vaut pour les deux voies citées.",
+   "Le cours cite les voies sous-cutanée et intraveineuse pour ces traitements."
+  ],
+  "explanation": "Elle figure parmi les traitements de fond de cette maladie auto-immune. Le support présente la voie sous-cutanée et la voie orale. Le repère à retenir dans ce contexte est une prise par semaine.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 33",
+  "difficulty": "medium"
+ },
+ "v820_rhuminf_030": {
+  "question": "Quels éléments du suivi répondent au risque infectieux associé à certains traitements immunosuppresseurs ?",
+  "choices": [
+   "Vérifier la mise à jour des vaccinations",
+   "Se fonder sur les radiographies articulaires pour évaluer la tolérance infectieuse",
+   "Rechercher des infections lors de la surveillance de la tolérance",
+   "Prendre en compte l’immunosuppression dans la prévention du risque infectieux",
+   "Déduire de la baisse des douleurs que le risque infectieux a disparu"
+  ],
+  "rationales": [
+   "La prévention vaccinale fait partie du suivi de l’immunodépression.",
+   "Les radiographies recherchent les destructions articulaires.",
+   "Les infections figurent parmi les effets à surveiller sous immunosuppression.",
+   "Le traitement peut diminuer les défenses et accroître le risque d’infection.",
+   "La diminution des douleurs reflète le contrôle clinique de la maladie et ne suffit pas à juger la tolérance."
+  ],
+  "explanation": "La prévention vaccinale fait partie du suivi de l’immunodépression. Les infections figurent parmi les effets à surveiller sous immunosuppression. Le traitement peut diminuer les défenses et accroître le risque d’infection.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 33, 35, 37",
+  "difficulty": "medium"
+ },
+ "v820_rhuminf_032": {
+  "question": "Quels objectifs et modalités concernent les biothérapies des rhumatismes inflammatoires ?",
+  "choices": [
+   "Limiter la destruction articulaire",
+   "Permettre au patient de retrouver ses activités habituelles",
+   "Réserver le traitement à la voie intraveineuse",
+   "Accompagner l’apprentissage de l’auto-injection sous-cutanée",
+   "Remplacer le suivi biologique par l’évaluation de la douleur"
+  ],
+  "rationales": [
+   "La thérapie ciblée cherche notamment à préserver les articulations.",
+   "L’amélioration de la vie quotidienne complète l’objectif structural.",
+   "Des présentations sous-cutanées en stylo ou en seringue sont aussi décrites.",
+   "Le maniement du stylo relève de l’éducation thérapeutique infirmière.",
+   "Le bilan du syndrome inflammatoire complète la surveillance clinique."
+  ],
+  "explanation": "La thérapie ciblée cherche notamment à préserver les articulations. L’amélioration de la vie quotidienne complète l’objectif structural. Le maniement du stylo relève de l’éducation thérapeutique infirmière.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 34, 35, 39",
+  "difficulty": "medium"
+ },
+ "v820_rhuminf_033": {
+  "question": "Quelles associations entre un élément de suivi et son objectif sont exactes ?",
+  "choices": [
+   "Douleurs et gonflements pour apprécier le contrôle clinique",
+   "Radiographies pour mesurer la tolérance infectieuse",
+   "Biologie pour suivre le syndrome inflammatoire",
+   "Radiographies pour surveiller les destructions articulaires",
+   "Disparition de la douleur pour confirmer la bonne tolérance médicamenteuse"
+  ],
+  "rationales": [
+   "Leur diminution renseigne sur l’activité clinique de la maladie.",
+   "L’imagerie sert à rechercher une destruction des articulations.",
+   "La diminution des marqueurs complète l’évaluation des symptômes.",
+   "La surveillance structurale reste distincte du suivi de la douleur.",
+   "Il faut encore rechercher les effets indésirables, dont les infections."
+  ],
+  "explanation": "Leur diminution renseigne sur l’activité clinique de la maladie. La diminution des marqueurs complète l’évaluation des symptômes. La surveillance structurale reste distincte du suivi de la douleur.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 35",
+  "difficulty": "medium"
+ },
+ "v820_rhuminf_034": {
+  "question": "Quelles comorbidités ou complications générales sont à surveiller dans les rhumatismes inflammatoires ?",
+  "choices": [
+   "Les infections",
+   "Le risque cardiovasculaire",
+   "Le risque de cancer",
+   "Les érosions articulaires classées comme une comorbidité générale",
+   "La synovite de la main classée comme une maladie associée indépendante"
+  ],
+  "rationales": [
+   "Les traitements immunosuppresseurs augmentent la vulnérabilité infectieuse.",
+   "L’inflammation chronique peut accélérer l’athérosclérose.",
+   "Le cours le rattache à la maladie inflammatoire et à certains traitements immunosuppresseurs.",
+   "Les érosions sont des lésions structurales de la maladie articulaire elle-même.",
+   "L’atteinte synoviale fait partie du tableau articulaire de la polyarthrite rhumatoïde."
+  ],
+  "explanation": "Les traitements immunosuppresseurs augmentent la vulnérabilité infectieuse. L’inflammation chronique peut accélérer l’athérosclérose. Le cours le rattache à la maladie inflammatoire et à certains traitements immunosuppresseurs.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 10, 35, 37",
+  "difficulty": "medium"
+ },
+ "v820_rhuminf_035": {
+  "question": "Quelles activités infirmières participent à la surveillance et au traitement prescrits pour un rhumatisme inflammatoire ?",
+  "choices": [
+   "Assimiler une douleur moindre à une bonne tolérance du traitement",
+   "Surveiller les signes cliniques et les effets indésirables",
+   "Réaliser les prélèvements sanguins prévus",
+   "Administrer les anti-inflammatoires et les biothérapies prescrits",
+   "Remplacer les contrôles biologiques par un entretien sur l’observance"
+  ],
+  "rationales": [
+   "L’efficacité clinique et la recherche d’effets indésirables constituent deux évaluations différentes.",
+   "Cette observation permet de suivre le contrôle de la maladie et la tolérance.",
+   "Ils contribuent au suivi biologique du syndrome inflammatoire.",
+   "L’administration de ces traitements figure dans les activités infirmières décrites.",
+   "L’observance renseigne sur les prises, tandis que les prélèvements évaluent la réponse biologique."
+  ],
+  "explanation": "Cette observation permet de suivre le contrôle de la maladie et la tolérance. Ils contribuent au suivi biologique du syndrome inflammatoire. L’administration de ces traitements figure dans les activités infirmières décrites.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 35, 39",
+  "difficulty": "medium"
+ },
+ "v820_rhuminf_036": {
+  "question": "Quels apprentissages relèvent de l’éducation thérapeutique infirmière dans les rhumatismes inflammatoires ?",
+  "choices": [
+   "Comprendre la maladie et ses répercussions",
+   "Apprendre à utiliser un stylo d’auto-injection",
+   "Comprendre comment gérer sa biothérapie au quotidien",
+   "Utiliser la disparition des douleurs comme consigne d’arrêt du traitement de fond",
+   "Prendre une radiographie stable comme preuve de bonne tolérance infectieuse"
+  ],
+  "rationales": [
+   "Le patient peut ainsi relier ses symptômes aux effets de la maladie sur sa vie.",
+   "Le geste technique sous-cutané fait partie des apprentissages cités.",
+   "Cet accompagnement complète l’apprentissage du geste d’injection.",
+   "Le soulagement ne vaut pas consigne d’arrêt et l’observance reste un point de suivi.",
+   "La stabilité structurale est distincte de la surveillance des infections."
+  ],
+  "explanation": "Le patient peut ainsi relier ses symptômes aux effets de la maladie sur sa vie. Le geste technique sous-cutané fait partie des apprentissages cités. Cet accompagnement complète l’apprentissage du geste d’injection.",
+  "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 34, 35, 39",
+  "difficulty": "easy"
+ },
  "droit_intro_001": {
   "question": "Quelles fonctions le droit remplit-il dans la vie collective ?",
   "choices": [
@@ -29780,12 +30740,6 @@ const editorialReview = {
    "Il s’agit d’une autogreffe prélevée sur le patient. Greffes": "Il s’agit d’une autogreffe prélevée sur le patient."
   }
  },
- "v820_rhuminf_030": {
-  "explanation": "A, C, D et E : vaccinations, surveillance infectieuse et éducation thérapeutique sont importantes ; grippe et pneumocoque sont cités oralement. B est fausse."
- },
- "v820_rhuminf_036": {
-  "explanation": "A, B, C et E : comprendre la maladie, apprendre les auto-injections, gérer les biothérapies et savoir quand demander conseil font partie de l’éducation thérapeutique. D est contraire au cours."
- },
  "c11_s1_q001": {
   "rationales": [
    "La santé ne se comprend pas sans son environnement.",
@@ -37131,7 +38085,7 @@ async function loadCalculsResources(){if(calculsResourcesPromise)return calculsR
  if(!Array.isArray(data?.sheets)||!Array.isArray(data?.infographics))throw Error('Catalogue de calculs invalide');
  return data})().catch(error=>{calculsResourcesPromise=null;throw error});
  return calculsResourcesPromise;}
-async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8536-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8536"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
+async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8537-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8537"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
 // Generated by node tools/build-offline-media.mjs.
 const MEDIA_DIGESTS = {
   "./assets/anatomy/micro/micro_bact_13.webp": "XZdqK5Kt+QzAqlC2hDWcesi9GsKS4lsy+VdI40iVJN8=",
@@ -37534,7 +38488,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"FlspI0npDmV1KRhGULLvPaSsdyioybcm13NjQdRBS18=","./v8536-changelog.js":"8WqeB9/QXNd/WbCT21NmxGV9JLwWSz/ug8eCtneja20=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"b5P3OtOnfKTb+ZCWvYOIZeTXhpoZnPjRtawmIZYfIAE=","./index.html":"b5P3OtOnfKTb+ZCWvYOIZeTXhpoZnPjRtawmIZYfIAE=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"tqqavG7aw09l/mO8GdacXjy++t4U1lVc5BWUYy1NqE8=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"Y8SJuTmSvmbsTPKjHsmEs1y4Nce822q1dfHrSuDwnQQ=","./resource-audit-v821.json":"p6Of1rxYd2+cze998Fw0gKZQB+4nce2VO5zIpf4v8po=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"+Rm8eVjdGmbzDtyM12Zcv7li/Mj6viqvLpBsL1NTOvg=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"LzlTPA/pjhNNA5jCVzptd9/LF8xVJshOZtZ+MhZ4S1Y=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"cdWXkW6fVVTZNyoXHEPw1qHvtZCfdtAWhW2d5L9oH/0=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"XCCJ6JeKZSGbCYhz1e/PZ7v/mdWHuauuU9pt62oPcP4=","./v8537-changelog.js":"VT1xS3r1O4lbhou+lHN+BqGAkGAApkUrsj+4JundZBo=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"cuGvL5dg6Hkjw2zmVqoBcSOFaHjg8QWfnxfxmAYyOaE=","./index.html":"cuGvL5dg6Hkjw2zmVqoBcSOFaHjg8QWfnxfxmAYyOaE=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"2FTggIr5kV3JC2VM1+UjrIZbQ2Q79PJ5nfxeLAFyAWc=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"GjKl9rgq+6s3th1/h/9q7NWfHUZM960FfM0yn/ZiNmI=","./resource-audit-v821.json":"ODEpXK72nCwBKcX0JuIfLStUsPCYpZpz6qd6gnNjRPA=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"/aQBW/XdGTxJBWuSVUyQcOeKYAGJDgHp8Z5jQBDiVCg=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"LzlTPA/pjhNNA5jCVzptd9/LF8xVJshOZtZ+MhZ4S1Y=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"hoDMsmPlC9qWtDd5rZiebdhSzZBviPklciWNuJQX/2w=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;

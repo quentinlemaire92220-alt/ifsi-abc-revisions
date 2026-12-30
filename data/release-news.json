@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8537Change",
+    "date": "2026-12-30",
+    "title": "V8.30.237 — Rhumatologie et chirurgie orthopédique",
+    "copy": "48 questions sur les pathologies articulaires et la chirurgie orthopédique disposent de cinq explications avec les diapositives du cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8536Change",
     "date": "2026-12-30",
     "title": "V8.30.236 — Introduction au droit",
