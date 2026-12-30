@@ -1,6 +1,6 @@
 {
-  "version": "8.30.250",
-  "build": "8550",
+  "version": "8.30.251",
+  "build": "8551",
   "releasedAt": "2026-12-30",
-  "summary": "31 QCM sur l’éthique infirmière proposent une explication par choix et renvoient aux diapositives du cours."
+  "summary": "61 QCM proposent une explication pour chaque choix et renvoient aux pages du cours."
 }
