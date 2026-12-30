@@ -20,10 +20,12 @@ assert.ok(features.includes('function renderTrainingCorrection('),'Renderer cent
 assert.ok(features.includes('answerLetters(q.answers)'),'La correction affichée doit utiliser la même vérité q.answers');
 assert.ok(features.includes("explanation.textContent=q.explanation||''"),'Explication argumentée absente du renderer entraînement');
 
-assert.ok(v75.includes("dataset.frozen==='1'"),'Le niveau de confiance n’est pas protégé après validation');
-assert.ok(v75.includes("function freezeConfidence()"),'Fonction de gel de confiance absente');
-assert.ok(v75.includes("b.disabled=true"),'Les boutons de confiance ne sont pas désactivés');
-assert.ok(v75.includes("freezeConfidence();const r=recordReview"),'La confiance doit être figée lors de la validation entraînement');
+assert.doesNotMatch(v75,/sessionConfidence|v75Confidence|data-conf=/);
+const reviews={};
+const record=new Function('reviewState','saveReviewState',v75.slice(v75.indexOf('const DAY='),v75.indexOf('let sessionStarted'))+
+ v75.slice(v75.indexOf('function recordReview'),v75.indexOf('function dueLabel'))+';return recordReview')(()=>reviews,()=>{});
+assert.deepEqual([true,true,true,true,true,true,false,true].map(ok=>record({id:'test'},ok).intervalDays),[1,3,7,14,30,30,1,1]);
+assert.ok(!('confidence' in reviews.test));
 
 for(const [name,src] of [['v7',v7],['v72',v72]]){
   assert.ok(src.includes('Ta réponse :</b>'),`Corrigé examen ${name}: « Ta réponse » absent`);
@@ -41,4 +43,4 @@ for(const [name,src] of [['index',index],['features',features],['v7',v7],['v72',
   assert.ok(!/correctAnswers|correctAnswer\b/.test(src),`Source de vérité QCM parallèle détectée dans ${name}`);
 }
 
-console.log('✅ Audit correction QCM : réponse figée, confiance figée, Ta réponse / Bonne réponse / explication et q.answers contrôlés');
+console.log('✅ Audit correction QCM : réponse figée, échéances automatiques, Ta réponse / Bonne réponse / explication et q.answers contrôlés');

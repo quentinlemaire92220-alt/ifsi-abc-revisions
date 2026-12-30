@@ -1,6 +1,6 @@
 {
-  "version": "8.30.234",
-  "build": "8534",
+  "version": "8.30.235",
+  "build": "8535",
   "releasedAt": "2026-12-30",
-  "summary": "Correction ciblée par défaut, propositions une par une ou examen blanc avec repères. Les références disponibles apparaissent dans le corrigé."
+  "summary": "Seuls les oublis et les erreurs sont signalés dans la correction ciblée. Les révisions sont programmées selon les résultats, sans niveau de confiance à choisir."
 }

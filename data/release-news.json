@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8535Change",
+    "date": "2026-12-30",
+    "title": "V8.30.235 — Corrigé simplifié",
+    "copy": "Seuls les oublis et les erreurs sont signalés dans la correction ciblée. Les révisions sont programmées selon les résultats, sans niveau de confiance à choisir.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8534Change",
     "date": "2026-12-30",
     "title": "V8.30.234 — Trois modes de QCM",
