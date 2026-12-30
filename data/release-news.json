@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8534Change",
+    "date": "2026-12-30",
+    "title": "V8.30.234 — Trois modes de QCM",
+    "copy": "Correction ciblée par défaut, propositions une par une ou examen blanc avec repères. Les références disponibles apparaissent dans le corrigé.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8533Change",
     "date": "2026-12-29",
     "title": "V8.30.233 — Infections respiratoires virales",

@@ -12,12 +12,12 @@ const ctx=vm.createContext({window:{IFSI_V741:{...api,rebuildResourceIndex(){}},
 const run=src=>vm.runInContext(src,ctx);
 run(read('course-classification.js'));
 const page=read('index.html');
-run(page.slice(page.indexOf('function hydrateQcm'),page.indexOf('async function loadQcmData')));
+run(page.slice(page.indexOf('const qcmOnHold='),page.indexOf('async function loadQcmData')));
 ctx.qcmPackData=new Map([[1,questions.map(q=>{
  const copy={...q};if(q.id==='resp_014')delete copy.courseId;return copy;
 })]]);
 run('hydrateQcm();hydrateQcm()');
-assert.equal(ctx.Q.length,questions.length);
+assert.deepEqual(ctx.Q.map(q=>q.id).join(','),questions.filter(q=>!run('qcmOnHold').has(q.id)).map(q=>q.id).join(','));
 assert.equal(ctx.Q.find(q=>q.id==='resp_014').courseId,'systeme_respiratoire');
 const access=read('v8357-qcm-access.js');
 run(access.slice(0,access.indexOf('function css(){')).replace("(()=>{'use strict';","'use strict';"));

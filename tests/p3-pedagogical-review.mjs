@@ -31,6 +31,7 @@ const displayed=bank.map(q=>{
  assert.deepEqual([...order].sort(),[0,1,2,3,4]);
  assert.deepEqual([...order],[...choiceOrder(q,reversed)]);
  assert.equal(reviewChoices(q,[0],bank),'A. Premier texte');
+ assert.equal(reviewChoices(q,[0],bank,true),'ABCDE'[order.indexOf(0)]+'. Premier texte');
  return {...q,answers:q.answers.map(i=>order.indexOf(i))};
 });
 assert.ok(findQcmBias(bank).length);

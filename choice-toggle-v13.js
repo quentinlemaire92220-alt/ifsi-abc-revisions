@@ -22,7 +22,7 @@ function install(){
     if(!q)return;
     // Pour une question à réponse unique : une seule case maximum reste cochée,
     // mais retoucher la même case la décoche normalement.
-    if(q.answers?.length===1&&inp.checked){
+    if(!box.examMode&&q.answers?.length===1&&inp.checked){
       box.querySelectorAll('input').forEach(other=>{if(other!==inp)other.checked=false});
     }
   });

@@ -117,7 +117,7 @@ function inject(){
    '<label for="v8357Difficulty">Difficulté<select id="v8357Difficulty"><option value="all">Toutes les difficultés</option><option value="easy">Facile</option><option value="medium">Moyen</option><option value="hard">Difficile</option></select></label>'+
    '<label for="v8357Source">Origine<select id="v8357Source"><option value="all">Tous les QCM</option><option value="annales2023">Inspirés des annales 2020–2023</option><option value="annales2025">Annales Paris-Saclay 2025</option><option value="cours">Autres QCM</option></select></label>'+
    '<label for="v8357Count">Nombre de questions<select id="v8357Count"><option value="10">10 questions</option><option value="20">20 questions</option><option value="30">30 questions</option><option value="50">50 questions</option><option value="all">Toutes les questions</option></select></label>'+
-   '<label for="v8357Mode">Mode<select id="v8357Mode"><option value="train">Entraînement (correction immédiate)</option><option value="exam">Examen (correction à la fin)</option></select></label>'+
+   '<label for="v8357Mode">Mode<select id="v8357Mode"><option value="train">Correction ciblée</option><option value="one">Une par une</option><option value="exam">Examen blanc</option></select></label>'+
    '</div><div class="v8357-qcm-footer"><span id="v8357Available" class="small" role="status"></span><button type="button" id="v8357Retry" class="btn secondary" hidden>↻ Compléter la banque QCM</button><button type="button" id="v8357Launch" class="btn primary">▶ Lancer mes QCM</button></div></div>';
   dash.insertAdjacentElement('afterend',card);
   const toggle=$('v8357Toggle'),builder=$('v8357Builder');
