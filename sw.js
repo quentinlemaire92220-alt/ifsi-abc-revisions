@@ -1,7 +1,7 @@
-// V8.30.244 build 8544 — Catalogue étudiant et révisions
-const BUILD='8544';
-const CACHE='ifsi-abc-v8-30-244-local-revisions';
-const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8544-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
+// V8.30.245 build 8545 — Catalogue étudiant et révisions
+const BUILD='8545';
+const CACHE='ifsi-abc-v8-30-245-local-revisions';
+const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8545-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
 let extraPromise=null,calculsResourcesPromise=null;
 const LEGACY_EXTRA_NAMES=[...Array.from({length:7},(_,i)=>'./qextra-'+String(i+1).padStart(2,'0')+'.txt'),'./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-46.txt','./qextra-50.txt','./qextra-51.txt','./qextra-53.txt','./qextra-54.txt','./qextra-55.txt','./qextra-60.txt'];
 const OVERRIDE_EXTRA_NAMES=['./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-52.txt','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./qextra-61.txt','./qextra-62.txt','./qextra-63.txt','./qextra-64.txt'];
@@ -1700,6 +1700,866 @@ const correctedSummaries = {
  "v820_digest1_024": "Le rectum mesure environ 15 à 18 cm et sert de réservoir entre le côlon sigmoïde et le canal anal."
 };
 const editorialReview = {
+ "v820_loco_001": {
+  "question": "Quels repères définissent l’axe vertical de référence du corps en position anatomique ?",
+  "choices": [
+   "Le sommet du crâne",
+   "Le bord latéral de la hanche",
+   "Le rachis",
+   "Le milieu du pied droit",
+   "Le milieu de l’espace entre les pieds"
+  ],
+  "rationales": [
+   "Le repère supérieur se situe au vertex.",
+   "Ce point est décalé par rapport à la ligne médiane.",
+   "L’axe suit la ligne médiane du tronc.",
+   "L’axe passe entre les pieds et non au centre d’un seul appui.",
+   "Le repère inférieur est centré entre les deux appuis."
+  ],
+  "explanation": "Le repère supérieur se situe au vertex. L’axe suit la ligne médiane du tronc. Le repère inférieur est centré entre les deux appuis.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 3, 4",
+  "difficulty": "easy"
+ },
+ "v820_loco_002": {
+  "question": "Quels repères permettent de reconnaître la position anatomique de référence ?",
+  "choices": [
+   "Les pouces sont orientés vers l’axe du corps.",
+   "Les paumes regardent vers l’avant.",
+   "Les paumes sont tournées vers les cuisses.",
+   "Les petits doigts sont du côté des cuisses.",
+   "Les avant-bras sont croisés devant le tronc."
+  ],
+  "rationales": [
+   "Les pouces occupent le bord latéral des mains.",
+   "La face palmaire est visible pour un observateur placé de face.",
+   "Cette orientation ferait perdre le repère palmaire antérieur.",
+   "Le cinquième doigt est du côté de la couture du pantalon.",
+   "Les bras sont disposés de part et d’autre du tronc."
+  ],
+  "explanation": "La face palmaire est visible pour un observateur placé de face. Le cinquième doigt est du côté de la couture du pantalon.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 3, 4",
+  "difficulty": "easy"
+ },
+ "v820_loco_003": {
+  "question": "Quelles comparaisons utilisent correctement les termes anatomiques ?",
+  "choices": [
+   "Le poignet est proximal par rapport au coude.",
+   "Le genou est proximal par rapport au pied.",
+   "La main est distale par rapport au coude.",
+   "Le talon est antérieur aux orteils.",
+   "Le crâne est supérieur au thorax."
+  ],
+  "rationales": [
+   "Le poignet est plus éloigné du tronc que le coude.",
+   "Il se situe plus près de la racine du membre inférieur.",
+   "La main est plus éloignée de la racine du membre supérieur.",
+   "Le talon est situé vers l’arrière du pied.",
+   "Le terme supérieur indique la direction de la tête."
+  ],
+  "explanation": "Il se situe plus près de la racine du membre inférieur. La main est plus éloignée de la racine du membre supérieur. Le terme supérieur indique la direction de la tête.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 3, 4",
+  "difficulty": "medium"
+ },
+ "v820_loco_004": {
+  "question": "Comment appliquer les termes médial et latéral à la jambe ?",
+  "choices": [
+   "Le tibia occupe le côté médial.",
+   "Le côté latéral correspond au côté droit sur les deux jambes.",
+   "Le côté médial est celui qui se dirige vers le pied.",
+   "La fibula occupe le côté latéral.",
+   "Le bord médial est le plus proche de la ligne médiane."
+  ],
+  "rationales": [
+   "Le tibia longe le bord interne de la jambe.",
+   "Le bord externe de la jambe gauche est à gauche du sujet.",
+   "La direction du pied est distale et non médiale.",
+   "La fibula longe le bord externe de la jambe.",
+   "La comparaison porte sur la distance à l’axe du corps."
+  ],
+  "explanation": "Le tibia longe le bord interne de la jambe. La fibula longe le bord externe de la jambe. La comparaison porte sur la distance à l’axe du corps.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 4, 27, 30",
+  "difficulty": "medium"
+ },
+ "v820_loco_005": {
+  "question": "Quelles caractéristiques distinguent les formes osseuses ?",
+  "choices": [
+   "Le fémur est un os long.",
+   "Un os court comporte de l’os spongieux.",
+   "Un os court possède une diaphyse centrale.",
+   "Un os plat comporte aussi de l’os compact.",
+   "La présence de tissu spongieux suffit à identifier un os plat."
+  ],
+  "rationales": [
+   "Il possède une diaphyse entre ses deux extrémités.",
+   "Une mince couche compacte entoure ce tissu spongieux.",
+   "La diaphyse est un repère de la structure des os longs.",
+   "Les couches compactes encadrent du tissu spongieux.",
+   "Les os courts contiennent eux aussi du tissu spongieux."
+  ],
+  "explanation": "Il possède une diaphyse entre ses deux extrémités. Une mince couche compacte entoure ce tissu spongieux. Les couches compactes encadrent du tissu spongieux.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 5, 6, 7, 10",
+  "difficulty": "medium"
+ },
+ "v820_loco_009": {
+  "question": "Quelles relations décrivent le renouvellement du tissu osseux ?",
+  "choices": [
+   "Les ostéoclastes résorbent du tissu osseux.",
+   "Les ostéoblastes affinent le cal par résorption.",
+   "Les ostéoblastes construisent du tissu osseux.",
+   "Le renouvellement se poursuit hors des fractures.",
+   "Le remodelage précède la formation du cal dur."
+  ],
+  "rationales": [
+   "La résorption retire de l’os au cours du remodelage.",
+   "Ce travail de résorption revient aux ostéoclastes.",
+   "Ils contribuent notamment à la formation du cal dur.",
+   "L’os se régénère de manière continue.",
+   "Le remodelage affine le tissu osseux déjà constitué."
+  ],
+  "explanation": "La résorption retire de l’os au cours du remodelage. Ils contribuent notamment à la formation du cal dur. L’os se régénère de manière continue.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 9, 78, 79",
+  "difficulty": "medium"
+ },
+ "v820_loco_010": {
+  "question": "Quelles associations entre segment du membre supérieur et os sont exactes ?",
+  "choices": [
+   "Poignet et métacarpiens comme os du carpe",
+   "Bras et humérus",
+   "Avant-bras et radius",
+   "Avant-bras et ulna",
+   "Bras et scapula"
+  ],
+  "rationales": [
+   "Les métacarpiens prolongent le carpe vers les doigts.",
+   "L’humérus occupe le segment entre épaule et coude.",
+   "Le radius est l’un des deux os de l’avant-bras.",
+   "L’ulna, anciennement cubitus, accompagne le radius.",
+   "La scapula appartient à la ceinture scapulaire."
+  ],
+  "explanation": "L’humérus occupe le segment entre épaule et coude. Le radius est l’un des deux os de l’avant-bras. L’ulna, anciennement cubitus, accompagne le radius.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 12, 13, 19",
+  "difficulty": "easy"
+ },
+ "v820_loco_011": {
+  "question": "Comment la ceinture scapulaire relie-t-elle le membre supérieur au thorax ?",
+  "choices": [
+   "Elle comprend la clavicule.",
+   "La glène reçoit l’extrémité médiale de la clavicule.",
+   "Elle comprend la scapula.",
+   "L’humérus relie directement la scapula au sternum.",
+   "L’acromion reçoit la clavicule."
+  ],
+  "rationales": [
+   "La clavicule assure la liaison osseuse avec le sternum.",
+   "La glène s’articule avec la tête de l’humérus.",
+   "L’omoplate est l’autre élément de cette ceinture.",
+   "C’est la clavicule qui établit cette liaison.",
+   "Cette liaison constitue l’articulation acromio-claviculaire."
+  ],
+  "explanation": "La clavicule assure la liaison osseuse avec le sternum. L’omoplate est l’autre élément de cette ceinture. Cette liaison constitue l’articulation acromio-claviculaire.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 13, 14, 16, 38",
+  "difficulty": "easy"
+ },
+ "v820_loco_012": {
+  "question": "Quels repères osseux appartiennent à la scapula ?",
+  "choices": [
+   "La trochlée humérale",
+   "La glène",
+   "L’olécrâne",
+   "L’acromion",
+   "Le corps de l’omoplate"
+  ],
+  "rationales": [
+   "Elle se trouve à l’extrémité distale de l’humérus.",
+   "Elle reçoit la tête humérale à l’épaule.",
+   "Ce relief appartient à l’ulna au niveau du coude.",
+   "Cette partie de la scapula s’articule avec la clavicule.",
+   "Omoplate et scapula désignent le même os."
+  ],
+  "explanation": "Elle reçoit la tête humérale à l’épaule. Cette partie de la scapula s’articule avec la clavicule. Omoplate et scapula désignent le même os.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 15, 16, 17, 18, 38",
+  "difficulty": "easy"
+ },
+ "v820_loco_013": {
+  "question": "Avec quels os la clavicule s’articule-t-elle directement ?",
+  "choices": [
+   "Le sternum",
+   "L’humérus",
+   "Le radius",
+   "La scapula",
+   "L’ulna"
+  ],
+  "rationales": [
+   "L’extrémité médiale forme l’articulation sterno-claviculaire.",
+   "La tête humérale s’articule avec la glène scapulaire.",
+   "Le radius est dans l’avant-bras et rejoint l’humérus au coude.",
+   "L’extrémité latérale rejoint l’acromion de la scapula.",
+   "Son articulation avec l’humérus siège au coude."
+  ],
+  "explanation": "L’extrémité médiale forme l’articulation sterno-claviculaire. L’extrémité latérale rejoint l’acromion de la scapula.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 15, 16, 38, 39",
+  "difficulty": "medium"
+ },
+ "v820_loco_014": {
+  "question": "Quelles associations situent correctement les repères de l’humérus ?",
+  "choices": [
+   "Olécrâne et épiphyse humérale distale",
+   "Tête et épiphyse proximale",
+   "Trochlée et épiphyse distale",
+   "Diaphyse et partie intermédiaire",
+   "Tête et articulation du coude"
+  ],
+  "rationales": [
+   "L’olécrâne appartient à l’ulna voisin au coude.",
+   "La tête est orientée vers la glène de l’épaule.",
+   "La trochlée appartient à l’extrémité du coude.",
+   "Le corps de l’os s’étend entre les deux épiphyses.",
+   "L’humérus présente sa tête du côté de l’épaule."
+  ],
+  "explanation": "La tête est orientée vers la glène de l’épaule. La trochlée appartient à l’extrémité du coude. Le corps de l’os s’étend entre les deux épiphyses.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 17, 18, 38, 39",
+  "difficulty": "medium"
+ },
+ "v820_loco_015": {
+  "question": "Quels rapports décrivent les os de l’avant-bras ?",
+  "choices": [
+   "La tête radiale est du côté du coude.",
+   "L’olécrâne appartient à l’ulna.",
+   "Les deux os possèdent un processus styloïde distal.",
+   "La tête radiale regarde le carpe.",
+   "L’olécrâne est le relief distal du radius."
+  ],
+  "rationales": [
+   "Elle appartient à l’extrémité proximale du radius.",
+   "Ce relief ulnaire se situe à la partie proximale de l’avant-bras.",
+   "Les styloïdes radiale et ulnaire se repèrent du côté du poignet.",
+   "Le carpe fait face à l’extrémité distale du radius.",
+   "L’olécrâne se situe sur l’autre os, au coude."
+  ],
+  "explanation": "Elle appartient à l’extrémité proximale du radius. Ce relief ulnaire se situe à la partie proximale de l’avant-bras. Les styloïdes radiale et ulnaire se repèrent du côté du poignet.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 12, 18, 39, 40",
+  "difficulty": "medium"
+ },
+ "v820_loco_016": {
+  "question": "Quel ensemble forme le carpe ?",
+  "choices": [
+   "Huit os entre l’avant-bras et le métacarpe",
+   "Cinq os entre le poignet et les phalanges",
+   "Huit os entre les métacarpiens et les doigts",
+   "Cinq os à la base de l’avant-bras formant le poignet",
+   "Deux os longs reliant le coude au poignet"
+  ],
+  "rationales": [
+   "Les huit os du poignet précèdent les cinq métacarpiens.",
+   "Ce sont les cinq métacarpiens qui occupent cet intervalle.",
+   "Le carpe est proximal par rapport aux métacarpiens.",
+   "Le nombre de cinq correspond au métacarpe et non au carpe.",
+   "Le radius et l’ulna appartiennent à l’avant-bras."
+  ],
+  "explanation": "Les huit os du poignet précèdent les cinq métacarpiens.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 12, 19, 40",
+  "difficulty": "easy"
+ },
+ "v820_loco_017": {
+  "question": "Quelles affirmations décrivent l’organisation osseuse de la main ?",
+  "choices": [
+   "Le métacarpe compte cinq os.",
+   "Le carpe est proximal par rapport au métacarpe.",
+   "La première phalange précède le métacarpien en partant du poignet.",
+   "Les phalanges prolongent les métacarpiens.",
+   "Le pouce comporte trois phalanges."
+  ],
+  "rationales": [
+   "Chaque rayon de la main possède son métacarpien.",
+   "Il s’interpose entre l’avant-bras et les métacarpiens.",
+   "Le métacarpien précède la phalange proximale.",
+   "L’articulation métacarpo-phalangienne unit ces deux segments.",
+   "Ses deux phalanges délimitent une seule articulation interphalangienne."
+  ],
+  "explanation": "Chaque rayon de la main possède son métacarpien. Il s’interpose entre l’avant-bras et les métacarpiens. L’articulation métacarpo-phalangienne unit ces deux segments.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 12, 19, 40, 41",
+  "difficulty": "easy"
+ },
+ "v820_loco_018": {
+  "question": "Quels repères permettent de numéroter les doigts et les phalanges de la main ?",
+  "choices": [
+   "La phalange P3 est la plus proche du poignet.",
+   "Le pouce correspond au premier rayon.",
+   "L’auriculaire correspond au cinquième rayon.",
+   "L’index possède une seule articulation interphalangienne.",
+   "La phalange P1 est proche du métacarpien."
+  ],
+  "rationales": [
+   "Dans un doigt à trois phalanges, P3 est distale.",
+   "La numérotation commence au bord du pouce.",
+   "Le petit doigt marque l’extrémité opposée au pouce.",
+   "Ses trois phalanges délimitent deux articulations interphalangiennes.",
+   "P1 désigne la phalange proximale du doigt."
+  ],
+  "explanation": "La numérotation commence au bord du pouce. Le petit doigt marque l’extrémité opposée au pouce. P1 désigne la phalange proximale du doigt.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 19, 41",
+  "difficulty": "medium"
+ },
+ "v820_loco_019": {
+  "question": "Quelles articulations retrouve-t-on entre le métacarpien de l’index et le bout du doigt ?",
+  "choices": [
+   "La métacarpo-phalangienne",
+   "La carpo-métacarpienne",
+   "L’interphalangienne proximale",
+   "L’interphalangienne distale",
+   "La radio-carpienne"
+  ],
+  "rationales": [
+   "Elle unit le métacarpien à la première phalange.",
+   "Elle siège en amont du segment étudié, à la base du métacarpien.",
+   "Elle relie les première et deuxième phalanges.",
+   "Elle se trouve entre les deuxième et troisième phalanges.",
+   "Elle est située au poignet, avant le métacarpe."
+  ],
+  "explanation": "Elle unit le métacarpien à la première phalange. Elle relie les première et deuxième phalanges. Elle se trouve entre les deuxième et troisième phalanges.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 19, 40, 41",
+  "difficulty": "medium"
+ },
+ "v820_loco_020": {
+  "question": "Quelles correspondances entre os et région du membre inférieur sont exactes ?",
+  "choices": [
+   "Talus et cuisse",
+   "Fémur et cuisse",
+   "Tibia et jambe",
+   "Fibula et jambe",
+   "Patella et tarse"
+  ],
+  "rationales": [
+   "Le talus fait partie des os du tarse dans le pied.",
+   "Le fémur est l’os long situé entre hanche et genou.",
+   "Le tibia constitue le versant médial de la jambe.",
+   "La fibula, anciennement péroné, est latérale dans la jambe.",
+   "La patella est la rotule située au genou."
+  ],
+  "explanation": "Le fémur est l’os long situé entre hanche et genou. Le tibia constitue le versant médial de la jambe. La fibula, anciennement péroné, est latérale dans la jambe.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 20, 27, 30, 44",
+  "difficulty": "easy"
+ },
+ "v820_loco_021": {
+  "question": "Quelles surfaces se rencontrent dans l’articulation de la hanche ?",
+  "choices": [
+   "La tête fémorale",
+   "L’acétabulum",
+   "La surface articulaire du tibia proximal",
+   "La surface patellaire du fémur",
+   "La surface articulaire de la patella"
+  ],
+  "rationales": [
+   "Cette surface appartient au fémur proximal.",
+   "Cette cavité du bassin est aussi appelée cotyle.",
+   "Elle reçoit le fémur distal au niveau du genou.",
+   "Elle regarde la rotule à l’extrémité distale du fémur.",
+   "La patella participe à l’articulation fémoro-patellaire du genou."
+  ],
+  "explanation": "Cette surface appartient au fémur proximal. Cette cavité du bassin est aussi appelée cotyle.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 20, 42, 43",
+  "difficulty": "easy"
+ },
+ "v820_loco_022": {
+  "question": "Comment distinguer les deux extrémités du fémur ?",
+  "choices": [
+   "La tête appartient à l’extrémité proximale.",
+   "L’acétabulum est un relief du fémur proximal.",
+   "La région trochantérienne se situe près de la hanche.",
+   "L’extrémité distale participe au genou.",
+   "La surface en regard de la patella est proximale."
+  ],
+  "rationales": [
+   "Elle s’articule avec l’acétabulum du bassin.",
+   "Cette cavité appartient au bassin et reçoit la tête fémorale.",
+   "Une fracture pertrochantérienne intéresse le fémur proximal.",
+   "Elle s’articule avec le tibia et la patella.",
+   "La rotule est en rapport avec l’extrémité distale."
+  ],
+  "explanation": "Elle s’articule avec l’acétabulum du bassin. Une fracture pertrochantérienne intéresse le fémur proximal. Elle s’articule avec le tibia et la patella.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 24, 25, 42, 43",
+  "difficulty": "medium"
+ },
+ "v820_loco_023": {
+  "question": "Quel repère se trouve sur le tibia proximal ?",
+  "choices": [
+   "La malléole médiale",
+   "La malléole latérale",
+   "Le plateau articulaire en regard du fémur",
+   "La tête fémorale",
+   "La patella"
+  ],
+  "rationales": [
+   "Elle appartient au tibia mais se situe à la cheville.",
+   "Elle termine la fibula du côté de la cheville.",
+   "Le tibia reçoit les condyles fémoraux à son extrémité supérieure.",
+   "Elle est au sommet du fémur du côté de la hanche.",
+   "Cette pièce osseuse distincte est placée en avant du fémur."
+  ],
+  "explanation": "Le tibia reçoit les condyles fémoraux à son extrémité supérieure.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 26, 28, 30, 31, 42, 43, 44, 46",
+  "difficulty": "medium"
+ },
+ "v820_loco_024": {
+  "question": "Quels repères identifient le tibia en position anatomique ?",
+  "choices": [
+   "Il est médial par rapport à la fibula.",
+   "Il participe à l’articulation du genou.",
+   "Il forme la malléole externe.",
+   "Il s’articule avec le talus.",
+   "Son extrémité proximale répond à la tête fémorale."
+  ],
+  "rationales": [
+   "Il occupe le côté interne de la jambe.",
+   "Son extrémité proximale répond au fémur distal.",
+   "La malléole tibiale est interne et non externe.",
+   "La surface tibiale distale contribue à la cheville.",
+   "La tête fémorale appartient à la hanche, loin du plateau tibial."
+  ],
+  "explanation": "Il occupe le côté interne de la jambe. Son extrémité proximale répond au fémur distal. La surface tibiale distale contribue à la cheville.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 27, 28, 30, 42, 43, 49",
+  "difficulty": "medium"
+ },
+ "v820_loco_025": {
+  "question": "Quelles caractéristiques permettent de reconnaître la fibula ?",
+  "choices": [
+   "Elle est aussi appelée péroné.",
+   "Elle est latérale par rapport au tibia.",
+   "Elle se prolonge par la malléole externe.",
+   "Elle s’articule directement avec le fémur au genou.",
+   "Elle constitue la malléole médiale."
+  ],
+  "rationales": [
+   "Les deux termes désignent le même os de la jambe.",
+   "Elle se trouve au bord externe de la jambe.",
+   "Le relief latéral de la cheville correspond à la fibula distale.",
+   "La surface qui reçoit le fémur appartient au tibia.",
+   "Le relief interne de la cheville est tibial."
+  ],
+  "explanation": "Les deux termes désignent le même os de la jambe. Elle se trouve au bord externe de la jambe. Le relief latéral de la cheville correspond à la fibula distale.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 20, 27, 28, 30, 31, 43",
+  "difficulty": "easy"
+ },
+ "v820_loco_026": {
+  "question": "Comment situer les malléoles de la cheville ?",
+  "choices": [
+   "La malléole médiale est du côté de la fibula.",
+   "La malléole latérale est une saillie du talus.",
+   "La malléole interne est tibiale.",
+   "La malléole externe est fibulaire.",
+   "Les deux malléoles sont distales."
+  ],
+  "rationales": [
+   "La fibula occupe le versant latéral de la jambe.",
+   "Le talus appartient au pied tandis que la malléole externe termine la fibula.",
+   "Elle prolonge le bord médial du tibia.",
+   "Le relief latéral est formé par la fibula.",
+   "Elles sont situées aux extrémités des os de la jambe proches du pied."
+  ],
+  "explanation": "Elle prolonge le bord médial du tibia. Le relief latéral est formé par la fibula. Elles sont situées aux extrémités des os de la jambe proches du pied.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 27, 28, 29, 30, 31",
+  "difficulty": "medium"
+ },
+ "v820_loco_027": {
+  "question": "Quelles régions osseuses composent le pied ?",
+  "choices": [
+   "Le métacarpe",
+   "Le tarse",
+   "Le métatarse",
+   "Les phalanges des orteils",
+   "Le segment tibio-fibulaire"
+  ],
+  "rationales": [
+   "Les métacarpiens sont les homologues de la main.",
+   "Il regroupe sept os dont le talus et le calcanéus.",
+   "Cette région comprend cinq métatarsiens.",
+   "Elles forment la partie distale des rayons du pied.",
+   "Le tibia et la fibula sont les os de la jambe."
+  ],
+  "explanation": "Il regroupe sept os dont le talus et le calcanéus. Cette région comprend cinq métatarsiens. Elles forment la partie distale des rayons du pied.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 12, 20, 32, 33, 34",
+  "difficulty": "easy"
+ },
+ "v820_loco_028": {
+  "question": "Quels os forment ensemble le tarse postérieur ?",
+  "choices": [
+   "Talus et cuboïde",
+   "Talus et calcanéus",
+   "Calcanéus et premier métatarsien",
+   "Cuboïde et cunéiforme médial",
+   "Talus et cinquième métatarsien"
+  ],
+  "rationales": [
+   "Le cuboïde appartient au tarse antérieur.",
+   "Le talus et l’os du talon constituent les deux pièces postérieures.",
+   "Le premier métatarsien est situé au-delà du tarse.",
+   "Ces deux os appartiennent au groupe antérieur du tarse.",
+   "Le cinquième métatarsien relève du métatarse latéral."
+  ],
+  "explanation": "Le talus et l’os du talon constituent les deux pièces postérieures.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 20, 33",
+  "difficulty": "medium"
+ },
+ "v820_loco_029": {
+  "question": "Quelles affirmations décrivent le métatarse et les orteils ?",
+  "choices": [
+   "Le pied comprend cinq métatarsiens.",
+   "L’hallux comporte deux phalanges.",
+   "Le deuxième orteil possède deux phalanges.",
+   "Les orteils comptent quatorze phalanges au total.",
+   "Le métatarse se situe entre le talus et le calcanéus."
+  ],
+  "rationales": [
+   "Chaque métatarsien appartient à un rayon du pied.",
+   "Le premier orteil se distingue des quatre suivants.",
+   "Il en possède trois comme les troisième, quatrième et cinquième orteils.",
+   "Les deux phalanges de l’hallux s’ajoutent aux douze des autres orteils.",
+   "Le métatarse est situé en avant du tarse et précède les orteils."
+  ],
+  "explanation": "Chaque métatarsien appartient à un rayon du pied. Le premier orteil se distingue des quatre suivants. Les deux phalanges de l’hallux s’ajoutent aux douze des autres orteils.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 20, 33, 34",
+  "difficulty": "medium"
+ },
+ "v820_loco_030": {
+  "question": "Quels rôles correspondent aux structures d’une articulation synoviale ?",
+  "choices": [
+   "Cartilage et amortissement",
+   "Cartilage et production du liquide synovial",
+   "Membrane synoviale et sécrétion de liquide articulaire",
+   "Ligaments et stabilisation",
+   "Capsule et revêtement des extrémités en contact"
+  ],
+  "rationales": [
+   "Le cartilage recouvre les surfaces osseuses en regard.",
+   "Cette sécrétion est assurée par la membrane synoviale.",
+   "Cette membrane tapisse l’intérieur de la capsule et produit le liquide.",
+   "Ils contribuent avec la capsule au maintien des pièces osseuses.",
+   "Le cartilage couvre les surfaces de contact et la capsule entoure l’articulation."
+  ],
+  "explanation": "Le cartilage recouvre les surfaces osseuses en regard. Cette membrane tapisse l’intérieur de la capsule et produit le liquide. Ils contribuent avec la capsule au maintien des pièces osseuses.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 36",
+  "difficulty": "medium"
+ },
+ "v820_loco_032": {
+  "question": "Quels éléments osseux se rencontrent au coude ?",
+  "choices": [
+   "L’humérus distal",
+   "Le radius proximal",
+   "L’ulna proximal",
+   "La tête de l’humérus",
+   "La styloïde radiale"
+  ],
+  "rationales": [
+   "La partie inférieure de l’humérus répond aux os de l’avant-bras.",
+   "La tête radiale est située au niveau du coude.",
+   "L’extrémité portant l’olécrâne participe au coude.",
+   "La tête humérale s’articule avec la scapula à l’épaule.",
+   "Elle appartient à l’extrémité du radius proche du poignet."
+  ],
+  "explanation": "La partie inférieure de l’humérus répond aux os de l’avant-bras. La tête radiale est située au niveau du coude. L’extrémité portant l’olécrâne participe au coude.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 17, 18, 38, 39, 40",
+  "difficulty": "easy"
+ },
+ "v820_loco_033": {
+  "question": "Quels rapports décrivent le poignet et les articulations voisines ?",
+  "choices": [
+   "La tête du radius reçoit le carpe.",
+   "Le radius distal s’articule avec le carpe.",
+   "Les premières phalanges s’articulent directement avec le carpe.",
+   "Les os du carpe s’articulent entre eux.",
+   "Le carpe s’articule avec le métacarpe."
+  ],
+  "rationales": [
+   "La tête radiale se situe à l’extrémité du coude.",
+   "La surface radiale du poignet se trouve à l’opposé de la tête radiale.",
+   "Les métacarpiens s’interposent entre le carpe et les phalanges.",
+   "Les huit os sont réunis par plusieurs articulations intercarpiennes.",
+   "Les articulations carpo-métacarpiennes relient ces deux régions."
+  ],
+  "explanation": "La surface radiale du poignet se trouve à l’opposé de la tête radiale. Les huit os sont réunis par plusieurs articulations intercarpiennes. Les articulations carpo-métacarpiennes relient ces deux régions.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 12, 18, 39, 40, 41",
+  "difficulty": "medium"
+ },
+ "v820_loco_034": {
+  "question": "Quelles relations décrivent le genou ?",
+  "choices": [
+   "Le fémur distal s’articule avec le tibia proximal.",
+   "La patella s’articule avec le fémur.",
+   "La fibula s’articule avec le fémur distal.",
+   "La rotule est en avant du fémur.",
+   "La tête du fémur entre dans la composition du genou."
+  ],
+  "rationales": [
+   "Ces deux extrémités constituent l’articulation fémoro-tibiale.",
+   "Ce contact forme l’articulation fémoro-patellaire.",
+   "Le contact osseux avec la jambe se fait par le tibia.",
+   "La patella occupe la partie antérieure du genou.",
+   "Elle s’articule avec le bassin au niveau de la hanche."
+  ],
+  "explanation": "Ces deux extrémités constituent l’articulation fémoro-tibiale. Ce contact forme l’articulation fémoro-patellaire. La patella occupe la partie antérieure du genou.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 30, 42, 43, 44",
+  "difficulty": "easy"
+ },
+ "v820_loco_035": {
+  "question": "Comment situer les ménisques du genou sur une coupe frontale ?",
+  "choices": [
+   "Ils se trouvent entre le fémur et le tibia.",
+   "Le ménisque latéral repose sur la fibula.",
+   "Le ménisque médial occupe le compartiment interne.",
+   "Le ménisque latéral est du côté de la fibula.",
+   "Le ménisque médial sépare la patella du fémur."
+  ],
+  "rationales": [
+   "Ils sont interposés au niveau de l’interligne fémoro-tibial.",
+   "Il repose sur le tibia malgré sa situation externe.",
+   "Le terme médial indique le côté proche de l’axe du corps.",
+   "La fibula indique le bord externe de la jambe.",
+   "Les ménisques se situent dans le compartiment fémoro-tibial."
+  ],
+  "explanation": "Ils sont interposés au niveau de l’interligne fémoro-tibial. Le terme médial indique le côté proche de l’axe du corps. La fibula indique le bord externe de la jambe.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 27, 30, 43, 46",
+  "difficulty": "medium"
+ },
+ "v820_loco_036": {
+  "question": "Quelles affirmations distinguent les ligaments croisés des autres structures du genou ?",
+  "choices": [
+   "LCA signifie ligament croisé antérieur.",
+   "Les croisés correspondent aux ménisques interne et externe.",
+   "LCP signifie ligament croisé postérieur.",
+   "Le tendon du quadriceps constitue le croisé antérieur.",
+   "Les croisés se situent dans la région centrale du genou."
+  ],
+  "rationales": [
+   "Le dernier terme identifie le croisé antérieur.",
+   "Les ménisques bordent les compartiments et sont distincts des ligaments.",
+   "La lettre P indique ici la position postérieure.",
+   "Ce tendon fait partie de l’appareil extenseur en avant du genou.",
+   "Ils sont visibles entre les surfaces fémoro-tibiales au centre de l’articulation."
+  ],
+  "explanation": "Le dernier terme identifie le croisé antérieur. La lettre P indique ici la position postérieure. Ils sont visibles entre les surfaces fémoro-tibiales au centre de l’articulation.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 43, 46, 47, 48",
+  "difficulty": "medium"
+ },
+ "v820_loco_037": {
+  "question": "Quels éléments appartiennent à l’appareil extenseur du genou ?",
+  "choices": [
+   "Le tendon du quadriceps",
+   "La patella",
+   "Le tendon patellaire",
+   "Le ligament croisé postérieur",
+   "Le tendon d’Achille"
+  ],
+  "rationales": [
+   "Il transmet la traction du quadriceps à la patella.",
+   "Elle s’interpose dans la chaîne d’extension du genou.",
+   "Il relie la patella à la partie proximale du tibia.",
+   "Ce ligament central ne prolonge pas le quadriceps vers la jambe.",
+   "Il prolonge le triceps sural dans la partie postérieure de la jambe."
+  ],
+  "explanation": "Il transmet la traction du quadriceps à la patella. Elle s’interpose dans la chaîne d’extension du genou. Il relie la patella à la partie proximale du tibia.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 44, 47, 48, 55, 57",
+  "difficulty": "easy"
+ },
+ "v820_loco_038": {
+  "question": "Quels repères décrivent le versant tibio-talien de l’articulation talo-crurale ?",
+  "choices": [
+   "Le calcanéus est en contact direct avec le tibia.",
+   "Le tibia y présente son extrémité distale.",
+   "Le talus est aussi appelé astragale.",
+   "La malléole tibiale est médiale.",
+   "Le talus appartient au métatarse."
+  ],
+  "rationales": [
+   "Le talus s’interpose entre le tibia et le calcanéus.",
+   "La partie inférieure du tibia se situe du côté du pied.",
+   "Ces noms désignent la même pièce du tarse postérieur.",
+   "Elle borde la cheville sur son versant interne.",
+   "Il fait partie du tarse postérieur avec le calcanéus."
+  ],
+  "explanation": "La partie inférieure du tibia se situe du côté du pied. Ces noms désignent la même pièce du tarse postérieur. Elle borde la cheville sur son versant interne.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 28, 29, 33, 49, 50",
+  "difficulty": "medium"
+ },
+ "v820_loco_039": {
+  "question": "Quels repères caractérisent le quadriceps ?",
+  "choices": [
+   "Il occupe la loge antérieure de la cuisse.",
+   "Il se termine par le tendon d’Achille.",
+   "Il siège dans la loge postérieure superficielle de jambe.",
+   "Il permet l’extension du genou.",
+   "Le droit fémoral en fait partie."
+  ],
+  "rationales": [
+   "Sa masse musculaire se trouve en avant du fémur.",
+   "Ce tendon appartient au triceps sural dans la jambe.",
+   "Cette loge contient le triceps sural et non le quadriceps.",
+   "Sa contraction exerce une traction sur l’appareil extenseur.",
+   "Il s’associe aux vastes médial, latéral et intermédiaire."
+  ],
+  "explanation": "Sa masse musculaire se trouve en avant du fémur. Sa contraction exerce une traction sur l’appareil extenseur. Il s’associe aux vastes médial, latéral et intermédiaire.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 48, 55, 57",
+  "difficulty": "easy"
+ },
+ "v820_loco_040": {
+  "question": "Quelles affirmations décrivent les loges musculaires de la jambe ?",
+  "choices": [
+   "La jambe est divisée en quatre loges.",
+   "Le triceps sural occupe la loge postérieure superficielle.",
+   "Le tibial postérieur est situé dans le plan profond postérieur.",
+   "Le quadriceps occupe la loge antérieure de jambe.",
+   "Le long fléchisseur de l’hallux appartient au plan superficiel postérieur."
+  ],
+  "rationales": [
+   "Le décompte concerne le segment entre genou et cheville.",
+   "Cette loge contient le groupe musculaire prolongé par le tendon d’Achille.",
+   "Il accompagne notamment les longs fléchisseurs des orteils.",
+   "La loge antérieure du quadriceps se situe dans la cuisse.",
+   "Il fait partie des muscles du plan postérieur profond."
+  ],
+  "explanation": "Le décompte concerne le segment entre genou et cheville. Cette loge contient le groupe musculaire prolongé par le tendon d’Achille. Il accompagne notamment les longs fléchisseurs des orteils.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 55, 56, 57",
+  "difficulty": "medium"
+ },
+ "v820_loco_041": {
+  "question": "Comment situer le triceps sural et son tendon ?",
+  "choices": [
+   "Le triceps sural est un muscle de la jambe.",
+   "Il occupe le plan superficiel postérieur.",
+   "Son tendon rejoint la rotule au-dessus du genou.",
+   "Il se termine par le tendon d’Achille.",
+   "Il constitue un chef du quadriceps."
+  ],
+  "rationales": [
+   "Il appartient au segment situé sous le genou.",
+   "Le plan profond comprend notamment le tibial postérieur.",
+   "Le tendon arrivant au-dessus de la patella est celui du quadriceps.",
+   "Ce tendon prolonge le groupe musculaire du mollet.",
+   "Le quadriceps se situe en avant de la cuisse et le triceps sural dans la jambe."
+  ],
+  "explanation": "Il appartient au segment situé sous le genou. Le plan profond comprend notamment le tibial postérieur. Ce tendon prolonge le groupe musculaire du mollet.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 48, 55, 56, 57",
+  "difficulty": "easy"
+ },
+ "v820_loco_042": {
+  "question": "Quels muscles appartiennent à la coiffe des rotateurs de l’épaule ?",
+  "choices": [
+   "Le biceps brachial",
+   "Le supra-épineux",
+   "L’infra-épineux",
+   "Le sous-scapulaire",
+   "Le triceps brachial"
+  ],
+  "rationales": [
+   "Son trajet près de l’épaule ne le classe pas parmi les muscles de la coiffe.",
+   "Il participe à la partie supérieure de la coiffe.",
+   "Ce muscle de la scapula fait partie de la coiffe postérieure.",
+   "Il occupe la partie antérieure de la coiffe.",
+   "Ce muscle du bras est distinct du groupe des rotateurs de la coiffe."
+  ],
+  "explanation": "Il participe à la partie supérieure de la coiffe. Ce muscle de la scapula fait partie de la coiffe postérieure. Il occupe la partie antérieure de la coiffe.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 58, 59",
+  "difficulty": "easy"
+ },
+ "v820_loco_044": {
+  "question": "Quelles courbures physiologiques correspondent aux étages du rachis ?",
+  "choices": [
+   "Lordose cervicale",
+   "Cyphose thoracique",
+   "Lordose lombaire",
+   "Cyphose cervicale",
+   "Lordose thoracique"
+  ],
+  "rationales": [
+   "La courbure cervicale est une lordose comme la courbure lombaire.",
+   "La région thoracique présente une courbure opposée aux deux lordoses voisines.",
+   "Cette courbure siège entre la région thoracique et le sacrum.",
+   "La courbure cervicale physiologique est une lordose.",
+   "La courbure thoracique physiologique est une cyphose."
+  ],
+  "explanation": "La courbure cervicale est une lordose comme la courbure lombaire. La région thoracique présente une courbure opposée aux deux lordoses voisines. Cette courbure siège entre la région thoracique et le sacrum.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 69, 72",
+  "difficulty": "medium"
+ },
+ "v820_loco_045": {
+  "question": "Quels repères décrivent les disques intervertébraux ?",
+  "choices": [
+   "Ils séparent les corps vertébraux mobiles.",
+   "Ils participent à la stabilité du rachis.",
+   "Ils séparent les cinq vertèbres du sacrum adulte fusionné.",
+   "Ils contribuent à la souplesse de la colonne.",
+   "Ils sont interposés entre deux apophyses épineuses."
+  ],
+  "rationales": [
+   "Le disque est interposé entre deux corps vertébraux voisins.",
+   "Leur interposition contribue au maintien de l’empilement vertébral.",
+   "Le sacrum est formé de vertèbres soudées sans disques interposés.",
+   "Ils permettent de conserver une mobilité entre les étages.",
+   "Le repère du disque est le corps vertébral et non le relief épineux."
+  ],
+  "explanation": "Le disque est interposé entre deux corps vertébraux voisins. Leur interposition contribue au maintien de l’empilement vertébral. Ils permettent de conserver une mobilité entre les étages.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 64, 65, 66, 72",
+  "difficulty": "medium"
+ },
+ "v820_loco_046": {
+  "question": "Comment distinguer la moelle épinière et la queue de cheval chez l’adulte ?",
+  "choices": [
+   "La moelle occupe la totalité du canal jusqu’au sacrum.",
+   "La moelle s’étend depuis la région cervicale.",
+   "La transition se situe habituellement vers L1-L2.",
+   "La queue de cheval regroupe des racines nerveuses.",
+   "Les racines S2 à S4 sont cervicales."
+  ],
+  "rationales": [
+   "Sous la limite médullaire, le canal contient notamment les racines de la queue de cheval.",
+   "Son trajet rachidien débute au niveau cervical supérieur.",
+   "La moelle se termine dans la partie haute du rachis lombaire.",
+   "Ces racines descendent sous l’extrémité médullaire.",
+   "La lettre S renvoie aux racines sacrées associées au périnée."
+  ],
+  "explanation": "Son trajet rachidien débute au niveau cervical supérieur. La moelle se termine dans la partie haute du rachis lombaire. Ces racines descendent sous l’extrémité médullaire.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 65, 67",
+  "difficulty": "medium"
+ },
+ "v820_loco_049": {
+  "question": "Quelle chronologie décrit la consolidation osseuse indirecte ?",
+  "choices": [
+   "Le cal dur se transforme en cartilage pour former le cal mou.",
+   "L’hématome se constitue pendant la phase inflammatoire.",
+   "La formation du cal mou précède celle du cal dur.",
+   "Le remodelage intervient après la formation du cal dur.",
+   "Le remodelage se termine avant la phase inflammatoire."
+  ],
+  "rationales": [
+   "La transformation se fait du cartilage vers l’os.",
+   "Le saignement initial forme un hématome autour de la fracture.",
+   "Le tissu cartilagineux précède sa transformation en tissu osseux.",
+   "Cette dernière étape affine la structure du cal osseux.",
+   "L’inflammation ouvre la séquence et le remodelage la termine."
+  ],
+  "explanation": "Le saignement initial forme un hématome autour de la fracture. Le tissu cartilagineux précède sa transformation en tissu osseux. Cette dernière étape affine la structure du cal osseux.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 73, 74, 76, 77, 78, 79",
+  "difficulty": "medium"
+ },
+ "v820_loco_050": {
+  "question": "Que se passe-t-il lors du remodelage après consolidation indirecte d’une fracture ?",
+  "choices": [
+   "Le cal dur est progressivement affiné.",
+   "Les ostéoclastes interviennent dans la résorption.",
+   "Le processus peut durer plusieurs mois.",
+   "Les ostéoblastes assurent la résorption du cal dur.",
+   "La formation du cal mou débute après le remodelage."
+  ],
+  "rationales": [
+   "L’organisation du tissu est remaniée après la formation osseuse.",
+   "Ils participent à la réduction de l’excès de tissu osseux.",
+   "Cette phase tardive peut même se prolonger sur des années.",
+   "Les ostéoblastes construisent de l’os et les ostéoclastes le résorbent.",
+   "Le cal mou appartient à une étape précoce avant le cal dur."
+  ],
+  "explanation": "L’organisation du tissu est remaniée après la formation osseuse. Ils participent à la réduction de l’excès de tissu osseux. Cette phase tardive peut même se prolonger sur des années.",
+  "reviewSource": "B1 · V. Molina · Anatomie de l’appareil locomoteur · diap. 9, 73, 78, 79",
+  "difficulty": "medium"
+ },
  "nervous_002": {
   "question": "Quelles structures constituent les deux grandes parties du système nerveux central ?",
   "choices": [
@@ -44310,7 +45170,7 @@ async function loadCalculsResources(){if(calculsResourcesPromise)return calculsR
  if(!Array.isArray(data?.sheets)||!Array.isArray(data?.infographics))throw Error('Catalogue de calculs invalide');
  return data})().catch(error=>{calculsResourcesPromise=null;throw error});
  return calculsResourcesPromise;}
-async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8544-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8544"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
+async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8545-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8545"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
 // Generated by node tools/build-offline-media.mjs.
 const MEDIA_DIGESTS = {
   "./assets/anatomy/micro/micro_bact_13.webp": "XZdqK5Kt+QzAqlC2hDWcesi9GsKS4lsy+VdI40iVJN8=",
@@ -44713,7 +45573,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"p9H9Bx6CewbeFGRGOZBRmqFzsQ1gJ1uCCZb3z6Lbpd0=","./v8544-changelog.js":"slsotKP/H5IksNV76wbrBOSHyiMrFYIKRyM2lqJwgJA=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"I81A7W3gcojfLwoe7YgMOLvnzNNFotDrjYZNJh+ruPo=","./index.html":"I81A7W3gcojfLwoe7YgMOLvnzNNFotDrjYZNJh+ruPo=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"wi73hfw/LQBW8r0TGrYHxf8JnrB0uPN0TmqWTqgcs+I=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"u9uHvaCLn/acSGLgK2Co7sE9yq8rxi//ZsshdF18AtY=","./resource-audit-v821.json":"GHFpOaodSbgWuEzoyB/BcCmuLJr9KniTKFN5hKWJmcM=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"6tOhTXr+3dd1Whdq5CXb/LkfK/6XtSaIBZFZPixp1uI=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"zzaaYvyMtd/seUNGtE22pjX1pYFm5jAYoutf0yhiJU8=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"PAjEcKlXg/zwffVP3w4Yiqp4+tT8LnjUPupwePlOnsA=","./v8545-changelog.js":"+7g8yS+FrHB7ijJiUIeqMyCEMcER27g2s8BHSW40jp4=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"rwtq+XXaHdUs/oLekp7Ld8ietrHnGUyj3N9RTUxLcL8=","./index.html":"rwtq+XXaHdUs/oLekp7Ld8ietrHnGUyj3N9RTUxLcL8=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"njaR+KC4ad8hmt6iYwNxPVogcAB6iuEjYvv6RC1aVI4=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"R8E2HUTAsixmdRVFeQEhu7xdIoht3rRGGCFXTg6zbAY=","./resource-audit-v821.json":"dstxMOUAW4E2ht/XmcYkK5S0Ro4L4Pt3Oe7Q0T1kx74=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"QESmaHQFvZPJDB3t8eXJ8zsfUfwdHmlqjVFWfrwZCDo=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"xUlsJ8Q0DUYyWWUsUMhmG1tPmyFi5gvUXvIfshirrMM=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;
