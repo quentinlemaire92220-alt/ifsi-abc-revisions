@@ -1,7 +1,7 @@
-// V8.30.245 build 8545 — Catalogue étudiant et révisions
-const BUILD='8545';
-const CACHE='ifsi-abc-v8-30-245-local-revisions';
-const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8545-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
+// V8.30.246 build 8546 — Catalogue étudiant et révisions
+const BUILD='8546';
+const CACHE='ifsi-abc-v8-30-246-local-revisions';
+const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8546-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
 let extraPromise=null,calculsResourcesPromise=null;
 const LEGACY_EXTRA_NAMES=[...Array.from({length:7},(_,i)=>'./qextra-'+String(i+1).padStart(2,'0')+'.txt'),'./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-46.txt','./qextra-50.txt','./qextra-51.txt','./qextra-53.txt','./qextra-54.txt','./qextra-55.txt','./qextra-60.txt'];
 const OVERRIDE_EXTRA_NAMES=['./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-52.txt','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./qextra-61.txt','./qextra-62.txt','./qextra-63.txt','./qextra-64.txt'];
@@ -1700,6 +1700,1006 @@ const correctedSummaries = {
  "v820_digest1_024": "Le rectum mesure environ 15 à 18 cm et sert de réservoir entre le côlon sigmoïde et le canal anal."
 };
 const editorialReview = {
+ "biomolecules_034": {
+  "question": "Quel groupe réunit les quatre vitamines liposolubles ?",
+  "choices": [
+   "A, C, D et K",
+   "A, B6, D et E",
+   "B12, D, E et K",
+   "A, D, E et K",
+   "A, B9, E et K"
+  ],
+  "rationales": [
+   "La vitamine C est hydrosoluble et la vitamine E manque.",
+   "La B6 appartient aux hydrosolubles et remplace ici à tort la K.",
+   "La B12 est hydrosoluble tandis que la vitamine A est liposoluble.",
+   "Ces quatre vitamines se dissolvent dans les lipides.",
+   "La B9 est soluble dans l’eau et la D dans les lipides."
+  ],
+  "explanation": "Ces quatre vitamines se dissolvent dans les lipides.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 37, 39",
+  "difficulty": "easy"
+ },
+ "biomolecules_037": {
+  "question": "Quelle est la fonction principale des glucides alimentaires dans le métabolisme cellulaire ?",
+  "choices": [
+   "Transporter l’oxygène",
+   "Assurer la résistance mécanique du collagène",
+   "Former les anticorps",
+   "Fournir de l’énergie",
+   "Assurer la reconnaissance entre cellules"
+  ],
+  "rationales": [
+   "Cette fonction revient à une protéine, l’hémoglobine.",
+   "Le collagène est une protéine structurale.",
+   "Les anticorps sont constitués de chaînes protéiques.",
+   "L’utilisation du glucose permet notamment de produire de l’ATP.",
+   "Certains glucides y participent mais la fonction principale des apports est énergétique."
+  ],
+  "explanation": "L’utilisation du glucose permet notamment de produire de l’ATP.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 41, 49, 50, 74",
+  "difficulty": "easy"
+ },
+ "biomolecules_038": {
+  "question": "Comment reconnaître un monosaccharide ?",
+  "choices": [
+   "Il est formé de deux oses liés.",
+   "Il correspond à un ose simple.",
+   "Le lactose appartient à cette classe.",
+   "Le fructose en est un exemple.",
+   "L’amidon appartient à cette classe."
+  ],
+  "rationales": [
+   "Cette association définit un disaccharide.",
+   "Il ne résulte pas de l’association de plusieurs oses.",
+   "Il associe du glucose et du galactose.",
+   "Il figure parmi les hexoses avec le glucose.",
+   "Sa chaîne de nombreuses unités en fait un polysaccharide."
+  ],
+  "explanation": "Il ne résulte pas de l’association de plusieurs oses. Il figure parmi les hexoses avec le glucose.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 42, 43, 44, 45",
+  "difficulty": "easy"
+ },
+ "biomolecules_039": {
+  "question": "Quelles propriétés décrivent le glucose ?",
+  "choices": [
+   "Il appartient aux hexoses.",
+   "Il appartient aux pentoses comme le ribose.",
+   "Il intervient dans la production d’ATP.",
+   "Il est stocké à l’état libre dans les réserves d’amidon.",
+   "Il peut être stocké sous forme de glycogène."
+  ],
+  "rationales": [
+   "Le glucose est un monosaccharide à six carbones.",
+   "Le ribose est un pentose tandis que le glucose est un hexose.",
+   "Sa dégradation participe à la respiration cellulaire.",
+   "La réserve végétale décrite est un polymère de glucose, l’amidon.",
+   "Le foie et les muscles constituent ces réserves."
+  ],
+  "explanation": "Le glucose est un monosaccharide à six carbones. Sa dégradation participe à la respiration cellulaire. Le foie et les muscles constituent ces réserves.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 42, 43, 46, 49, 50",
+  "difficulty": "medium"
+ },
+ "biomolecules_040": {
+  "question": "Quels oses obtient-on après hydrolyse du saccharose ?",
+  "choices": [
+   "Glucose et galactose",
+   "Deux unités de glucose",
+   "Glucose et fructose",
+   "Fructose et galactose",
+   "Deux unités de fructose"
+  ],
+  "rationales": [
+   "Cette association correspond au lactose.",
+   "Deux glucoses sont associés dans le maltose.",
+   "La rupture de la liaison osidique du saccharose libère ces deux hexoses.",
+   "Le fructose est associé au glucose et non au galactose dans le saccharose.",
+   "Le saccharose ne contient qu’une unité de fructose associée à du glucose."
+  ],
+  "explanation": "La rupture de la liaison osidique du saccharose libère ces deux hexoses.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 44, 48",
+  "difficulty": "easy"
+ },
+ "biomolecules_041": {
+  "question": "Quelle paire d’oses est libérée par la digestion du lactose ?",
+  "choices": [
+   "Glucose et fructose",
+   "Galactose et glucose",
+   "Galactose et fructose",
+   "Deux unités de galactose",
+   "Deux unités de glucose"
+  ],
+  "rationales": [
+   "L’hydrolyse du saccharose fournit ce couple.",
+   "La lactase sépare les deux oses constitutifs du lactose.",
+   "Le partenaire du galactose dans le lactose est le glucose.",
+   "Le lactose associe deux oses différents dont un seul galactose.",
+   "Cette paire provient de la digestion du maltose."
+  ],
+  "explanation": "La lactase sépare les deux oses constitutifs du lactose.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 44, 48",
+  "difficulty": "easy"
+ },
+ "biomolecules_042": {
+  "question": "Quels produits obtient-on en hydrolysant une molécule de maltose ?",
+  "choices": [
+   "Une molécule de glucose et une de fructose",
+   "Une molécule de glucose et une de galactose",
+   "Deux molécules de fructose",
+   "Deux molécules de glucose",
+   "Une molécule de fructose et une de galactose"
+  ],
+  "rationales": [
+   "Ces produits correspondent à la digestion du saccharose.",
+   "Ces deux oses sont libérés à partir du lactose.",
+   "Les deux unités identiques sont du glucose et non du fructose.",
+   "La maltase sépare les deux unités identiques du maltose.",
+   "Aucun de ces deux oses n’entre dans la paire de glucoses du maltose."
+  ],
+  "explanation": "La maltase sépare les deux unités identiques du maltose.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 44, 48",
+  "difficulty": "easy"
+ },
+ "biomolecules_043": {
+  "question": "Quels glucides sont des polysaccharides ?",
+  "choices": [
+   "L’amidon",
+   "Le saccharose",
+   "Le lactose",
+   "Le glycogène",
+   "La cellulose"
+  ],
+  "rationales": [
+   "Ce polymère de glucose sert de réserve aux végétaux.",
+   "Il contient deux oses, le glucose et le fructose.",
+   "Il s’agit d’un disaccharide associant glucose et galactose.",
+   "Il réunit de nombreuses unités de glucose dans une réserve animale.",
+   "Ce constituant de la paroi végétale est un polymère de glucose."
+  ],
+  "explanation": "Ce polymère de glucose sert de réserve aux végétaux. Il réunit de nombreuses unités de glucose dans une réserve animale. Ce constituant de la paroi végétale est un polymère de glucose.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 44, 45, 46",
+  "difficulty": "easy"
+ },
+ "biomolecules_044": {
+  "question": "Quelles propriétés caractérisent l’amidon ?",
+  "choices": [
+   "Il constitue une réserve végétale.",
+   "Il forme la réserve glucidique des muscles humains.",
+   "Il est composé d’unités de glucose.",
+   "Il associe une unité de glucose à une unité de fructose.",
+   "Les céréales en apportent."
+  ],
+  "rationales": [
+   "Les végétaux accumulent du glucose sous cette forme.",
+   "Le muscle stocke principalement le glucose sous forme de glycogène.",
+   "La répétition de cet ose forme un polysaccharide.",
+   "Cette composition à deux oses est celle du saccharose.",
+   "Les céréales et les pommes de terre sont des sources alimentaires d’amidon."
+  ],
+  "explanation": "Les végétaux accumulent du glucose sous cette forme. La répétition de cet ose forme un polysaccharide. Les céréales et les pommes de terre sont des sources alimentaires d’amidon.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 44, 45, 46",
+  "difficulty": "easy"
+ },
+ "biomolecules_045": {
+  "question": "Que distingue-t-on à propos de la cellulose alimentaire ?",
+  "choices": [
+   "Elle entre dans la paroi des cellules végétales.",
+   "Elle fait partie des fibres alimentaires.",
+   "Elle constitue une réserve glucidique du foie.",
+   "Elle est formée d’une succession de fructoses.",
+   "Elle est le glucide de réserve des céréales."
+  ],
+  "rationales": [
+   "Ce polymère exerce une fonction structurale dans la plante.",
+   "Les fruits et les légumes verts en apportent.",
+   "La réserve hépatique est constituée de glycogène.",
+   "Les unités constitutives de la cellulose sont des glucoses.",
+   "L’amidon assure cette fonction de stockage végétal."
+  ],
+  "explanation": "Ce polymère exerce une fonction structurale dans la plante. Les fruits et les légumes verts en apportent.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 44, 46",
+  "difficulty": "medium"
+ },
+ "biomolecules_046": {
+  "question": "Quelles affirmations décrivent le glycogène ?",
+  "choices": [
+   "Il forme les parois des cellules végétales.",
+   "Il est la principale réserve des pommes de terre.",
+   "Il constitue une réserve chez les mammifères.",
+   "Le foie et les muscles en contiennent.",
+   "Il est constitué d’unités de glucose."
+  ],
+  "rationales": [
+   "La cellulose assure cette fonction structurale.",
+   "La réserve végétale correspond à l’amidon.",
+   "Les excédents de glucose peuvent être stockés sous cette forme.",
+   "Ce sont deux sites importants de mise en réserve du glucose.",
+   "Ces nombreuses unités le classent parmi les polysaccharides."
+  ],
+  "explanation": "Les excédents de glucose peuvent être stockés sous cette forme. Ce sont deux sites importants de mise en réserve du glucose. Ces nombreuses unités le classent parmi les polysaccharides.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 45, 46, 50",
+  "difficulty": "easy"
+ },
+ "biomolecules_047": {
+  "question": "Que mesure la glycémie ?",
+  "choices": [
+   "La quantité de glycogène du foie",
+   "La concentration sanguine de glucose",
+   "La concentration plasmatique de protéines",
+   "La concentration de lipides sanguins",
+   "La quantité de glucose stocké par les muscles"
+  ],
+  "rationales": [
+   "Le glycogène hépatique est un stock et non le glucose sanguin.",
+   "Ce dosage porte sur le glucose circulant.",
+   "Il s’agit de la protidémie plasmatique.",
+   "La concentration des lipides relève de la lipidémie.",
+   "La réserve musculaire est du glycogène distinct du glucose circulant."
+  ],
+  "explanation": "Ce dosage porte sur le glucose circulant.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 50, 51, 65, 75",
+  "difficulty": "easy"
+ },
+ "biomolecules_048": {
+  "question": "Quelle valeur en grammes par litre représente l’ordre de grandeur habituel de la glycémie chez l’adulte sain ?",
+  "choices": [
+   "1 g/L",
+   "0,10 g/L",
+   "0,50 g/L",
+   "5 g/L",
+   "10 g/L"
+  ],
+  "rationales": [
+   "Le repère en concentration massique est voisin d’un gramme par litre.",
+   "Cela représente un dixième du repère de 1 g/L.",
+   "Cette concentration représente environ la moitié du repère.",
+   "Le nombre voisin de cinq s’applique aux millimoles par litre et non aux grammes par litre.",
+   "Une telle concentration serait dix fois supérieure au repère demandé."
+  ],
+  "explanation": "Le repère en concentration massique est voisin d’un gramme par litre.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 51",
+  "difficulty": "medium"
+ },
+ "biomolecules_052": {
+  "question": "Quelle association forme un triglycéride ?",
+  "choices": [
+   "Un glycérol et deux acides gras",
+   "Un glycérol et un acide gras",
+   "Un glycérol et trois acides gras",
+   "Un glycérol, deux acides gras et un groupement phosphate",
+   "Trois glycérols et un acide gras"
+  ],
+  "rationales": [
+   "Deux acides gras liés au glycérol donnent un diglycéride.",
+   "Cette composition est celle d’un monoglycéride.",
+   "Les trois acides gras fixés sur le glycérol définissent le triglycéride.",
+   "Il s’agit du modèle de phospholipide membranaire.",
+   "Le préfixe tri compte les acides gras sur un glycérol."
+  ],
+  "explanation": "Les trois acides gras fixés sur le glycérol définissent le triglycéride.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 57, 59",
+  "difficulty": "easy"
+ },
+ "biomolecules_053": {
+  "question": "Où se situe la principale réserve corporelle de triglycérides ?",
+  "choices": [
+   "Dans les lipoprotéines circulantes",
+   "Dans la bicouche des membranes",
+   "Dans les réserves musculaires de glycogène",
+   "Dans le tissu adipeux",
+   "Dans les réserves hépatiques de glycogène"
+  ],
+  "rationales": [
+   "Elles assurent le transport sanguin et non le stockage principal.",
+   "Cette structure repose notamment sur les phospholipides.",
+   "Le glycogène musculaire est un polymère glucidique.",
+   "Les triglycérides y constituent une réserve d’énergie.",
+   "La réserve de glycogène du foie est constituée de glucose."
+  ],
+  "explanation": "Les triglycérides y constituent une réserve d’énergie.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 50, 58, 59, 63",
+  "difficulty": "easy"
+ },
+ "biomolecules_057": {
+  "question": "Quelles caractéristiques décrivent le cholestérol ?",
+  "choices": [
+   "Il associe trois acides gras à un glycérol.",
+   "Il possède un squelette de cycles carbonés.",
+   "Il est lui-même une lipoprotéine.",
+   "Il stabilise la membrane plasmique.",
+   "Il est précurseur des acides biliaires."
+  ],
+  "rationales": [
+   "Cette architecture est celle d’un triglycéride.",
+   "La structure du stérol comporte plusieurs cycles.",
+   "La lipoprotéine transporte le cholestérol qui en est une cargaison.",
+   "Ce rôle contribue à l’organisation des lipides membranaires.",
+   "Ces dérivés participent à la digestion."
+  ],
+  "explanation": "La structure du stérol comporte plusieurs cycles. Ce rôle contribue à l’organisation des lipides membranaires. Ces dérivés participent à la digestion.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 57, 59, 60, 61, 62, 63",
+  "difficulty": "medium"
+ },
+ "biomolecules_058": {
+  "question": "Quels composés ont le cholestérol comme précurseur ?",
+  "choices": [
+   "Les hormones stéroïdiennes",
+   "La vitamine D",
+   "L’insuline",
+   "Le collagène",
+   "Les triglycérides"
+  ],
+  "rationales": [
+   "Le noyau du cholestérol sert de base à cette famille hormonale.",
+   "Le cholestérol est un précurseur de cette vitamine liée au métabolisme calcique.",
+   "L’insuline est une hormone de nature protéique.",
+   "Il s’agit d’une protéine structurale composée d’acides aminés.",
+   "Ils se forment à partir de glycérol et d’acides gras."
+  ],
+  "explanation": "Le noyau du cholestérol sert de base à cette famille hormonale. Le cholestérol est un précurseur de cette vitamine liée au métabolisme calcique.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 57, 60, 66, 61, 62, 74",
+  "difficulty": "medium"
+ },
+ "biomolecules_059": {
+  "question": "Comment les lipoprotéines interviennent-elles dans les transports sanguins ?",
+  "choices": [
+   "Elles constituent la réserve principale de triglycérides.",
+   "Elles transforment le cholestérol en acides biliaires pendant son transport.",
+   "Elles transportent des lipides.",
+   "Elles peuvent transporter des triglycérides.",
+   "Certaines ramènent du cholestérol au foie."
+  ],
+  "rationales": [
+   "Le stockage principal se situe dans le tissu adipeux.",
+   "Le retour du cholestérol au foie est une fonction de transport distincte de sa transformation.",
+   "Elles permettent la circulation de constituants lipidiques dans le sang.",
+   "Les triglycérides circulants sont associés à des protéines spécifiques.",
+   "Les lipoprotéines de haute densité participent à ce retour."
+  ],
+  "explanation": "Elles permettent la circulation de constituants lipidiques dans le sang. Les triglycérides circulants sont associés à des protéines spécifiques. Les lipoprotéines de haute densité participent à ce retour.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 58, 61, 63",
+  "difficulty": "medium"
+ },
+ "biomolecules_060": {
+  "question": "Comment les lipoprotéines de haute densité (HDL) contribuent-elles au transport du cholestérol ?",
+  "choices": [
+   "Elles récupèrent du cholestérol dans les tissus.",
+   "Elles correspondent à une forme chimique distincte de cholestérol.",
+   "Elles transportent du cholestérol en direction du foie.",
+   "Elles forment les réserves de triglycérides du tissu adipeux.",
+   "Elles participent au transport de lipides dans le sang."
+  ],
+  "rationales": [
+   "Les HDL participent à la collecte du cholestérol excédentaire.",
+   "La distinction concerne les transporteurs et non la molécule transportée.",
+   "Le retour hépatique est caractéristique de cette voie de transport.",
+   "La fonction de transport des HDL se distingue du stockage adipeux.",
+   "Les HDL appartiennent à la famille des lipoprotéines circulantes."
+  ],
+  "explanation": "Les HDL participent à la collecte du cholestérol excédentaire. Le retour hépatique est caractéristique de cette voie de transport. Les HDL appartiennent à la famille des lipoprotéines circulantes.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 58, 63",
+  "difficulty": "medium"
+ },
+ "biomolecules_063": {
+  "question": "Quelles fonctions peuvent être assurées par des lipides ?",
+  "choices": [
+   "La constitution d’une réserve énergétique",
+   "Le stockage du glucose sous forme de glycogène",
+   "Le transport de l’oxygène par l’hémoglobine",
+   "L’isolation thermique",
+   "L’isolation électrique des fibres myélinisées"
+  ],
+  "rationales": [
+   "Les triglycérides représentent une forme de stockage de l’énergie.",
+   "Ce stockage repose sur un polymère de la famille des glucides.",
+   "Le transporteur concerné est une protéine.",
+   "Les lipides contribuent à limiter les échanges de chaleur.",
+   "Les lipides de la gaine participent à l’isolation de l’axone."
+  ],
+  "explanation": "Les triglycérides représentent une forme de stockage de l’énergie. Les lipides contribuent à limiter les échanges de chaleur. Les lipides de la gaine participent à l’isolation de l’axone.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 50, 58, 64, 74",
+  "difficulty": "easy"
+ },
+ "biomolecules_064": {
+  "question": "Parmi ces dosages, lesquels portent sur des constituants de la lipidémie ?",
+  "choices": [
+   "Le glucose sanguin",
+   "Les protéines plasmatiques totales",
+   "Le cholestérol total",
+   "Les triglycérides",
+   "Le glycogène hépatique"
+  ],
+  "rationales": [
+   "La concentration du glucose correspond à la glycémie.",
+   "Leur dosage correspond à la protidémie.",
+   "Le cholestérol fait partie des lipides du sang.",
+   "Ces lipides circulants entrent dans le bilan lipidique.",
+   "Il s’agit d’une réserve glucidique située dans le foie."
+  ],
+  "explanation": "Le cholestérol fait partie des lipides du sang. Ces lipides circulants entrent dans le bilan lipidique.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 50, 51, 65, 75",
+  "difficulty": "easy"
+ },
+ "biomolecules_065": {
+  "question": "Quelles distinctions entre cholestérol et transporteurs sont exactes ?",
+  "choices": [
+   "Les HDL et les LDL sont deux hormones stéroïdiennes.",
+   "Le cholestérol est un constituant membranaire.",
+   "Le cholestérol transporté par les HDL est un triglycéride.",
+   "Le cholestérol peut servir à la synthèse de vitamine D.",
+   "Les HDL et les LDL transportent du cholestérol."
+  ],
+  "rationales": [
+   "Ces sigles désignent des lipoprotéines et non des dérivés hormonaux.",
+   "La molécule contribue à la stabilité de la membrane.",
+   "Le transport par une lipoprotéine ne change pas la nature du stérol.",
+   "Il joue un rôle de précurseur indépendamment de son transporteur.",
+   "Les lipoprotéines de haute et de basse densité véhiculent le même type de molécule."
+  ],
+  "explanation": "La molécule contribue à la stabilité de la membrane. Il joue un rôle de précurseur indépendamment de son transporteur. Les lipoprotéines de haute et de basse densité véhiculent le même type de molécule.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 57, 60, 61, 62, 63",
+  "difficulty": "medium"
+ },
+ "biomolecules_067": {
+  "question": "Combien d’acides aminés standards différents utilise-t-on pour décrire la composition des protéines ?",
+  "choices": [
+   "4",
+   "19",
+   "20",
+   "21",
+   "100"
+  ],
+  "rationales": [
+   "Quatre est le nombre de niveaux de structure des protéines.",
+   "Cette valeur laisse de côté un des vingt types standards.",
+   "Ce nombre compte les types d’acides aminés et non la longueur de la chaîne.",
+   "La classification standard demandée se limite à vingt types.",
+   "Cent est un seuil de longueur utilisé pour classer les chaînes."
+  ],
+  "explanation": "Ce nombre compte les types d’acides aminés et non la longueur de la chaîne.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 66, 67, 69",
+  "difficulty": "easy"
+ },
+ "biomolecules_068": {
+  "question": "Que relie une liaison peptidique dans une chaîne protéique ?",
+  "choices": [
+   "Deux acides aminés successifs",
+   "Deux nucléotides successifs",
+   "Deux molécules de glucose",
+   "Un glucose et un galactose",
+   "Un glucose et un fructose"
+  ],
+  "rationales": [
+   "Le groupe acide de l’un se lie au groupe amine de l’autre.",
+   "La chaîne des acides nucléiques comporte des liaisons phosphodiester.",
+   "La liaison entre les glucoses du maltose est osidique.",
+   "Ces deux oses sont unis par une liaison osidique dans le lactose.",
+   "Le saccharose résulte de leur association par une liaison osidique."
+  ],
+  "explanation": "Le groupe acide de l’un se lie au groupe amine de l’autre.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 44, 70, 86",
+  "difficulty": "easy"
+ },
+ "biomolecules_069": {
+  "question": "Dans une classification qui fixe à 100 résidus le début de la catégorie des protéines, quelle chaîne est un peptide ?",
+  "choices": [
+   "Une chaîne de 100 acides aminés",
+   "Une chaîne de 85 acides aminés",
+   "Une chaîne de 105 acides aminés",
+   "Une chaîne de 150 acides aminés",
+   "Une chaîne de 200 acides aminés"
+  ],
+  "rationales": [
+   "La borne de cent est incluse dans la catégorie des protéines.",
+   "La chaîne reste sous le seuil retenu dans la question.",
+   "Cinq résidus de plus que la borne placent la chaîne parmi les protéines.",
+   "Cette longueur dépasse le seuil défini pour les peptides.",
+   "La chaîne atteint deux fois la valeur seuil de la classification."
+  ],
+  "explanation": "La chaîne reste sous le seuil retenu dans la question.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 66",
+  "difficulty": "medium"
+ },
+ "biomolecules_070": {
+  "question": "Quelles associations entre niveau de structure et organisation protéique sont exactes ?",
+  "choices": [
+   "Structure primaire et feuillet bêta",
+   "Structure tertiaire et simple ordre des acides aminés",
+   "Structure secondaire et hélice alpha",
+   "Structure quaternaire et assemblage de sous-unités",
+   "Structure secondaire et assemblage de plusieurs sous-unités protéiques"
+  ],
+  "rationales": [
+   "Le feuillet bêta est une structure secondaire.",
+   "L’ordre linéaire définit la structure primaire.",
+   "L’hélice alpha est une organisation locale de la chaîne.",
+   "Plusieurs chaînes déjà repliées peuvent s’associer à ce niveau.",
+   "L’organisation de plusieurs sous-unités relève du niveau quaternaire."
+  ],
+  "explanation": "L’hélice alpha est une organisation locale de la chaîne. Plusieurs chaînes déjà repliées peuvent s’associer à ce niveau.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 69, 70, 71",
+  "difficulty": "medium"
+ },
+ "biomolecules_071": {
+  "question": "Comment décrit-on la structure primaire d’une protéine ?",
+  "choices": [
+   "Par la succession des acides aminés",
+   "Par le nombre de feuillets bêta",
+   "De l’extrémité N-terminale à l’extrémité C-terminale",
+   "Par la forme globale de la chaîne repliée",
+   "Par le nombre de sous-unités assemblées"
+  ],
+  "rationales": [
+   "La séquence précise la place de chaque résidu dans la chaîne.",
+   "Les feuillets décrivent une organisation secondaire.",
+   "La lecture conventionnelle part du côté amine vers le côté carboxyle.",
+   "Le repliement global d’une chaîne correspond au niveau tertiaire.",
+   "L’association de plusieurs chaînes relève de la structure quaternaire."
+  ],
+  "explanation": "La séquence précise la place de chaque résidu dans la chaîne. La lecture conventionnelle part du côté amine vers le côté carboxyle.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 70, 71",
+  "difficulty": "medium"
+ },
+ "biomolecules_072": {
+  "question": "Quels termes décrivent le rôle du collagène ?",
+  "choices": [
+   "Transport d’oxygène",
+   "Protéine de structure",
+   "Contraction musculaire",
+   "Résistance mécanique",
+   "Régulation hormonale du glucose"
+  ],
+  "rationales": [
+   "Ce rôle de transport est assuré par l’hémoglobine.",
+   "Le collagène contribue à l’organisation matérielle des tissus.",
+   "La myosine est l’exemple de protéine contractile.",
+   "Son rôle structural aide les tissus à résister aux contraintes.",
+   "Cette régulation fait intervenir l’insuline."
+  ],
+  "explanation": "Le collagène contribue à l’organisation matérielle des tissus. Son rôle structural aide les tissus à résister aux contraintes.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 68, 74",
+  "difficulty": "easy"
+ },
+ "biomolecules_073": {
+  "question": "Quelles propriétés décrivent l’hémoglobine ?",
+  "choices": [
+   "Elle est une protéine de transport.",
+   "Elle assure la résistance mécanique du tissu conjonctif.",
+   "Elle catalyse la digestion intestinale des protéines.",
+   "Elle transporte de l’oxygène.",
+   "Elle assure la contraction musculaire."
+  ],
+  "rationales": [
+   "Sa fonction consiste à véhiculer une molécule dans l’organisme.",
+   "Ce rôle structural est attribué au collagène.",
+   "Cette activité digestive est assurée notamment par la trypsine.",
+   "L’oxygène est la molécule associée à sa fonction de transport.",
+   "La myosine intervient directement dans le mouvement musculaire."
+  ],
+  "explanation": "Sa fonction consiste à véhiculer une molécule dans l’organisme. L’oxygène est la molécule associée à sa fonction de transport.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 74",
+  "difficulty": "easy"
+ },
+ "biomolecules_074": {
+  "question": "Comment classer l’insuline d’après sa fonction ?",
+  "choices": [
+   "Un transporteur sanguin d’oxygène",
+   "Un messager hormonal",
+   "Une protéine qui contribue au contrôle de la glycémie",
+   "Une enzyme de digestion des protéines",
+   "Une protéine contractile"
+  ],
+  "rationales": [
+   "Le transport d’oxygène relève de l’hémoglobine.",
+   "L’insuline assure une communication entre cellules et organes.",
+   "Son action porte sur la concentration sanguine de glucose.",
+   "La trypsine catalyse cette digestion dans l’intestin.",
+   "La contraction musculaire mobilise notamment la myosine."
+  ],
+  "explanation": "L’insuline assure une communication entre cellules et organes. Son action porte sur la concentration sanguine de glucose.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 51, 74",
+  "difficulty": "easy"
+ },
+ "biomolecules_075": {
+  "question": "Quelles propriétés sont associées aux anticorps ?",
+  "choices": [
+   "Une fonction de défense",
+   "La digestion intestinale des protéines",
+   "La liaison à un agent infectieux",
+   "La résistance mécanique des tissus",
+   "Le contrôle hormonal du glucose sanguin"
+  ],
+  "rationales": [
+   "Ces protéines participent à la défense contre les infections.",
+   "La trypsine exerce cette fonction enzymatique digestive.",
+   "La reconnaissance de la cible permet de contribuer à son élimination.",
+   "Le collagène est la protéine de structure associée à cette résistance.",
+   "L’insuline participe à ce contrôle métabolique."
+  ],
+  "explanation": "Ces protéines participent à la défense contre les infections. La reconnaissance de la cible permet de contribuer à son élimination.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 68, 74",
+  "difficulty": "easy"
+ },
+ "biomolecules_076": {
+  "question": "À quelles fonctions la myosine participe-t-elle directement ?",
+  "choices": [
+   "Le transport sanguin d’oxygène vers le muscle",
+   "La contraction des muscles",
+   "La régulation hormonale du glucose sanguin",
+   "La production du mouvement musculaire",
+   "La digestion des protéines alimentaires"
+  ],
+  "rationales": [
+   "Le transport de ce gaz est assuré par l’hémoglobine.",
+   "La myosine est une protéine impliquée dans la contraction.",
+   "La fonction hormonale évoquée est celle de l’insuline.",
+   "Son activité contractile contribue au mouvement.",
+   "Cette activité repose notamment sur la trypsine."
+  ],
+  "explanation": "La myosine est une protéine impliquée dans la contraction. Son activité contractile contribue au mouvement.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 74",
+  "difficulty": "easy"
+ },
+ "biomolecules_078": {
+  "question": "Que mesure une protidémie exprimée en g/L ?",
+  "choices": [
+   "Un apport protéique journalier",
+   "Une concentration de protéines",
+   "Une grandeur mesurée dans le plasma",
+   "Une concentration de glucose",
+   "Une concentration totale de lipides"
+  ],
+  "rationales": [
+   "L’apport est une quantité consommée par jour et non une concentration plasmatique.",
+   "Le dosage quantifie la masse de protéines par unité de volume.",
+   "Le plasma est le compartiment retenu pour cette concentration.",
+   "Le dosage sanguin du glucose définit la glycémie.",
+   "La concentration des lipides du sang relève de la lipidémie."
+  ],
+  "explanation": "Le dosage quantifie la masse de protéines par unité de volume. Le plasma est le compartiment retenu pour cette concentration.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 51, 65, 75",
+  "difficulty": "easy"
+ },
+ "biomolecules_079": {
+  "question": "Quelles propriétés caractérisent une enzyme protéique ?",
+  "choices": [
+   "Elle accélère une réaction chimique.",
+   "Elle conserve l’équilibre final de la réaction.",
+   "Elle est consommée comme un substrat à chaque cycle.",
+   "Son activité est indépendante du pH.",
+   "Elle présente une spécificité pour son substrat."
+  ],
+  "rationales": [
+   "La catalyse modifie la vitesse de transformation du substrat.",
+   "Le catalyseur accélère l’évolution sans déplacer l’équilibre.",
+   "L’enzyme est libérée avec le produit à la fin du cycle.",
+   "Les caractéristiques du milieu peuvent modifier la vitesse de réaction.",
+   "La complémentarité du site actif intervient dans la reconnaissance."
+  ],
+  "explanation": "La catalyse modifie la vitesse de transformation du substrat. Le catalyseur accélère l’évolution sans déplacer l’équilibre. La complémentarité du site actif intervient dans la reconnaissance.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 76, 77, 78, 79",
+  "difficulty": "medium"
+ },
+ "biomolecules_082": {
+  "question": "Quels éléments décrivent le site actif d’une enzyme ?",
+  "choices": [
+   "Il désigne le produit libéré en fin de réaction.",
+   "Il est situé sur l’enzyme.",
+   "Il correspond à la totalité du complexe enzyme-substrat.",
+   "Il est porté par le substrat avant sa fixation.",
+   "Sa forme est complémentaire de celle du substrat."
+  ],
+  "rationales": [
+   "Le produit est issu du substrat et se détache de l’enzyme.",
+   "Le site actif constitue la région qui accueille le substrat.",
+   "Le complexe comprend à la fois l’enzyme portant le site et le substrat lié.",
+   "Le substrat occupe le site porté par l’enzyme.",
+   "La correspondance de forme contribue à la spécificité."
+  ],
+  "explanation": "Le site actif constitue la région qui accueille le substrat. La correspondance de forme contribue à la spécificité.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 77, 78",
+  "difficulty": "medium"
+ },
+ "biomolecules_083": {
+  "question": "Dans le modèle clé-serrure de la catalyse, quelles correspondances sont exactes ?",
+  "choices": [
+   "La serrure représente le produit.",
+   "Le changement de clé illustre une variation de température.",
+   "La clé représente le substrat.",
+   "Le trou de la serrure représente le site actif.",
+   "La clé et la serrure ont des formes identiques."
+  ],
+  "rationales": [
+   "La serrure correspond à l’enzyme qui accueille le substrat.",
+   "Changer de clé revient à changer de substrat et non de milieu.",
+   "La forme du substrat lui permet de se fixer sur l’enzyme.",
+   "Ce site possède une géométrie complémentaire de la clé.",
+   "Les formes sont complémentaires pour permettre l’emboîtement."
+  ],
+  "explanation": "La forme du substrat lui permet de se fixer sur l’enzyme. Ce site possède une géométrie complémentaire de la clé.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 77, 78, 79",
+  "difficulty": "medium"
+ },
+ "biomolecules_085": {
+  "question": "Quel couple associe la pepsine à son lieu d’action et à son substrat ?",
+  "choices": [
+   "Intestin grêle et protéines",
+   "Estomac et triglycérides",
+   "Estomac et protéines",
+   "Intestin grêle et lipides",
+   "Intestin grêle et petits peptides"
+  ],
+  "rationales": [
+   "Cette combinaison décrit notamment la trypsine pancréatique.",
+   "Le site convient mais la pepsine agit sur les protéines.",
+   "La pepsine gastrique transforme les protéines en polypeptides.",
+   "La lipase pancréatique agit sur les lipides dans l’intestin grêle.",
+   "La dégradation finale des peptides implique des enzymes intestinales."
+  ],
+  "explanation": "La pepsine gastrique transforme les protéines en polypeptides.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 74, 80",
+  "difficulty": "medium"
+ },
+ "biomolecules_086": {
+  "question": "Quelles actions correspondent à la lipase pancréatique ?",
+  "choices": [
+   "Elle assure l’émulsion par les sels biliaires.",
+   "Elle intervient dans l’intestin grêle.",
+   "Elle forme de gros polypeptides dans l’estomac.",
+   "Elle contribue à libérer des acides gras.",
+   "Elle transforme les peptides en acides aminés."
+  ],
+  "rationales": [
+   "Les sels biliaires participent à l’émulsion avant l’action de la lipase.",
+   "Son action digestive se déroule après le passage gastrique.",
+   "La pepsine initie cette digestion gastrique des protéines.",
+   "La digestion des lipides fournit notamment ces acides gras.",
+   "La lipase agit sur les lipides tandis que les peptidases agissent sur les peptides."
+  ],
+  "explanation": "Son action digestive se déroule après le passage gastrique. La digestion des lipides fournit notamment ces acides gras.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 80",
+  "difficulty": "medium"
+ },
+ "biomolecules_087": {
+  "question": "Quelles propriétés distinguent les transaminases ASAT et ALAT ?",
+  "choices": [
+   "Elles catalysent le transfert d’un groupe amine.",
+   "Les ASAT sont spécifiques du foie.",
+   "Les ALAT ont une localisation surtout hépatique.",
+   "Les ALAT sont surtout localisées dans le muscle cardiaque.",
+   "Elles assurent le transfert d’un groupement phosphate."
+  ],
+  "rationales": [
+   "Cette réaction explique leur autre nom d’aminotransférases.",
+   "On en trouve aussi dans le cœur, les muscles squelettiques et les reins.",
+   "Le foie est le site prédominant indiqué pour les ALAT.",
+   "La prédominance tissulaire retenue pour les ALAT est hépatique.",
+   "La réaction de transamination porte sur un groupe amine."
+  ],
+  "explanation": "Cette réaction explique leur autre nom d’aminotransférases. Le foie est le site prédominant indiqué pour les ALAT.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 82",
+  "difficulty": "medium"
+ },
+ "biomolecules_088": {
+  "question": "Quel couple désigne les deux grandes familles d’acides nucléiques ?",
+  "choices": [
+   "ADN et protéines",
+   "ARN et peptides",
+   "ARN messager et ARN de transfert",
+   "ADN et ARN",
+   "ADN et nucléotides"
+  ],
+  "rationales": [
+   "Les protéines sont formées d’acides aminés et non de nucléotides.",
+   "Un peptide est une courte chaîne d’acides aminés.",
+   "Ces deux molécules appartiennent à la même famille des ARN.",
+   "L’acide désoxyribonucléique et l’acide ribonucléique sont formés de nucléotides.",
+   "Un nucléotide est une unité de construction et non une seconde famille."
+  ],
+  "explanation": "L’acide désoxyribonucléique et l’acide ribonucléique sont formés de nucléotides.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 66, 72, 83",
+  "difficulty": "easy"
+ },
+ "biomolecules_089": {
+  "question": "Quels éléments permettent de reconstituer un nucléotide ?",
+  "choices": [
+   "Un acide aminé associé à un phosphate",
+   "Une base azotée",
+   "Un sucre associé à un phosphate",
+   "Deux sucres, ribose et désoxyribose",
+   "Une paire de bases complémentaires"
+  ],
+  "rationales": [
+   "Un acide aminé est une unité des protéines et ne remplace pas le sucre.",
+   "La base est la composante variable qui porte une lettre de la séquence.",
+   "Le sucre et le phosphate complètent la base azotée.",
+   "Un nucléotide possède un seul sucre dont la nature dépend de l’acide nucléique.",
+   "Chaque nucléotide porte une seule base qui peut s’apparier à celle d’un autre."
+  ],
+  "explanation": "La base est la composante variable qui porte une lettre de la séquence. Le sucre et le phosphate complètent la base azotée.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 66, 83, 85",
+  "difficulty": "easy"
+ },
+ "biomolecules_091": {
+  "question": "Quels traits décrivent le modèle habituel de l’ARN cellulaire ?",
+  "choices": [
+   "Une chaîne à un brin",
+   "Du désoxyribose comme sucre de la chaîne",
+   "Du ribose dans ses nucléotides",
+   "De la thymine comme base caractéristique",
+   "De l’uracile parmi ses bases"
+  ],
+  "rationales": [
+   "Le modèle d’ARN est monocaténaire par opposition à la double hélice d’ADN.",
+   "Le désoxyribose appartient à la structure de l’ADN.",
+   "Le sucre de l’ARN donne son nom à l’acide ribonucléique.",
+   "Le modèle de l’ARN utilise l’uracile à cette place.",
+   "Dans l’alphabet de l’ARN, l’uracile prend la place de la thymine."
+  ],
+  "explanation": "Le modèle d’ARN est monocaténaire par opposition à la double hélice d’ADN. Le sucre de l’ARN donne son nom à l’acide ribonucléique. Dans l’alphabet de l’ARN, l’uracile prend la place de la thymine.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 83, 85, 88",
+  "difficulty": "easy"
+ },
+ "biomolecules_092": {
+  "question": "Quelles associations entre acide nucléique et sucre sont correctes ?",
+  "choices": [
+   "ARN messager et désoxyribose",
+   "ADN et désoxyribose",
+   "ARN ribosomique et glucose",
+   "ARN de transfert et ribose",
+   "ADN et ribose"
+  ],
+  "rationales": [
+   "La copie d’une séquence d’ADN emploie les nucléotides à ribose de l’ARN.",
+   "Le désoxyribose fait partie de chaque unité de l’ADN.",
+   "Le ribose est un pentose distinct du glucose qui est un hexose.",
+   "La fonction de transfert ne change pas la nature du sucre de l’ARN.",
+   "Le sucre de l’ADN est la forme désoxygénée du ribose."
+  ],
+  "explanation": "Le désoxyribose fait partie de chaque unité de l’ADN. La fonction de transfert ne change pas la nature du sucre de l’ARN.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 42, 83, 85, 88",
+  "difficulty": "medium"
+ },
+ "biomolecules_093": {
+  "question": "Quelles bases azotées sont communes aux alphabets habituels de l’ADN et de l’ARN ?",
+  "choices": [
+   "La thymine",
+   "L’uracile",
+   "L’adénine",
+   "La guanine",
+   "La cytosine"
+  ],
+  "rationales": [
+   "La thymine de l’ADN est remplacée par l’uracile dans l’ARN.",
+   "Cette base distingue l’ARN de l’ADN qui contient de la thymine.",
+   "La base A est présente dans les deux acides nucléiques.",
+   "La guanine est une purine commune aux deux alphabets.",
+   "La cytosine est une pyrimidine rencontrée dans les deux chaînes."
+  ],
+  "explanation": "La base A est présente dans les deux acides nucléiques. La guanine est une purine commune aux deux alphabets. La cytosine est une pyrimidine rencontrée dans les deux chaînes.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 84, 85",
+  "difficulty": "medium"
+ },
+ "biomolecules_094": {
+  "question": "Quelles paires de bases complémentaires stabilisent la double hélice d’ADN ?",
+  "choices": [
+   "Adénine et thymine",
+   "Cytosine et guanine",
+   "Adénine et uracile",
+   "Cytosine et thymine",
+   "Guanine et adénine"
+  ],
+  "rationales": [
+   "La base A se lie à la base T du brin opposé.",
+   "Les liaisons hydrogène associent C à G.",
+   "L’uracile ne fait pas partie des quatre bases usuelles de l’ADN.",
+   "La cytosine s’apparie avec la guanine et la thymine avec l’adénine.",
+   "La guanine fait face à une cytosine et non à une adénine."
+  ],
+  "explanation": "La base A se lie à la base T du brin opposé. Les liaisons hydrogène associent C à G.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 85, 87",
+  "difficulty": "easy"
+ },
+ "biomolecules_095": {
+  "question": "Comment situer un gène codant une protéine dans le trajet de l’information génétique ?",
+  "choices": [
+   "Il correspond à une portion d’ADN.",
+   "Il est la chaîne d’acides aminés produite à la fin de la traduction.",
+   "Il correspond au ribosome qui assemble les acides aminés.",
+   "Son information peut servir à la synthèse d’une protéine.",
+   "Il est constitué d’une succession de nucléotides à ribose."
+  ],
+  "rationales": [
+   "L’ADN porte l’information dont une copie peut être produite.",
+   "La chaîne protéique est le produit de l’expression du gène.",
+   "Le ribosome est le lieu de traduction du message issu du gène.",
+   "Un ARN messager transmet l’information à traduire.",
+   "Le gène considéré est une séquence d’ADN contenant du désoxyribose."
+  ],
+  "explanation": "L’ADN porte l’information dont une copie peut être produite. Un ARN messager transmet l’information à traduire.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 72, 83, 88, 90",
+  "difficulty": "medium"
+ },
+ "biomolecules_096": {
+  "question": "Quel est le rôle de l’ARN messager dans l’expression d’un gène codant ?",
+  "choices": [
+   "Il apporte l’acide aminé correspondant à chaque triplet.",
+   "Il porte une copie de l’information d’une séquence d’ADN.",
+   "Il transmet les instructions de synthèse de la protéine.",
+   "Il fournit la composante permanente en ARN du ribosome.",
+   "Il sert de support à la traduction."
+  ],
+  "rationales": [
+   "Ce rôle de décodage et de transport appartient à l’ARN de transfert.",
+   "La transcription produit l’ARN à partir d’une séquence d’ADN.",
+   "L’ordre des bases du messager contient l’information à décoder.",
+   "L’ARN ribosomique entre dans la structure du ribosome.",
+   "Le ribosome lit le message pour assembler les acides aminés."
+  ],
+  "explanation": "La transcription produit l’ARN à partir d’une séquence d’ADN. L’ordre des bases du messager contient l’information à décoder. Le ribosome lit le message pour assembler les acides aminés.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 72, 83, 88",
+  "difficulty": "medium"
+ },
+ "biomolecules_097": {
+  "question": "Quelles associations décrivent les partenaires de la traduction ?",
+  "choices": [
+   "ARN messager et information à lire",
+   "ADN et matrice directement lue par le ribosome",
+   "ARN de transfert et décodage des triplets",
+   "ARN de transfert et copie du gène à traduire",
+   "ARN ribosomique et assemblage des acides aminés"
+  ],
+  "rationales": [
+   "La séquence du messager sert de matrice à la traduction.",
+   "L’information de l’ADN est d’abord transcrite en ARN messager.",
+   "Ce partenaire relie le langage des bases à celui des acides aminés.",
+   "Le message à traduire est porté par l’ARN messager.",
+   "Il fait partie du ribosome et participe à la liaison entre acides aminés."
+  ],
+  "explanation": "La séquence du messager sert de matrice à la traduction. Ce partenaire relie le langage des bases à celui des acides aminés. Il fait partie du ribosome et participe à la liaison entre acides aminés.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 72, 88",
+  "difficulty": "medium"
+ },
+ "biomolecules_098": {
+  "question": "Quels éléments décrivent la transcription d’un gène codant une protéine ?",
+  "choices": [
+   "Le produit immédiat est une chaîne d’acides aminés.",
+   "Une séquence d’ADN fournit l’information initiale.",
+   "La copie est un deuxième ADN à désoxyribose.",
+   "La copie produite est de nature ribonucléique.",
+   "Le ribosome y décode les triplets en acides aminés."
+  ],
+  "rationales": [
+   "La chaîne protéique apparaît lors de l’étape de traduction.",
+   "La transcription copie l’information portée par l’ADN.",
+   "La transcription produit de l’ARN et non un nouvel ADN.",
+   "L’ARN obtenu est constitué de nucléotides à ribose.",
+   "Ce décodage appartient à la traduction du messager."
+  ],
+  "explanation": "La transcription copie l’information portée par l’ADN. L’ARN obtenu est constitué de nucléotides à ribose.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 72, 83, 85, 88",
+  "difficulty": "medium"
+ },
+ "biomolecules_099": {
+  "question": "Quels changements caractérisent le passage du message génétique à une protéine lors de la traduction ?",
+  "choices": [
+   "Des nucléotides sont assemblés pour produire le messager.",
+   "Les triplets du messager sont décodés.",
+   "Des acides aminés sont reliés dans un ordre déterminé.",
+   "La cellule produit un brin d’ADN à partir du ribosome.",
+   "La séquence protéique détermine les triplets à inscrire dans le messager."
+  ],
+  "rationales": [
+   "Le messager provient de la transcription effectuée en amont.",
+   "Les ARN de transfert participent à cette correspondance entre bases et acides aminés.",
+   "L’ordre obtenu constitue la séquence primaire de la protéine.",
+   "Le produit de la traduction est une chaîne protéique.",
+   "Lors de cette étape, le sens de lecture va du message vers la protéine."
+  ],
+  "explanation": "Les ARN de transfert participent à cette correspondance entre bases et acides aminés. L’ordre obtenu constitue la séquence primaire de la protéine.",
+  "reviewSource": "B1 · V. Petit · Biomolécules · diap. 70, 72, 88",
+  "difficulty": "medium"
+ },
  "v820_loco_001": {
   "question": "Quels repères définissent l’axe vertical de référence du corps en position anatomique ?",
   "choices": [
@@ -45170,7 +46170,7 @@ async function loadCalculsResources(){if(calculsResourcesPromise)return calculsR
  if(!Array.isArray(data?.sheets)||!Array.isArray(data?.infographics))throw Error('Catalogue de calculs invalide');
  return data})().catch(error=>{calculsResourcesPromise=null;throw error});
  return calculsResourcesPromise;}
-async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8545-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8545"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
+async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8546-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8546"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
 // Generated by node tools/build-offline-media.mjs.
 const MEDIA_DIGESTS = {
   "./assets/anatomy/micro/micro_bact_13.webp": "XZdqK5Kt+QzAqlC2hDWcesi9GsKS4lsy+VdI40iVJN8=",
@@ -45573,7 +46573,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"PAjEcKlXg/zwffVP3w4Yiqp4+tT8LnjUPupwePlOnsA=","./v8545-changelog.js":"+7g8yS+FrHB7ijJiUIeqMyCEMcER27g2s8BHSW40jp4=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"rwtq+XXaHdUs/oLekp7Ld8ietrHnGUyj3N9RTUxLcL8=","./index.html":"rwtq+XXaHdUs/oLekp7Ld8ietrHnGUyj3N9RTUxLcL8=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"njaR+KC4ad8hmt6iYwNxPVogcAB6iuEjYvv6RC1aVI4=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"R8E2HUTAsixmdRVFeQEhu7xdIoht3rRGGCFXTg6zbAY=","./resource-audit-v821.json":"dstxMOUAW4E2ht/XmcYkK5S0Ro4L4Pt3Oe7Q0T1kx74=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"QESmaHQFvZPJDB3t8eXJ8zsfUfwdHmlqjVFWfrwZCDo=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"xUlsJ8Q0DUYyWWUsUMhmG1tPmyFi5gvUXvIfshirrMM=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"bKo9SUas6RPshI/bZ8q9eROmAcSJAJnezFLHH0vN3dk=","./v8546-changelog.js":"IXl8+K0l63+6Qp82fCi5cmufsOpfznttBC/9PLB0khU=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"RZFtdBgYvHTxc0PsFYyGyAkP4kUYxOubK4CrnKiOer0=","./index.html":"RZFtdBgYvHTxc0PsFYyGyAkP4kUYxOubK4CrnKiOer0=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"T427N4wPLkeKY6YH3GVtdGQfJbn6xrFW5LNwYW59bJY=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"UYDvd/hxilcooI9ObKY4iHjPR1SEO4Ip01oi7Cj1CBs=","./resource-audit-v821.json":"6BP3gi/LrQPRYhGk8MMU9tRfwGj2CUuFl+o6GD9ppGM=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"NnBOWey0j2eivU5T4SX5/ICd7DrkNIelkz9LHK3dvV8=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"DAItYfYABPhHkLJS5h/DqurnYb63cY+2a/2wLXdpXT0=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;

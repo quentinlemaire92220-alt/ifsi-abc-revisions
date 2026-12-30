@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8546Change",
+    "date": "2026-12-30",
+    "title": "V8.30.246 — Biomolécules",
+    "copy": "50 QCM sur les biomolécules proposent une explication par choix et renvoient aux diapositives du cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8545Change",
     "date": "2026-12-30",
     "title": "V8.30.245 — Appareil locomoteur",
