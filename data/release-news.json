@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8539Change",
+    "date": "2026-12-30",
+    "title": "V8.30.239 — Droits des patients et révisions ciblées",
+    "copy": "37 QCM sur les droits des patients et 10 questions des domaines A et B proposent une explication par choix et renvoient aux diapositives du cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8538Change",
     "date": "2026-12-30",
     "title": "V8.30.238 — Histoire de la profession infirmière",
