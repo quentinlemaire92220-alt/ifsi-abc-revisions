@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8545Change",
+    "date": "2026-12-30",
+    "title": "V8.30.245 — Appareil locomoteur",
+    "copy": "43 QCM sur l’appareil locomoteur proposent une explication par choix et renvoient aux diapositives du cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8544Change",
     "date": "2026-12-30",
     "title": "V8.30.244 — Système nerveux",
