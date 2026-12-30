@@ -1,7 +1,7 @@
-// V8.30.243 build 8543 — Catalogue étudiant et révisions
-const BUILD='8543';
-const CACHE='ifsi-abc-v8-30-243-local-revisions';
-const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8543-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
+// V8.30.244 build 8544 — Catalogue étudiant et révisions
+const BUILD='8544';
+const CACHE='ifsi-abc-v8-30-244-local-revisions';
+const BASE_ASSETS=['./assets/b3-8527/B32_TD1_Fiche.pdf','./assets/b3-8527/B32_TD1_Flashcards.pdf','./assets/b3-8527/B32_TD1_QCM.pdf','./assets/b3-8527/B32_TD2_Fiche.pdf','./assets/b3-8527/B32_TD2_Flashcards.pdf','./assets/b3-8527/B32_TD2_QCM.pdf','./assets/revisions-8525/B1_Diagnostic_bacteriologique_Fiche_V4.pdf','./assets/revisions-8525/B1_Infections_urinaires_Fiche_V4.pdf','./assets/b1-8524/B1_diagnostic_bacteriologie_QCM_60.pdf','./assets/b1-8524/B1_infections_urinaires_QCM_60.pdf','./progress-backup.js','./assets/revisions-8520/A21_Ethiques_du_care_P2_Fiche_V3.pdf','./assets/revisions-8520/A21_Ethiques_du_care_P2_QCM_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_Fiche_V3.pdf','./assets/revisions-8520/B3_Parametres_vitaux_QCM_V3.pdf','./assets/revisions-8519/B1_Arthrose_Fiche.pdf','./assets/revisions-8519/B1_Arthrose_QCM.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_Fiche.pdf','./assets/revisions-8519/B1_Chirurgie_orthopedique_QCM.pdf','./assets/revisions-8516/B1_Cardiovasculaire.pdf','./assets/revisions-8516/B1_Cardiovasculaire_57_QCM.pdf','./assets/revisions-8512/A2_Responsabilite.pdf','./assets/revisions-8512/A2_Responsabilite_46_QCM.pdf','./assets/revisions-8512/C1_Vaccination_PRS.pdf','./assets/revisions-8512/D1_Competences_psychosociales.pdf','./assets/revisions-8512/E3_Methodes_de_travail.pdf','./assets/relation-soignant-ecoute/D1_1_QCM_Attitudes_de_Porter.pdf','./data/release-news.json','./v8544-changelog.js','./course-classification.js','./data/course-banks/psychometrie_20261112.json','./assets/psychometrie-20261112/Psychometrie_Cours_complet.pdf','./assets/psychometrie-20261112/Psychometrie_QCM_49_corriges.pdf','./assets/psychometrie-20261112/Psychometrie_Flashcards_141.pdf','./data/course-banks/psychologie_developpement_official_20261112.json','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf','./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf','./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf','./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf','./data/course-banks/psychologie_developpement_20261111.json','./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_QCM_et_cas.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf','./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf','./data/course-banks/psychopathologie_20261110.json','./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf','./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf','./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Flashcards_128_Recto_Verso.pdf','./data/course-banks/vih_correction_20261109.json','./assets/vih-correction-20261109/VIH_Fiche.pdf','./assets/vih-correction-20261109/VIH_QCM_50_corriges.pdf','./assets/vih-correction-20261109/VIH_Cartes_50.pdf','./data/course-banks/douleur_global_20261108.json','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_QCM_90_Corriges.pdf','./assets/douleur-qcm-flashcards-20261108/UE_B3_Douleur_Flashcards_90_Recto_Verso.pdf','./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf','./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf','./assets/prevention-fusion-20261107/Prevention_Flashcards_104.pdf','./assets/offre-soins-20261106/Offre_soins_Fiche.pdf','./assets/offre-soins-20261106/Offre_soins_QCM_60.pdf','./assets/offre-soins-20261106/Offre_soins_Flashcards_60.pdf','./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf','./data/course-banks/offre_soins_20261106.json','./data/course-banks/sante_mondiale_20261103.json','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf','./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Flashcards_72.pdf','./audio-series-v1.js','./audio-series-v1.json','./data/course-banks/diarrhees_infectieuses_p01.json','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_QCM_63_Corriges.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Flashcards_63.pdf','./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf','./v8467-sens-atlas.js','./assets/sens-refonte-20261103/planche-01.webp','./assets/sens-refonte-20261103/planche-01.svg','./assets/sens-refonte-20261103/planche-02.webp','./assets/sens-refonte-20261103/planche-02.svg','./assets/sens-refonte-20261103/planche-03.webp','./assets/sens-refonte-20261103/planche-03.svg','./assets/sens-refonte-20261103/planche-04.webp','./assets/sens-refonte-20261103/planche-04.svg','./assets/sens-refonte-20261103/planche-05.webp','./assets/sens-refonte-20261103/planche-05.svg','./assets/sens-refonte-20261103/planche-06.webp','./assets/sens-refonte-20261103/planche-06.svg','./assets/sens-refonte-20261103/planche-07.webp','./assets/sens-refonte-20261103/planche-07.svg','./data/course-banks/prevention_ias_asepsie_global_20261102.json','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf','./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Flashcards_104_Recto_Verso.pdf','./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf','./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf','./assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf','./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf','./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_QCM_56_V4_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_QCM_50_Corriges.pdf','./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf','./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Fiche_Revision_V4.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_QCM_50_Corriges_V5.pdf','./assets/entretien-infirmier-20261028/UE_D1_1_S1_Entretien_Infirmier_Flashcards_50_V5.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Fiche_Revision_17p_v149.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_QCM_50_Corriges.pdf','./assets/vih-20261027/UE_B1_3_S1_VIH_Flashcards_50.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_QCM_50_Corriges_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_Gestion_du_stress_Flashcards_50_v149.pdf','./assets/gestion-stress-20261019/UE_B3_2_1_S1_Gestion_du_stress_Fiche_Revision_v149_17p.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_Fiche_Revision.pdf','./assets/fievre-paludisme-20261027/UE_B1_3_Fievre_Paludisme_QCM_40_Corriges.pdf','./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf','./assets/psychologie-sante-20261027/UE_B2_Psychologie_Sante_QCM_50_Corriges.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_QCM_48_Corriges_20261026.pdf','./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Flashcards_48_20261026.pdf','./docs/proposals/course-thumbnails-55-assets.json','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Fiche_Revision.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_QCM_40_Corriges.pdf','./assets/theorie-symptomes-td/UE_A1_Theorie_Symptomes_Flashcards_40.pdf','./assets/sante_mondiale_france/c11-01.webp','./assets/course-thumbnails/biomolecules.webp','./assets/course-thumbnails/cellules_tissus.webp','./assets/course-thumbnails/homeostasie.webp','./assets/course-thumbnails/parasites_champignons.webp','./assets/course-thumbnails/genetique.webp','./assets/course-thumbnails/niveaux_organisation.webp','./assets/course-thumbnails/physiopathologie_infections.webp','./assets/course-thumbnails/diagnostic_virologie.webp','./assets/course-thumbnails/virus.webp','./assets/course-thumbnails/systeme_urinaire.webp','./assets/course-thumbnails/systeme_endocrinien.webp','./assets/course-thumbnails/systeme_immunitaire.webp','./assets/course-thumbnails/systeme_respiratoire.webp','./assets/course-thumbnails/systeme_cardiovasculaire.webp','./assets/course-thumbnails/prevention_ias_asepsie.webp','./assets/course-thumbnails/systeme_nerveux.webp','./assets/course-thumbnails/infections_neuro_meningees.webp','./assets/course-thumbnails/calculs_doses_mathematiques.webp','./assets/course-thumbnails/systeme_digestif.webp','./assets/course-thumbnails/appareil_locomoteur.webp','./assets/course-thumbnails/traumatologie.webp','./assets/course-thumbnails/histoire_profession_infirmiere.webp','./assets/course-thumbnails/epistemologie_savoirs.webp','./assets/course-thumbnails/ethique_infirmiere.webp','./assets/course-thumbnails/douleur.webp','./assets/course-thumbnails/parametres_vitaux.webp','./assets/course-thumbnails/grands_brules.webp','./assets/course-thumbnails/infections_cutanees.webp','./assets/course-thumbnails/diagnostic_bacteriologie.webp','./assets/course-thumbnails/infections_urinaires.webp','./assets/course-thumbnails/arthrose.webp','./assets/course-thumbnails/chirurgie_orthopedique.webp','./assets/course-thumbnails/rhumatismes_inflammatoires.webp','./assets/course-thumbnails/pathologies_microcristallines_osteoporose.webp','./assets/course-thumbnails/competences_psychosociales.webp','./assets/course-thumbnails/methodes_travail_reussite.webp','./assets/course-thumbnails/vaccination_prs.webp','./assets/course-thumbnails/infections_pulmonaires_bacteriennes.webp','./assets/course-thumbnails/infections_respiratoires_virales.webp','./assets/course-thumbnails/ist_hors_vih.webp','./assets/course-thumbnails/introduction_droit.webp','./assets/course-thumbnails/psychologie_sante.webp','./assets/course-thumbnails/pharmacologie.webp','./assets/course-thumbnails/administration_medicamenteuse.webp','./assets/course-thumbnails/systeme_reproducteur.webp','./assets/course-thumbnails/plaies_pansements.webp','./assets/course-thumbnails/stomatotherapie.webp','./assets/course-thumbnails/droits_patients.webp','./assets/course-thumbnails/pssm.webp','./assets/course-thumbnails/sante_mondiale_sante_france.webp','./assets/course-thumbnails/responsabilite_exercice_professionnel.webp','./assets/course-thumbnails/d1_communication_td1.webp','./assets/course-thumbnails/d1_posture_professionnelle_td2.webp','./assets/course-thumbnails/d1_bientraitance.webp','./assets/course-thumbnails/d1_relation_soignant_soigne_ecoute_active.webp','./assets/sante_mondiale_france/c11-02.webp','./assets/sante_mondiale_france/c11-03.webp','./assets/sante_mondiale_france/c11-04.webp','./assets/sante_mondiale_france/c11-05.webp','./assets/sante_mondiale_france/c11-06.webp','./assets/sante_mondiale_france/c11-07.webp','./assets/sante_mondiale_france/c11-08.webp','./assets/sante_mondiale_france/c11-09.webp','./assets/ethique_infirmiere/care-p02-care_cure.webp','./assets/ethique_infirmiere/care-p02-gilligan.webp','./assets/ethique_infirmiere/care-p02-tronto.webp','./assets/ethique_infirmiere/care-p02-phases.webp','./assets/ethique_infirmiere/care-p02-cas_ehpad.webp','./assets/anatomy/reproductive/review/R02.jpg','./assets/anatomy/reproductive/review/R03.jpg','./assets/anatomy/reproductive/review/R04.jpg','./assets/anatomy/reproductive/review/R05.jpg','./assets/anatomy/reproductive/review/R06.jpg','./assets/anatomy/reproductive/review/R07.jpg','./assets/pharmacologie/pharmacologie-p01-composition.webp','./assets/pharmacologie/pharmacologie-p01-essais.webp','./assets/pharmacologie/pharmacologie-p01-voies.webp','./assets/pharmacologie/pharmacologie-p01-calculs.webp','./assets/pharmacologie/pharmacologie-p01-cibles.webp','./assets/pharmacologie/pharmacologie-p01-signaux.webp','./assets/pharmacologie/pharmacologie-p01-courbes.webp','./assets/pharmacologie/pharmacologie-p01-adme.webp','./assets/pharmacologie/pharmacologie-p01-demivie.webp','./assets/pharmacologie/pharmacologie-p01-prescription.webp','./assets/pharmacologie/pharmacologie-p01-vigilance.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-meninges.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-clinique.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-purpura.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-priorites.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-pl.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-lcs.webp','./assets/infections_neuro_meningees/infections_neuro_meningees-p01-abces.webp','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./assets/maths/fiche-maitre-methodes-calculs.svg','./assets/plaies/plaies-p1-01.webp','./assets/plaies/plaies-p1-02.webp','./assets/plaies/plaies-p1-03.webp','./assets/plaies/plaies-p1-04.webp','./assets/plaies/plaies-p1-05.webp','./assets/plaies/plaies-p1-06.webp','./','./index.html','./manifest.webmanifest','./build-meta.json','./icon.svg','./questions-1.json','./questions-2.json','./questions-3.json','./questions-4.json','./questions-5.json','./sheets-1.json','./sheets-2.json','./sheets-3.json','./infographics.json','./vocals.json','./course-registry-v741.json','./resource-audit-v821.json','./calculs-resources-v1.json','./math-cases-10-v1.json','./qextra-01.txt','./qextra-02.txt','./qextra-03.txt','./qextra-04.txt','./qextra-05.txt','./qextra-06.txt','./qextra-07.txt','./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-46.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-50.txt','./qextra-51.txt','./qextra-52.txt','./avatar-quentin.b64','./banner-quentin.b64','./app-features-v1.js','./app-version-v742.js','./qcm-subthemes-v1.js','./features-v9.js','./schema-v10.js','./choice-toggle-v13.js','./v7-local.js','./v71-local.js','./v72-pack.js','./progressive-v72.js','./audio-mirrors-v1.js','./audio-drive-mirrors-v1.json','./vocals-v73.js','./v74-pack.js','./course-registry-v741.js','./changelog-v742.js','./v75-smart.js','./v76-home.js','./analytics-v77.js','./v79-themes.js','./calculs-parcours-v1.js','./v81-suite.js','./v82-nav-anatomy.js','./v8399-reproductive-private-review.js','./v83-anatomy-interactive.js','./v84-respiratory-polish.js','./v85-home-lite.js','./v86-home-clean.js','./v87-settings.js','./planning-v1.js','./course-followup-v1.js','./v813-home-discovery.js','./v814-respiratory-atlas.js','./v815-urinary-atlas.js','./v816-endocrine-atlas.js','./v817-immune-atlas.js','./v822-nervous-atlas.js','./v823-cardiovascular-atlas.js','./v824-digestive-atlas.js','./v829-locomotor-atlas.js','./v8318-microscopic-atlas.js','./assets/locomotor/locomotor-01.webp','./assets/locomotor/locomotor-02.webp','./assets/locomotor/locomotor-03.webp','./assets/locomotor/locomotor-04.webp','./assets/locomotor/locomotor-05.webp','./assets/locomotor/locomotor-06.webp','./assets/locomotor/locomotor-07.webp','./assets/locomotor/locomotor-08.webp','./assets/locomotor/locomotor-09.webp','./assets/locomotor/locomotor-10.webp','./assets/locomotor/locomotor-11.webp','./assets/locomotor/locomotor-12.webp','./assets/locomotor/locomotor-13.webp','./assets/locomotor/locomotor-14.webp','./assets/locomotor/locomotor-15.webp','./assets/locomotor/locomotor-16.webp','./assets/locomotor/locomotor-17.webp','./assets/locomotor/locomotor-18.webp','./assets/locomotor/locomotor-19.webp','./assets/locomotor/locomotor-20.webp','./v821-resource-audit.js','./v828-revision-clean.js','./v8309-revision-redesign.js','./v8338-flashcards.js','./v8339-ui-polish.js','./p3-vocabulary-flashcards.js','./pssm-vocabulary.js','./v8355-vocabulary.js','./vocabulaire-v1.json','./assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf','./assets/bientraitance-p01/D1_Bientraitance_QCM_40_Corriges.pdf','./assets/bientraitance-p01/D1_Bientraitance_Flashcards_40.pdf','./v8303-home-startup.js','./v8312-home-revision.js','./v8357-qcm-access.js','./v8378-qcm-feedback.js','./v8378-interactive-exercises.js','./tnr-v72.js','./resp-official-overview-learn.jpg','./resp-official-overview-test.jpg','./resp-official-bronchial-learn.jpg','./resp-official-bronchial-test.jpg','./resp-official-epithelium-learn.jpg','./resp-official-epithelium-test.jpg','./qextra-53.txt','./qextra-54.txt','./assets/stomatotherapie/stoma-p01-01.webp','./assets/stomatotherapie/stoma-p01-02.webp','./assets/stomatotherapie/stoma-p01-03.webp','./assets/stomatotherapie/stoma-p01-04.webp','./assets/stomatotherapie/stoma-p01-05.webp','./assets/stomatotherapie/stoma-p01-06.webp','./assets/stomatotherapie/stoma-p01-07.webp','./math-case-engine-v1.js','./course-navigation-ui-v2.js','./course-thumbnails-v1.js','./pathologies-module-v1.js','./pathologies-boot-v1.js','./pathologies-private-review-v1.js','./pathologies-cloud-private-v1.js','./pathologies-auth-callback-v1.js','./qextra-55.txt','./qextra-60.txt','./assets/droits_patients/droits_patients-p01-psy_chronologie.webp','./v8419-home-brand.js','./portrait-infirmier-quentin.b64','./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf','./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf','./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf','./data/course-banks/psychologie-sociale-20261103.json','./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/QCM_Psychologie_sociale.pdf','./assets/psychologie-sociale-20261103/Flashcards_Psychologie_sociale.pdf','./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf','./assets/etapes-vie-20261104/Etapes_vie_QCM_68.pdf','./assets/etapes-vie-20261104/Etapes_vie_Flashcards_68.pdf','./data/course-banks/etapes_de_la_vie.json','./assets/determinants-sante-20261105/Determinants_sante_Fiche.pdf','./assets/determinants-sante-20261105/Determinants_sante_QCM_60.pdf','./assets/determinants-sante-20261105/Determinants_sante_Flashcards_60.pdf','./data/course-banks/determinants_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_QCM_60_Corriges.pdf','./data/course-banks/prevention_promotion_sante.json','./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html',"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf","./assets/bientraitance-20261115/D1_Bientraitance_QCM_63_Corriges.pdf","./data/course-banks/bientraitance_20261115.json"];
 let extraPromise=null,calculsResourcesPromise=null;
 const LEGACY_EXTRA_NAMES=[...Array.from({length:7},(_,i)=>'./qextra-'+String(i+1).padStart(2,'0')+'.txt'),'./qextra-09.txt','./qextra-10.txt','./qextra-11.txt','./qextra-12.txt','./qextra-13.txt','./qextra-14.txt','./qextra-15.txt','./qextra-16.txt','./qextra-17.txt','./qextra-18.txt','./qextra-19.txt','./qextra-20.txt','./qextra-21.txt','./qextra-22.txt','./qextra-23.txt','./qextra-24.txt','./qextra-25.txt','./qextra-26.txt','./qextra-27.txt','./qextra-28.txt','./qextra-29.txt','./qextra-30.txt','./qextra-31.txt','./qextra-32.txt','./qextra-33.txt','./qextra-34.txt','./qextra-35.txt','./qextra-36.txt','./qextra-37.txt','./qextra-38.txt','./qextra-46.txt','./qextra-50.txt','./qextra-51.txt','./qextra-53.txt','./qextra-54.txt','./qextra-55.txt','./qextra-60.txt'];
 const OVERRIDE_EXTRA_NAMES=['./qextra-39.txt','./qextra-40.txt','./qextra-41.txt','./qextra-42.txt','./qextra-43.txt','./qextra-44.txt','./qextra-45.txt','./qextra-47.txt','./qextra-48.txt','./qextra-49.txt','./qextra-52.txt','./qextra-56.txt','./qextra-57.txt','./qextra-58.txt','./qextra-59.txt','./qextra-61.txt','./qextra-62.txt','./qextra-63.txt','./qextra-64.txt'];
@@ -1700,6 +1700,806 @@ const correctedSummaries = {
  "v820_digest1_024": "Le rectum mesure environ 15 à 18 cm et sert de réservoir entre le côlon sigmoïde et le canal anal."
 };
 const editorialReview = {
+ "nervous_002": {
+  "question": "Quelles structures constituent les deux grandes parties du système nerveux central ?",
+  "choices": [
+   "L’encéphale.",
+   "Les nerfs spinaux.",
+   "Les fibres végétatives du nerf vague.",
+   "Les fibres somatiques qui desservent les muscles.",
+   "La moelle épinière."
+  ],
+  "rationales": [
+   "Il réunit les structures nerveuses de la boîte crânienne.",
+   "Ils relient la moelle à la périphérie et appartiennent au système périphérique.",
+   "Elles appartiennent à un nerf crânien du système périphérique.",
+   "Ces voies relèvent de la composante somatique du système périphérique.",
+   "Cette partie centrale se situe dans le canal rachidien."
+  ],
+  "explanation": "Il réunit les structures nerveuses de la boîte crânienne. Cette partie centrale se situe dans le canal rachidien.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 5, 8, 35, 36, 39, 41",
+  "difficulty": "easy"
+ },
+ "nervous_003": {
+  "question": "Quels éléments relèvent du système nerveux périphérique ?",
+  "choices": [
+   "La moelle épinière.",
+   "Les nerfs rachidiens.",
+   "Les nerfs crâniens.",
+   "Le tronc cérébral.",
+   "Les voies somatiques des mouvements volontaires vers les muscles."
+  ],
+  "rationales": [
+   "Elle constitue avec l’encéphale le système central.",
+   "Ils partent de la moelle pour desservir l’organisme.",
+   "Ces nerfs sont classés parmi les voies périphériques.",
+   "Cette structure fait partie de l’encéphale.",
+   "Le système somatique forme une subdivision du système périphérique."
+  ],
+  "explanation": "Ils partent de la moelle pour desservir l’organisme. Ces nerfs sont classés parmi les voies périphériques. Le système somatique forme une subdivision du système périphérique.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 5, 8, 35, 36, 39",
+  "difficulty": "easy"
+ },
+ "nervous_005": {
+  "question": "Quelles fonctions dépendent de la régulation nerveuse autonome ?",
+  "choices": [
+   "L’adaptation de la fréquence cardiaque.",
+   "La modulation des mouvements digestifs.",
+   "L’exécution d’une consigne de serrer le poing.",
+   "La régulation de la pression artérielle.",
+   "Le maintien volontaire du genou en flexion."
+  ],
+  "rationales": [
+   "Le muscle cardiaque reçoit une commande végétative.",
+   "L’activité des muscles lisses digestifs est involontaire.",
+   "Le mouvement volontaire des muscles squelettiques relève du système somatique.",
+   "Le système autonome adapte cette pression aux besoins de l’organisme.",
+   "Ce mouvement mobilise des muscles squelettiques par la voie somatique."
+  ],
+  "explanation": "Le muscle cardiaque reçoit une commande végétative. L’activité des muscles lisses digestifs est involontaire. Le système autonome adapte cette pression aux besoins de l’organisme.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 5, 39",
+  "difficulty": "medium"
+ },
+ "nervous_006": {
+  "question": "Quelles relations décrivent un neurone à axone myélinisé ?",
+  "choices": [
+   "Le corps cellulaire contient le noyau du neurone.",
+   "Les boutons terminaux se trouvent au départ des dendrites.",
+   "Les dendrites partent du corps cellulaire.",
+   "La gaine de myéline entoure des segments de l’axone.",
+   "Les nœuds de Ranvier séparent le noyau des dendrites."
+  ],
+  "rationales": [
+   "Le noyau est situé dans le cytoplasme du corps cellulaire.",
+   "Ces boutons sont situés aux extrémités des ramifications axonales.",
+   "Ce sont des prolongements ramifiés du neurone.",
+   "Les segments myélinisés sont séparés par des nœuds de Ranvier.",
+   "Ces interruptions de myéline se trouvent le long de l’axone."
+  ],
+  "explanation": "Le noyau est situé dans le cytoplasme du corps cellulaire. Ce sont des prolongements ramifiés du neurone. Les segments myélinisés sont séparés par des nœuds de Ranvier.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 6, 34",
+  "difficulty": "easy"
+ },
+ "nervous_009": {
+  "question": "Quels éléments forment les trois grandes parties de l’encéphale ?",
+  "choices": [
+   "Le cerveau.",
+   "Le tronc cérébral.",
+   "Le cervelet.",
+   "La moelle épinière.",
+   "Les nerfs spinaux."
+  ],
+  "rationales": [
+   "Le cerveau constitue une partie de l’ensemble intracrânien.",
+   "Il appartient à l’encéphale et se prolonge par la moelle.",
+   "Il se situe dans la boîte crânienne derrière le tronc cérébral.",
+   "Elle appartient au système central mais occupe le canal rachidien.",
+   "Ces nerfs relèvent du système périphérique."
+  ],
+  "explanation": "Le cerveau constitue une partie de l’ensemble intracrânien. Il appartient à l’encéphale et se prolonge par la moelle. Il se situe dans la boîte crânienne derrière le tronc cérébral.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 8, 23, 25, 35",
+  "difficulty": "easy"
+ },
+ "nervous_010": {
+  "question": "Quelles structures sont situées dans l’encéphale ?",
+  "choices": [
+   "La portion cervicale de la moelle.",
+   "Les nerfs rachidiens cervicaux.",
+   "Le thalamus.",
+   "Le pont.",
+   "Le corps calleux."
+  ],
+  "rationales": [
+   "Elle est située dans le canal vertébral sous le tronc cérébral.",
+   "Ils sont rattachés à la moelle et appartiennent à la périphérie.",
+   "Il appartient au diencéphale, une partie du cerveau.",
+   "Le pont est un étage du tronc cérébral.",
+   "Il relie les hémisphères cérébraux dans la boîte crânienne."
+  ],
+  "explanation": "Il appartient au diencéphale, une partie du cerveau. Le pont est un étage du tronc cérébral. Il relie les hémisphères cérébraux dans la boîte crânienne.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 8, 9, 11, 13, 20, 25, 35",
+  "difficulty": "medium"
+ },
+ "nervous_011": {
+  "question": "Comment le télencéphale est-il organisé ?",
+  "choices": [
+   "Il comprend deux hémisphères cérébraux.",
+   "Une fissure longitudinale sépare les hémisphères.",
+   "Il réunit le thalamus et l’hypothalamus.",
+   "Il se divise en pont, bulbe et mésencéphale.",
+   "Le corps calleux relie les deux côtés."
+  ],
+  "rationales": [
+   "Les hémisphères droit et gauche constituent le télencéphale.",
+   "Ce sillon profond marque la limite entre les deux côtés.",
+   "Ces deux structures appartiennent au diencéphale.",
+   "Ces trois étages constituent le tronc cérébral.",
+   "Cette liaison unit les hémisphères malgré la fissure."
+  ],
+  "explanation": "Les hémisphères droit et gauche constituent le télencéphale. Ce sillon profond marque la limite entre les deux côtés. Cette liaison unit les hémisphères malgré la fissure.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 11, 13, 14, 20",
+  "difficulty": "medium"
+ },
+ "nervous_012": {
+  "question": "Quels repères décrivent les hémisphères cérébraux ?",
+  "choices": [
+   "L’hémisphère gauche est relié au côté droit du corps.",
+   "Le cortex présente des sillons et des circonvolutions.",
+   "Le corps calleux forme la fissure séparant les hémisphères.",
+   "Chaque hémisphère comporte notamment un lobe occipital.",
+   "La substance blanche forme le cortex."
+  ],
+  "rationales": [
+   "La correspondance corporelle est croisée pour cette organisation.",
+   "Ces reliefs donnent son aspect plissé à la surface corticale.",
+   "Le corps calleux assure une liaison alors que la fissure marque la séparation.",
+   "Ce lobe figure parmi les quatre grands lobes décrits de chaque côté.",
+   "La couche corticale est constituée de substance grise."
+  ],
+  "explanation": "La correspondance corporelle est croisée pour cette organisation. Ces reliefs donnent son aspect plissé à la surface corticale. Ce lobe figure parmi les quatre grands lobes décrits de chaque côté.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 13, 14, 15, 16",
+  "difficulty": "medium"
+ },
+ "nervous_013": {
+  "question": "Quelles associations distinguent le diencéphale des régions voisines ?",
+  "choices": [
+   "Thalamus et diencéphale.",
+   "Pont et diencéphale.",
+   "Hypothalamus et diencéphale.",
+   "Bulbe rachidien et télencéphale.",
+   "Hémisphères cérébraux et télencéphale."
+  ],
+  "rationales": [
+   "Le thalamus est un relais situé dans cette partie du cerveau.",
+   "Le pont appartient au tronc cérébral.",
+   "Cette région diencéphalique participe au contrôle endocrinien.",
+   "Le bulbe est un étage du tronc cérébral.",
+   "Les deux hémisphères définissent le télencéphale."
+  ],
+  "explanation": "Le thalamus est un relais situé dans cette partie du cerveau. Cette région diencéphalique participe au contrôle endocrinien. Les deux hémisphères définissent le télencéphale.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 11, 12, 20",
+  "difficulty": "medium"
+ },
+ "nervous_014": {
+  "question": "Quels rôles sont attribués à l’hypothalamus ?",
+  "choices": [
+   "La liaison anatomique des hémisphères.",
+   "La régulation du système endocrinien.",
+   "Le contrôle du système nerveux autonome.",
+   "La participation aux émotions.",
+   "La coordination fine des gestes comme centre cérébelleux."
+  ],
+  "rationales": [
+   "Le corps calleux relie les deux hémisphères cérébraux.",
+   "L’hypothalamus participe à la commande des fonctions hormonales.",
+   "Ce centre nerveux intervient dans la régulation végétative.",
+   "La fonction émotionnelle complète ses fonctions de régulation.",
+   "La précision du mouvement est une fonction du cervelet."
+  ],
+  "explanation": "L’hypothalamus participe à la commande des fonctions hormonales. Ce centre nerveux intervient dans la régulation végétative. La fonction émotionnelle complète ses fonctions de régulation.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 12, 13, 23",
+  "difficulty": "medium"
+ },
+ "nervous_015": {
+  "question": "Quels rôles sont associés au thalamus ?",
+  "choices": [
+   "Le relais des informations sensitives vers le cortex.",
+   "La participation à la perception douloureuse.",
+   "La participation aux fonctions de mémoire.",
+   "La constitution de l’aire visuelle occipitale.",
+   "La régulation du tonus en tant que partie du cervelet."
+  ],
+  "rationales": [
+   "Les influx sensitifs transitent par ce relais diencéphalique.",
+   "La douleur fait intervenir le thalamus parmi les régions impliquées.",
+   "Le thalamus intervient dans la mémorisation et les émotions.",
+   "Cette aire corticale se situe dans le lobe occipital.",
+   "Le thalamus appartient au diencéphale et non au cervelet."
+  ],
+  "explanation": "Les influx sensitifs transitent par ce relais diencéphalique. La douleur fait intervenir le thalamus parmi les régions impliquées. Le thalamus intervient dans la mémorisation et les émotions.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 12, 16, 23",
+  "difficulty": "medium"
+ },
+ "nervous_017": {
+  "question": "Quelles associations entre lobe cérébral et fonction sont correctes ?",
+  "choices": [
+   "Occipital et aire motrice primaire.",
+   "Frontal et motricité.",
+   "Pariétal et sensibilité tactile.",
+   "Temporal et audition.",
+   "Temporal et vision primaire."
+  ],
+  "rationales": [
+   "Le lobe occipital traite la vision et l’aire motrice siège dans le frontal.",
+   "L’aire motrice est située dans le lobe frontal.",
+   "Le toucher fait partie des informations traitées par l’aire sensitive pariétale.",
+   "Le lobe temporal est impliqué dans le traitement auditif.",
+   "L’aire visuelle considérée se situe dans le lobe occipital."
+  ],
+  "explanation": "L’aire motrice est située dans le lobe frontal. Le toucher fait partie des informations traitées par l’aire sensitive pariétale. Le lobe temporal est impliqué dans le traitement auditif.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 16",
+  "difficulty": "easy"
+ },
+ "nervous_018": {
+  "question": "Quelles associations décrivent les grandes catégories fonctionnelles du cortex ?",
+  "choices": [
+   "Aires sensitives et interprétation des influx sensitifs.",
+   "Aires motrices et activité musculaire.",
+   "Aires associatives et processus intellectuels.",
+   "Aire du toucher et catégorie motrice.",
+   "Aire motrice primaire et catégorie associative."
+  ],
+  "rationales": [
+   "Ces aires traitent les messages issus de la sensibilité.",
+   "Le cortex moteur participe à la commande du mouvement.",
+   "Ces aires participent aussi aux processus émotionnels.",
+   "Le toucher est une modalité sensitive traitée dans le lobe pariétal.",
+   "La commande musculaire relève ici du groupe des aires motrices."
+  ],
+  "explanation": "Ces aires traitent les messages issus de la sensibilité. Le cortex moteur participe à la commande du mouvement. Ces aires participent aussi aux processus émotionnels.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 16, 17",
+  "difficulty": "medium"
+ },
+ "nervous_019": {
+  "question": "Que représente un homonculus cortical ?",
+  "choices": [
+   "Une carte du toucher sur le cortex occipital.",
+   "Une projection du corps sur une aire corticale.",
+   "Une carte motrice sur l’aire motrice primaire.",
+   "Un découpage des hémisphères en lobes anatomiques.",
+   "Une carte sensitive sur l’aire somesthésique primaire."
+  ],
+  "rationales": [
+   "L’aire du toucher est pariétale tandis que le cortex occipital traite la vision.",
+   "La représentation repose sur la zone corporelle associée aux neurones.",
+   "La carte motrice localise les régions du corps dont le mouvement est commandé.",
+   "L’homonculus représente des territoires corporels et non les limites lobaires.",
+   "Cette carte correspond à la sensibilité des régions corporelles."
+  ],
+  "explanation": "La représentation repose sur la zone corporelle associée aux neurones. La carte motrice localise les régions du corps dont le mouvement est commandé. Cette carte correspond à la sensibilité des régions corporelles.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 16, 17, 18",
+  "difficulty": "medium"
+ },
+ "nervous_020": {
+  "question": "Quelles structures constituent le tronc cérébral ?",
+  "choices": [
+   "Le mésencéphale.",
+   "Le pont de Varole.",
+   "Le cervelet.",
+   "Le bulbe rachidien.",
+   "Le thalamus."
+  ],
+  "rationales": [
+   "Il forme l’un des trois étages du tronc cérébral.",
+   "Le pont appartient au tronc cérébral avec le mésencéphale et le bulbe.",
+   "Le cervelet est situé derrière le tronc cérébral et en est distinct.",
+   "Malgré son nom, le bulbe relève encore du tronc cérébral.",
+   "Cette structure est rattachée au diencéphale."
+  ],
+  "explanation": "Il forme l’un des trois étages du tronc cérébral. Le pont appartient au tronc cérébral avec le mésencéphale et le bulbe. Malgré son nom, le bulbe relève encore du tronc cérébral.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 11, 20, 23",
+  "difficulty": "easy"
+ },
+ "nervous_021": {
+  "question": "Quelles fonctions sont assurées par le tronc cérébral ?",
+  "choices": [
+   "La liaison entre la moelle et les structures supérieures.",
+   "La liaison directe des deux hémisphères par le corps calleux.",
+   "La régulation de la respiration.",
+   "Le contrôle de l’activité cardiaque.",
+   "Le traitement visuel primaire dans le lobe occipital."
+  ],
+  "rationales": [
+   "Le tronc constitue une voie de passage des informations nerveuses.",
+   "Cette liaison appartient au télencéphale.",
+   "La respiration fait partie des fonctions végétatives supervisées.",
+   "Le tronc participe aux ajustements végétatifs du cœur.",
+   "Le lobe occipital appartient aux hémisphères cérébraux."
+  ],
+  "explanation": "Le tronc constitue une voie de passage des informations nerveuses. La respiration fait partie des fonctions végétatives supervisées. Le tronc participe aux ajustements végétatifs du cœur.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 13, 16, 21",
+  "difficulty": "medium"
+ },
+ "nervous_022": {
+  "question": "Quelles fonctions relèvent du cervelet ?",
+  "choices": [
+   "Le maintien de l’équilibre.",
+   "La régulation du tonus musculaire.",
+   "La coordination des mouvements volontaires.",
+   "Le relais thalamique de la sensibilité vers le cortex.",
+   "La commande respiratoire du tronc cérébral."
+  ],
+  "rationales": [
+   "Le cervelet contribue à la stabilité corporelle.",
+   "Il participe à l’ajustement de la tension des muscles.",
+   "Cette coordination permet la précision des gestes.",
+   "Cette fonction est assurée par le thalamus du diencéphale.",
+   "Le centre de régulation évoqué siège dans le tronc, en avant du cervelet."
+  ],
+  "explanation": "Le cervelet contribue à la stabilité corporelle. Il participe à l’ajustement de la tension des muscles. Cette coordination permet la précision des gestes.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 12, 21, 23",
+  "difficulty": "easy"
+ },
+ "nervous_023": {
+  "question": "Comment situer la moelle épinière ?",
+  "choices": [
+   "Elle prolonge le tronc cérébral.",
+   "Elle occupe le canal rachidien.",
+   "Elle est comprise dans la boîte crânienne.",
+   "Elle donne naissance aux nerfs spinaux.",
+   "Elle se termine normalement au niveau du coccyx chez l’adulte."
+  ],
+  "rationales": [
+   "Elle poursuit le système nerveux central sous l’encéphale.",
+   "La colonne vertébrale entoure cette partie du système nerveux.",
+   "La boîte crânienne contient l’encéphale tandis que la moelle est rachidienne.",
+   "Ces nerfs relient la moelle au système périphérique.",
+   "Sa limite inférieure habituelle se situe vers les premières vertèbres lombaires."
+  ],
+  "explanation": "Elle poursuit le système nerveux central sous l’encéphale. La colonne vertébrale entoure cette partie du système nerveux. Ces nerfs relient la moelle au système périphérique.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 8, 25, 35",
+  "difficulty": "easy"
+ },
+ "nervous_024": {
+  "question": "Quels repères distinguent la moelle épinière des nerfs qui en émergent ?",
+  "choices": [
+   "Elle constitue une portion du système périphérique comme les nerfs spinaux.",
+   "La moelle fait partie du système nerveux central.",
+   "Son extrémité inférieure se situe habituellement vers L1-L2 chez l’adulte.",
+   "Elle est reliée à 31 paires de nerfs spinaux.",
+   "Elle donne naissance aux douze paires de nerfs crâniens."
+  ],
+  "rationales": [
+   "La moelle est centrale et les nerfs qui en partent sont périphériques.",
+   "Elle relie les structures encéphaliques aux voies périphériques.",
+   "Ces repères correspondent aux premières vertèbres lombaires.",
+   "Les nerfs rachidiens partent par paires de la moelle.",
+   "Les attaches des nerfs crâniens sont encéphaliques et non celles des nerfs spinaux."
+  ],
+  "explanation": "Elle relie les structures encéphaliques aux voies périphériques. Ces repères correspondent aux premières vertèbres lombaires. Les nerfs rachidiens partent par paires de la moelle.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 21, 25, 27, 35",
+  "difficulty": "medium"
+ },
+ "nervous_025": {
+  "question": "Que peut-on identifier sur une coupe transversale de la moelle épinière ?",
+  "choices": [
+   "Le canal de l’épendyme.",
+   "Le corps calleux.",
+   "De la substance grise.",
+   "De la substance blanche.",
+   "Le cortex cérébelleux."
+  ],
+  "rationales": [
+   "Le canal épendymaire se situe au centre de la moelle.",
+   "Cette structure est située entre les hémisphères cérébraux.",
+   "Cette substance forme une partie de la structure interne médullaire.",
+   "Elle constitue avec la substance grise le tissu nerveux de cette coupe.",
+   "Il appartient au cervelet situé derrière le tronc cérébral."
+  ],
+  "explanation": "Le canal épendymaire se situe au centre de la moelle. Cette substance forme une partie de la structure interne médullaire. Elle constitue avec la substance grise le tissu nerveux de cette coupe.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 13, 23, 26",
+  "difficulty": "easy"
+ },
+ "nervous_026": {
+  "question": "Quelles fonctions la moelle épinière assure-t-elle ?",
+  "choices": [
+   "Le traitement visuel cortical.",
+   "La transmission des influx sensitifs.",
+   "La transmission des influx moteurs.",
+   "La coordination de certains réflexes.",
+   "La communication entre les hémisphères par le corps calleux."
+  ],
+  "rationales": [
+   "Le traitement cortical de la vision se situe dans le lobe occipital.",
+   "Elle conduit vers l’encéphale les informations arrivées par les nerfs rachidiens.",
+   "La moelle relaie les commandes motrices vers les voies périphériques.",
+   "Des réponses automatiques peuvent être organisées au niveau médullaire.",
+   "Cette liaison appartient au cerveau, au-dessus de la moelle."
+  ],
+  "explanation": "Elle conduit vers l’encéphale les informations arrivées par les nerfs rachidiens. La moelle relaie les commandes motrices vers les voies périphériques. Des réponses automatiques peuvent être organisées au niveau médullaire.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 13, 16, 27",
+  "difficulty": "medium"
+ },
+ "nervous_027": {
+  "question": "Quelles structures protègent le système nerveux central de l’extérieur ou l’entourent ?",
+  "choices": [
+   "La boîte crânienne et le canal vertébral.",
+   "Les méninges.",
+   "Les noyaux gris centraux.",
+   "Le canal de l’épendyme.",
+   "Le liquide cérébrospinal."
+  ],
+  "rationales": [
+   "Ces protections osseuses entourent respectivement l’encéphale et la moelle.",
+   "Ces enveloppes recouvrent le tissu nerveux central.",
+   "Ces amas de substance grise font partie du cerveau lui-même.",
+   "Il traverse le centre de la moelle au lieu de l’entourer.",
+   "Le cerveau et la moelle baignent dans ce liquide protecteur."
+  ],
+  "explanation": "Ces protections osseuses entourent respectivement l’encéphale et la moelle. Ces enveloppes recouvrent le tissu nerveux central. Le cerveau et la moelle baignent dans ce liquide protecteur.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 14, 26, 28, 30",
+  "difficulty": "easy"
+ },
+ "nervous_028": {
+  "question": "Quels rapports entre les méninges et leur position sont exacts ?",
+  "choices": [
+   "L’arachnoïde est superficielle par rapport à la dure-mère.",
+   "La pie-mère se situe entre la dure-mère et l’arachnoïde.",
+   "La dure-mère forme la couche externe.",
+   "L’arachnoïde occupe une position intermédiaire.",
+   "La pie-mère est au contact du tissu nerveux."
+  ],
+  "rationales": [
+   "La dure-mère recouvre l’arachnoïde et se trouve donc plus en surface.",
+   "Elle se trouve plus profondément que ces deux enveloppes.",
+   "Elle est la membrane résistante la plus superficielle.",
+   "Elle s’interpose entre la dure-mère et la pie-mère.",
+   "Cette enveloppe profonde suit le cerveau et la moelle."
+  ],
+  "explanation": "Elle est la membrane résistante la plus superficielle. Elle s’interpose entre la dure-mère et la pie-mère. Cette enveloppe profonde suit le cerveau et la moelle.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 29",
+  "difficulty": "medium"
+ },
+ "nervous_029": {
+  "question": "Quelles caractéristiques décrivent le liquide cérébrospinal (LCS) normal ?",
+  "choices": [
+   "Il est clair.",
+   "Il est normalement stérile.",
+   "Il circule dans l’espace sous-arachnoïdien.",
+   "Il circule en surface entre la dure-mère et l’arachnoïde.",
+   "Il entoure l’encéphale et s’interrompt à la jonction avec la moelle."
+  ],
+  "rationales": [
+   "La transparence est un caractère habituel de ce liquide.",
+   "La présence de micro-organismes ne correspond pas à son état physiologique.",
+   "Cet espace permet au liquide de baigner la surface du système nerveux central.",
+   "La circulation décrite se fait en profondeur par rapport à l’arachnoïde.",
+   "Le liquide cérébrospinal baigne également la moelle épinière."
+  ],
+  "explanation": "La transparence est un caractère habituel de ce liquide. La présence de micro-organismes ne correspond pas à son état physiologique. Cet espace permet au liquide de baigner la surface du système nerveux central.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 29, 30",
+  "difficulty": "easy"
+ },
+ "nervous_030": {
+  "question": "Quels principes anatomiques et diagnostiques expliquent la ponction lombaire ?",
+  "choices": [
+   "Le liquide recueilli est du liquide cérébrospinal.",
+   "Son analyse peut rechercher une infection.",
+   "Le niveau lombaire bas permet de rester sous l’extrémité habituelle de la moelle.",
+   "L’analyse porte sur un échantillon de substance grise médullaire.",
+   "La localisation lombaire suppose que la moelle se prolonge jusqu’au sacrum."
+  ],
+  "rationales": [
+   "Le prélèvement donne accès au liquide qui entoure le système nerveux central.",
+   "La recherche de bactéries ou de virus est un exemple d’analyse.",
+   "Ce repère anatomique vise à limiter le risque de lésion médullaire.",
+   "L’objectif est de recueillir un liquide sans prélever le tissu nerveux.",
+   "Chez l’adulte, la moelle se termine habituellement vers L1-L2."
+  ],
+  "explanation": "Le prélèvement donne accès au liquide qui entoure le système nerveux central. La recherche de bactéries ou de virus est un exemple d’analyse. Ce repère anatomique vise à limiter le risque de lésion médullaire.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 25, 30, 31",
+  "difficulty": "medium"
+ },
+ "nervous_031": {
+  "question": "Comment s’organisent les fibres dans un nerf périphérique ?",
+  "choices": [
+   "Un nerf rassemble plusieurs faisceaux.",
+   "Un faisceau contient des fibres nerveuses.",
+   "Le noyau du neurone se trouve dans sa gaine de myéline.",
+   "Une fibre myélinisée comprend un axone entouré de myéline.",
+   "Une fibre nerveuse est un assemblage de plusieurs nerfs."
+  ],
+  "rationales": [
+   "L’organisation en faisceaux permet de regrouper les fibres nerveuses.",
+   "Le faisceau correspond à un niveau d’organisation intermédiaire entre fibre et nerf.",
+   "Le noyau neuronal appartient au corps cellulaire et non à la gaine axonale.",
+   "La gaine accompagne l’axone sur une partie de son trajet.",
+   "Le sens de regroupement est inverse, des fibres vers les faisceaux puis le nerf."
+  ],
+  "explanation": "L’organisation en faisceaux permet de regrouper les fibres nerveuses. Le faisceau correspond à un niveau d’organisation intermédiaire entre fibre et nerf. La gaine accompagne l’axone sur une partie de son trajet.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 6, 34, 35",
+  "difficulty": "medium"
+ },
+ "nervous_032": {
+  "question": "Quels éléments caractérisent les nerfs rachidiens ?",
+  "choices": [
+   "Ils sont rattachés par paires à la moelle.",
+   "Ils forment douze paires.",
+   "Ils sont mixtes.",
+   "Ils sont aussi appelés nerfs spinaux.",
+   "Ils sont numérotés de I à XII selon leur rang crânien."
+  ],
+  "rationales": [
+   "Chaque paire assure une liaison entre la moelle et la périphérie.",
+   "Le nombre douze correspond aux paires crâniennes, contre trente et une paires spinales.",
+   "Ils associent des fibres sensitives et motrices.",
+   "Les deux dénominations correspondent au même ensemble de nerfs.",
+   "La numérotation romaine de I à XII identifie les nerfs crâniens."
+  ],
+  "explanation": "Chaque paire assure une liaison entre la moelle et la périphérie. Ils associent des fibres sensitives et motrices. Les deux dénominations correspondent au même ensemble de nerfs.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 35, 36, 37",
+  "difficulty": "easy"
+ },
+ "nervous_033": {
+  "question": "Quelles associations entre région et nombre de paires de nerfs rachidiens sont exactes ?",
+  "choices": [
+   "Quatre paires sacrées.",
+   "Huit paires cervicales.",
+   "Douze paires thoraciques.",
+   "Cinq paires lombaires.",
+   "Deux paires coccygiennes."
+  ],
+  "rationales": [
+   "La répartition comporte cinq paires sacrées.",
+   "La région cervicale fournit huit des trente et une paires spinales.",
+   "La région thoracique regroupe le plus grand nombre de paires.",
+   "La région lombaire compte autant de paires que la région sacrée.",
+   "Une seule paire coccygienne complète les trente et une paires."
+  ],
+  "explanation": "La région cervicale fournit huit des trente et une paires spinales. La région thoracique regroupe le plus grand nombre de paires. La région lombaire compte autant de paires que la région sacrée.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 35, 38",
+  "difficulty": "medium"
+ },
+ "nervous_034": {
+  "question": "Comment sont identifiés les nerfs crâniens ?",
+  "choices": [
+   "Ils sont répartis en douze paires.",
+   "Leur numérotation utilise les chiffres romains.",
+   "Le nerf optique est un exemple de nerf crânien.",
+   "Le nerf vague est classé parmi les nerfs rachidiens thoraciques.",
+   "Leur territoire se limite à la tête et au cou."
+  ],
+  "rationales": [
+   "On distingue douze paires crâniennes des trente et une paires spinales.",
+   "Elle va du premier nerf I au douzième nerf XII.",
+   "Son nom renvoie à la fonction visuelle desservie.",
+   "Malgré son trajet thoracique, il appartient à la dixième paire crânienne.",
+   "Le nerf vague atteint aussi le thorax et l’abdomen."
+  ],
+  "explanation": "On distingue douze paires crâniennes des trente et une paires spinales. Elle va du premier nerf I au douzième nerf XII. Son nom renvoie à la fonction visuelle desservie.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 35, 36",
+  "difficulty": "medium"
+ },
+ "nervous_035": {
+  "question": "Quels éléments permettent de reconnaître le nerf vague ?",
+  "choices": [
+   "Il correspond à la dixième paire crânienne.",
+   "Il dessert des organes thoraciques.",
+   "Il contribue à l’innervation parasympathique digestive.",
+   "Il s’agit d’un nerf spinal qui rejoint le tronc cérébral.",
+   "Son action parasympathique accélère le cœur."
+  ],
+  "rationales": [
+   "Le chiffre romain X indique son rang parmi les douze paires.",
+   "Son territoire dépasse la tête et le cou pour atteindre notamment le cœur.",
+   "Ses fibres gagnent aussi des organes de l’abdomen.",
+   "Il appartient au contingent des nerfs crâniens malgré son trajet étendu.",
+   "Le ralentissement de la fréquence cardiaque correspond à l’effet vagal."
+  ],
+  "explanation": "Le chiffre romain X indique son rang parmi les douze paires. Son territoire dépasse la tête et le cou pour atteindre notamment le cœur. Ses fibres gagnent aussi des organes de l’abdomen.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 36, 40, 41",
+  "difficulty": "medium"
+ },
+ "nervous_036": {
+  "question": "Quels termes décrivent correctement le sens de circulation de l’information nerveuse ?",
+  "choices": [
+   "Afférent et sensitif.",
+   "Afférent et commande du centre vers le muscle.",
+   "Efférent et message du récepteur vers la moelle.",
+   "Efférent et moteur.",
+   "Mixte et présence des deux types de fibres."
+  ],
+  "rationales": [
+   "Le message afférent va du récepteur vers le centre nerveux.",
+   "Une commande destinée au muscle emprunte la voie efférente.",
+   "Le trajet vers la moelle correspond à une voie afférente.",
+   "Le message efférent quitte le centre pour rejoindre l’effecteur.",
+   "Un nerf mixte comporte des voies de sens opposés."
+  ],
+  "explanation": "Le message afférent va du récepteur vers le centre nerveux. Le message efférent quitte le centre pour rejoindre l’effecteur. Un nerf mixte comporte des voies de sens opposés.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 35, 37, 46",
+  "difficulty": "easy"
+ },
+ "nervous_037": {
+  "question": "Quels effets accompagnent une activation sympathique lors d’une situation d’urgence ?",
+  "choices": [
+   "La dilatation des pupilles.",
+   "L’accélération de la fréquence cardiaque.",
+   "L’augmentation des contractions digestives.",
+   "La dilatation des bronches.",
+   "La stimulation de la vidange vésicale par contraction de la vessie."
+  ],
+  "rationales": [
+   "La réponse sympathique augmente le diamètre pupillaire.",
+   "Le cœur accélère dans cette réponse de mobilisation.",
+   "La digestion est freinée durant la réponse sympathique.",
+   "Le calibre bronchique augmente sous l’effet sympathique.",
+   "La réponse sympathique favorise le relâchement vésical."
+  ],
+  "explanation": "La réponse sympathique augmente le diamètre pupillaire. Le cœur accélère dans cette réponse de mobilisation. Le calibre bronchique augmente sous l’effet sympathique.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 40, 41",
+  "difficulty": "medium"
+ },
+ "nervous_038": {
+  "question": "Quels effets correspondent à l’action parasympathique au repos ?",
+  "choices": [
+   "Une augmentation de la salivation.",
+   "Une dilatation pupillaire.",
+   "Une diminution de la fréquence cardiaque.",
+   "Un renforcement de la motricité digestive.",
+   "Une augmentation du calibre bronchique."
+  ],
+  "rationales": [
+   "Les glandes salivaires sont stimulées dans cette réponse de récupération.",
+   "La réponse parasympathique provoque un rétrécissement de la pupille.",
+   "La commande vagale ralentit l’activité du cœur.",
+   "La stimulation digestive favorise les contractions de l’intestin.",
+   "La stimulation parasympathique entraîne une constriction bronchique."
+  ],
+  "explanation": "Les glandes salivaires sont stimulées dans cette réponse de récupération. La commande vagale ralentit l’activité du cœur. La stimulation digestive favorise les contractions de l’intestin.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 40, 41",
+  "difficulty": "medium"
+ },
+ "nervous_039": {
+  "question": "Quels couples d’effets opposent correctement les réponses sympathique et parasympathique, dans cet ordre ?",
+  "choices": [
+   "Bronches resserrées puis dilatées.",
+   "Pupille dilatée puis resserrée.",
+   "Fréquence cardiaque augmentée puis diminuée.",
+   "Digestion inhibée puis stimulée.",
+   "Vessie contractée puis relâchée."
+  ],
+  "rationales": [
+   "La réponse sympathique dilate les bronches et la réponse parasympathique les resserre.",
+   "La dilatation est sympathique et la constriction parasympathique.",
+   "La mobilisation accélère le cœur et la commande vagale le ralentit.",
+   "Le repos favorise la reprise de l’activité digestive freinée dans l’urgence.",
+   "Le sympathique relâche la vessie et le parasympathique stimule sa contraction."
+  ],
+  "explanation": "La dilatation est sympathique et la constriction parasympathique. La mobilisation accélère le cœur et la commande vagale le ralentit. Le repos favorise la reprise de l’activité digestive freinée dans l’urgence.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 39, 40, 41",
+  "difficulty": "medium"
+ },
+ "nervous_041": {
+  "question": "Quelles associations décrivent les éléments d’un arc réflexe ?",
+  "choices": [
+   "Récepteur sensoriel et détection du stimulus.",
+   "Neurone afférent et transport vers le centre nerveux.",
+   "Neurone efférent et commande de l’effecteur.",
+   "Centre d’intégration et contraction musculaire finale.",
+   "Effecteur et acheminement du premier signal sensitif."
+  ],
+  "rationales": [
+   "Le récepteur réagit à la stimulation au départ de la voie.",
+   "La voie sensitive conduit l’information au centre d’intégration.",
+   "Le message moteur quitte le centre pour déclencher la réponse.",
+   "Le centre assure le relais nerveux tandis que la contraction revient à l’effecteur.",
+   "Le message initial circule dans le neurone afférent et l’effecteur réalise la réponse finale."
+  ],
+  "explanation": "Le récepteur réagit à la stimulation au départ de la voie. La voie sensitive conduit l’information au centre d’intégration. Le message moteur quitte le centre pour déclencher la réponse.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 27, 46",
+  "difficulty": "medium"
+ },
+ "nervous_043": {
+  "question": "Quelles opérations interviennent dans la mémorisation d’une information puis son rappel ?",
+  "choices": [
+   "L’acquisition d’une information.",
+   "Une contraction réflexe déclenchée par le stimulus.",
+   "Le stockage de l’information.",
+   "La restitution de l’information.",
+   "La transformation de chaque souvenir en réponse motrice involontaire."
+  ],
+  "rationales": [
+   "L’acquisition permet d’intégrer un élément nouveau.",
+   "La réponse musculaire automatique décrit un réflexe et non une étape du rappel.",
+   "La conservation rend l’information disponible pour une récupération ultérieure.",
+   "Le rappel mobilise une information déjà enregistrée.",
+   "La restitution peut être intellectuelle sans passer par un arc réflexe."
+  ],
+  "explanation": "L’acquisition permet d’intégrer un élément nouveau. La conservation rend l’information disponible pour une récupération ultérieure. Le rappel mobilise une information déjà enregistrée.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 46, 48",
+  "difficulty": "easy"
+ },
+ "nervous_045": {
+  "question": "Quels liens entre durée et fonctionnement de la mémoire sont exacts dans un modèle à trois niveaux ?",
+  "choices": [
+   "La mémoire immédiate fait suite à un stimulus sensoriel.",
+   "La mémoire de travail mobilise l’attention.",
+   "La mémoire à long terme implique une fixation.",
+   "La mémoire immédiate correspond au stockage permanent.",
+   "La mémoire de travail correspond à la trace sensorielle automatique."
+  ],
+  "rationales": [
+   "Cette première trace suit automatiquement la stimulation.",
+   "Le maintien actif d’une information exige une attention.",
+   "Le processus de fixation permet une conservation durable.",
+   "La conservation durable est attribuée à la mémoire à long terme.",
+   "Le traitement en mémoire de travail implique au contraire un effort attentionnel."
+  ],
+  "explanation": "Cette première trace suit automatiquement la stimulation. Le maintien actif d’une information exige une attention. Le processus de fixation permet une conservation durable.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 48",
+  "difficulty": "medium"
+ },
+ "nervous_046": {
+  "question": "Quels éléments caractérisent la mémorisation à long terme ?",
+  "choices": [
+   "Elle repose sur une fixation de l’information.",
+   "Elle se confond avec le maintien actif en mémoire de travail.",
+   "Elle correspond à la trace sensorielle automatique initiale.",
+   "Elle implique le circuit de Papez.",
+   "L’hippocampe participe à ce circuit."
+  ],
+  "rationales": [
+   "La fixation assure la conservation au-delà du traitement immédiat.",
+   "La mémoire de travail maintient une information disponible à moyen terme.",
+   "La trace déclenchée par le stimulus relève de la mémoire immédiate.",
+   "Ce réseau est associé à la mémorisation durable.",
+   "Il fait partie du réseau avec les corps mamillaires et le noyau antérieur du thalamus."
+  ],
+  "explanation": "La fixation assure la conservation au-delà du traitement immédiat. Ce réseau est associé à la mémorisation durable. Il fait partie du réseau avec les corps mamillaires et le noyau antérieur du thalamus.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 48, 49",
+  "difficulty": "medium"
+ },
+ "nervous_044": {
+  "question": "Quelles associations relient un neurotransmetteur impliqué dans la mémoire à son rôle dans le système nerveux autonome ?",
+  "choices": [
+   "Noradrénaline et ralentissement cardiaque vagal.",
+   "Acétylcholine et transmission parasympathique.",
+   "Noradrénaline et réponse sympathique.",
+   "Acétylcholine et catécholamine de la réponse d’urgence.",
+   "Adrénaline et médiateur de la récupération vagale."
+  ],
+  "rationales": [
+   "La voie parasympathique qui ralentit le cœur utilise l’acétylcholine.",
+   "L’acétylcholine intervient dans la mémoire et dans les voies de récupération au repos.",
+   "La noradrénaline intervient dans la mémoire et participe à la réponse aux agressions.",
+   "L’acétylcholine n’appartient pas aux catécholamines que sont l’adrénaline et la noradrénaline.",
+   "L’adrénaline est associée à la mobilisation sympathique et la récupération vagale à l’acétylcholine."
+  ],
+  "explanation": "L’acétylcholine intervient dans la mémoire et dans les voies de récupération au repos. La noradrénaline intervient dans la mémoire et participe à la réponse aux agressions.",
+  "reviewSource": "B1 · V. Petit · Système nerveux · diap. 40, 41, 48",
+  "difficulty": "medium"
+ },
+ "nervous_008": {
+  "question": "Quelles caractéristiques distinguent la transmission synaptique chimique entre deux neurones ?",
+  "choices": [
+   "Le neurone présynaptique transmet le signal.",
+   "Le courant passe directement par une jonction communicante.",
+   "Un neurotransmetteur sert d’intermédiaire.",
+   "Le neurone postsynaptique reçoit le message.",
+   "Le message est transmis au neurone suivant par continuité électrique des deux cellules."
+  ],
+  "rationales": [
+   "Il occupe le côté émetteur de la synapse.",
+   "Le passage direct du courant caractérise la synapse électrique.",
+   "La transmission indirecte utilise une molécule chimique.",
+   "Il occupe le côté récepteur de cette liaison entre cellules.",
+   "La synapse chimique nécessite un relais moléculaire entre émetteur et récepteur."
+  ],
+  "explanation": "Il occupe le côté émetteur de la synapse. La transmission indirecte utilise une molécule chimique. Il occupe le côté récepteur de cette liaison entre cellules.",
+  "reviewSource": "B1 · V. Petit · La cellule, cellules excitables · diap. 25, 27, 28",
+  "difficulty": "medium"
+ },
  "endocrinien_001": {
   "question": "Comment les glandes endocrines communiquent-elles avec les organes cibles ?",
   "choices": [
@@ -43510,7 +44310,7 @@ async function loadCalculsResources(){if(calculsResourcesPromise)return calculsR
  if(!Array.isArray(data?.sheets)||!Array.isArray(data?.infographics))throw Error('Catalogue de calculs invalide');
  return data})().catch(error=>{calculsResourcesPromise=null;throw error});
  return calculsResourcesPromise;}
-async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8543-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8543"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
+async function brandedIndex(req){const r=await cachedBuildAsset('./index.html',req);let html=await r.text();try{const [avR,bnR]=await Promise.all([cachedBuildAsset('./avatar-quentin.b64'),cachedBuildAsset('./banner-quentin.b64')]);const av='data:image/webp;base64,'+(await avR.text()).trim();const bn='data:image/webp;base64,'+(await bnR.text()).trim();const css=`.headAvatar{overflow:hidden;border-radius:50%!important;padding:0!important;background:#fff!important;box-shadow:0 5px 14px #31235325}.headAvatar img{width:100%;height:100%;object-fit:cover;display:block}.hero{position:relative;overflow:hidden;padding-right:300px;min-height:210px}.heroBrand{position:absolute;right:-16px;bottom:-18px;width:310px;max-height:220px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(31,20,67,.18))}@media(max-width:650px){.hero{padding-right:17px;padding-bottom:150px}.heroBrand{width:235px;right:-18px;bottom:-20px}}`;html=html.replace('</style>',css+'</style>');html=html.replace('<div class="head"><div class="logo">Q</div>','<div class="head"><div class="logo headAvatar"><img src="'+av+'" alt="Illustration Quentin"></div>');html=html.replace('<button class="btn outline" onclick="startQuick()">▶ Série rapide</button></div>','<button class="btn outline" onclick="startQuick()">▶ Série rapide</button><img class="heroBrand" src="'+bn+'" alt="Illustration révisions IFSI"></div>')}catch(e){console.warn('Branding non chargé',e)}const MODULES=["progress-backup.js","course-classification.js","app-features-v1.js","app-version-v742.js","qcm-subthemes-v1.js","features-v9.js","schema-v10.js","choice-toggle-v13.js","v7-local.js","v71-local.js","v72-pack.js","progressive-v72.js","audio-mirrors-v1.js","audio-series-v1.js","vocals-v73.js","v74-pack.js","course-registry-v741.js","v8544-changelog.js","changelog-v742.js","v75-smart.js","v76-home.js","analytics-v77.js","v79-themes.js","calculs-parcours-v1.js","v81-suite.js","v8467-sens-atlas.js","v82-nav-anatomy.js","v8399-reproductive-private-review.js","v83-anatomy-interactive.js","v84-respiratory-polish.js","v85-home-lite.js","v86-home-clean.js","v87-settings.js","planning-v1.js","course-followup-v1.js","v813-home-discovery.js","v814-respiratory-atlas.js","v815-urinary-atlas.js","v816-endocrine-atlas.js","v817-immune-atlas.js","v822-nervous-atlas.js","v823-cardiovascular-atlas.js","v824-digestive-atlas.js","v829-locomotor-atlas.js","v8318-microscopic-atlas.js","v821-resource-audit.js","v828-revision-clean.js","v8309-revision-redesign.js","v8338-flashcards.js","p3-vocabulary-flashcards.js","pssm-vocabulary.js","v8355-vocabulary.js","v8339-ui-polish.js","v8303-home-startup.js","v8312-home-revision.js","v8357-qcm-access.js","v8378-qcm-feedback.js","v8378-interactive-exercises.js","tnr-v72.js","math-case-engine-v1.js","course-navigation-ui-v2.js","course-thumbnails-v1.js","pathologies-module-v1.js","pathologies-boot-v1.js","pathologies-private-review-v1.js","pathologies-cloud-private-v1.js","v8419-home-brand.js",];for(const name of MODULES){if(!html.includes(name))html=html.replace('</body>',`<script src="./${name}?v=8544"></script></body>`);}return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}})}
 // Generated by node tools/build-offline-media.mjs.
 const MEDIA_DIGESTS = {
   "./assets/anatomy/micro/micro_bact_13.webp": "XZdqK5Kt+QzAqlC2hDWcesi9GsKS4lsy+VdI40iVJN8=",
@@ -43913,7 +44713,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"9yl1pidRNH2KUQHARYNyyte/ZUKoOM6yUrWPptnmbJI=","./v8543-changelog.js":"yqU65AN5OQWlwa53rNdi9xG3loZuBqJm11yGsF+uQwc=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"457McbGBYhe2E+YSXLp/SDl9ogjvvVyKIfKt5BkIE0E=","./index.html":"457McbGBYhe2E+YSXLp/SDl9ogjvvVyKIfKt5BkIE0E=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"B9Ex93wbuO9cWcoJh28v6Hf1utQWLzGqvdkIS2st7Zo=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"5cbBPVQac2uMlZctEU4WNoKPxgG4WG2QfhoQLSLDQLQ=","./resource-audit-v821.json":"fkQRrNcpYiItpryVj5QCZqtdc6e0CXd922fI4+aIxvU=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"/YK3rakgvLZOLJRlOZJ+JUB1t9+l9Jle2VrFkjF+csg=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"AQGqkGrYMmFStSZ1IO4x+k9gn8KOIBJvBs26r/UkQSo=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"p9H9Bx6CewbeFGRGOZBRmqFzsQ1gJ1uCCZb3z6Lbpd0=","./v8544-changelog.js":"slsotKP/H5IksNV76wbrBOSHyiMrFYIKRyM2lqJwgJA=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"I81A7W3gcojfLwoe7YgMOLvnzNNFotDrjYZNJh+ruPo=","./index.html":"I81A7W3gcojfLwoe7YgMOLvnzNNFotDrjYZNJh+ruPo=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"wi73hfw/LQBW8r0TGrYHxf8JnrB0uPN0TmqWTqgcs+I=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"u9uHvaCLn/acSGLgK2Co7sE9yq8rxi//ZsshdF18AtY=","./resource-audit-v821.json":"GHFpOaodSbgWuEzoyB/BcCmuLJr9KniTKFN5hKWJmcM=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"6tOhTXr+3dd1Whdq5CXb/LkfK/6XtSaIBZFZPixp1uI=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"ah6Ew2M0RiCT0C9O6qGJwMiENZXDHvjzygX76YqUtks=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"zzaaYvyMtd/seUNGtE22pjX1pYFm5jAYoutf0yhiJU8=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;
