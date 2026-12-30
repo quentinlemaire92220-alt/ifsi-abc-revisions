@@ -2660,6 +2660,466 @@ const editorialReview = {
   "reviewSource": "B1 · L. Meudec · Rhumatismes inflammatoires · diap. 34, 35, 39",
   "difficulty": "easy"
  },
+ "v820_micro_002": {
+  "question": "Quels signes orientent vers une poussée microcristalline typique au début de la maladie ?",
+  "choices": [
+   "Une douleur qui culmine après plusieurs jours",
+   "Une douleur habituellement évaluée à 4 sur 10",
+   "Un début brutal des manifestations articulaires",
+   "Une rougeur locale parfois très marquée",
+   "Une récupération complète possible entre les premiers accès"
+  ],
+  "rationales": [
+   "Le pic des symptômes survient dans les premières 24 heures.",
+   "L’intensité typique atteint au moins 7 sur 10 sur l’échelle numérique.",
+   "L’apparition rapide des symptômes caractérise cet accès inflammatoire.",
+   "L’inflammation locale peut donner une coloration rouge pivoine.",
+   "Au début de la maladie, l’articulation peut retrouver son état initial en quelques jours à quelques semaines."
+  ],
+  "explanation": "L’apparition rapide des symptômes caractérise cet accès inflammatoire. L’inflammation locale peut donner une coloration rouge pivoine. Au début de la maladie, l’articulation peut retrouver son état initial en quelques jours à quelques semaines.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 7",
+  "difficulty": "medium"
+ },
+ "v820_micro_009": {
+  "question": "Un liquide articulaire inflammatoire contient des cristaux fins en aiguille. Quelle association entre le cristal et la maladie est la plus évocatrice ?",
+  "choices": [
+   "Pyrophosphate de calcium et goutte",
+   "Urate de sodium et chondrocalcinose",
+   "Pyrophosphate de calcium et chondrocalcinose",
+   "Urate de sodium et ostéoporose",
+   "Urate de sodium et goutte"
+  ],
+  "rationales": [
+   "Le pyrophosphate de calcium correspond aux dépôts de la chondrocalcinose.",
+   "Le dépôt d’urate de sodium oriente vers la goutte.",
+   "L’association est juste en elle-même, mais les cristaux illustrés pour cette maladie sont rectangulaires.",
+   "Les aiguilles d’urate caractérisent une arthropathie goutteuse, pas une fragilité osseuse.",
+   "La forme fine et pointue correspond aux cristaux d’urate observés lors de l’accès goutteux."
+  ],
+  "explanation": "La forme fine et pointue correspond aux cristaux d’urate observés lors de l’accès goutteux.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 6, 12, 13, 22, 25",
+  "difficulty": "medium"
+ },
+ "v820_micro_013": {
+  "question": "Quel couple associe une cause de goutte secondaire au mécanisme de rétention d’acide urique par le rein ?",
+  "choices": [
+   "Insuffisance rénale chronique et augmentation de la production d’acide urique",
+   "Cancer hématologique et augmentation de l’élimination urinaire",
+   "Insuffisance rénale chronique et diminution de l’élimination d’acide urique",
+   "Traitement diurétique et augmentation de l’élimination d’acide urique",
+   "Goutte primitive et diminution de l’élimination rénale"
+  ],
+  "rationales": [
+   "Le mécanisme rénal décrit porte sur l’élimination de l’acide urique.",
+   "Une élimination accrue ne correspond pas à une rétention d’acide urique.",
+   "L’insuffisance rénale chronique réduit l’élimination de l’acide urique et favorise son accumulation.",
+   "Les diurétiques sont une cause médicamenteuse possible, mais une élimination accrue contredit le mécanisme recherché.",
+   "Une goutte dite primitive ne constitue pas une cause de goutte secondaire."
+  ],
+  "explanation": "L’insuffisance rénale chronique réduit l’élimination de l’acide urique et favorise son accumulation.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 19",
+  "difficulty": "medium"
+ },
+ "v820_micro_014": {
+  "question": "Quelles associations entre une forme de goutte et son origine sont exactes ?",
+  "choices": [
+   "Goutte secondaire et prise de diurétiques",
+   "Goutte primitive et cancer hématologique identifié comme cause",
+   "Goutte secondaire et absence de cause retrouvée",
+   "Goutte secondaire et défaut d’élimination lié à une insuffisance rénale chronique",
+   "Goutte primitive et origine médicamenteuse établie"
+  ],
+  "rationales": [
+   "Les diurétiques figurent parmi les causes médicamenteuses de goutte secondaire.",
+   "Une goutte attribuée à une hémopathie maligne est classée parmi les formes secondaires.",
+   "L’absence de cause retrouvée correspond à la forme primitive dans cette classification.",
+   "Une élimination rénale insuffisante d’acide urique peut expliquer la forme secondaire.",
+   "Quand un médicament explique la goutte, une cause secondaire est identifiée."
+  ],
+  "explanation": "Les diurétiques figurent parmi les causes médicamenteuses de goutte secondaire. Une élimination rénale insuffisante d’acide urique peut expliquer la forme secondaire.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 19",
+  "difficulty": "medium"
+ },
+ "v820_micro_015": {
+  "question": "Quelles mesures non médicamenteuses visent directement l’articulation lors d’un accès aigu de goutte ?",
+  "choices": [
+   "Réduire les apports en abats",
+   "Diminuer la consommation de bière",
+   "Appliquer du froid sur la zone atteinte",
+   "Limiter la consommation de viande rouge",
+   "Mettre l’articulation douloureuse au repos"
+  ],
+  "rationales": [
+   "La limitation des abats relève des habitudes alimentaires au long cours.",
+   "La réduction de l’alcool fait partie du traitement de fond et ne cible pas localement l’articulation.",
+   "Le glaçage local fait partie des mesures physiques de l’accès aigu.",
+   "Ce conseil alimentaire concerne la prise en charge de fond de la goutte.",
+   "Le repos est indiqué pendant la crise en complément du glaçage."
+  ],
+  "explanation": "Le glaçage local fait partie des mesures physiques de l’accès aigu. Le repos est indiqué pendant la crise en complément du glaçage.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 20",
+  "difficulty": "easy"
+ },
+ "v820_micro_016": {
+  "question": "Quels repères associer au traitement de fond de la goutte pour diminuer l’uricémie ?",
+  "choices": [
+   "Une uricémie cible inférieure à 60 mg/L",
+   "Un traitement par allopurinol ou fébuxostat",
+   "Une uricémie cible inférieure à 360 mg/L",
+   "Une infiltration de corticoïdes à visée hypo-uricémiante",
+   "Un antalgique ajusté pour réduire l’uricémie"
+  ],
+  "rationales": [
+   "La cible de 60 mg/L correspond à 360 µmol/L dans le support.",
+   "Ces deux médicaments sont classés parmi les traitements qui réduisent l’uricémie.",
+   "La valeur 360 est exprimée en micromoles par litre, et non en milligrammes par litre.",
+   "L’infiltration agit sur l’accès inflammatoire et ne constitue pas le traitement de fond de l’hyperuricémie.",
+   "L’antalgique vise la douleur de la crise et ne remplit pas l’objectif biologique du traitement de fond."
+  ],
+  "explanation": "La cible de 60 mg/L correspond à 360 µmol/L dans le support. Ces deux médicaments sont classés parmi les traitements qui réduisent l’uricémie.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 20",
+  "difficulty": "medium"
+ },
+ "v820_micro_017": {
+  "question": "Quels conseils alimentaires font partie de la prise en charge au long cours de la goutte ?",
+  "choices": [
+   "Remplacer les viandes rouges par des abats",
+   "Privilégier la bière parmi les boissons alcoolisées",
+   "Réserver les adaptations alimentaires aux jours de crise",
+   "Éviter la consommation d’alcool, notamment de bière",
+   "Limiter la viande rouge et les abats"
+  ],
+  "rationales": [
+   "Les abats figurent eux aussi parmi les aliments à éviter.",
+   "La bière est précisément citée parmi les boissons alcoolisées à éviter.",
+   "Les mesures alimentaires appartiennent au traitement de fond, qui dépasse la durée de l’accès.",
+   "L’alcool fait partie des consommations ciblées par les mesures hygiéno-diététiques.",
+   "Ces deux catégories d’aliments sont visées par les conseils alimentaires de fond."
+  ],
+  "explanation": "L’alcool fait partie des consommations ciblées par les mesures hygiéno-diététiques. Ces deux catégories d’aliments sont visées par les conseils alimentaires de fond.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 20",
+  "difficulty": "medium"
+ },
+ "v820_micro_018": {
+  "question": "Chez une personne suivie pour goutte, quels éléments permettent de distinguer le contrôle de l’uricémie du soulagement de la crise ?",
+  "choices": [
+   "Comparer l’uricémie à la cible de moins de 60 mg/L",
+   "Déduire de la disparition de la douleur que l’uricémie est à la cible",
+   "Associer les mesures alimentaires au traitement hypo-uricémiant",
+   "Écarter la goutte devant une uricémie normale au cours d’une crise",
+   "Mesurer l’effet du glaçage par la baisse de l’uricémie"
+  ],
+  "rationales": [
+   "Cette mesure renseigne sur l’objectif biologique du traitement de fond.",
+   "La douleur renseigne sur l’accès aigu tandis que la cible dépend du taux sanguin d’acide urique.",
+   "La prise en charge au long cours combine des mesures hygiéno-diététiques et la baisse médicamenteuse de l’uricémie.",
+   "L’uricémie peut être normale pendant un accès goutteux.",
+   "Le glaçage est une mesure locale de crise, distincte du contrôle biologique au long cours."
+  ],
+  "explanation": "Cette mesure renseigne sur l’objectif biologique du traitement de fond. La prise en charge au long cours combine des mesures hygiéno-diététiques et la baisse médicamenteuse de l’uricémie.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 12, 20",
+  "difficulty": "medium"
+ },
+ "v820_micro_019": {
+  "question": "Quel résultat d’analyse du liquide articulaire identifie le dépôt caractéristique d’une chondrocalcinose ?",
+  "choices": [
+   "Des cristaux en aiguille d’urate de sodium",
+   "Des cristaux de pyrophosphate de calcium",
+   "Une réaction inflammatoire du liquide sans identification de cristaux",
+   "Des calcifications du cartilage visibles sur un cliché du genou",
+   "Une élévation de la protéine C-réactive dans le sang"
+  ],
+  "rationales": [
+   "Ce sont les cristaux recherchés dans le liquide articulaire en cas de goutte.",
+   "Ces cristaux se déposent dans les cartilages et peuvent être retrouvés dans le liquide articulaire.",
+   "L’inflammation accompagne plusieurs arthropathies et ne précise pas la nature du dépôt.",
+   "Cet indice radiographique ne correspond pas à un résultat d’analyse du liquide articulaire.",
+   "Ce marqueur sanguin renseigne sur l’inflammation sans identifier le cristal articulaire."
+  ],
+  "explanation": "Ces cristaux se déposent dans les cartilages et peuvent être retrouvés dans le liquide articulaire.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 6, 12, 22, 24, 25, 26",
+  "difficulty": "easy"
+ },
+ "v820_micro_022": {
+  "question": "Quels éléments contribuent à identifier une chondrocalcinose chez une personne présentant une arthrite du genou ?",
+  "choices": [
+   "Des cristaux rectangulaires de pyrophosphate de calcium",
+   "Une ponction permettant d’étudier les cristaux du liquide articulaire",
+   "Des cristaux d’urate de sodium dans le liquide prélevé",
+   "Des calcifications cartilagineuses à la radiographie",
+   "Un syndrome inflammatoire intense considéré comme spécifique du dépôt"
+  ],
+  "rationales": [
+   "La forme et la composition des cristaux correspondent aux dépôts de la chondrocalcinose.",
+   "L’analyse du prélèvement permet de rechercher directement le pyrophosphate de calcium.",
+   "L’urate de sodium est le cristal caractéristique de la goutte.",
+   "Le dépôt de cristaux dans le cartilage peut être repéré sur les clichés articulaires.",
+   "L’intensité du syndrome inflammatoire est variable et ne permet pas de reconnaître le cristal en cause."
+  ],
+  "explanation": "La forme et la composition des cristaux correspondent aux dépôts de la chondrocalcinose. L’analyse du prélèvement permet de rechercher directement le pyrophosphate de calcium. Le dépôt de cristaux dans le cartilage peut être repéré sur les clichés articulaires.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 6, 22, 24, 25, 26",
+  "difficulty": "medium"
+ },
+ "v820_micro_023": {
+  "question": "Au microscope, le liquide d’un genou inflammatoire contient des cristaux rectangulaires. Quelle interprétation concorde avec leur morphologie ?",
+  "choices": [
+   "Des aiguilles d’urate évoquant la goutte",
+   "Des cristaux rectangulaires d’urate évoquant une chondrocalcinose",
+   "Des cristaux de pyrophosphate de calcium évoquant une chondrocalcinose",
+   "Des cristaux de pyrophosphate de calcium évoquant une goutte",
+   "Des cristaux d’urate dont la forme serait commune aux deux maladies"
+  ],
+  "rationales": [
+   "Les aiguilles d’urate ont une forme fine et pointue différente du rectangle décrit.",
+   "Le dépôt caractéristique de la chondrocalcinose est un sel de calcium et non de l’urate.",
+   "Les microphotographies de chondrocalcinose montrent cet aspect rectangulaire du pyrophosphate de calcium.",
+   "Le cristal proposé concorde avec la forme décrite, mais la goutte relève des dépôts d’urate.",
+   "Les illustrations distinguent les aiguilles d’urate des rectangles de pyrophosphate de calcium."
+  ],
+  "explanation": "Les microphotographies de chondrocalcinose montrent cet aspect rectangulaire du pyrophosphate de calcium.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 6, 13, 22, 25",
+  "difficulty": "medium"
+ },
+ "v820_micro_026": {
+  "question": "Quelles mesures peuvent faire partie du traitement d’une poussée de chondrocalcinose ?",
+  "choices": [
+   "Une infiltration de corticoïdes selon la situation",
+   "Du repos associé au glaçage de l’articulation",
+   "Un traitement par allopurinol pour agir sur les dépôts de pyrophosphate",
+   "Du fébuxostat pour soulager la douleur de la poussée",
+   "Des antalgiques pour soulager la douleur"
+  ],
+  "rationales": [
+   "Une infiltration est une option locale contre l’inflammation de la poussée.",
+   "Ces mesures physiques s’appliquent aussi aux poussées de chondrocalcinose.",
+   "L’allopurinol réduit l’uricémie dans la goutte et ne cible pas le pyrophosphate de calcium.",
+   "Le fébuxostat est un traitement de fond de la goutte, sans fonction antalgique dans ce schéma.",
+   "Le traitement symptomatique peut associer le soulagement de la douleur aux mesures physiques."
+  ],
+  "explanation": "Une infiltration est une option locale contre l’inflammation de la poussée. Ces mesures physiques s’appliquent aussi aux poussées de chondrocalcinose. Le traitement symptomatique peut associer le soulagement de la douleur aux mesures physiques.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 20, 29",
+  "difficulty": "easy"
+ },
+ "v820_micro_027": {
+  "question": "Dans la prise en charge de la chondrocalcinose, quelles propositions distinguent le traitement d’une poussée du traitement de fond de la goutte ?",
+  "choices": [
+   "Le fébuxostat cible les dépôts de pyrophosphate de calcium.",
+   "La cible de moins de 60 mg/L d’uricémie s’applique aux deux maladies.",
+   "Le glaçage constitue le traitement de fond entre les poussées.",
+   "Le traitement décrit pour la chondrocalcinose vise les poussées.",
+   "L’infiltration de corticoïdes est une option pendant une poussée."
+  ],
+  "rationales": [
+   "Le fébuxostat est destiné à abaisser l’uricémie dans la goutte.",
+   "Cette cible biologique concerne les dépôts d’urate de la goutte.",
+   "Le froid est utilisé pour prendre en charge les symptômes de l’accès aigu.",
+   "Le schéma de prise en charge de cette maladie ne prévoit pas de traitement de fond spécifique.",
+   "L’infiltration fait partie des mesures de crise et ne vise pas à diminuer l’uricémie."
+  ],
+  "explanation": "Le schéma de prise en charge de cette maladie ne prévoit pas de traitement de fond spécifique. L’infiltration fait partie des mesures de crise et ne vise pas à diminuer l’uricémie.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 20, 29",
+  "difficulty": "medium"
+ },
+ "v820_micro_028": {
+  "question": "Quels éléments permettent de différencier les profils typiques de la goutte et de la chondrocalcinose ?",
+  "choices": [
+   "La possibilité d’appliquer du froid lors d’une poussée",
+   "La nature des cristaux déposés",
+   "Le profil d’âge et de sexe le plus fréquent",
+   "La présence possible d’une forte douleur au début de la crise",
+   "Le recours possible à une infiltration de corticoïdes"
+  ],
+  "rationales": [
+   "Le glaçage figure dans la prise en charge aiguë des deux maladies.",
+   "La goutte implique l’urate de sodium et la chondrocalcinose le pyrophosphate de calcium.",
+   "Le terrain classique de la goutte est l’homme mûr, tandis que la chondrocalcinose augmente avec l’âge et prédomine chez la femme.",
+   "La douleur intense peut accompagner une poussée de chacune des deux arthropathies microcristallines.",
+   "Cette possibilité thérapeutique est commune aux deux types d’accès."
+  ],
+  "explanation": "La goutte implique l’urate de sodium et la chondrocalcinose le pyrophosphate de calcium. Le terrain classique de la goutte est l’homme mûr, tandis que la chondrocalcinose augmente avec l’âge et prédomine chez la femme.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 6, 7, 9, 20, 22, 29",
+  "difficulty": "medium"
+ },
+ "v820_micro_030": {
+  "question": "Dans l’ostéoporose, quels sites font partie des quatre localisations de fractures sévères associées à un excès de mortalité dans la classification étudiée ?",
+  "choices": [
+   "Les vertèbres",
+   "Le poignet",
+   "L’extrémité supérieure du fémur",
+   "Le bassin",
+   "L’extrémité inférieure de l’humérus"
+  ],
+  "rationales": [
+   "Les fractures vertébrales figurent parmi les fractures sévères, même lorsqu’elles sont peu symptomatiques.",
+   "Le poignet est un site fréquent de fracture, mais la liste des formes sévères retient l’humérus proximal pour le membre supérieur.",
+   "La fracture proximale du fémur appartient aux formes sévères avec excès de mortalité.",
+   "Le bassin complète la liste avec les vertèbres et les extrémités supérieures du fémur et de l’humérus.",
+   "La localisation humérale retenue est proximale, près de l’épaule, et non distale."
+  ],
+  "explanation": "Les fractures vertébrales figurent parmi les fractures sévères, même lorsqu’elles sont peu symptomatiques. La fracture proximale du fémur appartient aux formes sévères avec excès de mortalité. Le bassin complète la liste avec les vertèbres et les extrémités supérieures du fémur et de l’humérus.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 34, 35, 41",
+  "difficulty": "medium"
+ },
+ "v820_micro_031": {
+  "question": "Quels ordres de grandeur de mortalité à un an après une fracture du fémur sont rapportés par S. Bitoun chez les femmes et les hommes ?",
+  "choices": [
+   "Une femme sur trois et un homme sur cinq",
+   "Une femme sur cinq et un homme sur trois",
+   "Une femme sur deux et un homme sur trois",
+   "Une femme sur cinq et un homme sur deux",
+   "Une femme sur trois et un homme sur deux"
+  ],
+  "rationales": [
+   "Ces deux proportions sont attribuées aux sexes dans l’ordre inverse.",
+   "Le support rapporte une mortalité à un an d’environ 20 % chez les femmes et d’un tiers chez les hommes.",
+   "La proportion masculine est celle indiquée, mais la proportion féminine est de 20 %.",
+   "La proportion féminine est exacte, tandis que le chiffre masculin est d’un tiers.",
+   "Les deux proportions surestiment les chiffres indiqués pour l’année suivant la fracture."
+  ],
+  "explanation": "Le support rapporte une mortalité à un an d’environ 20 % chez les femmes et d’un tiers chez les hommes.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 34",
+  "difficulty": "medium"
+ },
+ "v820_micro_032": {
+  "question": "Quels ordres de grandeur annuels en France sont rapportés par S. Bitoun pour les fractures liées à l’ostéoporose ?",
+  "choices": [
+   "Environ 70 000 fractures du poignet",
+   "Environ 50 000 fractures du col du fémur",
+   "Environ 35 000 fractures du poignet",
+   "Environ 50 000 fractures vertébrales",
+   "Environ 70 000 fractures vertébrales"
+  ],
+  "rationales": [
+   "Le chiffre de 70 000 est associé aux vertèbres, le poignet représente environ la moitié de cet effectif.",
+   "Le col du fémur se situe entre le poignet et les vertèbres avec environ 50 000 fractures par an.",
+   "Le poignet représente environ 35 000 cas par an, soit le plus faible des trois effectifs présentés.",
+   "Le nombre de 50 000 concerne le col du fémur et sous-estime les fractures vertébrales.",
+   "Les fractures vertébrales sont les plus nombreuses des trois localisations avec environ 70 000 cas annuels."
+  ],
+  "explanation": "Le col du fémur se situe entre le poignet et les vertèbres avec environ 50 000 fractures par an. Le poignet représente environ 35 000 cas par an, soit le plus faible des trois effectifs présentés. Les fractures vertébrales sont les plus nombreuses des trois localisations avec environ 70 000 cas annuels.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 35",
+  "difficulty": "medium"
+ },
+ "v820_micro_034": {
+  "question": "Chez une femme ménopausée, quels éléments du profil hormonal ou pondéral augmentent le risque d’ostéoporose ?",
+  "choices": [
+   "Le déficit en œstrogènes à la ménopause",
+   "L’augmentation des œstrogènes à la ménopause",
+   "Un poids corporel élevé",
+   "Un faible poids corporel",
+   "Une prise de poids progressive à la ménopause"
+  ],
+  "rationales": [
+   "La diminution des œstrogènes à la ménopause favorise la fragilité osseuse.",
+   "Le mécanisme hormonal décrit à la ménopause est une baisse des œstrogènes.",
+   "Le facteur pondéral retenu est un faible poids corporel.",
+   "Le faible poids figure parmi les facteurs de risque aux côtés des antécédents de fracture.",
+   "Le risque lié à la ménopause est rattaché au déficit œstrogénique et non à cette variation de poids."
+  ],
+  "explanation": "La diminution des œstrogènes à la ménopause favorise la fragilité osseuse. Le faible poids figure parmi les facteurs de risque aux côtés des antécédents de fracture.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 38",
+  "difficulty": "easy"
+ },
+ "v820_micro_038": {
+  "question": "Quelles modifications de la silhouette ou de la taille rechercher après des fractures vertébrales ostéoporotiques répétées ?",
+  "choices": [
+   "Une accentuation de la courbure du dos en cyphose",
+   "Une augmentation de la taille mesurée debout",
+   "Une rectitude dorsale comme déformation typique",
+   "Une taille préservée lorsque les fractures sont indolores",
+   "Une diminution de taille pouvant dépasser 4 cm"
+  ],
+  "rationales": [
+   "Les clichés de profil illustrent une modification de la courbure du rachis dorsal.",
+   "Le repère à rechercher au fil des mesures est une diminution de la taille.",
+   "Les radiographies de profil montrent une courbure dorsale accentuée plutôt qu’un redressement.",
+   "La douleur peut manquer, ce qui justifie de mesurer la taille indépendamment des symptômes.",
+   "Une perte de plus de 4 cm est un repère clinique qui motive la surveillance de la taille."
+  ],
+  "explanation": "Les clichés de profil illustrent une modification de la courbure du rachis dorsal. Une perte de plus de 4 cm est un repère clinique qui motive la surveillance de la taille.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 41, 42",
+  "difficulty": "medium"
+ },
+ "v820_micro_040": {
+  "question": "Quel examen de dépistage de l’ostéoporose repose sur la mesure de l’absorption des rayons X par l’os ?",
+  "choices": [
+   "La densitométrie osseuse",
+   "La radiographie du rachis de profil",
+   "La radiographie des genoux à la recherche de calcifications",
+   "La mesure répétée de la taille",
+   "La radiographie des poignets à la recherche de dépôts"
+  ],
+  "rationales": [
+   "La densitométrie mesure l’absorption des rayons X par le tissu osseux.",
+   "Le cliché de profil montre la morphologie vertébrale sans fournir la mesure densitométrique demandée.",
+   "Cet examen recherche notamment des dépôts cartilagineux dans la chondrocalcinose.",
+   "Cette surveillance clinique recherche une perte de taille évocatrice de fractures vertébrales.",
+   "Les clichés des poignets peuvent montrer des calcifications du cartilage et ne mesurent pas la densité osseuse."
+  ],
+  "explanation": "La densitométrie mesure l’absorption des rayons X par le tissu osseux.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 26, 41, 42, 46",
+  "difficulty": "easy"
+ },
+ "v820_micro_041": {
+  "question": "Quelles mesures contribuent directement aux apports en calcium et en vitamine D dans la prise en charge de l’ostéoporose ?",
+  "choices": [
+   "Utiliser l’acide zolédronique comme supplément en calcium",
+   "Tenir compte des apports alimentaires",
+   "Employer le tériparatide comme apport en vitamine D",
+   "Envisager une supplémentation selon les apports",
+   "Évaluer conjointement les apports en vitamine D et en calcium"
+  ],
+  "rationales": [
+   "Cet agent freine la résorption osseuse, il ne constitue pas un apport de calcium.",
+   "L’alimentation constitue une des sources de calcium et de vitamine D à considérer.",
+   "Le tériparatide stimule la formation osseuse et n’est pas un supplément vitaminique.",
+   "La supplémentation est une modalité d’apport complémentaire à l’alimentation.",
+   "La prise en charge nutritionnelle de l’ostéoporose concerne ces deux éléments."
+  ],
+  "explanation": "L’alimentation constitue une des sources de calcium et de vitamine D à considérer. La supplémentation est une modalité d’apport complémentaire à l’alimentation. La prise en charge nutritionnelle de l’ostéoporose concerne ces deux éléments.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 48, 50",
+  "difficulty": "easy"
+ },
+ "v820_micro_042": {
+  "question": "Quelles mesures non médicamenteuses relèvent de l’activité physique, des habitudes de vie ou de la prévention des chutes dans l’ostéoporose ?",
+  "choices": [
+   "Maintenir une activité physique adaptée",
+   "Accompagner l’arrêt du tabac et de l’alcool",
+   "Mettre en place des mesures pour réduire les chutes",
+   "Remplacer l’exercice par du repos prolongé pour prévenir les chutes",
+   "Suspendre la rééducation en raison du risque de chute"
+  ],
+  "rationales": [
+   "L’exercice fait partie des mesures physiques proposées avec la rééducation.",
+   "Ces deux habitudes de vie sont ciblées dans la prise en charge non médicamenteuse.",
+   "La prévention des chutes limite les situations exposant le squelette fragile à un traumatisme.",
+   "La prévention proposée repose sur l’activité et la rééducation plutôt que sur l’immobilisation prolongée.",
+   "La rééducation fait partie des mesures proposées pour prévenir les chutes."
+  ],
+  "explanation": "L’exercice fait partie des mesures physiques proposées avec la rééducation. Ces deux habitudes de vie sont ciblées dans la prise en charge non médicamenteuse. La prévention des chutes limite les situations exposant le squelette fragile à un traumatisme.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 48, 49, 50",
+  "difficulty": "easy"
+ },
+ "v820_micro_043": {
+  "question": "Quel traitement de l’ostéoporose est classé parmi les médicaments stimulant la formation osseuse ?",
+  "choices": [
+   "L’acide zolédronique",
+   "La supplémentation en vitamine D",
+   "Les bisphosphonates",
+   "Le tériparatide",
+   "La supplémentation en calcium"
+  ],
+  "rationales": [
+   "Cet exemple de bisphosphonate agit en freinant la résorption osseuse.",
+   "La vitamine D relève de la correction des apports dans la classification étudiée.",
+   "Cette famille médicamenteuse réduit la résorption plutôt que de stimuler directement la formation osseuse.",
+   "Cette forme recombinante de la parathormone est présentée comme stimulant la formation osseuse.",
+   "Le calcium contribue aux apports minéraux et ne correspond pas au médicament ostéoformateur demandé."
+  ],
+  "explanation": "Cette forme recombinante de la parathormone est présentée comme stimulant la formation osseuse.",
+  "reviewSource": "B1 · S. Bitoun · Pathologies microcristallines et ostéoporose · diap. 48, 50",
+  "difficulty": "medium"
+ },
  "droit_intro_001": {
   "question": "Quelles fonctions le droit remplit-il dans la vie collective ?",
   "choices": [
@@ -30618,35 +31078,9 @@ const editorialReview = {
   "question": "Quelles affirmations décrivent la phtirose pubienne ?",
   "explanation": "Le support classe Phtirus pubis comme pédiculose pubienne/IST et recommande dépistage/traitement des partenaires."
  },
- "v820_micro_016": {
-  "replace": {
-   "Le glaçage local comme traitement quotidien de fond.UE S1 B1 - Pathologies microcristallines - Ostéoporose | QCM": "Le glaçage local comme traitement quotidien de fond."
-  }
- },
- "v820_micro_018": {
-  "explanation": "Le transcript insiste sur le suivi, la réexplication des objectifs et l'adhésion au traitement."
- },
- "v820_micro_022": {
-  "replace": {
-   "Des cristaux d'urate de sodium comme cristal spécifique.UE S1 B1 - Pathologies microcristallines - Ostéoporose | QCM": "Des cristaux d'urate de sodium comme cristal spécifique."
-  }
- },
  "v820_micro_025": {
   "replace": {
    "Elle correspond nécessairement à une crise de goutte.UE S1 B1 - Pathologies microcristallines - Ostéoporose | QCM": "Elle correspond nécessairement à une crise de goutte."
-  }
- },
- "v820_micro_031": {
-  "replace": {
-   "1 femme sur 2 et 1 homme sur 2 décèdent dans l'année.UE S1 B1 - Pathologies microcristallines - Ostéoporose | QCM": "1 femme sur 2 et 1 homme sur 2 décèdent dans l'année."
-  }
- },
- "v820_micro_032": {
-  "explanation": "35 000 concernent le poignet, 70 000 les fractures vertébrales."
- },
- "v820_micro_040": {
-  "replace": {
-   "À l'exérèse d'un tophus.UE S1 B1 - Pathologies microcristallines - Ostéoporose | QCM": "À l'exérèse d'un tophus."
   }
  },
  "v820_ethique_006": {
@@ -38488,7 +38922,7 @@ async function readMedia(name){
  return response;
 }
 const DEFERRED_PDFS = {"./assets/b3-8527/B32_TD1_Fiche.pdf":743575,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Fiche_completee_support_officiel.pdf":544927,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_QCM_74_et_cas.pdf":511096,"./assets/psycho-dev-officiel-20261112/Psychologie_developpement_Flashcards_102.pdf":816097,"./assets/psycho-dev-officiel-20261112/UE_B2_Concepts_Definitions_TD_Validation_complete.pdf":638524,"./assets/ue-b2-concepts-20261112/UE_B2_Concepts_Definitions_TD_Validation.pdf":625305,"./assets/psycho-dev-20261111/Psychologie_developpement_Fiche_reconstituee.pdf":1203672,"./assets/psycho-dev-20261111/Psychologie_developpement_Flashcards_90.pdf":806262,"./assets/psycho-dev-20261111/Psychologie_developpement_Support_non_officiel_Captures.pdf":13396891,"./assets/psychopathologie-documents-20261110/Psychopathologie_Fiche_revue_41p.pdf":587407,"./assets/psychopathologie-documents-20261110/Psychopathologie_QCM_113_Corriges.pdf":549055,"./assets/psychopathologie-documents-20261110/Psychopathologie_Flashcards_350.pdf":605544,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_Fiche_Consolidee.pdf":2205536,"./assets/prevention-consolide-20261109/Prevention_risque_infectieux_QCM_128_Corriges.pdf":884835,"./assets/prevention-fusion-20261107/Prevention_Fiche_unifiee.pdf":1933757,"./assets/prevention-fusion-20261107/Prevention_QCM_104.pdf":858240,"./assets/offre-soins-20261106/Offre_soins_Fiche.pdf":818136,"./assets/offre-soins-20261106/Offre_soins_Support_officiel.pdf":5259577,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_Fiche.pdf":1137073,"./assets/sante-mondiale-20261103/Sante_mondiale_sante_France_QCM_72.pdf":857843,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Fiche_14p.pdf":895835,"./assets/diarrhees-infectieuses-20261103/Diarrhees_infectieuses_Support_officiel.pdf":2451504,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_Fiche_globale.pdf":1414378,"./assets/prevention-infectieux-20261102/Prevention_risque_infectieux_QCM_104_Corriges.pdf":512387,"./assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":1345041,"./assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":793261,"./assets/psychologie-sante-20261102/Fiche_Psychologie_Sante_52p_79_Definitions.pdf":2226845,"./assets/c11-sante-mondiale/UE_C11_Sante_Mondiale_Fiche_Hybride_V7_3.pdf":533760,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Fiche_Revision.pdf":674026,"./assets/organes-des-sens-20261029/UE_B1_1_Organes_des_sens_Planches_anatomiques.pdf":2816313,"./assets/droits-patients/UE_A2_1_S1_Droits_des_patients_Fiche_de_revision.pdf":1060611,"./assets/psychologie-sante-20261027/UE_B2_S1_Psychologie_Sante_Fiche_Unique_20p_59_Definitions_20261027.pdf":907381,"./assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":826251,"./assets/psychologie-sante-20261029/Fiche_Psychologie_Sante_39p.pdf":2364442,"./assets/psychologie-sante-20261029/QCM_Psychologie_Sante_62_29p.pdf":1591032,"./assets/psychologie-sante-20261029/Flashcards_Psychologie_Sante_71_12p.pdf":817589,"./assets/psychologie-sociale-20261103/Fiche_Psychologie_sociale.pdf":516229,"./assets/etapes-vie-20261104/Etapes_vie_Fiche.pdf":11256629,"./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Sante_Fiche_Revision.pdf":899640,"./assets/bientraitance-20261115/D1_Bientraitance_Fiche_Complete.pdf":1577362};
-const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"XCCJ6JeKZSGbCYhz1e/PZ7v/mdWHuauuU9pt62oPcP4=","./v8537-changelog.js":"VT1xS3r1O4lbhou+lHN+BqGAkGAApkUrsj+4JundZBo=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"cuGvL5dg6Hkjw2zmVqoBcSOFaHjg8QWfnxfxmAYyOaE=","./index.html":"cuGvL5dg6Hkjw2zmVqoBcSOFaHjg8QWfnxfxmAYyOaE=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"2FTggIr5kV3JC2VM1+UjrIZbQ2Q79PJ5nfxeLAFyAWc=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"GjKl9rgq+6s3th1/h/9q7NWfHUZM960FfM0yn/ZiNmI=","./resource-audit-v821.json":"ODEpXK72nCwBKcX0JuIfLStUsPCYpZpz6qd6gnNjRPA=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"/aQBW/XdGTxJBWuSVUyQcOeKYAGJDgHp8Z5jQBDiVCg=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"LzlTPA/pjhNNA5jCVzptd9/LF8xVJshOZtZ+MhZ4S1Y=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"hoDMsmPlC9qWtDd5rZiebdhSzZBviPklciWNuJQX/2w=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
+const SHELL_HASHES = {"./progress-backup.js":"3A2xa1sL4ax/shIY8w7cP6C1NMec7zZR8ump0MtqSEg=","./data/release-news.json":"oaMC9nXcMSYXw9uNymvNHgxRKz8KZVj+YrPVb6JLieg=","./v8537-changelog.js":"mO6gKZNYy3FZTcpuAyKde0M735R1bbZwBLTSI0zrgRM=","./course-classification.js":"3dlhq3QKZPkevVJpOGgZe027OvuXsUP4dWjW6/sEWTk=","./data/course-banks/psychometrie_20261112.json":"MBltUCB3AYkxzEvOyhR4wdk7LNmHWwOpMIWloChOdpw=","./data/course-banks/psychologie_developpement_official_20261112.json":"6CqTTQsTLF4BM9DMyALBUVVKzYqjOElqcjQ5D04xEAA=","./data/course-banks/psychologie_developpement_20261111.json":"Rw5EAp6rrLku083+l7NSR7Xap1o5N2fQZbG/7M4HPnQ=","./data/course-banks/psychopathologie_20261110.json":"gAvFeL5UiqnfAKfR8+fz48c3y8CmviwfEaqPNTq9qkw=","./data/course-banks/vih_correction_20261109.json":"w/czCbWW25dKwHM61eWg0M2kiIoB6GrfUfFCU74Jp1Y=","./data/course-banks/douleur_global_20261108.json":"We2ztSK0l9xUZeX732U5KDmRujLJ2Nqw8a8r8+IdQqw=","./data/course-banks/offre_soins_20261106.json":"4D+bcj4jGOf5NFpkbIdhHeMQjBHT37H7WKdlo6ZDYBA=","./data/course-banks/sante_mondiale_20261103.json":"U2YQXfUHunMLaTe8EQT0G+SYfYWW8TAzC6jVEPOMQ7k=","./audio-series-v1.js":"F+Ev+szRYKPA5+Q6GpmHnc1J9CX2hMTo0TMOd9fJLDo=","./audio-series-v1.json":"C6c893khQiiCUwD85iVk5jKq0/AdrvPdwLIYI2HRqHY=","./data/course-banks/diarrhees_infectieuses_p01.json":"lYMV5uuFK/INqxHpM1qcmYJ6CVP0IwHHcvNvJTcG+io=","./v8467-sens-atlas.js":"y3evsh1NiftQSL3rQlkZlEn8eyO1fbq4iruD4I3XTUw=","./data/course-banks/prevention_ias_asepsie_global_20261102.json":"rh7M3zkwe+vKO3yfYX040IV9TmGpmKchqdCyu7soBRM=","./docs/proposals/course-thumbnails-55-assets.json":"J+ffpRHzGVU5xjrSD1k3RgmhnjBR0/OzcS+Id+Zaq1o=","./qextra-56.txt":"C5U94MyQGRpJA6S0m1M0WkYuZvT6+RScbyrSAJdb2pU=","./qextra-57.txt":"o9LIV36MR7uYed9z9Rd7adDz6xCtZfyBl1V3TwkTt7g=","./qextra-58.txt":"Ydtq7Eo11rrFRgxlU82xX3DGbdcn6S+jF6l8BRdWwMw=","./qextra-59.txt":"gb09YuZUAq+deocj2p/kCIpic6pQwhIL8A9RcXCv9r8=","./":"cuGvL5dg6Hkjw2zmVqoBcSOFaHjg8QWfnxfxmAYyOaE=","./index.html":"cuGvL5dg6Hkjw2zmVqoBcSOFaHjg8QWfnxfxmAYyOaE=","./manifest.webmanifest":"NTisXGuQXVEkEeSOkfBW47N6ymK8t4d7n/wZID5hceU=","./build-meta.json":"Gc9y4btSL4WRz+PkxZS2ML0xe3UmdAwrZKvSGDEpLS0=","./questions-1.json":"5LlaDlW85P3DUAOguaRQ+LGVMd8eEsYfSW3NzgXdZiI=","./questions-2.json":"utHkGTSSTwcq+kHU6u4bkLg+3XEawzcrWIFOJEF7BKw=","./questions-3.json":"U4+u/S2L9qYYKpsSPnIwcmbIOfhXsqYbrAC6PU2+1lE=","./questions-4.json":"y+yQ37c1+DzcsLpi4SG4+Ld/ROOO/DTKM6sjX+AkeqI=","./questions-5.json":"iFHNO6N72Gug4dyfvmkaQRQtvnsat8qIA1TOlEvTZxo=","./sheets-1.json":"kKIOBOPcGXTgli2hSe+1jtOeBOJptbBhNyD9s/WfLXU=","./sheets-2.json":"C5zCAxV0RZXNyqxEzqMUUh2V4ph6ZPs0KbP+TRSi9fg=","./sheets-3.json":"z8x8ytU3cCJK3brkCxifKzvVQJX8jcBpxGIw1pJRP3s=","./infographics.json":"4OniBJSG2FDoyw9lrFQWvEAD9h2qZ/q4e5NjZuUG8KA=","./vocals.json":"m0n+4l8ozqKe04m10VenAHmoLrV9fsNnrhNpd0okNcM=","./course-registry-v741.json":"GjKl9rgq+6s3th1/h/9q7NWfHUZM960FfM0yn/ZiNmI=","./resource-audit-v821.json":"ODEpXK72nCwBKcX0JuIfLStUsPCYpZpz6qd6gnNjRPA=","./calculs-resources-v1.json":"AP5o4DfBFx/J4YjtVwODd3eFpma14VXy2+UD0VvBk9g=","./math-cases-10-v1.json":"tWO5UpdN15qHLV9h4rCYh9w/HbgZky4jkV3NU1I9mBw=","./qextra-01.txt":"RvTiXOZMF3UW5oOcD2A+yjSvhbT5QEHINk9FQWRrgfw=","./qextra-02.txt":"3xppr1JJr2mR9d043fNzNr5c3lDupQnnkWcQ5yyC6/0=","./qextra-03.txt":"x2gE8BxSgJ5nsicvBNbBXxVSrMDXEkmofvoF8RI7lWQ=","./qextra-04.txt":"z9ho2FaOiAnO+iJZ9YQOyAPGtg556EuBQc8cDW73iAo=","./qextra-05.txt":"sJ4F2YY3pgDjNX9I62ORpN3Zldmc/4mOWVJhfj88ywo=","./qextra-06.txt":"E2s+8zwyge7EdcHixwuRQmj5C8y3LJ8CZ+36ljXxaq4=","./qextra-07.txt":"/DdvogJNrLx+fVVT2oWe1exrPOV5tAuhoUX2M39+GR0=","./qextra-09.txt":"hiVL57N6KGifBA2PnP/mdf8Bzu5C4AlF+1QJ2jphSWk=","./qextra-10.txt":"DrWqvfDY5aQCDrwArs4I6liiAW0LE5hag9+kqtkJ/KU=","./qextra-11.txt":"epYEzNqT8rtDOv3OrVY3a2zfpwMA1Gg1vWPMH5GIueY=","./qextra-12.txt":"wvxDFP0J1tysDib1WXzCPwCa4i+G0o2nDiEWvq7s2xI=","./qextra-13.txt":"NHYcgVyYpV+021GZ01YixlFUO5h9vnIL2z08OHAO9Jk=","./qextra-14.txt":"Twga3ujCAJVWb9s6osQyHKDgSYpfsj8b/pgaErO58Q8=","./qextra-15.txt":"LRCwDT+USWEL2RoJzOw24K/FtUkkneNLYNLPBQnB7Xg=","./qextra-16.txt":"+5DHjo2ysa4LeHApn4RCODRjULY34K8UCLmh+tYkisk=","./qextra-17.txt":"eWUKkc5PV5JcWg7wuaZsB6s3YY8iQGSA8srSo7UDnAg=","./qextra-18.txt":"QXFkeY4YgAR1Z6kHMPoUIWWbsk4x4fOWeatkdZLixDQ=","./qextra-19.txt":"X1p4rvySdnHlWKC+UCbr0Kcxs+N0gRn0nF82+xClSm8=","./qextra-20.txt":"cluGu6ma4bkEj3l+OZYSuNcET108FIm4Lf7+rlmW0eE=","./qextra-21.txt":"wP8dnZVkMK6HKkR0a2Awh4ePRRriP9jGo3YG12onWp4=","./qextra-22.txt":"4Oipql6UvIL2bsvi4tKHc9nZ/nGAvsFEB7NKqrGpl3Y=","./qextra-23.txt":"XW0QOTrGeNJI1ohCKqGsv3hx9erby22m8MdG/sxe1Hc=","./qextra-24.txt":"pnHBvq5zhFXaM8+5Uz9bzzhNmWSGcn4i2MbwEksT/0E=","./qextra-25.txt":"0AeSMX1gceaG+NvPgV5MDEIzZWwkcT6dnhirWh4q+1o=","./qextra-26.txt":"oKijKFe/Yx0cyrj7TTT9nCQAgRReEhYDqrDmyvjRNxY=","./qextra-27.txt":"HnsrABCM0xEYa+kiQHCmDN58NDF7UI0D3PKG9WYm8bE=","./qextra-28.txt":"TUxY//q8PCqJe9nuAHwa25SUvEcoq5yGYz6DDmcGzoE=","./qextra-29.txt":"yvLISrX8YXTUP7TNQS8SSyGGdeTDBADi9S3nXAh0QKE=","./qextra-30.txt":"Z8URC3pRbqXt9KMRRYFOn0ousBYIlDrSbJTSYhiFvWI=","./qextra-31.txt":"/j8DOFBFwuyzJ4Hsx8pGzDN6sBWsQtl9FAmfX6ueyp0=","./qextra-32.txt":"98MksAF+LlPTz8d0Hqi2jINBD8XyZO226cg2ixDUU/8=","./qextra-33.txt":"aUACsyvGy18y5AJGXJqhrA3sswPQ0Z59juwkcmNYNWA=","./qextra-34.txt":"UZV4GZ/DvkXRwcJJX/ohIVuP9o85+fCK8uomx1Uglsc=","./qextra-35.txt":"VGW7DzdwMPJvK2a005nMYdfN+uQw2H6IL4H8TUdiFW8=","./qextra-36.txt":"1Aq/8yirJjKfKZ0JJh1tESQarkN+jBoqmkiZcRpSJ1E=","./qextra-37.txt":"/fcX8SlSUP+EYkHgiqTx4rVwbTSF+D3XM6OfDRevXi4=","./qextra-38.txt":"gpfhVtdHe0GCg7lkDuGRLjWd+0XOtAVnBxSb3nKmZJg=","./qextra-39.txt":"nRm5EHfsThIMl41Vjnfv6aeLQYlbtEBx8qXibmgVx04=","./qextra-40.txt":"NUstrc3ro5zoSSgWeHhhOZMDh8izrY7oLxa/du2vYvk=","./qextra-41.txt":"LZZgdiP33IucL9RrFF73ksIHKQReiIY7ulqwEzDkyL4=","./qextra-42.txt":"x9cwzzbfEJsbtUyTAe5MEzWIFc2LZTDlxI5HCx/Jul0=","./qextra-43.txt":"+U3hvKezM3JQsPZKIF531OEi27bLm6ln+tlz4GqJxss=","./qextra-44.txt":"ETwvwEvuvviS4kgjHLynwtbW4zISbKV4BC6Fsp0SNSg=","./qextra-45.txt":"j1mrsacO2ZXBWmhcQPaV2BfKFzA35Hy9cSIxtP+XxzU=","./qextra-46.txt":"QMv6PFQR7zIoo4xCxtInMuGZ9S3vOu6PCXcBr6BWwWU=","./qextra-47.txt":"UeeX1uJDjwv7OJFnfOVN3YYy1JHopztuMU38kxVvXQ8=","./qextra-48.txt":"TgAEZ6Cr4WkXa32otGLYnaUKN2ngjShxmshGk+D5s+w=","./qextra-49.txt":"Ykz9DpbdGYihDdU/ndkQZN7T1x7u076zEybaUOOVYkE=","./qextra-50.txt":"1JtjplB/td/ejWMKg9nS8sOkjH3YfrBLgDc5bN+cugI=","./qextra-51.txt":"dk+PcjZm2NFi+P3uljEhJ8SokbYe79eO1v2TFO3G4zI=","./qextra-52.txt":"M/puTzbpFGA2SelR0p7VnVegPCI7BM70ixyYMf7xL/g=","./avatar-quentin.b64":"LI4HpdhtllfFJUGkOtuWsxcp+KP67rl55Yuwif//wLQ=","./banner-quentin.b64":"tFatiSPAd11OBqlQkWGSsC4godcYJMFpvV4gwrGzva0=","./app-features-v1.js":"MLnCYeMEpJAAIj2+PuvoIc5Ra8kIPGF4PCsHIXQ5YNY=","./app-version-v742.js":"/aQBW/XdGTxJBWuSVUyQcOeKYAGJDgHp8Z5jQBDiVCg=","./qcm-subthemes-v1.js":"LOXaIiif++Z72PJd9xKQSr5vkGfvV38NAq0yViG7hn4=","./features-v9.js":"LzlTPA/pjhNNA5jCVzptd9/LF8xVJshOZtZ+MhZ4S1Y=","./schema-v10.js":"ZxMop9i5GiBVmyhXGCcywV4e9dfckywQXZu19WZ8PcU=","./choice-toggle-v13.js":"fwFi/ttYIOefK0zer03fc8mwrMsOrvAw6WwFajIyTTA=","./v7-local.js":"3zaeRsH25A3BoIxMoV6Lf/u+d9yBgQhwUpz8AxSWtto=","./v71-local.js":"8kH2GjA0twbSHKBQ15hAo2x3hwGZkQnZ4wNoPALfbBY=","./v72-pack.js":"60G7yL+JCX4ZXL7hQyhitsv04fEeEO5789rcZJzQ7o8=","./progressive-v72.js":"t3MoGC0Y+m/xfWVwpf/zBtKclM4GDHmpDl4RtUMJH/A=","./audio-mirrors-v1.js":"zkqV1NrygXod3CjLxb+ufTF/jJUW3PCeWOs0TlHOdPE=","./audio-drive-mirrors-v1.json":"Kk/5Hkg8mbFo358PTtjliVCm8sLsQxuDvqYf35u8Eq8=","./vocals-v73.js":"aKoiLZNK0CysOsq++Y9gYUzxn54fqY7+J9NsYGwu/qM=","./v74-pack.js":"LvKhogdx22f/Qn4qIWFQDKM/UDN4/OYpv5k3sYIBJlA=","./course-registry-v741.js":"weN96klDi3f1l2ceudv9pQgsL8JWSLQ2ryrKFLWOrpk=","./changelog-v742.js":"hB8Ax+nx1bJYUJZJJ/ZFMmm6pNI6fAq9XbVWy8MzBkM=","./v75-smart.js":"IyBWXqejvFnUWTj4GKPwIIzYOR0cQ23bFqyUWzZNlJw=","./v76-home.js":"GmmXat57WQJ7ijRid1hf1X741JwWJIJc2KOFH3O8bpU=","./analytics-v77.js":"lQR5Ca6lAyDmpCBIStfqJgHfAeCcy3dEeUyaj/jnKPo=","./v79-themes.js":"jJ810WhkHyF5cn4WMsISStkmXifTfcv5/7o6Q52Hy0Y=","./calculs-parcours-v1.js":"mix10m3fzcVLpgjptCijRfwnx2+vtUla7qBtGDhm7WE=","./v81-suite.js":"ZxXimZBqqZ4UvrsbqZNxzUM/HCpTpVYiHpbMQcx+j9s=","./v82-nav-anatomy.js":"Z/zSbH1uC01Y33eLrpHXzTHBgDnqkN30zI45WErTbRE=","./v8399-reproductive-private-review.js":"va+/kjFMMmIZ/o3TEYckkeV+qrnzF2mva4Sow1ybluc=","./v83-anatomy-interactive.js":"GgMQNrdgA0KdmDf1l/9cuzYgsdhobsTyGLDRY7pkXnA=","./v84-respiratory-polish.js":"7LWJkDfkGCj8lcnvZKpy//laviVMYnaaKmA1KzHrpJ8=","./v85-home-lite.js":"nNt2xlLcGUWO5cUgcf+Zd2NFLDZ65FcYAEhbQqQ5WsE=","./v86-home-clean.js":"3MEq3gtdXM05S/VI174ubHxRpR8s+xBwpDPnGozkWg0=","./v87-settings.js":"QZ626dBhuXJ0hNjoovq1H4Xe9eP4qhrsO/cyzzQ1EHE=","./planning-v1.js":"Eqciwd/iU9nD65mrgL1gEEGFJJnHFLICk9OCBLcPSxY=","./course-followup-v1.js":"XFEmYvh/XJ0frjRalBQmZtm/6FoTO8PyMyygitKv/dg=","./v813-home-discovery.js":"VfaJ9eaR/cgkC3RbanZgfLqIDyeU8Ui0oj4oN6XbVm8=","./v814-respiratory-atlas.js":"bk46iN79I5SoZykDTv3KkIHyh8tnM5mzFdgAtrA6n5A=","./v815-urinary-atlas.js":"/yhzSGelwOFWVrD4Q+yBvNX0yWpbJHmVw6VKy6Z2W8Q=","./v816-endocrine-atlas.js":"yUKIBtWiIdaO7moW2bKwszE/325Jzns1W+YFumorJiw=","./v817-immune-atlas.js":"V8bHA3taUw7ZxfPjJoDMXRNauI93pYyAOyFUBEoTgY0=","./v822-nervous-atlas.js":"UdBFP6RftywLx+LnoFH7kNJE8zG4vbDAvQbnII94vzs=","./v823-cardiovascular-atlas.js":"DE2UO0UYty+V9ftagT3gcVKQ385WGiyywhuBJJHR//o=","./v824-digestive-atlas.js":"qvIXXsJ4NSlweoJcVr1puvA3b0x2z+i5FHXStkM6cDg=","./v829-locomotor-atlas.js":"4pwDXC47TdWjlLy7GiZP1wDhdbGZHNSAzxQfuYJJAN4=","./v8318-microscopic-atlas.js":"WYTOXEYrkxCUn1QSlpOty/oJQv+2NCCXJkaHAhPDU2c=","./v821-resource-audit.js":"p6o3AAZZXXuvgHQftGPcnLU4TlZs5VX6M0DRThdpy+g=","./v828-revision-clean.js":"shhDvhXbOwkKfScuvUHJ/WD9cyynWT7E4Wvf2XriSGg=","./v8309-revision-redesign.js":"VQS5Nwp4PYBWkqjd+78yZ39KZ0UMN0hKH9Lzu2znyKI=","./v8338-flashcards.js":"ZUwYJOH9Pr5fu2KLCaKC46HX5NE79ij7vNa0Ml61wDg=","./v8339-ui-polish.js":"Y7dbefbQkHfW+6PQ6vBjetPmUHFaNpfVpTXFolUnKlw=","./p3-vocabulary-flashcards.js":"GppZd3rGMCVG5cw0cwLfsxypTkqi+RVOKN2ebmQkXsM=","./pssm-vocabulary.js":"wqVJKMtWJN2f/XFeyrX8qRwQDW7TlnU72yigDQPDkUI=","./v8355-vocabulary.js":"1VTU3Uj4BVLmH0Z0t4Yrqoj9p6ZXkes2lwovVI8qBRA=","./vocabulaire-v1.json":"GKpwJtlGfwf2x00laBbVDiO+tKIUw2Iv83i+eIaFiTQ=","./v8303-home-startup.js":"hoDMsmPlC9qWtDd5rZiebdhSzZBviPklciWNuJQX/2w=","./v8312-home-revision.js":"jK5Vtce4uI8IITfXhsTihJ3nRtcB/i061ChH4CNpPFc=","./v8357-qcm-access.js":"hOS08H1ZSWoD6w3c/wL0CPIhyscmEAP0C5LtL6UDjfk=","./v8378-qcm-feedback.js":"W5HbkdsgfucMiG0uZrOXvb2hKODjulsQeRxW3rcFPVc=","./v8378-interactive-exercises.js":"wxgdT0fLiWyyl4A8tRDtGA25Cgs6tayMWfwh4tWN1XM=","./tnr-v72.js":"v/Py4VSBYjBux3eR2Az6V2zxRGSXUF9bFIX0VOUIncg=","./qextra-53.txt":"pZQQJV9mpM1nD3XOnQf5k6dDr8A/QuPvSKDSYwO40tM=","./qextra-54.txt":"UwzIL/XZBK0bg29ni7yxbQYGQ237c4rM/G2Y8uRODSo=","./math-case-engine-v1.js":"hBS2b3TO2WFncjRHbONvfvgK2+DObFVMCsfL4lrqSKU=","./course-navigation-ui-v2.js":"COut73nNBnEzQVgmYpSinYpmDzczAt05Fs7sKHxxZ8M=","./course-thumbnails-v1.js":"qBByv3tLKPoiSKBk65mG3KPzHiZin0nK6JWMuXlRI/g=","./pathologies-module-v1.js":"i0JJurT7mqGK5SyjmDCZfO9qS7v9ih4MylLJOMitOdA=","./pathologies-boot-v1.js":"vVh/iHn7Zv+ikZ4Pm9RESmkrr7+1OHl9aE8TIlWakr0=","./pathologies-private-review-v1.js":"Lyu8uFIp6mQNCEwdPzKV4GX76bswhysWCQdt0CWv62c=","./pathologies-cloud-private-v1.js":"yGYuCIoesr5opYmFN3bPly0nLviWo1l/CcOBpiXUSnE=","./pathologies-auth-callback-v1.js":"CbNYIz+ougkieIG5rbBi+NQWDEdE/6VaABCZO6BhKjw=","./qextra-55.txt":"e27Diq4czuvdj7nRKJ6WRk5SA6/wOv101fslzZgF5cw=","./qextra-60.txt":"slA+MZVu/un3VwebQtP4DQl4pTXLqRqxYuQ+fs1pzBI=","./v8419-home-brand.js":"5kddeRMmS3UReSdAFMiV2OqAGWPuPyh2pWw9GmcOhdA=","./portrait-infirmier-quentin.b64":"d/6Op5CdxtWQ4TtT3+FkJzkvCqIYBtX3DdxLowdJeCQ=","./data/course-banks/psychologie-sociale-20261103.json":"s154xELXS66ciwewWJ01rvJRfVaB2DlJI0SB/PUsKmE=","./data/course-banks/etapes_de_la_vie.json":"QmIwNI7zJh0Hp+4fQovvGvoL9pm9oSc3SARRfhOEgeA=","./data/course-banks/determinants_sante.json":"0IBZWh6qZ/Ijgb45FY89wfgJNaMn5nJHX6FwOlGmuok=","./data/course-banks/prevention_promotion_sante.json":"gE/PQEJ1vpOAC3hVLQXaW3K1+cGnTmc7IjtxawiBOJs=","./assets/prevention-promotion-20261113/UE_C1_S1_Prevention_Promotion_Flashcards.html":"2usLaTkvKEGBm8mu7cAT5RfQU8poD/U+8aCHO/MaGKg=","./data/course-banks/bientraitance_20261115.json":"iR7lecREDiBwxOO9okL2DxGPVR1MNqYyxnt8m6rJkoE=","./qextra-61.txt":"+aIBjTIqXvjU/soP02sROAJayjmXWJutuRwuCLP/zWg=","./qextra-62.txt":"GlqhO9ck9mFiQBw0Sf7o2mZgLLVX2bvVpdfG1SFpnOw=","./qextra-63.txt":"P79bAIIEgCedh2KNnmwVgns3D+7o2EADS4dNskbx8B4=","./qextra-64.txt":"SOL12XsEX+cdds2woX7k/j8F1sdGrAFbQ3Tvf6ff55o="};
 async function installShell(cache,names,{optional=false}={}){
  const oldKeys=(await caches.keys()).filter(k=>k.startsWith('ifsi-abc-v')&&k!==CACHE);
  const last=oldKeys.length?await caches.open(oldKeys.at(-1)):null;
