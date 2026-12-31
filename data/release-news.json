@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8559Change",
+    "date": "2026-12-31",
+    "title": "V8.30.259 — Difficulté et corrigés des QCM",
+    "copy": "Les 42 paires de santé mondiale ont un niveau cohérent. Neuf corrigés sont revus, dont trois sur le retour de voyage.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8558Change",
     "date": "2026-12-31",
     "title": "V8.30.258 — 39 QCM corrigés et 3 questions réintégrées",

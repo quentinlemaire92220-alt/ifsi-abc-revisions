@@ -18,6 +18,8 @@ for(const q of world){
  if(!groups.has(key))groups.set(key,[]);
  groups.get(key).push(q);
 }
+// La banque documentaire reste intacte. Tester aussi le jeu réellement présenté.
+const practice=new Map((await runtimeDeck({practice:true})).questions.map(q=>[q.id,q]));
 const pairs=[...groups.values()].filter(g=>g.length===2);
 assert.equal(pairs.length,42);
 assert.equal(count(world),world.length-42);
@@ -26,6 +28,10 @@ assert.equal(distinct(Q).filter(q=>q.courseId!==world[0].courseId).length,Q.leng
 for(const pair of pairs){
  const full=pair.find(x=>x.id.startsWith('smf_')),short=pair.find(x=>x.id.startsWith('c11_'));
  assert.ok(full.explanation.includes(short.explanation));
+ const shownFull=practice.get(full.id),shownShort=practice.get(short.id);
+ assert.equal(signature(shownFull),signature(shownShort),short.id);
+ assert.equal(shownFull.difficulty,shownShort.difficulty,short.id);
+ assert.equal(distinct([shownFull,shownShort]).length,1);
  for(const list of [pair,[...pair].reverse()]){
   assert.equal(distinct(list).length,1);assert.equal(distinct(list)[0],full);
  }
