@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8561Change",
+    "date": "2026-12-31",
+    "title": "V8.30.261 — Corrigés détaillés des QCM",
+    "copy": "Douze QCM revus en santé mentale, traumatologie et parasitologie. Chaque proposition est expliquée avec un renvoi au cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8560Change",
     "date": "2026-12-31",
     "title": "V8.30.260 — Difficulté et corrigés des QCM",
