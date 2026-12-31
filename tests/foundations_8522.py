@@ -52,6 +52,18 @@ def check_foundations(browser, directory, site):
         page.locator('#packDownload').click()
         page.wait_for_function("document.getElementById('packStatus').textContent.includes('disponibles hors ligne')")
         assert count() == len(pdfs)
+        # A truncated entry must not make a whole pack look available.
+        worker.evaluate("""async name=>{
+          const cache=await caches.open(mediaCacheName());
+          await cache.put(mediaKey(name),new Response('%PDF-truncated'));
+        }""",first)
+        page.locator('#v87DataPanel > summary').click()
+        page.locator('#v87DataPanel > summary').click()
+        page.wait_for_function("!document.getElementById('packDownload').disabled")
+        assert page.locator('#packStatus').inner_text().startswith('1 PDF')
+        page.locator('#packDownload').click()
+        page.wait_for_function("document.getElementById('packStatus').textContent.includes('disponibles hors ligne')")
+        assert worker.evaluate("""async name=>matchesDigest(await (await caches.open(mediaCacheName())).match(mediaKey(name)),MEDIA_DIGESTS[name])""",first)
         rows = """async () => {
           const db=await new Promise((ok,no)=>{const r=indexedDB.open('ifsiabc-revisions-local');r.onsuccess=()=>ok(r.result);r.onerror=no});
           return new Promise((ok,no)=>{
@@ -63,6 +75,18 @@ def check_foundations(browser, directory, site):
         values = page.evaluate(rows)
         assert values['ifsiabc_favorites_v1'] == '["saved"]'
         assert 'ifsiabc_followup_private_sources_v1' not in values and 'ifsiabc_analytics_optout_v1' not in values
+        page.evaluate("""async ()=>{
+          const keys=['ifsiabc_stats','ifsiabc_favorites_v1'];
+          localStorage.ifsiabc_stats=JSON.stringify({answered:8,correct:5,themes:{},errors:[]});
+          await IFSI_BACKUP.sync(keys);
+          localStorage.ifsiabc_stats='{';
+          localStorage.ifsiabc_favorites_v1='["isolated"]';
+          await IFSI_BACKUP.sync(keys);
+        }""")
+        updated=page.evaluate(rows)
+        assert json.loads(updated['ifsiabc_stats'])['answered']==8
+        assert updated['ifsiabc_favorites_v1']=='["isolated"]'
+        page.evaluate("localStorage.removeItem('ifsiabc_stats')")
         page.evaluate("""IFSI_PROGRESS_STORAGE.setItem('ifsiabc_favorites_v1','["new"]')""")
         page.wait_for_function("async () => (await (" + rows + ")()).ifsiabc_favorites_v1==='[\"new\"]'")
         page.evaluate("localStorage.removeItem('ifsiabc_favorites_v1')")

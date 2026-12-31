@@ -1,6 +1,6 @@
 {
-  "version": "8.30.261",
-  "build": "8561",
+  "version": "8.30.262",
+  "build": "8562",
   "releasedAt": "2026-12-31",
-  "summary": "Douze QCM revus en santé mentale, traumatologie et parasitologie. Chaque proposition est expliquée avec un renvoi au cours."
+  "summary": "La mise à jour attend l’enregistrement de la progression. Les paramètres permettent de réessayer la sauvegarde et de vérifier les PDF hors ligne."
 }

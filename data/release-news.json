@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8562Change",
+    "date": "2026-12-31",
+    "title": "V8.30.262 — Sauvegarde et accès hors ligne",
+    "copy": "La mise à jour attend l’enregistrement de la progression. Les paramètres permettent de réessayer la sauvegarde et de vérifier les PDF hors ligne.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8561Change",
     "date": "2026-12-31",
     "title": "V8.30.261 — Corrigés détaillés des QCM",

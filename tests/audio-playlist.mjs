@@ -10,7 +10,7 @@ function boot(saved={},mirrors=null){
   const listeners={};const context={console,Set,Map,JSON,Number,String,Array,Date,Promise,CustomEvent,fetch:async()=>({ok:true,json:async()=>entries}),localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},document:{getElementById:id=>{if(!nodes.has(id))nodes.set(id,make(id));return nodes.get(id)},querySelector:()=>null},window:{IFSI_AUDIO_MIRRORS:mirrors,dispatchEvent(){},addEventListener:(name,fn)=>{(listeners[name]??=[]).push(fn)},matchMedia:()=>({matches:false})},setInterval:()=>0,clearInterval(){}};
   const instrumented=source.replace('addStyles();injectUI();loadVocals();','').replace('window.IFSI_V73={',`V=${JSON.stringify(entries)};window.test={toggleArray,loadVocals,clearCatalogue:()=>V=[],handleVocalEnded,setAutoplay:value=>playlist.autoplay=value,addPlaylist,editPlaylist,playPlaylist,stepPlaylist,playVocal,clearFinishedPosition,restorePosition,rememberPosition,closePlayer,validState,renderPlaylist,getActive:()=>playlistActive};window.IFSI_V73={`);
   vm.runInNewContext(instrumented,context);
-  return {api:context.window.IFSI_V73,test:context.window.test,nodes,storage,listeners};
+  return {retry:context.window.IFSI_RETRY_AUDIO,api:context.window.IFSI_V73,test:context.window.test,nodes,storage,listeners};
 }
 const b=boot(),{test,api,nodes}=b,ids=entries.map(x=>x.id);
 for(const id of ids)test.addPlaylist(id);test.addPlaylist(ids[0]);
@@ -41,6 +41,15 @@ let resolveReady;const delayedReady=new Promise(resolve=>{resolveReady=resolve})
 console.log('PASS playlist : matières mixtes, dédoublonnage, ordre, suppression, persistance, reprise, navigation, fin de liste, lecture individuelle et stockage invalide.');
 
 // Le stockage peut être saturé ou interdit par le navigateur.
+const blocked=boot(),store=blocked.storage;
+store.set=()=>{throw Error('quota')};
+blocked.test.addPlaylist(ids[0]);blocked.api.toggleFavorite(ids[1]);
+assert.equal(blocked.retry(),false);
+delete store.set;
+assert.equal(blocked.retry(),true);
+assert.deepEqual(JSON.parse(store.get('ifsiabc_audio_playlist_v1')).ids,[ids[0]]);
+assert.ok(JSON.parse(store.get('ifsiabc_vocals_v1')).favorites.includes(ids[1]));
+assert.equal(blocked.nodes.get('vocalStorageWarning').textContent,'');
 const full=boot();
 full.storage.set=()=>{throw Error('QuotaExceededError')};
 full.test.addPlaylist(ids[0]);full.test.addPlaylist(ids[1]);

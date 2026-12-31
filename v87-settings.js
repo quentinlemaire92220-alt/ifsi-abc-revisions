@@ -190,7 +190,10 @@ function shareLatestResourceWhatsapp(){
  const message=latestResourceAnnouncement();if(!message)return alert('Aucune ressource récente à partager.');
  const a=document.createElement('a');a.href='https://wa.me/?text='+encodeURIComponent(message);a.target='_blank';a.rel='noopener noreferrer';document.body.appendChild(a);a.click();a.remove();
 }
-function render(){switchState('v87Dark',localStorage.getItem(K.dark)==='1');switchState('v87Timer',localStorage.getItem(K.timer)==='1');const on=window.IFSI_V77?.enabled?.()??localStorage.getItem(K.analytics)!=='1';switchState('v87Analytics',on);if($('v87AnalyticsText'))$('v87AnalyticsText').textContent=on?'Activées sur cet appareil':'Désactivées sur cet appareil';if(!$('v87Server')?.dataset.checked){$('v87Server').dataset.checked='1';refreshVersionState()}}
+function render(){
+ const retry=$('retryLocalSave');
+ if(retry)retry.hidden=!window.IFSI_VERSION_UI?.unsaved?.();
+ switchState('v87Dark',localStorage.getItem(K.dark)==='1');switchState('v87Timer',localStorage.getItem(K.timer)==='1');const on=window.IFSI_V77?.enabled?.()??localStorage.getItem(K.analytics)!=='1';switchState('v87Analytics',on);if($('v87AnalyticsText'))$('v87AnalyticsText').textContent=on?'Activées sur cet appareil':'Désactivées sur cet appareil';if(!$('v87Server')?.dataset.checked){$('v87Server').dataset.checked='1';refreshVersionState()}}
 function bind(){
  $('v87Dark').onclick=()=>{const on=localStorage.getItem(K.dark)!=='1';localStorage.setItem(K.dark,on?'1':'0');document.body.classList.toggle('v72-dark',on);render()};
  $('v87Timer').onclick=()=>{const on=localStorage.getItem(K.timer)!=='1';localStorage.setItem(K.timer,on?'1':'0');render()};
@@ -209,7 +212,21 @@ function bind(){
  $('v87LogDisclosure').addEventListener('toggle',e=>{if(e.target.open)versionLog()});
  $('v87Update').onclick=()=>window.IFSI_VERSION_UI.checkUpdate({manual:true});
  $('v87ForceUpdate').onclick=forceUpdate;
- $('v87Reload').onclick=()=>location.reload();
+ const retry=document.createElement('button');
+ retry.type='button';retry.className='btn outline';retry.id='retryLocalSave';
+ retry.textContent='Réessayer l’enregistrement';
+ $('v87UpdateStatus').after(retry);
+ retry.onclick=()=>{
+  window.IFSI_PROGRESS_STORAGE?.retry?.();
+  window.IFSI_RETRY_AUDIO?.();
+  render();
+  if(window.IFSI_VERSION_UI?.unsaved?.())alert('Enregistrement impossible. Vérifie l’espace libre et les autres onglets. Garde cette page ouverte.');
+  else alert('Modifications enregistrées sur cet appareil.');
+ };
+ $('v87Reload').onclick=()=>{
+  if(window.IFSI_VERSION_UI?.unsaved?.())return alert('Des modifications ne sont pas enregistrées. Réessaie l’enregistrement avant de recharger.');
+  location.reload();
+ };
  $('v87Improve').onclick=()=>{const b=$('v72SuggestBtn')||[...document.querySelectorAll('button')].find(x=>x.id!=='v87Improve'&&x.id!=='v86Improve'&&/Proposer une amélioration/i.test(x.textContent));if(b)b.click();else alert('Le formulaire d’amélioration est indisponible pour le moment.')};
 }
 function active(){const ids=['v87Home','v87Courses','v87Anat','v87Center','v87Pathologies','v87Settings'];ids.forEach(id=>$(id)?.classList.remove('on'));if(!$('settings87')?.classList.contains('hidden')||!$('courseFollowup')?.classList.contains('hidden'))return $('v87Settings')?.classList.add('on');const anatomyIds=['anatomy82','anatomy83','v814RespAtlas','v815UrinaryAtlas','v816EndocrineAtlas','v817ImmuneAtlas','v822NervousAtlas','v823CardiovascularAtlas','v824DigestiveAtlas','v829LocomotorAtlas'];if(anatomyIds.some(id=>$(id)&&!$(id).classList.contains('hidden')))return $('v87Anat')?.classList.add('on');if($('ifsiPathologies')&&!$('ifsiPathologies').classList.contains('hidden'))return $('v87Pathologies')?.classList.add('on');if(!$('v81Hub')?.classList.contains('hidden'))return $('v87Center')?.classList.add('on');if(!$('courses74')?.classList.contains('hidden')||!$('course74')?.classList.contains('hidden'))return $('v87Courses')?.classList.add('on');$('v87Home')?.classList.add('on')}

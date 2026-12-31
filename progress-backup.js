@@ -141,24 +141,30 @@ async function transact(mode,run){
   tx.oncomplete=()=>resolve(result?.result);
  });
 }
-let lastError=false;
+// Preserve the last good copy for a damaged section without blocking the others.
+const incomplete=new Set();
 async function sync(keys){
  try{
   const selected=keys.filter(k=>mirrored.test(k)&&portable(k));
   if(!selected.length)return;
+  const saved=[],invalid=[];
   await transact('readwrite',store=>{
    // Re-read after opening the database so a late callback cannot replay stale data.
    if(localStorage.getItem(journal)!==null)throw Error('Import en cours');
    const entries=selected.map(k=>[k,localStorage.getItem(k)]);
-   for(const [k,v] of entries)if(v!==null)validate(k,v);
    for(const [k,v] of entries){
+    if(v!==null){
+     try{validate(k,v)}catch{invalid.push(k);continue}
+    }
     if(v===null)store.delete(k);
     else store.put({key:k,value:v},k);
+    saved.push(k);
    }
-   store.put({at:Date.now()},'updated');
+   if(saved.length)store.put({at:Date.now()},'updated');
   });
-  lastError=false;
- }catch{lastError=true}
+  for(const k of saved)incomplete.delete(k);
+  for(const k of invalid)incomplete.add(k);
+ }catch{for(const k of keys)incomplete.add(k)}
 }
 async function readCopy(){
  const rows=await transact('readonly',store=>store.getAll());
@@ -170,7 +176,7 @@ async function copyPanel(button,label){
   const {values,at}=await readCopy();
   const exists=Object.keys(values).length>0;
   button.hidden=!exists;
-  label.textContent=lastError?'Copie locale incomplète. Exporte ta progression.':
+  label.textContent=incomplete.size?'Copie locale incomplète. Certaines données peuvent être anciennes. Vérifie le stockage avant de restaurer.':
    exists?'Copie sur cet appareil du '+new Date(at).toLocaleString('fr-FR')+'.':'La première révision créera une copie sur cet appareil.';
   button.onclick=async()=>{
    try{
@@ -185,12 +191,12 @@ if(typeof indexedDB!=='undefined'){
   // Legacy modules such as atlas favorites still write directly to localStorage.
   // Leave the copy recoverable when the primary data is missing.
   const collect=()=>{
-   try{void sync(Object.keys(localStorage).filter(k=>mirrored.test(k)))}
-   catch{lastError=true}
+   try{void sync(Object.keys(localStorage).filter(k=>mirrored.test(k)));incomplete.delete('storage')}
+   catch{incomplete.add('storage')}
   };
   collect();
   document.addEventListener('visibilitychange',()=>{if(document.hidden)collect()});
- }catch{lastError=true}
+ }catch{incomplete.add('storage')}
 }
 window.IFSI_BACKUP={download,load,snapshot,parse,replace,sync,copyPanel,
  hasPrevious(){try{return !!localStorage.getItem(previous)}catch{return false}},
