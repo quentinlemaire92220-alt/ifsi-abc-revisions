@@ -1,7 +1,7 @@
 (()=>{
 'use strict';
-const VERSION='8.30.261';
-const BUILD='8561';
+const VERSION='8.30.262';
+const BUILD='8562';
 const $=id=>document.getElementById(id);
 const workers=navigator.serviceWorker;
 const watched=new WeakSet();
@@ -23,7 +23,11 @@ function restore(){
  }
 }
 function status(text){message=text;restore()}
+function unsaved(){
+ return Boolean(window.IFSI_PROGRESS_STORAGE?.pendingEntries?.().length||window.IFSI_AUDIO_PENDING?.());
+}
 function safe(){
+ if(unsaved())return false;
  if(document.visibilityState!=='visible'||document.querySelector('dialog[open],[aria-modal="true"]:not([hidden])'))return false;
  if(document.activeElement?.matches('input,textarea,select,[contenteditable=true]'))return false;
  if([...document.querySelectorAll('audio,video')].some(m=>!m.paused&&!m.ended))return false;
@@ -37,7 +41,8 @@ function applyWhenReady(){
  if(!worker||activating||armed||!workers.controller)return;
  if(!safe()){
   requested=false;
-  status('Mise à jour prête. Elle s’appliquera au repos sur l’accueil, après la fermeture des autres onglets IFSI ABC.');
+  if(unsaved())status('Mise à jour en pause. Libère de l’espace et réessaie l’enregistrement dans les paramètres.');
+  else status('Mise à jour prête. Elle s’appliquera au repos sur l’accueil, après la fermeture des autres onglets IFSI ABC.');
   later();return;
  }
  // Only a fully installed worker may decide whether this is the last client.
@@ -63,7 +68,7 @@ workers?.addEventListener('controllerchange',()=>{
  // Recheck after the asynchronous switch in case a session just started.
  function finish(){
   if(safe()){location.reload();return}
-  requested=false;status('Mise à jour installée. Retourne à l’accueil pour terminer.');
+  requested=false;status(unsaved()?'Redémarrage en pause. Réessaie l’enregistrement dans les paramètres.':'Mise à jour installée. Retourne à l’accueil pour terminer.');
   setTimeout(finish,2000);
  }
  finish();
@@ -144,7 +149,7 @@ document.addEventListener('visibilitychange',resume);
 setInterval(resume,15*60*1000);
 window.IFSI_APP_VERSION=VERSION;
 window.checkUpdate=()=>check({manual:true});
-window.IFSI_VERSION_UI={version:VERSION,restore,checkUpdate:check,apply:()=>{
+window.IFSI_VERSION_UI={version:VERSION,unsaved,restore,checkUpdate:check,apply:()=>{
  requested=true;return check({manual:true});
 }};
 if(document.readyState==='complete')start();else window.addEventListener('load',start,{once:true});

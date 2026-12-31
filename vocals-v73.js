@@ -25,11 +25,23 @@ let VS=loadState();
 const PLAYLIST_STORAGE='ifsiabc_audio_playlist_v1';
 let playlist=loadPlaylist(),playlistActive=false,playlistOpen=false;
 function loadPlaylist(){try{const p=JSON.parse(localStorage.getItem(PLAYLIST_STORAGE)||'{}');return {ids:[...new Set((Array.isArray(p.ids)?p.ids:[]).filter(id=>typeof id==='string'))],autoplay:p.autoplay!==false};}catch{return {ids:[],autoplay:true}}}
-const unsavedAudio=new Set();
+const unsavedAudio=new Map();
 window.IFSI_AUDIO_PENDING=()=>unsavedAudio.size>0;
+window.IFSI_RETRY_AUDIO=()=>{
+  for(const [key,{previous,value}] of unsavedAudio){
+    try{if(previous!==undefined&&localStorage.getItem(key)===previous)persistAudio(key,value)}catch{}
+  }
+  return !unsavedAudio.size;
+};
 function persistAudio(key,value){
   try{localStorage.setItem(key,JSON.stringify(value));unsavedAudio.delete(key);window.IFSI_BACKUP?.sync?.([key])}
-  catch{unsavedAudio.add(key)}
+  catch{
+   let previous=unsavedAudio.get(key)?.previous;
+   if(!unsavedAudio.has(key)){
+    try{previous=localStorage.getItem(key)}catch{}
+   }
+   unsavedAudio.set(key,{previous,value});
+  }
   const warning=document.getElementById('vocalStorageWarning');
   if(warning)warning.textContent=unsavedAudio.size?'Stockage indisponible. Certaines modifications restent limitées à cette session.':'';
 }

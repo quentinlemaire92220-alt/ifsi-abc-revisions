@@ -65,8 +65,29 @@ with tempfile.TemporaryDirectory() as tmp, site(root) as (server,url), sync_play
     page.bring_to_front()
     page.wait_for_timeout(6500)
     assert page.evaluate('IFSI_APP_VERSION')==meta['version']
-    page.evaluate("document.getElementById('playing-fixture').remove()")
+    # No automatic restart while a score or listening history is only in memory.
+    page.evaluate("""() => {
+      const save=Storage.prototype.setItem;
+      Storage.prototype.setItem=()=>{throw Error('quota')};
+      try{IFSI_PROGRESS_STORAGE.setItem('ifsiabc_favorites_v1','["keep","new"]')}
+      finally{Storage.prototype.setItem=save}
+      document.getElementById('playing-fixture').remove();
+    }""")
+    page.wait_for_function("document.getElementById('v87UpdateStatus').textContent.includes('en pause')")
+    page.locator('#v87Settings').click()
+    page.once('dialog',lambda dialog:dialog.accept())
+    page.evaluate("document.getElementById('v87Reload').click()")
+    assert page.evaluate('IFSI_APP_VERSION')==meta['version']
+    page.evaluate("window.IFSI_AUDIO_PENDING=()=>true")
+    page.once('dialog',lambda dialog:dialog.accept())
+    page.locator('#retryLocalSave').click()
+    assert page.evaluate("localStorage.ifsiabc_favorites_v1")=='["keep","new"]'
+    page.evaluate("show('home')")
+    page.wait_for_timeout(7500)
+    assert page.evaluate("IFSI_VERSION_UI.unsaved() && IFSI_APP_VERSION") == meta['version']
+    page.evaluate("window.IFSI_AUDIO_PENDING=()=>false")
+    print('PASS pending progress and audio prevent automatic restart',flush=True)
     page.wait_for_function('v=>window.IFSI_APP_VERSION===v',arg=version)
-    assert page.evaluate("localStorage.getItem('ifsiabc_favorites_v1')")=='["keep"]'
+    assert page.evaluate("localStorage.getItem('ifsiabc_favorites_v1')")=='["keep","new"]'
     print('PASS deferred multi-tab activation, automatic restart and retained favorites')
     browser.close()
