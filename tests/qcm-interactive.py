@@ -10,7 +10,7 @@ with sync_playwright() as pw:
  p.wait_for_function('()=>!!navigator.serviceWorker.controller',timeout=80000);p.reload();p.wait_for_timeout(2000)
  p.evaluate('()=>IFSI_QCM_ENSURE()')
  p.wait_for_function("Q.length>6000")
- assert p.evaluate("Q.length===6568 && !Q.some(q=>qcmOnHold.has(q.id))")
+ assert p.evaluate("Q.length===6571 && qcmOnHold.size===45 && !Q.some(q=>qcmOnHold.has(q.id))")
  print("actifs",p.evaluate("Q.length"))
  print(p.evaluate('Array.from(document.querySelectorAll("button")).filter(b=>b.offsetWidth).map(b=>b.textContent.trim().slice(0,20)).slice(0,28)'))
  p.evaluate("document.querySelectorAll('button').forEach(b=>{if(b.offsetWidth && /Centre de révision/.test(b.innerText.trim()))b.click()})");p.wait_for_timeout(300)

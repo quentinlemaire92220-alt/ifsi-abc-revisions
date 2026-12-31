@@ -6,9 +6,9 @@ const {questions:bank}=await runtimeDeck({practice:true});
 const page=fs.readFileSync('index.html','utf8');
 const held=new Set(JSON.parse(page.split('const qcmOnHold=new Set(')[1].split(');')[0]));
 const questions=bank.filter(q=>!held.has(q.id));
-assert.equal(held.size,48);
+assert.equal(held.size,45);
 assert.equal(bank.length-questions.length,held.size);
-assert.equal(questions.length,4482);
+assert.equal(questions.length,4485);
 assert.ok(page.includes('Q=[...byId.values()].filter(q=>!qcmOnHold.has(q.id))'));
 assert.ok(page.includes('function begin(a){a=a.filter(q=>!qcmOnHold.has(q.id))'));
 const window={};
@@ -19,6 +19,14 @@ for(const q of questions){
   assert.doesNotMatch(s,/INFECTIONS CUTANÉES - QCM|Introduction à l’éthique infirmière \(1\/2\) - QCM|UE S1 B1 - Pathologies microcristallines|Rhumatismes inflammatoires Page \d+|POINT DE VIGILANCE SOURCE|CONTRÔLE DE COHÉRENCE|MÉMO FINAL|SOURCE DU QCM/,q.id);
  }
  if(q.question.includes('DHDNN'))assert.match(q.question,/dermo-hypodermite non nécrosante \(DHDNN\)/i);
+}
+// Les trois questions réintégrées doivent rester accessibles et documentées.
+for(const [id,key] of [['c11_s1_q020',[2,3]],['v820_ias_073',[2,3]],['v820_ias_074',[0,1]]]){
+ const restored=questions.find(q=>q.id===id);
+ assert.ok(restored && !held.has(id),id);
+ assert.deepEqual([...restored.answers].sort(),key,id);
+ assert.equal(new Set(reasons(restored)).size,5,id);
+ assert.ok(restored.reviewSource.includes('p.'),id);
 }
 const item=questions.find(q=>q.id==='v820_cut_020');
 assert.deepEqual([...item.answers],[3,4]);

@@ -1,8 +1,19 @@
 [
   {
+    "id": "v8558Change",
+    "date": "2026-12-31",
+    "title": "V8.30.258 — 39 QCM corrigés et 3 questions réintégrées",
+    "copy": "39 QCM disposent de cinq explications et de références au cours, dont trois de nouveau accessibles en santé publique et en hygiène.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8557Change",
     "date": "2026-12-30",
-    "title": "V8.30.257 — Corrections détaillées des QCM",
+    "title": "V8.30.258 — Corrections détaillées des QCM",
     "copy": "36 QCM proposent une explication pour chaque choix et renvoient aux pages du cours.",
     "type": "app",
     "badges": [
