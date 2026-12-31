@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8560Change",
+    "date": "2026-12-31",
+    "title": "V8.30.260 — Difficulté et corrigés des QCM",
+    "copy": "Neuf QCM revus en histoire, droit, éthique et psychopathologie. Chaque proposition est expliquée avec un renvoi au cours.",
+    "type": "app",
+    "badges": [
+      "QCM",
+      "Entraînement"
+    ]
+  },
+  {
     "id": "v8559Change",
     "date": "2026-12-31",
     "title": "V8.30.259 — Difficulté et corrigés des QCM",
