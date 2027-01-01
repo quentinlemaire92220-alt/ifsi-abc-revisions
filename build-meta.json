@@ -1,6 +1,6 @@
 {
-  "version": "8.30.262",
-  "build": "8562",
-  "releasedAt": "2026-12-31",
-  "summary": "La mise à jour attend l’enregistrement de la progression. Les paramètres permettent de réessayer la sauvegarde et de vérifier les PDF hors ligne."
+  "version": "8.30.263",
+  "build": "8563",
+  "releasedAt": "2027-01-01",
+  "summary": "L’installation est allégée de 25 Mo. Les planches des organes des sens restent disponibles hors ligne. Ouvre un zoom HD pour le conserver ou télécharge les sept dans les paramètres."
 }
