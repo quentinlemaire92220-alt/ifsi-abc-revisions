@@ -1,0 +1,16 @@
+name: Vérification ponctuelle du démarrage 8566
+on:
+  push:
+    branches: [controle/trace-8567]
+permissions:
+  contents: read
+jobs:
+  installation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install playwright==1.56.0
+      - run: python -u tests/trace-8567.py
