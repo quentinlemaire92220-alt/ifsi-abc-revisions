@@ -104,8 +104,8 @@ function patchFlashcards(){
   return true;
 }
 function apply(){css();patchRevision();patchFlashcards()}
-let tries=0;const t=setInterval(()=>{tries++;apply();if((patchRevision()&&patchFlashcards())||tries>100)clearInterval(t)},100);
-const root=$('v81Body');if(root)new MutationObserver(()=>requestAnimationFrame(apply)).observe(root,{childList:true,subtree:true});
+window.addEventListener('ifsi:revision-rendered',()=>requestAnimationFrame(apply));
+window.addEventListener('ifsi:flashcard-entry',patchFlashcards);
 window.addEventListener('ifsi:v73-ready',()=>requestAnimationFrame(apply));
 window.addEventListener('load',()=>setTimeout(apply,0));
 window.IFSI_V8339_UI={version:V,apply};

@@ -22,4 +22,4 @@ for(const module of ordered){
  a(!src.includes('setInterval(')&&!src.includes('new MutationObserver('),'Surveillance répétée '+file);
  previous=pos;
 }
-a((index.match(/<script src=/g)||[]).length<=60,'Budget de scripts dépassé');
+a((index.match(/<script src=/g)||[]).length<=53,'Budget de scripts dépassé');
