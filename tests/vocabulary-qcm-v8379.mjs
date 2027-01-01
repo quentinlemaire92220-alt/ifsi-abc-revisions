@@ -40,7 +40,7 @@ for(const q of qs){
 for(const counts of [...totals.values(),...distributions.values()])assert.ok(Math.max(...counts)-Math.min(...counts)<=1);
 // Both async arrival orders and retries must keep vocabulary and classic questions once.
 const source=read('index.html');
-vm.runInContext(source.slice(source.indexOf('function announceQcmLoad'),source.indexOf('async function loadQcmData')),context);
+vm.runInContext(source.slice(source.indexOf('let baseBankOnly='),source.indexOf('async function loadQcmData')),context);
 context.qcmPackData=new Map([[1,[{id:'classic',courseId:'systeme_urinaire'}]]]);
 vm.runInContext('hydrateQcm()',context);
 assert.equal(context.Q.length,qs.length+1);
