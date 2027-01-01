@@ -1,6 +1,6 @@
 {
-  "version": "8.30.266",
-  "build": "8566",
+  "version": "8.30.267",
+  "build": "8567",
   "releasedAt": "2027-01-01",
-  "summary": "L’application reste utilisable quand le stockage est saturé. La sauvegarde exportée inclut les positions audio en attente. Un message signale les compléments de QCM non chargés."
+  "summary": "Les réponses cochées en entraînement sont mémorisées avant validation. Une réserve de stockage protège la progression et le démarrage hors ligne utilise les ressources déjà installées."
 }

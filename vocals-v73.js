@@ -35,7 +35,10 @@ window.IFSI_RETRY_AUDIO=()=>{
   return !unsavedAudio.size;
 };
 function persistAudio(key,value){
-  try{localStorage.setItem(key,JSON.stringify(value));unsavedAudio.delete(key);window.IFSI_BACKUP?.sync?.([key])}
+  try{
+   const raw=JSON.stringify(value);
+   if(window.IFSI_BACKUP?.persist)window.IFSI_BACKUP.persist(key,raw);else localStorage.setItem(key,raw);
+   unsavedAudio.delete(key);window.IFSI_BACKUP?.sync?.([key])}
   catch{
    let previous=unsavedAudio.get(key)?.previous;
    if(!unsavedAudio.has(key)){

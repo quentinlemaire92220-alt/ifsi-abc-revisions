@@ -183,11 +183,25 @@ function toggleCurrentFavorite(){const q=currentQuestion();if(!q)return;const f=
 function startFavorites(){const f=readFavs();const a=Q.filter(q=>f.has(q.id));if(!a.length)return alert('Aucune question en favoris.');begin(a)}
 window.startFavorites=startFavorites;
 
+// Do not score a draft. Bind it to the exact question and choices across releases.
+function trainingDraft(){
+ const q=currentQuestion();
+ if(!q||done||$('choices').oneDraft||$('choices').examMode)return null;
+ const picks=Array.from(document.querySelectorAll('#choices input:checked'),el=>+el.value);
+ return picks.length?{id:q.id,question:q.question,choices:q.choices,picks}:null;
+}
+globalThis.document?.addEventListener?.('change',event=>{
+ if(!event.target.matches?.('#choices input')||done||$('choices').examMode||$('choices').oneDraft)return;
+ const r=getResume();
+ if(!r||r.mode==='exam'||r.mode==='one'||r.index!==i||r.ids?.[i]!==currentQuestion()?.id)return;
+ setResume({...r,draft:trainingDraft(),savedAt:Date.now()});
+});
 function saveResume(nextIndex){
   if(!session?.length)return;
   const idx=Math.max(0,Math.min(nextIndex,session.length));
   if(idx>=session.length){setResume(null);refreshResumeUI();return}
-  setResume({ids:session.map(q=>q.id),index:idx,...($('choices').oneDraft?{mode:'one',oneDraft:idx===i?$('choices').oneDraft:null}:{}),results:[...res],savedAt:Date.now()});
+  const draft=idx===i?trainingDraft():null;
+  setResume({ids:session.map(q=>q.id),index:idx,...(draft?{draft}:{}),...($('choices').oneDraft?{mode:'one',oneDraft:idx===i?$('choices').oneDraft:null}:{}),results:[...res],savedAt:Date.now()});
   refreshResumeUI();
 }
 function refreshResumeUI(){
@@ -197,7 +211,7 @@ function refreshResumeUI(){
   if(!r||!Array.isArray(r.ids)||!r.ids.length||r.index>=r.ids.length){c.classList.add('hidden');return}
   const available=new Set(Q.map(q=>q.id));
   const valid=r.ids.filter(id=>available.has(id));
-  if(!valid.length){setResume(null);c.classList.add('hidden');return}
+  if(!valid.length){c.classList.add('hidden');return}
   c.classList.remove('hidden');
   t.textContent=`Question ${Math.min(r.index+1,r.ids.length)} / ${r.ids.length}`;
 }
@@ -205,7 +219,7 @@ function resumeSession(){
   const r=getResume();if(!r)return;
   const byId=new Map(Q.map(q=>[q.id,q]));
   const rebuilt=r.ids.map(id=>byId.get(id)).filter(Boolean);
-  if(!rebuilt.length){setResume(null);refreshResumeUI();return alert('Cette série n’est plus disponible.')}
+  if(!rebuilt.length){refreshResumeUI();return alert('Série indisponible. Réessaie après le chargement des questions.')}
   session=rebuilt;
   i=Math.min(r.index||0,session.length-1);
   res=Array.isArray(r.results)?r.results.slice(0,i):[];
@@ -213,6 +227,11 @@ function resumeSession(){
   show('quiz');
   $('choices').restoreOne=r.oneDraft;
   draw();
+  const d=r.draft,q=session[i];
+  if(d&&d.id===q.id&&q.question===d.question&&Array.isArray(d.picks)&&
+     JSON.stringify(q.choices)===JSON.stringify(d.choices)){
+    document.querySelectorAll('#choices input').forEach(el=>{el.checked=d.picks.includes(+el.value)});
+  }
   saveResume(i);
   window.IFSI_V77?.qcmStart?.(session,{resume:true});
 }

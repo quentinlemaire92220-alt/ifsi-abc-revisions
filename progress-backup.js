@@ -149,8 +149,49 @@ async function transact(mode,run){
  });
 }
 // Preserve the last good copy for a damaged section without blocking the others.
+// Keep a small, disposable buffer for a synchronous last write, even on a hard close.
+// It is outside the export namespace. Never evict student data.
+const reserve='ifsi-abc:progress:reserve';
+// The normal mirror re-reads localStorage at startup. Keep rejected revisions
+// separately so that the last durable value cannot overwrite them during boot.
+async function rescue(key,value){
+ if(typeof indexedDB==='undefined'||!mirrored.test(key)||!portable(key))return;
+ try{
+  validate(key,value);
+  const base=localStorage.getItem(key);
+  await transact('readwrite',store=>{
+   if(localStorage.getItem(journal)===null&&localStorage.getItem(key)===base)
+    store.put({pendingKey:key,base,value,at:Date.now()},'pending:'+key);
+  });
+ }catch{incomplete.add(key)}
+}
+function persist(key,value){
+ try{writeWithReserve(key,value)}
+ catch(error){void rescue(key,value);throw error}
+}
+function writeWithReserve(key,value){
+ try{localStorage.setItem(key,value)}
+ catch(error){
+  if(error.name!=='QuotaExceededError'||!mirrored.test(key)||localStorage.getItem(reserve)===null)throw error;
+  localStorage.removeItem(reserve);
+  localStorage.setItem(key,value);
+ }
+}
+function retryPending(){
+ window.IFSI_PROGRESS_STORAGE?.retry?.();
+ window.IFSI_RETRY_AUDIO?.();
+}
+window.addEventListener?.('pagehide',retryPending);
+window.addEventListener?.('pageshow',retryPending);
+globalThis.document?.addEventListener?.('freeze',retryPending);
+if(typeof indexedDB!=='undefined'){
+ try{
+  if(localStorage.getItem(reserve)===null&&localStorage.getItem(journal)===null)
+   localStorage.setItem(reserve,'0'.repeat(65536));
+ }catch{}
+}
 const incomplete=new Set();
-async function sync(keys){
+async function sync(keys,collecting=false){
  try{
   const selected=keys.filter(k=>mirrored.test(k)&&portable(k));
   if(!selected.length)return;
@@ -163,6 +204,7 @@ async function sync(keys){
     if(v!==null){
      try{validate(k,v)}catch{invalid.push(k);continue}
     }
+    if(!collecting)store.delete('pending:'+k);
     if(v===null)store.delete(k);
     else store.put({key:k,value:v},k);
     saved.push(k);
@@ -176,14 +218,21 @@ async function sync(keys){
 async function readCopy(){
  const rows=await transact('readonly',store=>store.getAll());
  const values=Object.fromEntries(rows.filter(r=>mirrored.test(r.key)).map(r=>[r.key,r.value]));
- return {values,at:rows.find(r=>r.at)?.at};
+ let recovered=0;
+ for(const {pendingKey:k,base,value} of rows){
+  if(!k||!portable(k)||!mirrored.test(k)||localStorage.getItem(k)!==base)continue;
+  validate(k,value);
+  values[k]=value;
+  recovered++;
+ }
+ return {values,recovered,at:rows.find(r=>!r.pendingKey&&r.at)?.at};
 }
 async function copyPanel(button,label){
  try{
-  const {values,at}=await readCopy();
+  const {values,at,recovered}=await readCopy();
   const exists=Object.keys(values).length>0;
   button.hidden=!exists;
-  label.textContent=incomplete.size?'Copie locale incomplète. Certaines données peuvent être anciennes. Vérifie le stockage avant de restaurer.':
+  label.textContent=recovered?'Copie de secours disponible après un refus d’écriture. Libère de l’espace et vérifie ta sauvegarde avant de restaurer.':incomplete.size?'Copie locale incomplète. Certaines données peuvent être anciennes. Vérifie le stockage avant de restaurer.':
    exists?'Copie sur cet appareil du '+new Date(at).toLocaleString('fr-FR')+'.':'La première révision créera une copie sur cet appareil.';
   button.onclick=async()=>{
    try{
@@ -198,14 +247,14 @@ if(typeof indexedDB!=='undefined'){
   // Legacy modules such as atlas favorites still write directly to localStorage.
   // Leave the copy recoverable when the primary data is missing.
   const collect=()=>{
-   try{void sync(Object.keys(localStorage).filter(k=>mirrored.test(k)));incomplete.delete('storage')}
+   try{void sync(Object.keys(localStorage).filter(k=>mirrored.test(k)),true);incomplete.delete('storage')}
    catch{incomplete.add('storage')}
   };
   collect();
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)collect()});
+  document.addEventListener('visibilitychange',()=>{retryPending();if(document.hidden)collect()});
  }catch{incomplete.add('storage')}
 }
-window.IFSI_BACKUP={download,load,snapshot,parse,replace,sync,copyPanel,
+window.IFSI_BACKUP={persist,download,load,snapshot,parse,replace,sync,copyPanel,
  hasPrevious(){try{return !!localStorage.getItem(previous)}catch{return false}},
  undo(){restore(JSON.parse(localStorage.getItem(previous)))}
 };

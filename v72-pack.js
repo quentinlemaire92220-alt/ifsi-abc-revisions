@@ -173,7 +173,14 @@ window.resumeSession=function(){
  if(window.IFSI_QCM_LOAD?.status==='loading'&&window.IFSI_QCM_WHEN_READY)return window.IFSI_QCM_WHEN_READY(resumeLoadedSession);
  return resumeLoadedSession();
 };
-function resumeLoadedSession(){const r=readJSON(K.resume,null);const exam=r?.mode==='exam';const out=typeof prevResume==='function'?prevResume():undefined;if(exam){examMarks=new Set(Array.isArray(r.examMarks)?r.examMarks:[]);examAnswers=window.IFSI_VOCAB?.examAnswerIndices?.(r.examAnswers,session,false)??r.examAnswers??{};sessionStartedAt=r.examStartedAt||Date.now();progressStorage.setItem(K.timerStart,String(sessionStartedAt));setTimeout(()=>{draw();saveExamResume()},0)}return out}
+function resumeLoadedSession(){const r=readJSON(K.resume,null);if(Array.isArray(r?.ids)){
+  const available=new Set(Q.map(q=>q.id));
+  if(r.ids.some(id=>!available.has(id)&&!(typeof qcmOnHold!=='undefined'&&qcmOnHold.has(id)))){
+   alert('Certaines questions manquent. Ta série reste enregistrée. Réessaie après le chargement complet des QCM.');
+   return;
+  }
+ }
+ const exam=r?.mode==='exam';const out=typeof prevResume==='function'?prevResume():undefined;if(exam){examMarks=new Set(Array.isArray(r.examMarks)?r.examMarks:[]);examAnswers=window.IFSI_VOCAB?.examAnswerIndices?.(r.examAnswers,session,false)??r.examAnswers??{};sessionStartedAt=r.examStartedAt||Date.now();progressStorage.setItem(K.timerStart,String(sessionStartedAt));setTimeout(()=>{draw();saveExamResume()},0)}return out}
 
 function observeResults(){const r=$72('result');if(!r||r.dataset.v72obs)return;r.dataset.v72obs='1';new MutationObserver(()=>{if(!r.classList.contains('hidden'))setTimeout(recordHistory,30)}).observe(r,{attributes:true,attributeFilter:['class']})}
 function setVersion(){const u=$72('update');if(u&&Array.isArray(Q)&&Q.length)u.textContent='Application prête • V7.2 locale : examen navigable, difficultés, historique, feedback et TNR.';const b=u?.parentElement?.querySelector('b');if(b)b.textContent='V7.2 local'}

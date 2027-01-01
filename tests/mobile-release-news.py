@@ -156,8 +156,15 @@ def run(browser, baseline, candidate, upgrade):
             args[0].close()
         original = server.finish_request
         server.finish_request = stop_serving
+        # The PDF popup can appear after open_sheet returned, throttling a
+        # background tab to 1 frame/s. Compare visible tabs on both builds.
+        for popup in context.pages:
+            if popup != page:
+                popup.close()
+        page.bring_to_front()
         started = time.monotonic()
         page.goto(url, wait_until='commit')
+        print(f'{baseline.name}: offline commit={time.monotonic()-started:.3f}s visibility={page.evaluate("document.visibilityState")}',flush=True)
         offline = open_sheet(page, started, legacy=upgrade)
         if not upgrade:
             check_journal(page)
@@ -411,6 +418,8 @@ if __name__ == '__main__':
         check_foundations(browser, candidate, site)
         from foundations_8522 import check_storage_limits
         check_storage_limits(browser, candidate, site)
+        from reprise_8567 import check_restart
+        check_restart(browser, candidate, site)
         from foundations_8522 import check_sens_zooms
         check_sens_zooms(browser, candidate, site)
         check_media_updates(browser, args.baseline.resolve(), candidate, site)

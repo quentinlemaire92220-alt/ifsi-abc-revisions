@@ -43,7 +43,7 @@ function openBoards(id){
  if(window.IFSI_V82?.showSystemBoards)return window.IFSI_V82.showSystemBoards(id);
  window.IFSI_V82?.showAnatomy?.()
 }
-function resultButton(c){
+function resultCounts(c){
  const {questions=[],sheets=[],infographics=[],vocals=[]}=window.IFSI_V741.resourcesForCourse(c.id)||{};
  const counts=[
    questions.length&&questions.length+' QCM',
@@ -51,7 +51,10 @@ function resultButton(c){
    infographics.length&&infographics.length+(infographics.length>1?' infographies':' infographie'),
    vocals.length&&vocals.length+(vocals.length>1?' vocaux':' vocal')
  ].filter(Boolean).join(' • ');
- return `<button class="v813-course" type="button" data-v813course="${E(c.id)}"><b>${E(c.label)}</b><small>${counts||'Ouvrir le cours'}</small></button>`
+ return counts||'Ouvrir le cours';
+}
+function resultButton(c){
+ return `<button class="v813-course" type="button" data-v813course="${E(c.id)}"><b>${E(c.label)}</b><small>${E(resultCounts(c))}</small></button>`
 }
 function renderResults(){
  const input=$('v813Search'),box=$('v813Results'),quick=$('v813Quick');if(!box||!input)return;
@@ -63,7 +66,22 @@ function renderResults(){
  }else{
    if(quick)quick.innerHTML='';
    const rows=courses.filter(c=>N([c.label,...(c.aliases||[]),c.ue||'',c.domain||''].join(' ')).includes(term)).slice(0,8);
-   box.innerHTML=rows.length?rows.map(resultButton).join(''):!window.IFSI_V741?.getRegistry?.()?'<div class="v813-empty">Chargement des cours…</div>':`<div class="v813-empty">Aucun cours trouvé pour « ${E(input.value.trim())} ».</div>`;
+   // Keep the tap target alive while the bank and audio catalogue arrive.
+   const buttons=box.children;
+   if(rows.length&&buttons?.length===rows.length&&rows.every((c,j)=>buttons[j].dataset.v813course===c.id)){
+     rows.forEach((c,j)=>{
+       const b=buttons[j].querySelector('b'),small=buttons[j].querySelector('small'),counts=resultCounts(c);
+       if(b.textContent!==c.label)b.textContent=c.label;
+       if(small.textContent!==counts)small.textContent=counts;
+     });
+   }else box.innerHTML=rows.length?rows.map(resultButton).join(''):!window.IFSI_V741?.getRegistry?.()?'<div class="v813-empty">Chargement des cours…</div>':`<div class="v813-empty">Aucun cours trouvé pour « ${E(input.value.trim())} ».</div>`;
+ }
+ if(term&&document.activeElement===input&&box.firstElementChild?.dataset.v813course){
+   const first=box.firstElementChild,nav=$('v87Nav')?.getBoundingClientRect();
+   const edge=Math.min(window.innerHeight,nav?.height?nav.top:Infinity,
+     window.visualViewport?window.visualViewport.offsetTop+window.visualViewport.height:Infinity);
+   const shift=Math.min(first.getBoundingClientRect().bottom+12-edge,input.getBoundingClientRect().top-10);
+   if(shift>0)window.scrollBy({top:Math.ceil(shift),behavior:'instant'});
  }
  bindCourseButtons();
  if(focused)document.querySelector(`[data-v813course="${CSS.escape(focused)}"]`)?.focus({preventScroll:true})

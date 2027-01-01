@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8567Change",
+    "date": "2027-01-01",
+    "title": "V8.30.267 — Reprise des révisions et mode hors ligne",
+    "copy": "Les réponses cochées en entraînement sont mémorisées avant validation. Une réserve de stockage protège la progression et le démarrage hors ligne utilise les ressources déjà installées.",
+    "type": "app",
+    "badges": [
+      "Progression",
+      "QCM"
+    ]
+  },
+  {
     "id": "v8566Change",
     "date": "2027-01-01",
     "title": "V8.30.266 — Démarrage et sauvegardes",

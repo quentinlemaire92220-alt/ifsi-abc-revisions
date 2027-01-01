@@ -1,7 +1,7 @@
 (()=>{
 'use strict';
-const VERSION='8.30.266';
-const BUILD='8566';
+const VERSION='8.30.267';
+const BUILD='8567';
 const $=id=>document.getElementById(id);
 const workers=navigator.serviceWorker;
 const watched=new WeakSet();
