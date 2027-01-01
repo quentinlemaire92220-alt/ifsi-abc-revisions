@@ -1,0 +1,32 @@
+name: Contrôle des copies publiques 8563
+on:
+  push:
+    branches: [controle/ressources-8563]
+permissions: {}
+jobs:
+  public:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - name: Comparer les fichiers publics aux empreintes publiées
+        run: |
+          python - <<'PY'
+          import hashlib,urllib.request,concurrent.futures
+          urls={"https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/assets/audio/v8410/calculs_doses_mathematiques_p01_vocal_01.mp3":"f684e66b56597748f1281f344ff1e25e63f4fac60d0829ff50d28afdbe6526f3","https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/assets/audio/v8410/calculs_doses_mathematiques_p01_vocal_02.mp3":"a86aad7f786e4f3c5911fa6011521fc00d0e5e8887fb67681f7360dc440ec712","https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/assets/audio/v8410/calculs_doses_mathematiques_p01_vocal_03.mp3":"aadc18f12415455815ee5755b5173fd7760aa94ca8be3c220a6a963fbb545489","https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/assets/audio/v8410/calculs_doses_mathematiques_p01_vocal_04.mp3":"0217132951e89756565615fb12a67c88936488276e7d7c5422a6e6af2f11bc49","https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/assets/audio/v8410/calculs_doses_mathematiques_p01_vocal_05.mp3":"8c341dec696a52532feb355fb9a43f12806e781608b7f1ad0a92f84afb3b4641","https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/assets/audio/v8410/calculs_doses_mathematiques_p01_vocal_06.mp3":"78bff443c21d478c5f9014ae2356490f6c4398e8eb01c7c1a12e95c08d6a93c0","https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/assets/audio/v8410/calculs_doses_mathematiques_p01_vocal_07.mp3":"92d092b4646361666904068797e48c332d6334cf1b5849495173407d8fb1ca93","https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/assets/audio/v8410/calculs_doses_mathematiques_p01_vocal_08.mp3":"845e4af9b6e1a6a45fe69f66689e2a7194caeeb76159477d5587d834f1d5cb46","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/audio/hepatites-virales/hepatites_virales_01.mp3":"3bc01338dfa978f1679b054222710bf43735a1bf3954a0e35399fb55a0f9db53","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/audio/hepatites-virales/hepatites_virales_02.mp3":"bbbe76cfb4ead96bd200561a8d124335c74f3c49c03c56fddc980025240ade70","https://quentinlemaire92220-alt.github.io/ifsi-abc-audio/audio/d1_communication_td1_p01_vocal_01.mp3":"c342eee7246c399066e4f6445a02bad87ed1dfa612a890d79be42cc330729c0b","https://quentinlemaire92220-alt.github.io/ifsi-abc-audio/audio/d1_communication_td1_p01_vocal_02.mp3":"a2c9d65a8d8e04cd304175794cf37f53f72a9739aa251eb3209ff197a7b68a60","https://quentinlemaire92220-alt.github.io/ifsi-abc-audio/audio/d1_bientraitance_p01_vocal_01.mp3":"00d3da3dd43f5c424fdb176a4841f12bc1616438436ed2173f3f6f341c3a6522","https://quentinlemaire92220-alt.github.io/ifsi-abc-audio/audio/d1_relation_soignant_soigne_ecoute_active_p01_vocal_01.mp3":"e49d8996c509b727949f190bf1540edac612c1710ef6d1bdd4077169dfbbc260","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8512/E3_Methodes_de_travail.pdf":"b5d5bc2c59e221d669cafb681d0b63e45d86ffdc2c89dac80f177a759828984a","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8512/D1_Competences_psychosociales.pdf":"bb4183af7de17c4a4fa34505d88b2c25cfd640d684e7719e5e0f55cc61bf3031","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8512/C1_Vaccination_PRS.pdf":"9091993248d7d5f3735194f5adbe1a2a83b4d436b00b5e9b8ffa8049bce1cf75","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8512/A2_Responsabilite.pdf":"959b4d269939fcd5d169706d0f2bd11cde7e71f3d255bd4d7f7003ad83badaa6","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/communication-td1/UE_D1_Communication_TD1_Fiche_de_revision.pdf":"223b163f243373c03d87b8e7b8ec8ffd60a06ab883c40dabfa7a7dbbfe4b30cf","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/posture-professionnelle-td2/UE_D1_1_Posture_Professionnelle_Fiche_Revision.pdf":"20b81d55a4398a32eb7b518062070e5bb4ddc69ed2dd8c1143c9114c00ef010c","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/bientraitance-p01/D1_Bientraitance_Fiche_Revision.pdf":"29c0b674ce7863c3c415517a11cfabbd8faf8461fd12d7dc97480caab56a3723","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/relation-soignant-ecoute/D1_Relation_Soignant_Soigne_Fiche_21p_20261026.pdf":"01d9a028869139f924a3d7ee9b68d16a29b785bdaf23c109fa9ef70a8ff89411","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/hepatites-virales-20261102/Fiche_Hepatites_virales_18p.pdf":"285fb2f45ecd673a6232cc5c330eddc6b4c76ccf14f2c1e13f8fd3a2fafaab2a","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/revisions-8512/A2_Responsabilite_46_QCM.pdf":"a98a55d73101c0b6307c4bfbd8c94f15a7f946918ea5461df4f645398ae8ba2b","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/hepatites-virales-20261102/QCM_Hepatites_virales_50_Corriges.pdf":"48942fede1fb13569d0a03db242db3cca6444a6bcd8a4e3bb2baf42a6f62ebb4","https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/hepatites-virales-20261102/Flashcards_Hepatites_virales_50_Recto_Verso.pdf":"8e5fa4e26beaac7dbadafeaeb80e9ea4edba75ca472138d86a4cf84e6ca27634"}
+          def test(url):
+              try:
+                  with urllib.request.urlopen(url,timeout=30) as r:
+                      data=r.read()
+                      assert r.status==200 and hashlib.sha256(data).hexdigest()==urls[url]
+                      if url.endswith('.mp3'):
+                          req=urllib.request.Request(url,headers={'Range':'bytes=0-63'})
+                          with urllib.request.urlopen(req,timeout=30) as part:
+                              assert part.status==206 and part.read()==data[:64]
+                      print('OK',url.split('/')[-1]);return 1
+              except Exception as e:
+                  print('FAIL',url.split('/')[-1],repr(e));return 0
+          with concurrent.futures.ThreadPoolExecutor(4) as pool:
+              result=sum(pool.map(test,urls))
+          print('VERIFIED',result,len(urls))
+          assert result==len(urls)
+          PY
