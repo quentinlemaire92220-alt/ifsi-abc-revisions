@@ -49,7 +49,11 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
     assert deferred_paths <= media
     for name in deferred_paths:
         assert name.endswith('.pdf') and (candidate / name).stat().st_size == deferred['./' + name] > 500000
-    precached = media - plates - deferred_paths
+    zooms = json.loads(re.search(r'const DEFERRED_ZOOMS = (.*?);', current_worker)[1])
+    hd = {name.removeprefix('./') for name in zooms}
+    assert len(hd) == 7 and hd <= media
+    assert all(n.endswith('.svg') and (candidate / n).stat().st_size == zooms['./'+n] for n in hd)
+    precached = media - plates - deferred_paths - hd
     old_build = json.loads((baseline / 'build-meta.json').read_text())['build']
     build = json.loads((candidate / 'build-meta.json').read_text())['build']
     if old_build == build:
@@ -71,6 +75,10 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
                    fingerprint((baseline / name).read_bytes()) != hashes['./' + name]}
         on_demand = plates | {name for name in deferred_paths if './' + name not in old_assets or
                               fingerprint((baseline / name).read_bytes()) != hashes['./' + name]}
+        # The previous release already stored the zooms. Subsequent installs may not have them.
+        old_zooms = context.service_workers[0].evaluate('typeof DEFERRED_ZOOMS!=="undefined"')
+        on_demand.update(n for n in hd if old_zooms or './'+n not in old_assets or
+                         fingerprint((baseline / n).read_bytes()) != hashes['./'+n])
         if damaged:
             # Reproduce a 503 cached by a legacy worker and a PDF evicted by the browser.
             page.evaluate("""async ([thumbnail,pdf]) => {
@@ -110,7 +118,7 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
               f'{len(requests)} media requests', flush=True)
 
         # Opening an on-demand asset must make exactly one request and cache the approved bytes.
-        def check_on_demand():
+        def check_on_demand(paths=on_demand):
             actual = page.evaluate("""async paths => {
                 const results = [];
                 for (const path of paths) {
@@ -120,8 +128,8 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
                     results.push(btoa(String.fromCharCode(...new Uint8Array(sum))));
                 }
                 return results;
-            }""", sorted(on_demand))
-            assert actual == [hashes['./'+name] for name in sorted(on_demand)]
+            }""", sorted(paths))
+            assert actual == [hashes['./'+name] for name in sorted(paths)]
 
         requests.clear()
         blocked = precached
@@ -144,7 +152,8 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
         requests.clear()
         check_thumbnail(hashes['./' + THUMBNAIL])
         context.set_offline(True)
-        check_on_demand()
+        check_on_demand(on_demand | hd)
+        print("PASS 7 zooms HD offline after upgrade", flush=True)
         check_thumbnail(hashes['./' + THUMBNAIL])
         assert page.evaluate("""async path => {
             const r=await fetch('/'+path,{headers:{Range:'bytes=0-4'}});

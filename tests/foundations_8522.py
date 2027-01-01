@@ -136,3 +136,50 @@ def awaitable_repair(worker, online):
       if(!online)throw Error('Untrusted fallback');
       return matchesDigest(await c.match(path),SHELL_HASHES[path]);
     }""", online)
+
+
+def check_sens_zooms(browser, directory, site):
+    """Cold install, offline fallback, single zoom, interrupted pack and offline reuse."""
+    with site(directory) as (server, url):
+        context = browser.new_context(viewport={'width': 390, 'height': 844})
+        page = context.new_page()
+        page.set_default_timeout(90000)
+        page.goto(url, wait_until='domcontentloaded')
+        page.wait_for_function("navigator.serviceWorker.controller && window.IFSI_SENS_ATLAS && window.IFSI_QCM_LOAD?.status==='ready'")
+        worker = context.service_workers[0]
+        def count():
+            return worker.evaluate("""async () => {
+                const keys=new Set((await (await caches.open(mediaCacheName())).keys()).map(r=>r.url));
+                return Object.keys(DEFERRED_ZOOMS).filter(k=>keys.has(mediaKey(k))).length;
+            }""")
+        def zoom(index, hd):
+            page.evaluate("i=>IFSI_SENS_ATLAS.show(IFSI_SENS_ATLAS.atlas()[i].id)", index)
+            page.locator('#vsensZoomOpen').click()
+            page.wait_for_function("""hd=>{
+                const img=document.querySelector('#vsensZLayer img');
+                return img?.naturalWidth>0 && (hd?img.src.endsWith('.svg'):
+                    img.src.endsWith('.webp') && document.querySelector('#vsensZTitle').textContent.includes('standard'));
+            }""",arg=hd,timeout=10000)
+            page.locator('#vsensClose').click()
+        assert count() == 0
+        context.set_offline(True)
+        zoom(0,False)
+        context.set_offline(False)
+        zoom(0,True)
+        assert count() == 1
+        page.locator('#v87Settings').click()
+        page.locator('#v87DataPanel > summary').click()
+        page.wait_for_function("document.getElementById('zoomPackStatus').textContent.startsWith('6 sur 7')")
+        context.set_offline(True)
+        page.locator('#zoomPackDownload').click()
+        page.wait_for_function("document.getElementById('zoomPackStatus').textContent.includes('connexion')")
+        assert count() == 1
+        context.set_offline(False)
+        page.locator('#zoomPackDownload').click()
+        page.wait_for_function("document.getElementById('zoomPackStatus').textContent.includes('disponibles hors ligne')")
+        assert count() == 7
+        context.set_offline(True)
+        for i in range(7):
+            zoom(i,True)
+        context.close()
+        print('PASS 7 zooms HD, offline fallback and pack retry', flush=True)

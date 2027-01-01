@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8563Change",
+    "date": "2027-01-01",
+    "title": "V8.30.263 — Installation allégée",
+    "copy": "L’installation est allégée de 25 Mo. Les planches des organes des sens restent disponibles hors ligne. Ouvre un zoom HD pour le conserver ou télécharge les sept dans les paramètres.",
+    "type": "app",
+    "badges": [
+      "Anatomie",
+      "Hors ligne"
+    ]
+  },
+  {
     "id": "v8562Change",
     "date": "2026-12-31",
     "title": "V8.30.262 — Sauvegarde et accès hors ligne",

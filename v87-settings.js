@@ -87,6 +87,10 @@ function addSection(){if($('settings87'))return;const app=document.querySelector
  <p id="copyStatus" role="status"></p>
  <button id="recoverCopy" class="btn outline" type="button" hidden>Restaurer la copie locale</button>
  <p>Cette copie reste sur cet appareil. Exporte un fichier avant de changer de téléphone ou d’effacer les données du navigateur.</p>
+ <b>Zoom HD · Organes des sens</b>
+ <p>Les planches standard sont incluses. Chaque zoom HD est conservé à son ouverture.</p>
+ <p id="zoomPackStatus" role="status"></p>
+ <button id="zoomPackDownload" class="btn outline" type="button" disabled>Télécharger les zooms HD restants</button>
  <b>PDF hors ligne</b>
  <p id="packStatus" role="status">Les gros PDF sont conservés à la première ouverture.</p>
  <button id="packDownload" class="btn outline" type="button" disabled>Télécharger les PDF restants</button>
@@ -119,16 +123,18 @@ function patchNavigation(){if(window.__v87navpatch)return;window.__v87navpatch=1
 function showSettings(){window.show?.('home');$('home')?.classList.add('hidden');['courses74','course74','vocals','v81Hub','anatomy82','anatomy83','v814RespAtlas','v815UrinaryAtlas','v816EndocrineAtlas','v817ImmuneAtlas','v822NervousAtlas','v823CardiovascularAtlas','v824DigestiveAtlas','v829LocomotorAtlas','courseFollowup'].forEach(id=>$(id)?.classList.add('hidden'));$('settings87')?.classList.remove('hidden');render();active();window.scrollTo({top:0,behavior:'smooth'})}
 function switchState(id,on){$(id)?.classList.toggle('on',!!on);$(id)?.setAttribute('aria-pressed',on?'true':'false')}
 function download(name,obj){const a=document.createElement('a'),b=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)}
-let packBusy=false;
-function requestPack(download){
- const label=$('packStatus'),button=$('packDownload'),worker=navigator.serviceWorker?.controller;
+const busyPacks=new Set();
+function requestPack(download,zoom=false){
+ const id=zoom?'zoomPack':'pack';
+ if(busyPacks.has(id))return;
+ const label=$(id+'Status'),button=$(id+'Download'),worker=navigator.serviceWorker?.controller;
  button.disabled=true;
  if(!worker){label.textContent='Attends la fin de l’installation puis rouvre cette rubrique.';return}
- packBusy=true;
+ busyPacks.add(id);
  const channel=new MessageChannel();
  let timer;
  function finish(message,retry){
-  clearTimeout(timer);channel.port1.close();packBusy=false;
+  clearTimeout(timer);channel.port1.close();busyPacks.delete(id);
   button.disabled=!retry;label.textContent=message;
  }
  function watch(){
@@ -137,13 +143,15 @@ function requestPack(download){
  }
  channel.port1.onmessage=({data})=>{
   if(data.error){finish('Vérifie la connexion et l’espace disponible avant de reprendre.',true);return}
-  const message=data.missing?data.missing+' PDF à télécharger ('+(data.bytes/1e6).toFixed(1)+' Mo).':'Tous les PDF du lot sont disponibles hors ligne.';
+  const message=zoom
+   ?(data.missing?data.missing+' sur 7 à télécharger ('+(data.bytes/1e6).toFixed(1)+' Mo).':'Les 7 zooms HD sont disponibles hors ligne.')
+   :data.missing?data.missing+' PDF à télécharger ('+(data.bytes/1e6).toFixed(1)+' Mo).':'Tous les PDF du lot sont disponibles hors ligne.';
   if(data.done)finish(message,!!data.missing);
   else{label.textContent=message;watch()}
  };
- label.textContent=download?'Téléchargement en cours…':'Vérification des PDF…';
+ label.textContent=download?'Téléchargement en cours…':zoom?'Vérification des zooms…':'Vérification des PDF…';
  watch();
- worker.postMessage({type:'IFSI_PDF_PACK',download},[channel.port2]);
+ worker.postMessage({type:zoom?'IFSI_ZOOM_PACK':'IFSI_PDF_PACK',download},[channel.port2]);
 }
 function backup(){window.IFSI_BACKUP.download()}
 function esc87(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
@@ -203,8 +211,9 @@ function bind(){
  $('v87DataPanel').addEventListener('toggle',()=>{
   if(!$('v87DataPanel').open)return;
   window.IFSI_BACKUP?.copyPanel?.($('recoverCopy'),$('copyStatus'));
-  if(!packBusy)requestPack(false);
+  requestPack(false);requestPack(false,true);
  });
+ $('zoomPackDownload').onclick=()=>requestPack(true,true);
  $('packDownload').onclick=()=>requestPack(true);
  $('v87Whatsapp').onclick=shareLatestResourceWhatsapp;
  $('v87Followup').onclick=()=>window.IFSI_COURSE_FOLLOWUP?.show?.();
