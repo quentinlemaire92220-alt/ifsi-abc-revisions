@@ -215,11 +215,11 @@ function shareLatestResourceWhatsapp(){
 function render(){
  const retry=$('retryLocalSave');
  if(retry)retry.hidden=!window.IFSI_VERSION_UI?.unsaved?.();
- switchState('v87Dark',localStorage.getItem(K.dark)==='1');switchState('v87Timer',localStorage.getItem(K.timer)==='1');const on=window.IFSI_V77?.enabled?.()??localStorage.getItem(K.analytics)!=='1';switchState('v87Analytics',on);if($('v87AnalyticsText'))$('v87AnalyticsText').textContent=on?'Activées sur cet appareil':'Désactivées sur cet appareil';if(!$('v87Server')?.dataset.checked){$('v87Server').dataset.checked='1';refreshVersionState()}}
+ switchState('v87Dark',(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K.dark)==='1');switchState('v87Timer',(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K.timer)==='1');const on=window.IFSI_V77?.enabled?.()??(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K.analytics)!=='1';switchState('v87Analytics',on);if($('v87AnalyticsText'))$('v87AnalyticsText').textContent=window.IFSI_V77?.temporaryOptOut?.()?'Désactivées dans cet onglet. Préférence non enregistrée sur l’appareil.':on?'Activées sur cet appareil':'Désactivées sur cet appareil';if(!$('v87Server')?.dataset.checked){$('v87Server').dataset.checked='1';refreshVersionState()}}
 function bind(){
- $('v87Dark').onclick=()=>{const on=localStorage.getItem(K.dark)!=='1';localStorage.setItem(K.dark,on?'1':'0');document.body.classList.toggle('v72-dark',on);render()};
- $('v87Timer').onclick=()=>{const on=localStorage.getItem(K.timer)!=='1';localStorage.setItem(K.timer,on?'1':'0');render()};
- $('v87Analytics').onclick=()=>{const on=!(window.IFSI_V77?.enabled?.()??localStorage.getItem(K.analytics)!=='1');window.IFSI_V77?.setEnabled?.(on);if(!window.IFSI_V77?.setEnabled)localStorage.setItem(K.analytics,on?'0':'1');render()};
+ $('v87Dark').onclick=()=>{const on=(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K.dark)!=='1';(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K.dark,on?'1':'0');document.body.classList.toggle('v72-dark',on);render()};
+ $('v87Timer').onclick=()=>{const on=(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K.timer)!=='1';(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K.timer,on?'1':'0');render()};
+ $('v87Analytics').onclick=()=>{const on=!(window.IFSI_V77?.enabled?.()??(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K.analytics)!=='1');window.IFSI_V77?.setEnabled?.(on);if(!window.IFSI_V77?.setEnabled)(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K.analytics,on?'0':'1');render()};
  $('v87ExportResults').onclick=()=>{if(typeof window.exportStats==='function')window.exportStats();else{const x=typeof window.st==='function'?window.st():{};download('IFSI_ABC_resultats.json',x)}};
  $('v87ExportBackup').onclick=backup;
  $('v87DataPanel').addEventListener('toggle',()=>{

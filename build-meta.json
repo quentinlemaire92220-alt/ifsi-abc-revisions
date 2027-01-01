@@ -1,6 +1,6 @@
 {
-  "version": "8.30.265",
-  "build": "8565",
+  "version": "8.30.266",
+  "build": "8566",
   "releasedAt": "2027-01-01",
-  "summary": "La reprise des vocaux est plus précise lorsque la lecture passe en arrière-plan. L’onglet Anatomie reste actif dans l’atlas. Si le stockage est plein, tu peux reprendre le téléchargement des fichiers restants."
+  "summary": "L’application reste utilisable quand le stockage est saturé. La sauvegarde exportée inclut les positions audio en attente. Un message signale les compléments de QCM non chargés."
 }

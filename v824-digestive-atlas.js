@@ -26,8 +26,8 @@ function css(){if($('v824css'))return;const s=document.createElement('style');s.
 .v824-card .v82-resp-preview img{object-fit:contain;background:#fff}
 @media(max-width:760px){.v824-work{grid-template-columns:1fr}.v824-thumb{min-width:142px}.v824-thumb img{height:108px}.v824-side{padding:10px}}
 `;document.head.appendChild(s)}
-function favs(){try{return new Set(JSON.parse(localStorage.getItem(FAV)||'[]'))}catch{return new Set()}}
-function setFav(id){const f=favs();f.has(id)?f.delete(id):f.add(id);localStorage.setItem(FAV,JSON.stringify([...f]));render();refreshCatalog()}
+function favs(){try{return new Set(JSON.parse((window.IFSI_PROGRESS_STORAGE||localStorage).getItem(FAV)||'[]'))}catch{return new Set()}}
+function setFav(id){const f=favs();f.has(id)?f.delete(id):f.add(id);(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(FAV,JSON.stringify([...f]));render();refreshCatalog()}
 function ensure(){if($(SECTION))return;const app=document.querySelector('.app');if(!app)return;const s=document.createElement('section');s.id=SECTION;s.className='hidden';s.innerHTML='<div id="v824Body"></div>';const q=$('quiz');if(q)q.insertAdjacentElement('beforebegin',s);else app.appendChild(s)}
 function show(id=active){if(ATLAS.some(x=>x.id===id))active=id;ensure();document.querySelectorAll('.app > section').forEach(x=>x.classList.add('hidden'));$(SECTION).classList.remove('hidden');render();scrollTo({top:0,behavior:'smooth'})}
 function back(){window.IFSI_V82?.showAnatomy?.()}

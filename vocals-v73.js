@@ -27,6 +27,7 @@ let playlist=loadPlaylist(),playlistActive=false,playlistOpen=false;
 function loadPlaylist(){try{const p=JSON.parse(localStorage.getItem(PLAYLIST_STORAGE)||'{}');return {ids:[...new Set((Array.isArray(p.ids)?p.ids:[]).filter(id=>typeof id==='string'))],autoplay:p.autoplay!==false};}catch{return {ids:[],autoplay:true}}}
 const unsavedAudio=new Map();
 window.IFSI_AUDIO_PENDING=()=>unsavedAudio.size>0;
+window.IFSI_AUDIO_EXPORT=()=>Array.from(unsavedAudio,([key,entry])=>[key,JSON.stringify(entry.value)]);
 window.IFSI_RETRY_AUDIO=()=>{
   for(const [key,{previous,value}] of unsavedAudio){
     try{if(previous!==undefined&&localStorage.getItem(key)===previous)persistAudio(key,value)}catch{}

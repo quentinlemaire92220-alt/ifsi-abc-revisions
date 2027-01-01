@@ -12,13 +12,13 @@ const K_PENDING='ifsiabc_planning_changes_pending_v1';
 const UPDATED_AT='2026-11-04';
 const SOURCE='CFDC - IFSI Antoine Béclère • Promotion 2026/2029 • Planning prévisionnel';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let promo=localStorage.getItem(K_PROMO)==='A'?'A':'B';
-let subgroup=localStorage.getItem(K_SUBGROUP)||'all';
-let tier=['1','2','3'].includes(localStorage.getItem(K_TIER))?localStorage.getItem(K_TIER):'all';
+let promo=(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K_PROMO)==='A'?'A':'B';
+let subgroup=(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K_SUBGROUP)||'all';
+let tier=['1','2','3'].includes((window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K_TIER))?(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K_TIER):'all';
 function subgroupOptions(){return promo==='A'?['all','A1','A2']:['all','B1','B2']}
 function subgroupLabel(x){return x==='all'?'Tous':x}
-function validSubgroup(){if(!subgroupOptions().includes(subgroup)){subgroup='all';localStorage.setItem(K_SUBGROUP,subgroup)}}
-function validTier(){if(!['all','1','2','3'].includes(tier)){tier='all';localStorage.setItem(K_TIER,tier)}}
+function validSubgroup(){if(!subgroupOptions().includes(subgroup)){subgroup='all';(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_SUBGROUP,subgroup)}}
+function validTier(){if(!['all','1','2','3'].includes(tier)){tier='all';(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_TIER,tier)}}
 
 const WEEKS=[
  {id:'S5',label:'S5',start:'2026-09-28',end:'2026-10-02',range:'28 sept. - 2 oct.',events:[
@@ -606,9 +606,9 @@ function todayISO(){const d=new Date(),p=n=>String(n).padStart(2,'0');return d.g
 function weekForDate(date){return WEEKS.find(w=>date>=w.start&&date<=w.end)||null}
 // Keep historical data for course tracking and change detection.
 const VISIBLE_WEEKS=WEEKS.filter(w=>w.id==='S11');
-let selectedWeek=localStorage.getItem(K_WEEK);
+let selectedWeek=(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K_WEEK);
 if(!VISIBLE_WEEKS.some(w=>w.id===selectedWeek))selectedWeek=VISIBLE_WEEKS[0].id;
-if(window.IFSI_APP_FEATURES?.planning===true)localStorage.setItem(K_WEEK,selectedWeek);
+if(window.IFSI_APP_FEATURES?.planning===true)(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_WEEK,selectedWeek);
 
 function css(){
  if($('planningPromoCss'))return;
@@ -712,11 +712,11 @@ function snapshot(){
 }
 function changeLabel(key,obj){const [date,start,,,,,ue,title]=key.split('|');return `${frDate(date,{weekday:'short',day:'numeric',month:'short'})} • ${ue?ue+' • ':''}${title}${start?' • '+start:''}`}
 function reconcilePlanningChanges(){
- const cur=snapshot(),raw=localStorage.getItem(K_SNAPSHOT);
- if(raw){try{const old=JSON.parse(raw),added=[],removed=[],modified=[];for(const [k,v] of Object.entries(cur)){if(!old[k])added.push(changeLabel(k,v));else if(JSON.stringify(old[k])!==JSON.stringify(v))modified.push(changeLabel(k,v))}for(const [k,v] of Object.entries(old))if(!cur[k])removed.push(changeLabel(k,v));if(added.length||removed.length||modified.length)localStorage.setItem(K_PENDING,JSON.stringify({added,removed,modified,at:UPDATED_AT}))}catch{}}
- localStorage.setItem(K_SNAPSHOT,JSON.stringify(cur))
+ const cur=snapshot(),raw=(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K_SNAPSHOT);
+ if(raw){try{const old=JSON.parse(raw),added=[],removed=[],modified=[];for(const [k,v] of Object.entries(cur)){if(!old[k])added.push(changeLabel(k,v));else if(JSON.stringify(old[k])!==JSON.stringify(v))modified.push(changeLabel(k,v))}for(const [k,v] of Object.entries(old))if(!cur[k])removed.push(changeLabel(k,v));if(added.length||removed.length||modified.length)(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_PENDING,JSON.stringify({added,removed,modified,at:UPDATED_AT}))}catch{}}
+ (window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_SNAPSHOT,JSON.stringify(cur))
 }
-function pendingChanges(){try{return JSON.parse(localStorage.getItem(K_PENDING)||'null')}catch{return null}}
+function pendingChanges(){try{return JSON.parse((window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K_PENDING)||'null')}catch{return null}}
 function changesCard(){
  const c=pendingChanges();if(!c)return '';
  const total=(c.added?.length||0)+(c.removed?.length||0)+(c.modified?.length||0),lines=[...(c.modified||[]).map(x=>'Modifié : '+x),...(c.added||[]).map(x=>'Ajouté : '+x),...(c.removed||[]).map(x=>'Retiré : '+x)].slice(0,4);
@@ -732,7 +732,7 @@ function weekSource(w){
  return {chip:`Prévisionnel · ${w.id} support IFSI · MAJ 07/10/2026`,detail:`${w.id} importée depuis le support IFSI. Le planning reste prévisionnel.`,ics:SOURCE};
 }
 function defaultOpenDay(w){const dates=weekDates(w),today=todayISO();return dates.includes(today)?today:dates[0]}
-function openDayFor(w){const saved=localStorage.getItem(K_DAY);if(saved===`none:${w.id}`)return '';return weekDates(w).includes(saved)?saved:defaultOpenDay(w)}
+function openDayFor(w){const saved=(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(K_DAY);if(saved===`none:${w.id}`)return '';return weekDates(w).includes(saved)?saved:defaultOpenDay(w)}
 function weekCard(w){
  const t=todayISO(),openDay=openDayFor(w),source=weekSource(w);
  return `<div class="vp-card"><div class="vp-week-head"><div><div class="vp-week-title">📅 ${esc(w.label)} · ${esc(w.range)} · Promo ${promo}</div>${(subgroup!=='all'||tier!=='all')?`<div class="vp-date">${subgroup!=='all'?'Sous-groupe '+esc(subgroup):''}${subgroup!=='all'&&tier!=='all'?' · ':''}${tier!=='all'?'Tiers '+esc(tier):''}</div>`:''}</div><span class="vp-sourcechip">ⓘ ${esc(source.chip)}</span></div>
@@ -757,14 +757,14 @@ function render(){
  const sec=$(SECTION);if(!sec)return;
  const w=WEEKS.find(x=>x.id===selectedWeek)||WEEKS[WEEKS.length-1];
  sec.innerHTML=toolbar()+'<p class="vp-stage-note">Stage de 5 semaines après la S11. Reprise des mises à jour du planning en 2027.</p>'+changesCard()+todaySummary()+weekCard(w);
- sec.querySelectorAll('[data-vpromo]').forEach(b=>b.onclick=()=>{promo=b.dataset.vpromo;subgroup='all';localStorage.setItem(K_PROMO,promo);localStorage.setItem(K_SUBGROUP,subgroup);render()});
- sec.querySelectorAll('[data-vsubgroup]').forEach(b=>b.onclick=()=>{subgroup=b.dataset.vsubgroup;localStorage.setItem(K_SUBGROUP,subgroup);render()});
- sec.querySelectorAll('[data-vtier]').forEach(b=>b.onclick=()=>{tier=b.dataset.vtier;localStorage.setItem(K_TIER,tier);render()});
- sec.querySelectorAll('[data-vweek]').forEach(b=>b.onclick=()=>{selectedWeek=b.dataset.vweek;localStorage.setItem(K_WEEK,selectedWeek);localStorage.setItem(K_DAY,defaultOpenDay(WEEKS.find(x=>x.id===selectedWeek)));render()});
- sec.querySelectorAll('[data-vday]').forEach(b=>b.onclick=()=>{const d=b.dataset.vday,wrap=sec.querySelector('[data-vday-wrap="'+d+'"]'),isOpen=wrap?.classList.contains('open');localStorage.setItem(K_DAY,isOpen?`none:${selectedWeek}`:d);render()});
+ sec.querySelectorAll('[data-vpromo]').forEach(b=>b.onclick=()=>{promo=b.dataset.vpromo;subgroup='all';(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_PROMO,promo);(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_SUBGROUP,subgroup);render()});
+ sec.querySelectorAll('[data-vsubgroup]').forEach(b=>b.onclick=()=>{subgroup=b.dataset.vsubgroup;(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_SUBGROUP,subgroup);render()});
+ sec.querySelectorAll('[data-vtier]').forEach(b=>b.onclick=()=>{tier=b.dataset.vtier;(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_TIER,tier);render()});
+ sec.querySelectorAll('[data-vweek]').forEach(b=>b.onclick=()=>{selectedWeek=b.dataset.vweek;(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_WEEK,selectedWeek);(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_DAY,defaultOpenDay(WEEKS.find(x=>x.id===selectedWeek)));render()});
+ sec.querySelectorAll('[data-vday]').forEach(b=>b.onclick=()=>{const d=b.dataset.vday,wrap=sec.querySelector('[data-vday-wrap="'+d+'"]'),isOpen=wrap?.classList.contains('open');(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(K_DAY,isOpen?`none:${selectedWeek}`:d);render()});
  $('vpExportIcs')?.addEventListener('click',exportIcs);
  sec.querySelectorAll('[data-vcourse]').forEach(b=>b.onclick=()=>openCourseResources(b.dataset.vcourse));
- $('vpAckChanges')?.addEventListener('click',()=>{localStorage.removeItem(K_PENDING);render()})
+ $('vpAckChanges')?.addEventListener('click',()=>{(window.IFSI_PROGRESS_STORAGE||localStorage).removeItem(K_PENDING);render()})
 }
 function addSection(){if($(SECTION))return true;const app=document.querySelector('.app');if(!app)return false;const sec=document.createElement('section');sec.id=SECTION;sec.className='hidden';const anchor=$('settings87')||document.querySelector('.app>nav');if(anchor)app.insertBefore(sec,anchor);else app.appendChild(sec);render();return true}
 function hidePlanning(){$(SECTION)?.classList.add('hidden');$(NAV_ID)?.classList.remove('on')}

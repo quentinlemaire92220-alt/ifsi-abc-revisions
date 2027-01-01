@@ -39,3 +39,12 @@ ctx.window.IFSI_PROGRESS_STORAGE={pendingEntries:()=>[[favorites,'["pending"]']]
 assert.equal(api.snapshot().values[favorites],'["pending"]');
 assert.throws(()=>api.replace(incoming));
 console.log('PASS sauvegardes, compatibilité, quota, interruption, annulation et isolation');
+
+ctx.window.IFSI_AUDIO_PENDING=()=>true;
+assert.throws(()=>api.snapshot());
+const episode='ifsiabc_vocals_v1';
+ctx.window.IFSI_AUDIO_EXPORT=()=>[[episode,JSON.stringify({favorites:[],listened:[],positions:{track:85}})]];
+assert.equal(JSON.parse(api.parse(api.snapshot())[episode]).positions.track,85);
+assert.equal(data.get(episode),old[episode]);
+ctx.window.IFSI_AUDIO_EXPORT=()=>[['ifsiabc_analytics_optout_v1','1']];
+assert.throws(()=>api.snapshot());

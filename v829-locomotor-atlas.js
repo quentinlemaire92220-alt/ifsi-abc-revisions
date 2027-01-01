@@ -24,7 +24,7 @@ const ATLAS=[
  {id:'loco_atlas_19',n:19,title:'Pied',sub:'Tarse, métatarse, phalanges et repères du tarse',cats:['lower','joints'],labels:['Talus','Calcanéum','Naviculaire','Cuboïde','Cunéiformes','Métatarsiens','Phalanges','Hallux']},
  {id:'loco_atlas_20',n:20,title:'Rachis',sub:'Étages vertébraux, vertèbre type et disque intervertébral',cats:['spine','joints'],labels:['Rachis cervical C1–C7','Atlas C1','Axis C2','Rachis thoracique T1–T12','Rachis lombaire L1–L5','Sacrum S1–S5','Coccyx','Corps vertébral','Canal vertébral','Processus épineux','Processus transverse','Disque intervertébral','Moelle épinière']}
 ].map(x=>({...x,src:`./assets/locomotor/locomotor-${String(x.n).padStart(2,'0')}.webp`}));
-let active=localStorage.getItem(LAST)||ATLAS[0].id,cat='all',zoomScale=1,zx=0,zy=0,pointers=new Map(),lastDist=0,catalogOpen=false;
+let active=(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(LAST)||ATLAS[0].id,cat='all',zoomScale=1,zx=0,zy=0,pointers=new Map(),lastDist=0,catalogOpen=false;
 function css(){if($('v830css'))return;const s=document.createElement('style');s.id='v830css';s.textContent=`
 #v829LocomotorAtlas,#v830Body{width:100%;max-width:100%;min-width:0;overflow-x:hidden}
 .v830-page{display:grid;gap:12px;width:100%;max-width:100%;min-width:0;overflow-x:hidden}.v830-page>*{min-width:0;max-width:100%}.v830-head,.v830-main,.v830-side{border:1px solid var(--line);border-radius:20px;background:var(--card);padding:13px;min-width:0;max-width:100%}.v830-head h2{margin:7px 0 3px}.v830-kpis{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}.v830-kpi{border:1px solid var(--line);border-radius:999px;padding:5px 9px;font-size:11px;font-weight:850;background:var(--card)}
@@ -33,13 +33,13 @@ function css(){if($('v830css'))return;const s=document.createElement('style');s.
 .v830-zoom{position:fixed;inset:0;z-index:10000;background:rgba(10,8,16,.97);display:grid;grid-template-rows:auto 1fr;color:#fff}.v830-zoom.hidden{display:none!important}.v830-zoombar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;background:#191522}.v830-ztitle{font-weight:900;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.v830-zctrl{display:flex;gap:6px}.v830-zctrl button{border:1px solid #494151;background:#2a2435;color:#fff;border-radius:10px;padding:8px 10px;font-weight:900}.v830-zstage{position:relative;display:grid;place-items:center;overflow:hidden;touch-action:none}.v830-zframe{width:min(94vw,92vh);height:min(88vh,1180px);overflow:hidden;position:relative;background:#fff;border-radius:12px}.v830-zlayer{position:absolute;inset:0;transform-origin:center center;will-change:transform}.v830-zlayer img{width:100%;height:100%;object-fit:contain;display:block}.v830-help{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(25,21,34,.82);padding:6px 10px;border-radius:999px;font-size:10px;white-space:nowrap;pointer-events:none}.v829-card .v82-resp-preview img{object-fit:contain;background:#fff}
 @media(max-width:760px){#v829LocomotorAtlas,#v830Body,.v830-page,.v830-work,.v830-main,.v830-side,.v830-media{width:100%;max-width:100%;min-width:0}.v830-work{grid-template-columns:minmax(0,1fr)}.v830-thumb{min-width:132px;max-width:132px}.v830-thumb img{height:98px}.v830-side{padding:10px}.v830-zframe{width:96vw;height:84vh}}@media(max-width:430px){.v830-head,.v830-main,.v830-side{padding:10px}.v830-nav{grid-template-columns:1fr 1fr}.v830-nav span{grid-column:1/-1;grid-row:1;text-align:center}.v830-nav .btn{grid-row:2;padding:10px 8px;font-size:11px}.v830-thumb{min-width:122px;max-width:122px}.v830-thumb img{height:92px}}
 `;document.head.appendChild(s)}
-function favs(){try{return new Set(JSON.parse(localStorage.getItem(FAV)||'[]'))}catch{return new Set()}}
-function mastery(){try{return JSON.parse(localStorage.getItem(MASTER)||'{}')}catch{return {}}}
-function saveMastery(x){localStorage.setItem(MASTER,JSON.stringify(x))}
+function favs(){try{return new Set(JSON.parse((window.IFSI_PROGRESS_STORAGE||localStorage).getItem(FAV)||'[]'))}catch{return new Set()}}
+function mastery(){try{return JSON.parse((window.IFSI_PROGRESS_STORAGE||localStorage).getItem(MASTER)||'{}')}catch{return {}}}
+function saveMastery(x){(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(MASTER,JSON.stringify(x))}
 function masteryScore(id){return Math.max(0,Math.min(100,Number(mastery()[id]?.best||0)))}
 function masteredCount(){return ATLAS.filter(x=>masteryScore(x.id)>=80).length}
-function setFav(id){const f=favs();f.has(id)?f.delete(id):f.add(id);localStorage.setItem(FAV,JSON.stringify([...f]));render();refreshCatalog()}
-function setActive(id){if(ATLAS.some(x=>x.id===id)){active=id;localStorage.setItem(LAST,id)}}
+function setFav(id){const f=favs();f.has(id)?f.delete(id):f.add(id);(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(FAV,JSON.stringify([...f]));render();refreshCatalog()}
+function setActive(id){if(ATLAS.some(x=>x.id===id)){active=id;(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(LAST,id)}}
 function ensure(){if($(SECTION))return;const app=document.querySelector('.app');if(!app)return;const s=document.createElement('section');s.id=SECTION;s.className='hidden';s.innerHTML='<div id="v830Body"></div>';const q=$('quiz');if(q)q.insertAdjacentElement('beforebegin',s);else app.appendChild(s)}
 function filtered(){return cat==='all'?ATLAS:ATLAS.filter(x=>x.cats.includes(cat))}
 function setCategory(c){cat=CAT.some(x=>x[0]===c)?c:'all';const list=filtered();if(!list.some(x=>x.id===active)&&list[0])setActive(list[0].id);render()}

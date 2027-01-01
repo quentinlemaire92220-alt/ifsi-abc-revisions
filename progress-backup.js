@@ -51,6 +51,14 @@ function snapshot(){
  for(const [k,v] of window.IFSI_PROGRESS_STORAGE?.pendingEntries?.()||[]){
   if(portable(k)){if(v===null)delete values[k];else values[k]=v}
  }
+ if(window.IFSI_AUDIO_PENDING?.()){
+  const audio=window.IFSI_AUDIO_EXPORT?.();
+  check(Array.isArray(audio)&&audio.length>0);
+  for(const [k,v] of audio){
+   check(k==='ifsiabc_vocals_v1'||k==='ifsiabc_audio_playlist_v1');
+   validate(k,v);values[k]=v;
+  }
+ }
  return {app:'IFSI ABC Révisions',format,version:1,exportedAt:new Date().toISOString(),values};
 }
 function write(values){
@@ -81,7 +89,6 @@ function replace(values){
 }
 function download(){
  try{
-  if(window.IFSI_AUDIO_PENDING?.())throw Error('Audio');
   const p=snapshot();
   parse(p);
   const a=document.createElement('a');

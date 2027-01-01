@@ -38,13 +38,13 @@ function dialog(){
  <div class="v86-sheet-actions"><button id="v86Improve" class="btn outline">💡 Amélioration</button><button id="v86Update" class="btn primary">↻ Vérifier la mise à jour</button></div>
  </div>`;document.body.appendChild(d);
  $('v86Close').onclick=()=>d.close();
- $('v86Dark').onchange=e=>{localStorage.setItem(DARK,e.target.checked?'1':'0');document.body.classList.toggle('v72-dark',e.target.checked)};
- $('v86Timer').onchange=e=>localStorage.setItem(TIMER,e.target.checked?'1':'0');
+ $('v86Dark').onchange=e=>{(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(DARK,e.target.checked?'1':'0');document.body.classList.toggle('v72-dark',e.target.checked)};
+ $('v86Timer').onchange=e=>(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(TIMER,e.target.checked?'1':'0');
  $('v86Improve').onclick=()=>{d.close();const b=$('v72SuggestBtn')||[...document.querySelectorAll('button')].find(x=>x.id!=='v86Improve'&&x.id!=='v87Improve'&&/Proposer une amélioration/i.test(x.textContent));if(b)b.click();else alert('Le formulaire d’amélioration est indisponible pour le moment.')};
  $('v86Update').onclick=async()=>{const b=$('v86Update');b.textContent='Vérification…';try{const r=await navigator.serviceWorker.getRegistration();if(r)await r.update();b.textContent='À jour ✓'}catch{b.textContent='Réessayer'}setTimeout(()=>b.textContent='↻ Vérifier la mise à jour',1800)};
  return d;
 }
-function openSettings(){const d=dialog();$('v86Dark').checked=localStorage.getItem(DARK)==='1';$('v86Timer').checked=localStorage.getItem(TIMER)==='1';d.showModal()}
+function openSettings(){const d=dialog();$('v86Dark').checked=(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(DARK)==='1';$('v86Timer').checked=(window.IFSI_PROGRESS_STORAGE||localStorage).getItem(TIMER)==='1';d.showModal()}
 function state(){const home=$('home');const on=!!home&&!home.classList.contains('hidden');document.body.classList.toggle('v86-home',on);if(on)tools()}
 function apply(){css();$('v76More')?.remove();state()}
 let tries=0;const t=setInterval(()=>{tries++;apply();if(($('v82Primary')&&$('v86Tools'))||tries>200)clearInterval(t)},100);
