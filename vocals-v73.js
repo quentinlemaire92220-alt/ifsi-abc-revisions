@@ -95,7 +95,9 @@ function toggleFavorite(id){toggleArray('favorites',id)}
 function rememberLast(id){VS.lastId=id;VS.lastAt=new Date().toISOString();saveState();renderResume()}
 let lastSavedSecond=-1,positionReady=false;
 function rememberPosition(){savePlaybackPosition(false)}
-function savePlaybackPosition(force){const a=$v('vocalAudio');if(!positionReady||!currentId||!a||!Number.isFinite(a.currentTime))return;const sec=Math.max(0,Math.floor(a.currentTime));if(sec===lastSavedSecond)return;if(force!==true&&!a.paused&&sec%5!==0)return;lastSavedSecond=sec;VS.positions=VS.positions||{};VS.positions[currentId]=sec;saveState()}
+function savePlaybackPosition(force){const a=$v('vocalAudio');if(!positionReady||!currentId||!a||!Number.isFinite(a.currentTime))return;const sec=Math.max(0,Math.floor(a.currentTime));if(sec===lastSavedSecond)return;// Les événements de lecture sont parfois espacés quand l’écran est verrouillé.
+ if(force!==true&&!a.paused&&Math.abs(sec-Math.max(0,lastSavedSecond))<5)return;
+ lastSavedSecond=sec;VS.positions=VS.positions||{};VS.positions[currentId]=sec;saveState()}
 function restorePosition(){positionReady=true;const a=$v('vocalAudio');if(!currentId||!a)return;const sec=Number(VS.positions?.[currentId]||0);if(Number.isFinite(sec)&&sec>0&&(!Number.isFinite(a.duration)||sec<a.duration-3)){try{a.currentTime=sec}catch{}}}
 function handleVocalEnded(){clearFinishedPosition();if(playlistActive&&playlist.autoplay)stepPlaylist(1,true)}
 function clearFinishedPosition(){positionReady=false;if(!currentId)return;VS.positions=VS.positions||{};VS.positions[currentId]=0;lastSavedSecond=0;saveState()}
@@ -210,7 +212,7 @@ function injectUI(){
       </div>
       <div id="vocalList" class="v73-list"></div>`;
     const quiz=$v('quiz');if(quiz)quiz.insertAdjacentElement('beforebegin',sec);else document.querySelector('.app')?.appendChild(sec);
-    $v('vocalSearch').oninput=renderVocals;$v('vocalCourse').onchange=renderVocals;$v('vocalStateFilter').onchange=renderVocals;$v('vocalClose').onclick=closePlayer;$v('vocalFallbackBtn').onclick=()=>{if(!currentId)return;if(V.find(v=>v.id===currentId)?.driveId)useDriveFallback(currentId);else playVocal(currentId,{playlist:playlistActive})};const audio=$v('vocalAudio');if(audio){audio.addEventListener('error',()=>{if(currentId)useDriveFallback(currentId)});audio.addEventListener('loadedmetadata',restorePosition);audio.addEventListener('timeupdate',rememberPosition);audio.addEventListener('pause',rememberPosition);audio.addEventListener('ended',handleVocalEnded);audio.addEventListener('playing',()=>window.IFSI_V77?.vocal?.(currentId,'play'))}
+    $v('vocalSearch').oninput=renderVocals;$v('vocalCourse').onchange=renderVocals;$v('vocalStateFilter').onchange=renderVocals;$v('vocalClose').onclick=closePlayer;$v('vocalFallbackBtn').onclick=()=>{if(!currentId)return;if(V.find(v=>v.id===currentId)?.driveId)useDriveFallback(currentId);else playVocal(currentId,{playlist:playlistActive})};const audio=$v('vocalAudio');if(audio){audio.addEventListener('error',()=>{if(currentId)useDriveFallback(currentId)});audio.addEventListener('loadedmetadata',restorePosition);audio.addEventListener('timeupdate',rememberPosition);audio.addEventListener('pause',rememberPosition);audio.addEventListener('seeked',()=>savePlaybackPosition(true));audio.addEventListener('ended',handleVocalEnded);audio.addEventListener('playing',()=>window.IFSI_V77?.vocal?.(currentId,'play'))}
     $v('vocalResumeBtn').onclick=()=>VS.lastId&&playVocal(VS.lastId);
     $v('vocalPlayerListened').onclick=()=>currentId&&toggleListened(currentId);$v('vocalPlayerFavorite').onclick=()=>currentId&&toggleFavorite(currentId);
   }
@@ -346,6 +348,7 @@ function setVersion(){const u=$v('update');if(u&&V.length)u.textContent=`Applica
 function lockVersion(){let ticks=0;const t=setInterval(()=>{setVersion();if(++ticks>=40)clearInterval(t)},250)}
 
 window.addEventListener('pagehide',()=>savePlaybackPosition(true));
+document.addEventListener?.('freeze',()=>savePlaybackPosition(true));
 document.addEventListener?.('visibilitychange',()=>{if(document.hidden)savePlaybackPosition(true)});
 addStyles();injectUI();loadVocals();
 window.addEventListener('storage',e=>{if(e.key===STORAGE){VS=loadState();storedState={...VS};validState();renderVocals();renderResume();renderPlayerActions()}});

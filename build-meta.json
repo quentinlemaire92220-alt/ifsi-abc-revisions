@@ -1,6 +1,6 @@
 {
-  "version": "8.30.264",
-  "build": "8564",
+  "version": "8.30.265",
+  "build": "8565",
   "releasedAt": "2027-01-01",
-  "summary": "Les liens de révision utilisent les copies accessibles. En cas de coupure, tu peux relancer un vocal sans perdre ta position."
+  "summary": "La reprise des vocaux est plus précise lorsque la lecture passe en arrière-plan. L’onglet Anatomie reste actif dans l’atlas. Si le stockage est plein, tu peux reprendre le téléchargement des fichiers restants."
 }

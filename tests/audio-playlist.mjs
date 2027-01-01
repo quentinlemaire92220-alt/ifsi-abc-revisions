@@ -109,3 +109,19 @@ for(const v of live){
 const shared=catalogue.find(v=>v.driveId&&!restrictedAudio.includes(v));
 assert.equal(clean.test.studentVocals([shared])[0].driveId,shared.driveId);
 console.log('PASS 14 MP3 publics, reprise et secours sans lien privé même sans manifeste.');
+
+// Les téléphones peuvent ne signaler aucune seconde multiple de cinq.
+const mobile=boot();
+mobile.test.playVocal(ids[0]);mobile.test.restorePosition();
+const track=mobile.nodes.get('vocalAudio');
+track.currentTime=6.7;mobile.test.rememberPosition();
+assert.equal(mobile.api.getState().positions[ids[0]],6);
+track.currentTime=8;mobile.test.rememberPosition();
+assert.equal(mobile.api.getState().positions[ids[0]],6);
+track.currentTime=13.1;mobile.test.rememberPosition();
+assert.equal(mobile.api.getState().positions[ids[0]],13);
+track.currentTime=14;mobile.listeners.pagehide[0]();
+const reopened=boot(Object.fromEntries(mobile.storage));
+reopened.test.playVocal(ids[0]);reopened.test.restorePosition();
+assert.equal(reopened.nodes.get('vocalAudio').currentTime,14);
+console.log('PASS reprise mobile après événements espacés et fermeture de page.');

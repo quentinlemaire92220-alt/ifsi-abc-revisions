@@ -115,12 +115,21 @@ n.style.gridTemplateColumns='repeat('+(window.IFSI_APP_FEATURES?.pathologies===t
 $('v87Settings').onclick=showSettings}
 function hideSettings(){const s=$('settings87');if(s&&!s.classList.contains('hidden'))s.classList.add('hidden')}
 function patchNavigation(){if(window.__v87navpatch)return;window.__v87navpatch=1;
+ // Les planches s’ouvrent aussi directement depuis une ressource ou un favori.
+ const root=document.querySelector('.app');
+ if(root&&typeof MutationObserver!=='undefined'){
+  const observer=new MutationObserver(changes=>{
+   if(changes.some(({target})=>target.parentElement===root&&target.tagName==='SECTION'&&
+     target.id.endsWith('Atlas')&&!target.classList.contains('hidden')))active();
+  });
+  observer.observe(root,{attributes:true,attributeFilter:['class'],subtree:true});
+ }
  if(typeof window.show==='function'){const f=window.show;window.show=function(){hideSettings();const r=f.apply(this,arguments);setTimeout(active,0);return r}}
  if(typeof window.showCourses74==='function'){const f=window.showCourses74;window.showCourses74=function(){hideSettings();const r=f.apply(this,arguments);setTimeout(active,0);return r}}
  if(window.IFSI_V82?.showAnatomy){const f=window.IFSI_V82.showAnatomy;window.IFSI_V82.showAnatomy=function(){hideSettings();const r=f.apply(this,arguments);setTimeout(active,0);return r}}
  if(window.IFSI_V81?.showHub){const f=window.IFSI_V81.showHub;window.IFSI_V81.showHub=function(){hideSettings();const r=f.apply(this,arguments);setTimeout(active,0);return r}}
 }
-function showSettings(){window.show?.('home');$('home')?.classList.add('hidden');['courses74','course74','vocals','v81Hub','anatomy82','anatomy83','v814RespAtlas','v815UrinaryAtlas','v816EndocrineAtlas','v817ImmuneAtlas','v822NervousAtlas','v823CardiovascularAtlas','v824DigestiveAtlas','v829LocomotorAtlas','courseFollowup'].forEach(id=>$(id)?.classList.add('hidden'));$('settings87')?.classList.remove('hidden');render();active();window.scrollTo({top:0,behavior:'smooth'})}
+function showSettings(){window.show?.('home');$('home')?.classList.add('hidden');['courses74','course74','vocals','v81Hub','anatomy82','anatomy83','v814RespAtlas','v815UrinaryAtlas','v816EndocrineAtlas','v817ImmuneAtlas','v822NervousAtlas','v823CardiovascularAtlas','v824DigestiveAtlas','v829LocomotorAtlas','v8318MicroAtlas','vsensRespAtlas','courseFollowup'].forEach(id=>$(id)?.classList.add('hidden'));$('settings87')?.classList.remove('hidden');render();active();window.scrollTo({top:0,behavior:'smooth'})}
 function switchState(id,on){$(id)?.classList.toggle('on',!!on);$(id)?.setAttribute('aria-pressed',on?'true':'false')}
 function download(name,obj){const a=document.createElement('a'),b=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)}
 const busyPacks=new Set();
@@ -142,6 +151,11 @@ function requestPack(download,zoom=false){
   timer=setTimeout(()=>finish('Téléchargement interrompu. Tu peux reprendre les fichiers restants.',true),60000);
  }
  channel.port1.onmessage=({data})=>{
+  if(data.quota){
+   const remaining=data.bytes?' Il reste '+(data.bytes/1e6).toFixed(1)+' Mo à télécharger.':'';
+   finish('Stockage insuffisant.'+remaining+' Libère de l’espace sur ton appareil sans effacer les données du site, puis reprends le téléchargement.',true);
+   return;
+  }
   if(data.error){finish('Vérifie la connexion et l’espace disponible avant de reprendre.',true);return}
   const message=zoom
    ?(data.missing?data.missing+' sur 7 à télécharger ('+(data.bytes/1e6).toFixed(1)+' Mo).':'Les 7 zooms HD sont disponibles hors ligne.')
@@ -238,7 +252,7 @@ function bind(){
  };
  $('v87Improve').onclick=()=>{const b=$('v72SuggestBtn')||[...document.querySelectorAll('button')].find(x=>x.id!=='v87Improve'&&x.id!=='v86Improve'&&/Proposer une amélioration/i.test(x.textContent));if(b)b.click();else alert('Le formulaire d’amélioration est indisponible pour le moment.')};
 }
-function active(){const ids=['v87Home','v87Courses','v87Anat','v87Center','v87Pathologies','v87Settings'];ids.forEach(id=>$(id)?.classList.remove('on'));if(!$('settings87')?.classList.contains('hidden')||!$('courseFollowup')?.classList.contains('hidden'))return $('v87Settings')?.classList.add('on');const anatomyIds=['anatomy82','anatomy83','v814RespAtlas','v815UrinaryAtlas','v816EndocrineAtlas','v817ImmuneAtlas','v822NervousAtlas','v823CardiovascularAtlas','v824DigestiveAtlas','v829LocomotorAtlas'];if(anatomyIds.some(id=>$(id)&&!$(id).classList.contains('hidden')))return $('v87Anat')?.classList.add('on');if($('ifsiPathologies')&&!$('ifsiPathologies').classList.contains('hidden'))return $('v87Pathologies')?.classList.add('on');if(!$('v81Hub')?.classList.contains('hidden'))return $('v87Center')?.classList.add('on');if(!$('courses74')?.classList.contains('hidden')||!$('course74')?.classList.contains('hidden'))return $('v87Courses')?.classList.add('on');$('v87Home')?.classList.add('on')}
+function active(){const ids=['v87Home','v87Courses','v87Anat','v87Center','v87Pathologies','v87Settings'];ids.forEach(id=>$(id)?.classList.remove('on'));if(['settings87','courseFollowup'].some(id=>$(id)&&!$(id).classList.contains('hidden')))return $('v87Settings')?.classList.add('on');const anatomyIds=['anatomy82','anatomy83','v814RespAtlas','v815UrinaryAtlas','v816EndocrineAtlas','v817ImmuneAtlas','v822NervousAtlas','v823CardiovascularAtlas','v824DigestiveAtlas','v829LocomotorAtlas','v8318MicroAtlas','vsensRespAtlas'];if(anatomyIds.some(id=>$(id)&&!$(id).classList.contains('hidden')))return $('v87Anat')?.classList.add('on');if($('ifsiPathologies')&&!$('ifsiPathologies').classList.contains('hidden'))return $('v87Pathologies')?.classList.add('on');if(!$('v81Hub')?.classList.contains('hidden'))return $('v87Center')?.classList.add('on');if(!$('courses74')?.classList.contains('hidden')||!$('course74')?.classList.contains('hidden'))return $('v87Courses')?.classList.add('on');$('v87Home')?.classList.add('on')}
 function init(){css();addSection();addNav();patchNavigation();if(!$('v87Dark')?.dataset.bound){bind();$('v87Dark').dataset.bound='1'}document.body.classList.add('v87-ready');render();active();return !!window.IFSI_V82&&!!window.IFSI_V81&&!!window.IFSI_V77}
 let tries=0;const t=setInterval(()=>{tries++;if(init()||tries>240)clearInterval(t)},100);
 window.addEventListener('storage',()=>requestAnimationFrame(render));

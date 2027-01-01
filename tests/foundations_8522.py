@@ -49,6 +49,21 @@ def check_foundations(browser, directory, site):
         page.wait_for_function("document.getElementById('packStatus').textContent.includes('connexion')")
         assert count() == 2
         handler.do_GET = original
+        # Simuler un stockage plein après deux téléchargements réussis.
+        worker.evaluate("""() => {
+            const put=Cache.prototype.put;
+            Cache.prototype.put=function(key,response){
+                if(String(key).includes('.pdf')){
+                    Cache.prototype.put=put;
+                    return Promise.reject(new DOMException('Full','QuotaExceededError'));
+                }
+                return put.call(this,key,response);
+            };
+        }""")
+        page.locator('#packDownload').click()
+        page.wait_for_function("document.getElementById('packStatus').textContent.includes('Stockage insuffisant')",timeout=12000)
+        assert count()==2 and page.locator('#packDownload').is_enabled()
+        assert 'Mo' in page.locator('#packStatus').inner_text()
         page.locator('#packDownload').click()
         page.wait_for_function("document.getElementById('packStatus').textContent.includes('disponibles hors ligne')")
         assert count() == len(pdfs)
@@ -186,7 +201,10 @@ def check_sens_zooms(browser, directory, site):
         network(False)
         zoom(0,True)
         assert count() == 1
+        page.locator('#v87Anat.on').wait_for(timeout=5000)
         page.locator('#v87Settings').click()
+        page.locator('#v87Settings.on').wait_for(timeout=5000)
+        assert not page.locator('#vsensRespAtlas').is_visible()
         page.locator('#v87DataPanel > summary').click()
         page.wait_for_function("document.getElementById('zoomPackStatus').textContent.startsWith('6 sur 7')")
         network(True)
