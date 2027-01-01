@@ -61,8 +61,8 @@ function decorateCatalog(){
  const list=sys.querySelector('.v82-resp-list');if(!list||list.dataset.v814==='1')return;list.dataset.v814='1';list.innerHTML=ATLAS.filter(d=>!d.needsReview).map(cardHtml).join('');
  list.querySelectorAll('[data-v814open]').forEach(b=>b.onclick=()=>show(b.dataset.v814open));list.querySelectorAll('[data-v814fav]').forEach(b=>b.onclick=e=>{e.stopPropagation();const id=b.dataset.v814fav;const f=favs();f.has(id)?f.delete(id):f.add(id);(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(FAV,JSON.stringify([...f]));decorateCatalog();const sys2=document.querySelector('#v82AnatomyBody [data-v82system="systeme_respiratoire"] .v82-resp-list');if(sys2){sys2.dataset.v814='';decorateCatalog()}})
 }
-function init(){css();ensure();decorateCatalog();const root=$('v82AnatomyBody');if(root&&!root.dataset.v814obs){root.dataset.v814obs='1';new MutationObserver(()=>requestAnimationFrame(decorateCatalog)).observe(root,{childList:true,subtree:true})}}
-let tries=0;const t=setInterval(()=>{tries++;init();if($('v82AnatomyBody')||tries>240)clearInterval(t)},120);
-window.addEventListener('ifsi:v741-ready',()=>requestAnimationFrame(init));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('v814Zoom')?.classList.contains('hidden'))closeZoom()});
+css();ensure();
+window.IFSI_V82?.registerAtlas?.(decorateCatalog);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('v814Zoom')?.classList.contains('hidden'))closeZoom()});
 window.IFSI_V814={version:V,atlas:()=>ATLAS.map(x=>({...x})),show,decorateCatalog};
 })();

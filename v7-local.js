@@ -196,6 +196,5 @@ function resumeV7(){
 window.resumeSession=resumeV7;
 function hookResumeButton(){const b=document.getElementById('resumeBtn');if(b)b.onclick=()=>window.resumeSession()}
 
-function ready(){injectUI();hookResumeButton();const u=document.getElementById('update');if(u&&Q.length)u.textContent='Application prête • V7 locale : examen, progression détaillée et révision ciblée.';return Q.length>0}
-addStyles();injectUI();let tries=0;const t=setInterval(()=>{tries++;if(ready()||tries>100)clearInterval(t)},125);window.addEventListener('storage',()=>{syncModeUI();hookResumeButton()});
+addStyles();injectUI();hookResumeButton();window.addEventListener('storage',()=>{syncModeUI();hookResumeButton()});
 })();

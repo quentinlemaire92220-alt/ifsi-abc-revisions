@@ -47,8 +47,11 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
     deferred = json.loads(re.search(r'const DEFERRED_PDFS = (.*?);', current_worker)[1])
     deferred_paths = {name.removeprefix('./') for name in deferred}
     assert deferred_paths <= media
+    expected={n for n in media if n.endswith('.pdf') and
+              ((candidate / n).stat().st_size>500000 or re.search(r'qcm|flashcards?',n.split('/')[-1],re.I))}
+    assert deferred_paths==expected
     for name in deferred_paths:
-        assert name.endswith('.pdf') and (candidate / name).stat().st_size == deferred['./' + name] > 500000
+        assert name.endswith('.pdf') and (candidate / name).stat().st_size == deferred['./' + name] > 0
     zooms = json.loads(re.search(r'const DEFERRED_ZOOMS = (.*?);', current_worker)[1])
     hd = {name.removeprefix('./') for name in zooms}
     assert len(hd) == 7 and hd <= media
@@ -71,6 +74,10 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
         }""")
         register(page, old_build)
         old_assets = set(context.service_workers[0].evaluate('BASE_ASSETS'))
+        prior_optional = set(context.service_workers[0].evaluate(
+            'typeof DEFERRED_PDFS==="undefined"?[]:Object.keys(DEFERRED_PDFS)'))
+        retained = {n for n in deferred_paths if './'+n in old_assets-prior_optional and
+                    fingerprint((baseline / n).read_bytes()) == hashes['./'+n]}
         changed = {name for name in precached if './' + name not in old_assets or
                    fingerprint((baseline / name).read_bytes()) != hashes['./' + name]}
         on_demand = plates | {name for name in deferred_paths if './' + name not in old_assets or
@@ -152,7 +159,8 @@ def check_media_updates(browser, baseline, candidate, site, *, damaged=False):
         requests.clear()
         check_thumbnail(hashes['./' + THUMBNAIL])
         context.set_offline(True)
-        check_on_demand(on_demand | hd)
+        check_on_demand(on_demand | hd | retained)
+        print(f'PASS {len(retained)} formerly precached PDFs retained offline',flush=True)
         print("PASS 7 zooms HD offline after upgrade", flush=True)
         check_thumbnail(hashes['./' + THUMBNAIL])
         assert page.evaluate("""async path => {

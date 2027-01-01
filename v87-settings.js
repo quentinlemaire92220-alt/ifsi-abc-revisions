@@ -92,7 +92,7 @@ function addSection(){if($('settings87'))return;const app=document.querySelector
  <p id="zoomPackStatus" role="status"></p>
  <button id="zoomPackDownload" class="btn outline" type="button" disabled>Télécharger les zooms HD restants</button>
  <b>PDF hors ligne</b>
- <p id="packStatus" role="status">Les gros PDF sont conservés à la première ouverture.</p>
+ <p id="packStatus" role="status">Les gros PDF et les PDF de QCM et de flashcards sont conservés à la première ouverture.</p>
  <button id="packDownload" class="btn outline" type="button" disabled>Télécharger les PDF restants</button>
 </details>
 <details id="v87LogDisclosure" class="v87-card v87-expand"><summary>🧾 Journal des évolutions</summary>

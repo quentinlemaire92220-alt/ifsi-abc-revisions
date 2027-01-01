@@ -183,8 +183,11 @@ function resumeLoadedSession(){const r=readJSON(K.resume,null);if(Array.isArray(
  const exam=r?.mode==='exam';const out=typeof prevResume==='function'?prevResume():undefined;if(exam){examMarks=new Set(Array.isArray(r.examMarks)?r.examMarks:[]);examAnswers=window.IFSI_VOCAB?.examAnswerIndices?.(r.examAnswers,session,false)??r.examAnswers??{};sessionStartedAt=r.examStartedAt||Date.now();progressStorage.setItem(K.timerStart,String(sessionStartedAt));setTimeout(()=>{draw();saveExamResume()},0)}return out}
 
 function observeResults(){const r=$72('result');if(!r||r.dataset.v72obs)return;r.dataset.v72obs='1';new MutationObserver(()=>{if(!r.classList.contains('hidden'))setTimeout(recordHistory,30)}).observe(r,{attributes:true,attributeFilter:['class']})}
-function setVersion(){const u=$72('update');if(u&&Array.isArray(Q)&&Q.length)u.textContent='Application prête • V7.2 locale : examen navigable, difficultés, historique, feedback et TNR.';const b=u?.parentElement?.querySelector('b');if(b)b.textContent='V7.2 local'}
-function ready(){addStyles();applyDark();injectControls();observeResults();patchIncident();fixKnownContent72();setVersion();return Array.isArray(Q)&&Q.length>0}
 window.IFSI_V72={version:VERSION,difficulty:pedagogicDifficulty,personalStatus,recordHistory,runProgressive:startProgressive};
-addStyles();applyDark();injectControls();observeResults();let tries=0;const t=setInterval(()=>{tries++;if(ready()||tries>120)clearInterval(t)},125);window.addEventListener('online',updateOnline);window.addEventListener('offline',updateOnline);window.addEventListener('storage',()=>{applyDark();renderHistory();updateTimerUI()});
+addStyles();applyDark();injectControls();observeResults();patchIncident();
+window.addEventListener('ifsi:qcm-load',event=>{
+ if(event.detail?.status!=='loading')fixKnownContent72();
+});
+if(Q.length)fixKnownContent72();
+window.addEventListener('online',updateOnline);window.addEventListener('offline',updateOnline);window.addEventListener('storage',()=>{applyDark();renderHistory();updateTimerUI()});
 })();

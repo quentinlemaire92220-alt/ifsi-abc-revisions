@@ -46,7 +46,7 @@ function buildCatalogSection(){const root=$('v82AnatomyBody');if(!root||!matches
  const toggle=sys.querySelector('[data-v822toggle]');if(toggle)toggle.onclick=()=>{catalogOpen=!catalogOpen;sys.dataset.v822='';buildCatalogSection()};
  sys.querySelectorAll('[data-v822open]').forEach(b=>b.onclick=()=>show(b.dataset.v822open));sys.querySelectorAll('[data-v822fav]').forEach(b=>b.onclick=e=>{e.stopPropagation();setFav(b.dataset.v822fav)})}
 function refreshCatalog(){const sys=$('v82AnatomyBody')?.querySelector('[data-v82system="systeme_nerveux"]');if(sys)sys.dataset.v822='';buildCatalogSection()}
-function init(){css();ensure();buildCatalogSection();const root=$('v82AnatomyBody');if(root&&!root.dataset.v822obs){root.dataset.v822obs='1';new MutationObserver(()=>requestAnimationFrame(buildCatalogSection)).observe(root,{childList:true,subtree:true})}}
-let tries=0;const t=setInterval(()=>{tries++;init();if($('v82AnatomyBody')||tries>240)clearInterval(t)},120);
-window.addEventListener('ifsi:v741-ready',()=>requestAnimationFrame(init));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('v822Zoom')?.classList.contains('hidden'))closeZoom()});window.IFSI_V822={version:V,atlas:()=>ATLAS.map(x=>({...x})),show,decorateCatalog:buildCatalogSection};
+css();ensure();
+window.IFSI_V82?.registerAtlas?.(buildCatalogSection);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('v822Zoom')?.classList.contains('hidden'))closeZoom()});window.IFSI_V822={version:V,atlas:()=>ATLAS.map(x=>({...x})),show,decorateCatalog:buildCatalogSection};
 })();
