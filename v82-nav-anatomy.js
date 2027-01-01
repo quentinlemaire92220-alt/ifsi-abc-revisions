@@ -312,12 +312,19 @@ function bindAnatomy(){
   document.querySelectorAll('[data-v82toggle]').forEach(b=>b.onclick=()=>{expandedSystem=expandedSystem===b.dataset.v82toggle?'':b.dataset.v82toggle;renderAnatomy()});
   document.querySelectorAll('[data-v82diagram]').forEach(b=>b.onclick=()=>{const id=b.dataset.v82diagram,mode=b.dataset.mode||'learn';if(window.IFSI_V83?.openDiagram)window.IFSI_V83.openDiagram(id,mode);else window.IFSI_V83?.show?.()});document.querySelectorAll('[data-v82fav]').forEach(b=>b.onclick=()=>{window.IFSI_V83?.toggleFavorite?.(b.dataset.v82fav);renderAnatomy()})
 }
+// The catalogue owns its DOM. Refresh its extensions once per render,
+  // instead of observing all subsequent DOM changes in each module.
+const atlasDecorators=new Set();
+function registerAtlas(decorate){
+  atlasDecorators.add(decorate);
+  if($('v82AnatomyBody'))decorate();
+}
 function renderAnatomy(){
   const b=$('v82AnatomyBody');if(!b)return;
   const value=$('v82AnatomySearch')?.value||'',term=normCatalog(value);
   const cards=SYSTEMS.map(x=>catalogCard(x,term)).filter(Boolean);
   b.innerHTML=`<div class="v82-pagehead"><button id="v82Back" class="btn outline">← Accueil</button><div><h2>🫀 Anatomie & Physiologie</h2><div class="small">Des planches anatomiques classées par cours.</div></div><input id="v82AnatomySearch" class="v82-search" type="search" autocomplete="off" placeholder="Rechercher un système, une planche…" value="${E(value)}"></div><div class="v82-catalog">${cards.join('')||'<div class="card v82-empty">Aucune planche trouvée.</div>'}</div>`;
-  bindAnatomy();window.IFSI_V8318?.decorateCatalog?.();const input=$('v82AnatomySearch');if(input&&value){input.focus();input.setSelectionRange(value.length,value.length)}
+  bindAnatomy();for(const decorate of atlasDecorators)decorate();window.IFSI_V8318?.decorateCatalog?.();const input=$('v82AnatomySearch');if(input&&value){input.focus();input.setSelectionRange(value.length,value.length)}
 }
 function hasResume(){const b=$('v76Resume');return !!b&&!b.disabled}
 function primaryAction(){if(hasResume())return window.IFSI_V76?.resumeAction?.();return window.IFSI_V76?.startNow?.()}
@@ -351,5 +358,5 @@ function init(){
 let tries=0,linked=false;const timer=setInterval(()=>{tries++;if(init()){if(!linked)linked=links();clearInterval(timer)}else if(tries>260)clearInterval(timer)},150);
 window.addEventListener('ifsi:v741-ready',()=>{hierarchy();if(!linked)linked=links()});
 window.addEventListener('storage',()=>{hierarchy();renderAnatomy()});
-window.IFSI_V82={version:V,atlasCard,showAnatomy,showSystemBoards,startSystem:startCourse,startMixed:mixed,openSystem};
+window.IFSI_V82={version:V,registerAtlas,atlasCard,showAnatomy,showSystemBoards,startSystem:startCourse,startMixed:mixed,openSystem};
 })();

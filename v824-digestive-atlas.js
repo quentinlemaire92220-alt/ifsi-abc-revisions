@@ -51,7 +51,7 @@ function buildCatalogSection(){const root=$('v82AnatomyBody');if(!root||!matches
  const toggle=sys.querySelector('[data-v824toggle]');if(toggle)toggle.onclick=()=>{catalogOpen=!catalogOpen;sys.dataset.v824='';buildCatalogSection()};
  sys.querySelectorAll('[data-v824open]').forEach(b=>b.onclick=()=>show(b.dataset.v824open));sys.querySelectorAll('[data-v824fav]').forEach(b=>b.onclick=e=>{e.stopPropagation();setFav(b.dataset.v824fav)})}
 function refreshCatalog(){const sys=$('v82AnatomyBody')?.querySelector('[data-v82system="systeme_digestif"]');if(sys)sys.dataset.v824='';buildCatalogSection()}
-function init(){css();ensure();buildCatalogSection();const root=$('v82AnatomyBody');if(root&&!root.dataset.v824obs){root.dataset.v824obs='1';new MutationObserver(()=>requestAnimationFrame(buildCatalogSection)).observe(root,{childList:true,subtree:true})}}
-let tries=0;const t=setInterval(()=>{tries++;init();if($('v82AnatomyBody')||tries>240)clearInterval(t)},120);
-window.addEventListener('ifsi:v741-ready',()=>requestAnimationFrame(init));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('v824Zoom')?.classList.contains('hidden'))closeZoom()});window.IFSI_V824={version:V,atlas:()=>ATLAS.map(x=>({...x})),show,decorateCatalog:buildCatalogSection};
+css();ensure();
+window.IFSI_V82?.registerAtlas?.(buildCatalogSection);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('v824Zoom')?.classList.contains('hidden'))closeZoom()});window.IFSI_V824={version:V,atlas:()=>ATLAS.map(x=>({...x})),show,decorateCatalog:buildCatalogSection};
 })();

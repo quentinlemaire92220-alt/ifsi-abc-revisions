@@ -318,19 +318,15 @@ validateQ=function(){
 const originalFill=fill;
 fill=function(){originalFill();updateFavUI();refreshResumeUI()};
 
-function ready(){
-  if(Array.isArray(Q))Q.forEach(polishQuestion);
-  injectUI();
-  ensureSingleFavoriteButton();
-  updateQuizMeta();
-  updateFavUI();
-  refreshResumeUI();
-  const u=document.getElementById('update');
-  if(u&&Q.length)u.textContent='Application prête • favoris, erreurs intelligentes et reprise de série.';
-  return Q.length>0;
+addStyles();injectUI();ensureSingleFavoriteButton();updateFavUI();
+function refreshQuestions(){
+ if(Array.isArray(Q))Q.forEach(polishQuestion);
+ refreshResumeUI();
 }
-addStyles();injectUI();
-let tries=0;const timer=setInterval(()=>{tries++;if(ready()||tries>80)clearInterval(timer)},125);
+window.addEventListener('ifsi:qcm-load',event=>{
+ if(event.detail?.status!=='loading')refreshQuestions();
+});
+if(Q.length)refreshQuestions();
 window.addEventListener('storage',()=>{updateFavUI();refreshResumeUI()});
 window.IFSI_QCM_WORDING={cleanQuestionPrompt,polishQuestion};
 })();

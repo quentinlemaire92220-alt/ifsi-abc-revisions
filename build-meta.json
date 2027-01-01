@@ -1,6 +1,6 @@
 {
-  "version": "8.30.267",
-  "build": "8567",
+  "version": "8.30.268",
+  "build": "8568",
   "releasedAt": "2027-01-01",
-  "summary": "Les réponses cochées en entraînement sont mémorisées avant validation. Une réserve de stockage protège la progression et le démarrage hors ligne utilise les ressources déjà installées."
+  "summary": "Les atlas se chargent ensemble. Pour réviser hors ligne, ouvre les PDF de QCM et de flashcards avant de partir ou télécharge le lot dans Réglages, Données et sauvegardes."
 }

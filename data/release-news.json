@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8568Change",
+    "date": "2027-01-01",
+    "title": "V8.30.268 — Installation allégée",
+    "copy": "Les atlas se chargent ensemble. Pour réviser hors ligne, ouvre les PDF de QCM et de flashcards avant de partir ou télécharge le lot dans Réglages, Données et sauvegardes.",
+    "type": "app",
+    "badges": [
+      "Progression",
+      "QCM"
+    ]
+  },
+  {
     "id": "v8567Change",
     "date": "2027-01-01",
     "title": "V8.30.267 — Reprise des révisions et mode hors ligne",

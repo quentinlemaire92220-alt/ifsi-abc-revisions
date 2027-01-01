@@ -86,15 +86,10 @@ function injectBackup(){
 function exportBackup(){window.IFSI_BACKUP.download()}
 function importBackup(e){return window.IFSI_BACKUP.load(e)}
 
-function setVersion(){
-  const u=document.getElementById('update');if(u&&Array.isArray(Q)&&Q.length)u.textContent='Application prête • V7.1 locale : recherche, compteurs, signalement et transfert manuel.';
-  const b=u?.parentElement?.querySelector('b');if(b)b.textContent='V7.1 local';
-}
+
 
 let fillPatched=false;
 function patchFill(){if(fillPatched)return;try{const prev=fill;fill=function(){prev();setTimeout(enhanceCourseOptions,0)};fillPatched=true}catch{}}
-function ready(){addStyles();injectSearch();injectReport();injectBackup();patchFill();enhanceCourseOptions();setVersion();return Array.isArray(Q)&&Q.length>0}
-addStyles();injectSearch();injectReport();injectBackup();patchFill();
-let tries=0;const t=setInterval(()=>{tries++;if(ready()||tries>120)clearInterval(t)},125);
-window.addEventListener('storage',()=>{enhanceCourseOptions();setVersion()});
+addStyles();injectSearch();injectReport();injectBackup();patchFill();enhanceCourseOptions();
+window.addEventListener('storage',enhanceCourseOptions);
 })();

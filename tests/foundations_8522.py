@@ -6,7 +6,7 @@ import re
 def check_foundations(browser, directory, site):
     source = (directory / 'sw.js').read_text()
     pdfs = json.loads(re.search(r'const DEFERRED_PDFS = (.*?);', source)[1])
-    assert pdfs and all(name.endswith('.pdf') and size > 500000 for name, size in pdfs.items())
+    assert pdfs and all(name.endswith('.pdf') and size > 0 and (size > 500000 or re.search(r"qcm|flashcards?", name.split("/")[-1], re.I)) for name, size in pdfs.items())
     with site(directory) as (server, url):
         context = browser.new_context(viewport={'width': 390, 'height': 844})
         page = context.new_page()

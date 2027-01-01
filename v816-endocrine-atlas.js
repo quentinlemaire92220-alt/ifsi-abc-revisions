@@ -46,7 +46,7 @@ function buildCatalogSection(){const root=$('v82AnatomyBody');if(!root||!matches
  const toggle=sys.querySelector('[data-v816toggle]');if(toggle)toggle.onclick=()=>{catalogOpen=!catalogOpen;sys.dataset.v816='';buildCatalogSection()};
  sys.querySelectorAll('[data-v816open]').forEach(b=>b.onclick=()=>show(b.dataset.v816open));sys.querySelectorAll('[data-v816fav]').forEach(b=>b.onclick=e=>{e.stopPropagation();setFav(b.dataset.v816fav)})}
 function refreshCatalog(){const sys=$('v82AnatomyBody')?.querySelector('[data-v82system="systeme_endocrinien"]');if(sys)sys.dataset.v816='';buildCatalogSection()}
-function init(){css();ensure();buildCatalogSection();const root=$('v82AnatomyBody');if(root&&!root.dataset.v816obs){root.dataset.v816obs='1';new MutationObserver(()=>requestAnimationFrame(buildCatalogSection)).observe(root,{childList:true,subtree:true})}}
-let tries=0;const t=setInterval(()=>{tries++;init();if($('v82AnatomyBody')||tries>240)clearInterval(t)},120);
-window.addEventListener('ifsi:v741-ready',()=>requestAnimationFrame(init));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('v816Zoom')?.classList.contains('hidden'))closeZoom()});window.IFSI_V816={version:V,atlas:()=>ATLAS.map(x=>({...x})),show,decorateCatalog:buildCatalogSection};
+css();ensure();
+window.IFSI_V82?.registerAtlas?.(buildCatalogSection);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('v816Zoom')?.classList.contains('hidden'))closeZoom()});window.IFSI_V816={version:V,atlas:()=>ATLAS.map(x=>({...x})),show,decorateCatalog:buildCatalogSection};
 })();

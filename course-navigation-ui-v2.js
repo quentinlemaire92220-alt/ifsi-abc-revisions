@@ -435,6 +435,8 @@
     if (detailRoot) observer.observe(detailRoot, {childList: true});
   }
   function runRefresh() {
+    // A synchronous catalogue render may already have consumed the queued frame.
+    if (!pending) return;
     pending = false;
     if (disabled) return;
     // Déconnecter pendant nos propres écritures : aucune boucle de mutation.
@@ -486,6 +488,11 @@
   window.IFSI_COURSE_NAV_UI = {
     domains: DOMAIN, units: UE,
     version: '2.0', refresh: refresh,
+    prepareCatalog: function () {
+      if (!initialized || disabled) return;
+      pending = true;
+      runRefresh();
+    },
     prepareDetail: function () {
       if (!initialized || disabled) return;
       applyDetail();
