@@ -313,7 +313,7 @@ function renderCourses74(){
   });
   window.IFSI_V81?.refreshBadges?.();window.IFSI_VOCAB?.mountCatalog?.();
   // Finish visible cards before handing control back to the reader.
-  if(!$74('courses74')?.classList.contains('hidden'))window.IFSI_COURSE_NAV_UI?.prepareCatalog?.();
+  if($74('courses74')?.classList?.contains('hidden')===false)window.IFSI_COURSE_NAV_UI?.prepareCatalog?.();
 }
 function showCourses74(){window.show('courses74');renderCourses74()}
 window.showCourses74=showCourses74;
