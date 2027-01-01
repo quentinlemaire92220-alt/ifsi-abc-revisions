@@ -411,6 +411,8 @@ if __name__ == '__main__':
         check_foundations(browser, candidate, site)
         from foundations_8522 import check_storage_limits
         check_storage_limits(browser, candidate, site)
+        from reprise_8567 import check_restart
+        check_restart(browser, candidate, site)
         from foundations_8522 import check_sens_zooms
         check_sens_zooms(browser, candidate, site)
         check_media_updates(browser, args.baseline.resolve(), candidate, site)
