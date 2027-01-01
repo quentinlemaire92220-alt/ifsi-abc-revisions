@@ -339,14 +339,12 @@
    }
    try{
      window.IFSI_V74.showCourses();
-     await new Promise(function(resolve){setTimeout(resolve,80)});
      assertCatalog(false);
      courses.push.apply(courses,added);
      api.resourcesForCourse=function(id){return added.some(function(c){return c.id===id})?
        {questions:[{id:id+'_q',courseId:id}],sheets:[],infographics:[],vocals:[]}:originalResources(id)};
      api.courseIdForLabel=function(label){return added.find(function(c){return c.label===label})?.id||originalId(label)};
      window.IFSI_V74.showCourses();
-     await new Promise(function(resolve){setTimeout(resolve,80)});
      assertCatalog(true);
    }finally{
      courses.splice(originalLength);
