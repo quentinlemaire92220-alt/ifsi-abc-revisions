@@ -105,13 +105,13 @@ function trackStart(qs,src,courseId=null){
 }
 function startCourse(id,n=10){
   const qs=resources(id).questions||[];if(!qs.length)return alert('Aucun QCM disponible pour ce système.');
-  const pack=SH(qs).slice(0,Math.min(n,qs.length));localStorage.setItem(MK,'train');trackStart(pack,'v82_anatomy_system',id);begin(pack)
+  const pack=SH(qs).slice(0,Math.min(n,qs.length));(window.IFSI_PROGRESS_STORAGE||localStorage).setItem(MK,'train');trackStart(pack,'v82_anatomy_system',id);begin(pack)
 }
 function mixed(n=20){
   const groups=SYSTEMS.map(x=>SH(resources(x.id).questions||[])).filter(x=>x.length),out=[];let k=0;
   while(out.length<n&&groups.some(g=>g.length)){const g=groups[k%groups.length];if(g.length)out.push(g.shift());k++}
   if(!out.length)return alert('Aucun QCM anatomie disponible.');
-  localStorage.setItem(MK,'train');trackStart(out,'v82_anatomy_mixed');begin(SH(out))
+  (window.IFSI_PROGRESS_STORAGE||localStorage).setItem(MK,'train');trackStart(out,'v82_anatomy_mixed');begin(SH(out))
 }
 function openSystem(id){
   const c=course(id);if(!c?.label)return;

@@ -48,3 +48,21 @@ api.setEnabled(false);const after=events.length;api.activity('home');api.qcmFini
 assert.equal(boot({host:'localhost'}).events.length,0);assert.equal(boot({online:false}).events.length,0);assert.equal(boot({optout:true}).events.length,0);assert.equal(boot({denied:true}).events.length,0);
 for(const ev of events){assert.ok(['app_open','qcm_start','qcm_finish','resource_open','vocal_start'].includes(ev.event_type));assert.ok(['app','qcm','sheet','infographic','vocal'].includes(ev.resource_type));assert.ok(JSON.stringify(ev.metadata).length<=1000);assert.equal(ev.app_version,'8.30.230');assert.equal(ev.metadata.schema,2);assert.ok(!/SECRET|FIXTURE_ID|PRIVATE_UNKNOWN|not-sent|correct|answer|email|https?:/i.test(JSON.stringify(ev)));assert.ok(ev.course_id===null||registry.some(c=>c.id===ev.course_id));}
 console.log('PASS Analytics V2 — versions réelles, modes, UE, thèmes multi-UE, parcours, PDF Drive/GitHub, confidentialité, hors ligne et opt-out ('+events.length+' événements simulés)');
+
+// A full store can remain readable. A rejected preference write must not permit reporting.
+const capped=boot();
+const saveConsent=capped.ctx.localStorage.setItem;
+capped.ctx.localStorage.setItem=()=>{throw Error('quota')};
+capped.api.setEnabled(false);
+assert.equal(capped.api.enabled(),false);
+assert.equal(capped.api.temporaryOptOut(),true);
+const beforeDenied=capped.events.length;
+capped.api.qcmStart([q('systeme_urinaire','Rein')]);capped.api.qcmFinish();
+assert.equal(capped.events.length,beforeDenied);
+capped.api.setEnabled(true);
+assert.equal(capped.api.enabled(),false);
+capped.ctx.localStorage.setItem=saveConsent;
+capped.api.setEnabled(false);
+assert.equal(capped.api.temporaryOptOut(),false);
+assert.equal(capped.storage.get('ifsiabc_analytics_optout_v1'),'1');
+assert.equal(capped.api.enabled(),false);

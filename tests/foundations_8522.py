@@ -221,3 +221,32 @@ def check_sens_zooms(browser, directory, site):
         assert len(set(transfers)) == len(transfers) == 7, transfers
         context.close()
         print('PASS 7 zooms HD, offline fallback and pack retry', flush=True)
+
+
+def check_storage_limits(browser,directory,site):
+    """Read denial and quota failures must not break startup, atlas or settings."""
+    with site(directory) as (server,url):
+        for denied in [True,False]:
+            ctx=browser.new_context(viewport={'width':390,'height':844},service_workers='block')
+            page=ctx.new_page()
+            errors=[]
+            page.on('pageerror',lambda error: errors.append(str(error)))
+            page.add_init_script("""Object.defineProperty(window,'localStorage',{get(){throw Error('denied')}})""" if denied else
+                                 """Storage.prototype.setItem=()=>{throw Error('quota')}""")
+            page.goto(url,wait_until='domcontentloaded')
+            page.wait_for_function("window.IFSI_QCM_LOAD?.status==='ready' && window.IFSI_V73?.getVocals().length>0 && window.IFSI_V829")
+            assert page.evaluate('IFSI_QCM_LOAD.baseBankOnly && Q.length>0')
+            page.evaluate("IFSI_V829.show()")
+            page.locator('#v829LocomotorAtlas').wait_for()
+            page.locator('#v87Settings').click()
+            page.locator('#v87Dark').click()
+            assert page.evaluate("IFSI_VERSION_UI.unsaved()")
+            if not denied:
+                page.evaluate("IFSI_V73.toggleFavorite(IFSI_V73.getVocals()[0].id)")
+                assert page.evaluate("""()=>{
+                  const key='ifsiabc_vocals_v1', values=IFSI_BACKUP.parse(IFSI_BACKUP.snapshot());
+                  return !localStorage.getItem(key)&&JSON.parse(values[key]).favorites.includes(IFSI_V73.getVocals()[0].id);
+                }""")
+            assert not errors,errors[:4]
+            ctx.close()
+        print('PASS storage blocked, quota, atlas, preferences and pending audio export',flush=True)

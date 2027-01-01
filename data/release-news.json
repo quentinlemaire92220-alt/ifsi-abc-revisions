@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8566Change",
+    "date": "2027-01-01",
+    "title": "V8.30.266 — Démarrage et sauvegardes",
+    "copy": "L’application reste utilisable quand le stockage est saturé. La sauvegarde exportée inclut les positions audio en attente. Un message signale les compléments de QCM non chargés.",
+    "type": "app",
+    "badges": [
+      "Progression",
+      "QCM"
+    ]
+  },
+  {
     "id": "v8565Change",
     "date": "2027-01-01",
     "title": "V8.30.265 — Reprise audio et stockage sur mobile",

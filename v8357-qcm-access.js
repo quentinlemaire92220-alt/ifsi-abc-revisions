@@ -70,6 +70,9 @@ function populate(){
   }else{
     const missing=window.IFSI_QCM_LOAD?.failed?.length||0;
     counter.textContent=n+' question'+(n>1?'s':'')+' disponible'+(n>1?'s':'')+(unique<n?' • '+unique+' sans répétition par série':'')+(status==='partial'?' • banque partielle : '+missing+' pack'+(missing>1?'s':'')+' à récupérer':'');
+    if(status==='ready'&&window.IFSI_QCM_LOAD?.baseBankOnly){
+      counter.textContent+=' • Banque de base uniquement. Les compléments ne sont pas encore chargés.';
+    }
     launch.disabled=!n;launch.textContent=n?'▶ Lancer mes QCM':'Aucun QCM pour ces filtres';
     if(retry){retry.hidden=status!=='partial';retry.disabled=status!=='partial'}
   }

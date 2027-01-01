@@ -8,7 +8,9 @@ const API_KEY='sb_publishable_eY2KDhhPj660ASV3gxbnnQ_VrCOak3P';
 const OPTOUT='ifsiabc_analytics_optout_v1', SESSION='ifsiabc_analytics_session_v1';
 const $=id=>document.getElementById(id);
 const production=()=>location.hostname==='quentinlemaire92220-alt.github.io'&&location.pathname.startsWith('/ifsi-abc-revisions/');
-const enabled=()=>{try{return localStorage.getItem(OPTOUT)!=='1'}catch{return false}};
+let blockedHere=false;
+const temporaryOptOut=()=>{try{return blockedHere||sessionStorage.getItem(OPTOUT)==='1'}catch{return blockedHere}};
+const enabled=()=>{try{return !temporaryOptOut()&&localStorage.getItem(OPTOUT)!=='1'}catch{return false}};
 const courses=()=>window.IFSI_V741?.getRegistry?.()?.courses||[];
 const course=id=>typeof id==='string'?courses().find(c=>c.id===id&&(window.IFSI_COURSE_CLASSIFICATION?.isActive?.(c)??true)):null;
 const code=c=>{const x=window.IFSI_COURSE_CLASSIFICATION?.courseCode?.(c)||c?.ue||'';return /^[A-E][1-9]\d*(?:\.\d+)*$/.test(x)?x:null};
@@ -27,7 +29,19 @@ function sessionId(){
   }catch{return null}
 }
 function setEnabled(v){
-  try{localStorage.setItem(OPTOUT,v?'0':'1');if(!v){sessionStorage.removeItem(SESSION);tabSession=null;activeQcm=null;activeFlash=null;vocalEvents.clear()}}catch{}
+  // Stop collection immediately, even when the device refuses the preference.
+  if(!v){
+    blockedHere=true;
+    tabSession=null;activeQcm=null;activeFlash=null;vocalEvents.clear();
+    try{sessionStorage.removeItem(SESSION)}catch{}
+  }
+  try{localStorage.setItem(OPTOUT,v?'0':'1')}
+  catch{
+    if(!v)try{sessionStorage.setItem(OPTOUT,'1')}catch{}
+    return;
+  }
+  blockedHere=false;
+  try{sessionStorage.removeItem(OPTOUT)}catch{}
 }
 const FEATURES=new Set(['home','catalogue','cours','revision','qcm','fiche_pdf','qcm_pdf','flashcards_pdf','support_officiel','document','infographie','vocaux','flashcards','vocabulaire','exercices','calculs','atlas','calendrier','progression','favoris','parametres','suivi_cours']);
 const ACTIONS=new Set(['open','start','finish','resume','play','fallback','download']);
@@ -196,6 +210,6 @@ function init(){
 // Compatibility API: historical callers signalled QCM *before* begin() and
 // sometimes supplied stale selection or scores. Only the engine hooks count.
 function track(){return false}
-window.IFSI_V77={version:VERSION,schema:SCHEMA,track,enabled,setEnabled,activity,qcmStart,qcmFinish,flashStart,flashFinish,vocalSelected,vocal};
+window.IFSI_V77={version:VERSION,schema:SCHEMA,track,enabled,setEnabled,temporaryOptOut,activity,qcmStart,qcmFinish,flashStart,flashFinish,vocalSelected,vocal};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
