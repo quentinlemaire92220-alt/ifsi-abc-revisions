@@ -449,6 +449,8 @@ function renderCourse74(){
   box.querySelectorAll('[data-vocalfav74]').forEach(b=>b.onclick=()=>{window.IFSI_V73?.toggleFavorite?.(b.dataset.vocalfav74);setTimeout(()=>{renderCourse74();renderDashboard74()},30)});
   window.IFSI_VOCAB?.mountCourse?.(courseMeta.id);
   // Ordonner le détail dès le rendu, y compris si une banque arrive entre deux frames.
+  if(courseMeta.id==='calculs_doses_mathematiques')
+    window.IFSI_CALCULS_MASTERY?.refresh?.();
   window.IFSI_COURSE_NAV_UI?.prepareDetail?.();
 }
 function openCourse74(course){

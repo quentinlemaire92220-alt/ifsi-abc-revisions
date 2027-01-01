@@ -718,7 +718,10 @@ function inject(){const body=$('v81Body');if(!body||$('v81Hub')?.classList.conta
   existing.querySelectorAll('.fc-pill').forEach((pill,i)=>{if(pill.textContent!==labels[i])pill.textContent=labels[i]});
   return true;
  }
- const card=document.createElement('div');card.className='card fc-revision-entry';card.innerHTML=`<div class="fc-entry-grid"><div><div class="row" style="justify-content:flex-start"><span class="badge">NOUVEAU</span><b>🗂️ Flashcards</b></div><h3 style="margin:8px 0 5px">Révise autrement qu’avec les QCM</h3><div class="small">Questions de rappel actif par cours : définitions, valeurs, vrai/faux, rôles et étapes.</div><div class="fc-entry-actions"><span class="fc-pill">${deck.length} cartes</span><span class="fc-pill">${s.mastered}% maîtrisées</span><span class="fc-pill">🎯 ${due.length} à revoir</span><button id="fcOpen" class="btn primary">Ouvrir les flashcards →</button></div></div><div class="fc-entry-icon">▰</div></div>`;const custom=body.querySelector('.vcr-custom');custom?body.insertBefore(card,custom):body.appendChild(card);$('fcOpen').onclick=openHome;return true}
+ const card=document.createElement('div');card.className='card fc-revision-entry';card.innerHTML=`<div class="fc-entry-grid"><div><div class="row" style="justify-content:flex-start"><span class="badge">NOUVEAU</span><b>🗂️ Flashcards</b></div><h3 style="margin:8px 0 5px">Révise autrement qu’avec les QCM</h3><div class="small">Questions de rappel actif par cours : définitions, valeurs, vrai/faux, rôles et étapes.</div><div class="fc-entry-actions"><span class="fc-pill">${deck.length} cartes</span><span class="fc-pill">${s.mastered}% maîtrisées</span><span class="fc-pill">🎯 ${due.length} à revoir</span><button id="fcOpen" class="btn primary">Ouvrir les flashcards →</button></div></div><div class="fc-entry-icon">▰</div></div>`;const custom=body.querySelector('.vcr-custom');custom?body.insertBefore(card,custom):body.appendChild(card);$('fcOpen').onclick=openHome;
+ window.dispatchEvent(new Event('ifsi:flashcard-entry'));
+ return true;
+}
 let refreshTimer;
 function refreshVisible(){
  clearTimeout(refreshTimer);
@@ -734,12 +737,11 @@ function invalidate(){
 }
 function init(){
  css();ensure();inject();
- const body=$('v81Body');
- if(body)new MutationObserver(refreshVisible).observe(body,{childList:true});
+ window.addEventListener('ifsi:revision-rendered',refreshVisible);
  window.addEventListener('ifsi:qcm-load',()=>{if(mode==='home'&&!$('v8338Flashcards')?.classList.contains('hidden'))invalidate()});
  window.addEventListener('storage',e=>{if(e.key===KEY&&mode==='home'&&!$('v8338Flashcards')?.classList.contains('hidden'))renderHome()});
  return true;
 }
-let tries=0,t=setInterval(()=>{tries++;if(window.IFSI_V741&&typeof window.IFSI_V741.resourcesForCourse==='function'){clearInterval(t);init()}else if(tries>240){clearInterval(t);init()}},100);
+document.addEventListener?.('DOMContentLoaded',init,{once:true});
 window.IFSI_V8338_FLASHCARDS={version:V,open:openHome,openVocabulary,invalidate,rebuild:build,getDeck,getStats:()=>stats(getDeck()),cardsForCourse:id=>{getDeck();return courseCards(id)}};
 })();

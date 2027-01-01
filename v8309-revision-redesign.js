@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const V='8.30.9',$=id=>document.getElementById(id);
-let observer=null,scheduled=false,showPatched=false;
+
 function css(){
   if($('v8309RevisionCss'))return;
   const s=document.createElement('style');s.id='v8309RevisionCss';s.textContent=`
@@ -123,18 +123,6 @@ function decorate(){
   weak?.classList.add('v8309-hidden');pre?.classList.add('v8309-hidden');search?.classList.add('v8309-hidden');
   return true;
 }
-function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;decorate()})}
-function patchShowHub(){
-  if(showPatched||!window.IFSI_V81?.showHub)return false;
-  const old=window.IFSI_V81.showHub;
-  window.IFSI_V81.showHub=function(){const out=old.apply(this,arguments);schedule();return out};
-  showPatched=true;return true;
-}
-function installObserver(){
-  if(observer||!$('v81Body'))return;
-  observer=new MutationObserver(schedule);observer.observe($('v81Body'),{childList:true,subtree:false});
-}
-function init(){css();patchShowHub();decorate();installObserver();return !!window.IFSI_V81&&!!$('v81Body')}
-let tries=0;const timer=setInterval(()=>{tries++;if(init()||tries>220)clearInterval(timer)},80);
+window.addEventListener('ifsi:revision-rendered',decorate);
 window.IFSI_V8309={version:V,apply:decorate};
 })();

@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8569Change",
+    "date": "2027-01-01",
+    "title": "V8.30.269 — Démarrage et centre de révision",
+    "copy": "Le centre de révision actualise les filtres et les flashcards à son ouverture. Le parcours de calculs se charge avec le cours, même après une longue session.",
+    "type": "app",
+    "badges": [
+      "Progression",
+      "QCM"
+    ]
+  },
+  {
     "id": "v8568Change",
     "date": "2027-01-01",
     "title": "V8.30.268 — Installation allégée",

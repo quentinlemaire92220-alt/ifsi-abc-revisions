@@ -1,7 +1,7 @@
 (()=>{'use strict';
 const V='8.28';
 const $=id=>document.getElementById(id);
-let showPatched=false,apiPatched=false,observed=false,preOpen=false,searchOpen=false,goalOpen=false;
+let showPatched=false,preOpen=false,searchOpen=false,goalOpen=false;
 function css(){
   if($('v828css'))return;
   const s=document.createElement('style');s.id='v828css';s.textContent=`
@@ -95,17 +95,7 @@ function openSearch(){
   searchOpen=true;tidy();
   requestAnimationFrame(()=>{const el=$('v81S');el?.scrollIntoView({behavior:'smooth',block:'center'});el?.focus()});
 }
-function patchApi(){
-  if(apiPatched||!window.IFSI_V81?.showHub)return false;
-  const old=window.IFSI_V81.showHub;
-  window.IFSI_V81.showHub=function(){const out=old.apply(this,arguments);requestAnimationFrame(()=>{tidy();installObserver()});return out};
-  window.IFSI_V81.version=V;window.IFSI_V81.__v828=true;apiPatched=true;return true;
-}
-function installObserver(){
-  if(observed)return;const body=$('v81Body');if(!body)return;
-  new MutationObserver(()=>requestAnimationFrame(tidy)).observe(body,{childList:true});observed=true;
-}
-function init(){css();patchShow();patchApi();tidy();installObserver();return !!window.IFSI_V81&&!!$('v81Body')}
-let tries=0;const t=setInterval(()=>{tries++;if(init()||tries>200)clearInterval(t)},80);
+css();patchShow();
+window.addEventListener('ifsi:revision-rendered',tidy);
 window.IFSI_V828={version:V,apply:tidy,openSearch};
 })();

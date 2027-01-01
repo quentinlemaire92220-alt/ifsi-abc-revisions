@@ -60,8 +60,6 @@ function injectUI(){
     const d=document.createElement('div');d.id='v7ExamReview';d.className='v7-review hidden';
     const homeBtn=result.querySelector('button');if(homeBtn)result.insertBefore(d,homeBtn);else result.appendChild(d);
   }
-  const update=document.getElementById('update');
-  if(update){const b=update.parentElement?.querySelector('b');if(b)b.textContent='V7 local';}
   const hero=document.querySelector('#home .hero .muted');
   if(hero)hero.textContent='QCM disponibles hors ligne après la première visite. Ta progression reste uniquement sur l’appareil utilisé : aucune synchronisation automatique entre téléphone et PC.';
   syncModeUI();

@@ -25,6 +25,17 @@ const moduleMatch=sw.match(/const MODULES=\[(.*?)\];for/s);
 assert.ok(moduleMatch,'Liste MODULES absente du service worker');
 const swModules=[...moduleMatch[1].matchAll(/"([^"]+\.js)"/g)].map(m=>m[1]);
 const indexModules=scriptRefs.map(m=>m[1]);
+const runtime=indexModules.indexOf('qcm-runtime.js');
+assert.deepEqual(indexModules.slice(runtime-1,runtime+2),['app-version-v742.js','qcm-runtime.js','audio-mirrors-v1.js']);
+const qcmRuntime=read('qcm-runtime.js');
+let end=0;
+for(const file of ['qcm-subthemes-v1.js','features-v9.js','schema-v10.js','choice-toggle-v13.js','v7-local.js','v71-local.js','v72-pack.js','progressive-v72.js']){
+  assert.ok(!indexModules.includes(file),'Double chargement de '+file);
+  const source=read(file).trim();
+  const offset=qcmRuntime.indexOf(source,end);
+  assert.ok(offset>=0,'Module absent ou déplacé dans le script QCM '+file);
+  end=offset+source.length;
+}
 const releaseChangelog=`v${meta.build}-changelog.js`;
 assert.ok(indexModules.includes(releaseChangelog),`Changelog de release absent de l’index: ${releaseChangelog}`);
 assert.deepEqual(swModules,indexModules,'index.html et service worker ne chargent pas les mêmes modules dans le même ordre');

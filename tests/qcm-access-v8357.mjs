@@ -5,7 +5,7 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const meta=JSON.parse(read('build-meta.json'));
 assert.ok(Number(meta.build)>=8357,'Build QCM non intégré');
 const app=read('v8357-qcm-access.js');
-for(const token of ['📋 QCM par cours','v8357QcmCard','v8312MyRevision','v8357Domain','v8357Course','v8357Theme','v8357Difficulty','v8357Count','v8357Mode','v8357Launch','IFSI_V8357_QCM','MutationObserver','aria-expanded'])assert.ok(app.includes(token),'Accès QCM incomplet : '+token);
+for(const token of ['📋 QCM par cours','v8357QcmCard','v8312MyRevision','v8357Domain','v8357Course','v8357Theme','v8357Difficulty','v8357Count','v8357Mode','v8357Launch','IFSI_V8357_QCM','ifsi:revision-rendered','aria-expanded'])assert.ok(app.includes(token),'Accès QCM incomplet : '+token);
 assert.match(app,/begin\(selected\)/,'Le bouton doit utiliser le moteur QCM commun');
 assert.match(app,/ifsiabc_v7_mode/,'Modes QCM existants non réutilisés');
 assert.match(app,/domain:'all',course:'all',theme:'all',difficulty:'all'/,'Filtres par défaut manquants');

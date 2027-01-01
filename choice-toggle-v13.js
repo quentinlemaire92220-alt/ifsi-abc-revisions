@@ -31,5 +31,5 @@ function install(){
   normalizeChoices();
   return true;
 }
-let tries=0;const t=setInterval(()=>{tries++;if(install()||tries>80)clearInterval(t)},125);
+if(!install())document.addEventListener('DOMContentLoaded',install,{once:true});
 })();

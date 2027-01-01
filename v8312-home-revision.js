@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const V=window.IFSI_APP_VERSION||'8.30.79',$=id=>document.getElementById(id);
-let revisionObserver = null;
+
 let midnightTimer;
 function css(){
   if($('v8312css'))return;
@@ -114,14 +114,11 @@ function revision(){
   if($('v8312Questions'))$('v8312Questions').disabled=!c.questions;
   return true;
 }
-function observeRevision(){
-  const body=$('v81Body');if(!body||revisionObserver)return;
-  revisionObserver=new MutationObserver(()=>requestAnimationFrame(revision));
-  revisionObserver.observe(body,{childList:true,subtree:false});
+function apply(){
+ css();home();renderNews();
+ if($('v81Hub')&&!$('v81Hub').classList.contains('hidden'))revision();
 }
-function apply(){css();home();renderNews();revision();observeRevision()}
-function startupStable(){return !!$('v8303HomeExtras')&&!!$('v8312NewsUi')&&!!$('v8312MyRevision')&&!!$('v87Log')}
-let tries=0;const timer=setInterval(()=>{tries++;apply();if(startupStable()||tries>30)clearInterval(timer)},100);
+window.addEventListener('ifsi:revision-rendered',revision);
 window.addEventListener('pageshow',renderNews);
 window.addEventListener('ifsi:qcm-load',()=>{
  const hub=$('v81Hub');

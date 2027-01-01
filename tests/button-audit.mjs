@@ -8,6 +8,7 @@ const suites=[
   {
     file:'v81-suite.js',
     markers:[
+      "window.dispatchEvent(new Event('ifsi:revision-rendered'))",
       "document.querySelectorAll('[data-qmin]').forEach",
       "document.querySelectorAll('[data-mock]').forEach",
       "document.querySelectorAll('[data-pre]').forEach",
@@ -22,7 +23,7 @@ const suites=[
     file:'v828-revision-clean.js',
     markers:[
       "if(id!=='v81Hub')$('v81Hub')?.classList.add('hidden')",
-      "window.IFSI_V81.showHub=function()",
+      "window.addEventListener('ifsi:revision-rendered',tidy)",
       "ensureToggle(goal,'v828GoalToggle'",
       "ensureToggle(pre,'v828PreToggle'",
       "ensureToggle(search,'v828SearchToggle'",
@@ -61,15 +62,12 @@ const suites=[
     ]
   },
   {
-    file:'v79-themes.js',
+    file:'v8357-qcm-access.js',
     markers:[
-      "querySelectorAll('[data-v79theme]')",
-      "querySelectorAll('[data-v79diff]')",
-      "querySelectorAll('[data-v79count]')",
-      "querySelectorAll('[data-v79mode]')",
-      "querySelectorAll('[data-v79choose]')",
-      "querySelectorAll('[data-v79quick]')",
-      "$79('v79Launch').onclick"
+      "$('v8357Domain').onchange", "$('v8357Course').onchange",
+      "$('v8357Theme').onchange", "$('v8357Difficulty').onchange",
+      "$('v8357Count').onchange", "$('v8357Mode').onchange",
+      "$('v8357Launch').onclick", "$('v8357Source').onchange"
     ]
   },
   {

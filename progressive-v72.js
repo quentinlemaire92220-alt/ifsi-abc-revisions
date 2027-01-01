@@ -34,5 +34,5 @@ function orderedProgressive(){
 window.startProgressive=orderedProgressive;
 if(window.IFSI_V72)window.IFSI_V72.runProgressive=orderedProgressive;
 function hook(){const b=document.getElementById('v72Progressive');if(!b)return false;b.onclick=orderedProgressive;return true}
-let tries=0;const t=setInterval(()=>{tries++;if(hook()||tries>100)clearInterval(t)},100);
+if(!hook())document.addEventListener?.('DOMContentLoaded',hook,{once:true});
 })();

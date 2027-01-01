@@ -138,22 +138,13 @@ function patchRuntime(){
   };
 }
 
-function enhanceChangelog(){
-  const card=$75('v742Changelog');if(!card)return false;
-  if(card.querySelector('#v81Change')||card.querySelector('#v75Change'))return true;
-  const badge=card.querySelector('.badge');if(badge)badge.textContent='V7.5';
-  const content=card.querySelector('details .small');if(content){
-    const marker='<span id="v75Change"><b>V7.5 — Révision intelligente</b><br>• Répétition espacée avec prochaine révision calculée automatiquement.<br>• Session « À faire aujourd’hui » mêlant révisions dues, erreurs, points faibles et questions jamais vues.<br><br></span>';
-    content.insertAdjacentHTML('afterbegin',marker);
-  }
-  return true;
-}
-
 function init(){
-  addStyles();injectTodayCard();patchRuntime();observeResult();refreshTodayCard();enhanceChangelog();
-  return Array.isArray(Q)&&Q.length>0;
+  addStyles();injectTodayCard();patchRuntime();observeResult();refreshTodayCard();
 }
-let tries=0;const timer=setInterval(()=>{tries++;if(init()||tries>160)clearInterval(timer)},100);
+document.addEventListener?.('DOMContentLoaded',init,{once:true});
+window.addEventListener('ifsi:qcm-load',event=>{
+  if(event.detail?.status!=='loading')refreshTodayCard();
+});
 window.addEventListener('storage',()=>refreshTodayCard());
 window.IFSI_V75={version:VERSION,startToday,buildTodaySession,getReviewState:()=>reviewState(),recordReview};
 })();

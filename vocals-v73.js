@@ -342,14 +342,12 @@ function studentVocals(rows){
 async function loadVocals(){
   try{const r=await fetch('./vocals.json',{cache:'no-store'});if(!r.ok)throw new Error('catalogue indisponible');const catalogue=await r.json();await window.IFSI_AUDIO_MIRRORS?.ready;await window.IFSI_AUDIO_SERIES?.ready;const incoming=studentVocals(window.IFSI_AUDIO_SERIES?window.IFSI_AUDIO_SERIES.applyVocals(catalogue):catalogue);
     if(!incoming.length||incoming.some(v=>!v.id||!v.course||!v.title)||new Set(incoming.map(v=>v.id)).size!==incoming.length)throw Error('Catalogue audio incomplet');
-    V=incoming;V.sort((a,b)=>a.course.localeCompare(b.course,'fr')||a.number-b.number);validState();populateCourses();renderVocals();renderResume();setVersion();lockVersion();window.dispatchEvent(new CustomEvent('ifsi:v73-ready',{detail:{count:V.length}}));return true}
+    V=incoming;V.sort((a,b)=>a.course.localeCompare(b.course,'fr')||a.number-b.number);validState();populateCourses();renderVocals();renderResume();window.dispatchEvent(new CustomEvent('ifsi:v73-ready',{detail:{count:V.length}}));return true}
   catch(e){console.error('Vocaux',e);const list=$v('vocalList');if(list){
     list.innerHTML='<div class="card v73-empty" role="status">Catalogue audio indisponible. <button type="button" class="btn outline" id="vocalRetry">Réessayer</button></div>';
     $v('vocalRetry').onclick=async function(){this.disabled=true;await loadVocals()};
   }return false}
 }
-function setVersion(){const u=$v('update');if(u&&V.length)u.textContent=`Application prête • V${VERSION} locale : ${V.length} vocaux, favoris, écoutés et reprise locale.`;const b=u?.parentElement?.querySelector('b');if(b)b.textContent=`V${VERSION} local`}
-function lockVersion(){let ticks=0;const t=setInterval(()=>{setVersion();if(++ticks>=40)clearInterval(t)},250)}
 
 window.addEventListener('pagehide',()=>savePlaybackPosition(true));
 document.addEventListener?.('freeze',()=>savePlaybackPosition(true));

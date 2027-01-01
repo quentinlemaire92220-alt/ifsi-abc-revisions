@@ -146,13 +146,9 @@ function inject(){
   if(state.open)populate();
   return true;
 }
-let observer=null,pending=false;
 function apply(){css();inject()}
-function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;apply()})}
-function watch(){const body=$('v81Body');if(!body||observer)return;observer=new MutationObserver(schedule);observer.observe(body,{childList:true})}
-function init(){apply();watch();return !!observer}
-let tries=0;const timer=setInterval(()=>{if(init()||++tries>100)clearInterval(timer)},100);
-window.addEventListener('ifsi:v741-ready',schedule);
+window.addEventListener('ifsi:revision-rendered',apply);
+window.addEventListener('ifsi:v741-ready',()=>{if(state.open)populate()});
 window.addEventListener('ifsi:qcm-load',()=>{if(state.open)populate()});
 window.IFSI_V8357_QCM={version:VERSION,apply,open:()=>{apply();if(!state.open)$('v8357Toggle')?.click()},getState:()=>({...state})};
 })();
