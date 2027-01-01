@@ -203,3 +203,31 @@ for(const [id,pages,count] of [['parametres_vitaux',18,50],['ethique_infirmiere'
 const edits=JSON.parse(read('qextra-63.txt'));
 assert.equal(new Set(edits.map(q=>q.id)).size,110);
 assert.deepEqual(edits.filter(q=>q.caseId==='care_ehpad').map(q=>q.id),Array.from({length:12},(_,i)=>'care_p02_0'+(25+i)));
+
+// Les anciens favoris conservent leurs clés. Aucun lien actif ne doit ouvrir une source privée.
+{
+ const view=classifier.studentRegistry({courses:current}).courses;
+ assert.ok(!view.find(x=>x.id==='stomatotherapie').additionalDocuments.some(d=>restricted(d.url)));
+ const replaced=sheets.filter(x=>['methodes_travail_reussite','competences_psychosociales','vaccination_prs','responsabilite_exercice_professionnel','hepatites_virales'].includes(x.courseId)&&classifier.studentSheet(x).favoriteUrl);
+ assert.equal(replaced.length,5);
+ const d1=sheets.filter(x=>x.courseId?.startsWith('d1_')&&x.driveId&&x.url.includes('github.io/'));
+ assert.equal(d1.length,4);
+ const urls=[];
+ for(const raw of [...replaced,...d1]){
+  const live=classifier.studentSheet(raw);
+  assert.ok(!live.driveId);
+  if(replaced.includes(raw))assert.equal(live.favoriteUrl,raw.url);
+  urls.push(live.url);
+ }
+ const hep=view.find(c=>c.id==='hepatites_virales');
+ assert.equal(hep.officialSupportUrl,null);
+ urls.push(hep.qcmPdfUrl,hep.flashcardsPdfUrl,view.find(c=>c.id==='responsabilite_exercice_professionnel').qcmPdfUrl);
+ for(const url of urls){
+  const prefix='https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/';
+  assert.ok(url.startsWith(prefix+'assets/'));
+  assert.equal(readFileSync(url.slice(prefix.length)).subarray(0,5).toString(),'%PDF-');
+ }
+ const blocked=sheets.map(classifier.studentSheet).find(s=>s.courseId==='prevention_ias_asepsie'&&s.accessRestricted);
+ assert.ok(blocked?.favoriteUrl&&!blocked.url&&!blocked.driveId);
+ console.log('PASS 12 PDF publics, favoris préservés et 4 sources indisponibles écartées.');
+}
