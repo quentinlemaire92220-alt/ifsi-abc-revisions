@@ -261,6 +261,11 @@
           additionalDocuments:(c.additionalDocuments||[]).map(doc=>({...doc,url:published(doc.url)}))};
         if(sourceId(c.officialSupportUrl)==='1m4vefDhogYgSdimhAnUH1Rx6h70rDEif')c.officialSupportUrl=null;
       }
+      // Les deux planches retirées n’ont pas de copie publique validée.
+      if(c.id==='stomatotherapie'&&c.additionalDocuments){
+        c={...c,additionalDocuments:c.additionalDocuments.filter(doc=>
+          !['1lG-rVWfoUMl9xqP3P2qHCvR-I5fVjjiK','1Xqb-kXAX0flb7hTZnXeqoajHHFu9ZJBo'].includes(sourceId(doc.url)))};
+      }
       const namesForCourse = names.get(c.id);
       if (!namesForCourse) return c;
       const [label, ...extra] = namesForCourse;
@@ -311,9 +316,13 @@
         sheetFormat:'written',pageCount,provisional:false,officialSupport:true,sourceBasis:'official_support',
         sourceNote:'Fiche vérifiée avec le support du cours.',sourceStatus:'active'};
     }
-    if(restrictedSheets.has(id))sheet={...sheet,accessRestricted:true};
+    if(restrictedSheets.has(id))sheet={...sheet,accessRestricted:true,favoriteUrl:sheet.url,url:null,driveId:null};
     if(id==='1we0v8BkXplPY9H0fLfUPukRP1p_U4yMB')sheet={...sheet,sourceStatus:'archived'};
     if(publishedCopies.has(id))sheet={...sheet,favoriteUrl:sheet.url,url:publishedCopies.get(id)};
+    // L'identifiant de provenance n'est pas un lien de secours pour un PDF publié.
+    if(sheet.driveId && sheet.url?.startsWith('https://quentinlemaire92220-alt.github.io/ifsi-abc-revisions/assets/')){
+      sheet={...sheet,driveId:null};
+    }
     const title=courseTitle(sheet.courseId);
     if(!title)return sheet;
     if(sheet.courseId==='vaccination_prs'&&sheet.displayTitle==='Vaccination — travail PRS'

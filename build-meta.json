@@ -1,6 +1,6 @@
 {
-  "version": "8.30.263",
-  "build": "8563",
+  "version": "8.30.264",
+  "build": "8564",
   "releasedAt": "2027-01-01",
-  "summary": "L’installation est allégée de 25 Mo. Les planches des organes des sens restent disponibles hors ligne. Ouvre un zoom HD pour le conserver ou télécharge les sept dans les paramètres."
+  "summary": "Les liens de révision utilisent les copies accessibles. En cas de coupure, tu peux relancer un vocal sans perdre ta position."
 }

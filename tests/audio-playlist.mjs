@@ -8,7 +8,7 @@ function boot(saved={},mirrors=null){
   const storage=new Map(Object.entries(saved)),nodes=new Map();
   const make=id=>({id,options:[],value:id==='vocalCourse'?'Toutes les matières':'',textContent:'',innerHTML:'',disabled:false,checked:false,currentTime:0,duration:100,paused:true,src:'',dataset:{},classList:{add(){},remove(){},toggle(){},contains(){return true}},querySelectorAll(){return []},querySelector(){return null},setAttribute(){},removeAttribute(name){delete this[name]},load(){this.currentTime=0},pause(){this.paused=true},play(){this.paused=false;return Promise.resolve()},scrollIntoView(){},focus(){}});
   const listeners={};const context={console,Set,Map,JSON,Number,String,Array,Date,Promise,CustomEvent,fetch:async()=>({ok:true,json:async()=>entries}),localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},document:{getElementById:id=>{if(!nodes.has(id))nodes.set(id,make(id));return nodes.get(id)},querySelector:()=>null},window:{IFSI_AUDIO_MIRRORS:mirrors,dispatchEvent(){},addEventListener:(name,fn)=>{(listeners[name]??=[]).push(fn)},matchMedia:()=>({matches:false})},setInterval:()=>0,clearInterval(){}};
-  const instrumented=source.replace('addStyles();injectUI();loadVocals();','').replace('window.IFSI_V73={',`V=${JSON.stringify(entries)};window.test={toggleArray,loadVocals,clearCatalogue:()=>V=[],handleVocalEnded,setAutoplay:value=>playlist.autoplay=value,addPlaylist,editPlaylist,playPlaylist,stepPlaylist,playVocal,clearFinishedPosition,restorePosition,rememberPosition,closePlayer,validState,renderPlaylist,getActive:()=>playlistActive};window.IFSI_V73={`);
+  const instrumented=source.replace('addStyles();injectUI();loadVocals();','').replace('window.IFSI_V73={',`V=${JSON.stringify(entries)};window.test={studentVocals,useDriveFallback,toggleArray,loadVocals,clearCatalogue:()=>V=[],handleVocalEnded,setAutoplay:value=>playlist.autoplay=value,addPlaylist,editPlaylist,playPlaylist,stepPlaylist,playVocal,clearFinishedPosition,restorePosition,rememberPosition,closePlayer,validState,renderPlaylist,getActive:()=>playlistActive};window.IFSI_V73={`);
   vm.runInNewContext(instrumented,context);
   return {retry:context.window.IFSI_RETRY_AUDIO,api:context.window.IFSI_V73,test:context.window.test,nodes,storage,listeners};
 }
@@ -85,3 +85,27 @@ assert.deepEqual(saved.listened,['absent']);
 assert.equal(saved.lastId,'absent');
 assert.equal(saved.positions.absent,55);
 assert.deepEqual(JSON.parse(partial.storage.get('ifsiabc_audio_playlist_v1')).ids,[ids[0],'absent',ids[1]]);
+
+// Les originaux privés ne doivent jamais devenir des liens de secours étudiants.
+const restrictedAudio=catalogue.filter(v=>/^(?:calculs_doses_mathematiques_p01_vocal_0[1-8]|hepatites_virales_0[12]|d1_communication_td1_p01_vocal_0[12]|d1_bientraitance_p01_vocal_01|d1_relation_soignant_soigne_ecoute_active_p01_vocal_01)$/.test(v.id));
+assert.equal(restrictedAudio.length,14);
+const clean=boot(), live=clean.test.studentVocals(restrictedAudio);
+clean.api.getVocals().push(...live);
+for(const v of live){
+ assert.equal(v.driveId,null);
+ clean.test.playVocal(v.id);
+ const player=clean.nodes.get('vocalAudio');
+ assert.match(player.src,/^(?:\.\/assets\/audio\/|https:\/\/quentinlemaire92220-alt\.github\.io\/ifsi-abc-audio(?:-2)?\/).*\.mp3$/);
+ assert.equal(clean.nodes.get('vocalDrive').href,player.src);
+ clean.test.restorePosition();
+ player.currentTime=32;
+ clean.test.useDriveFallback(v.id);
+ assert.equal(clean.nodes.get('vocalFrame').src,'about:blank');
+ assert.match(clean.nodes.get('vocalFallbackBtn').textContent,/Réessayer/);
+ clean.test.playVocal(v.id);
+ clean.test.restorePosition();
+ assert.equal(player.currentTime,32);
+}
+const shared=catalogue.find(v=>v.driveId&&!restrictedAudio.includes(v));
+assert.equal(clean.test.studentVocals([shared])[0].driveId,shared.driveId);
+console.log('PASS 14 MP3 publics, reprise et secours sans lien privé même sans manifeste.');

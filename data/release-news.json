@@ -1,5 +1,16 @@
 [
   {
+    "id": "v8564Change",
+    "date": "2027-01-01",
+    "title": "V8.30.264 — Accès aux fiches et aux vocaux",
+    "copy": "Les liens de révision utilisent les copies accessibles. En cas de coupure, tu peux relancer un vocal sans perdre ta position.",
+    "type": "app",
+    "badges": [
+      "Fiches",
+      "Vocaux"
+    ]
+  },
+  {
     "id": "v8563Change",
     "date": "2027-01-01",
     "title": "V8.30.263 — Installation allégée",

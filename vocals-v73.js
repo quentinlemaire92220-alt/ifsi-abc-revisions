@@ -65,7 +65,7 @@ const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 const driveStream=id=>`https://drive.usercontent.google.com/download?export=download&id=${encodeURIComponent(id)}&confirm=t`;
 const drivePreview=id=>`https://drive.google.com/file/d/${encodeURIComponent(id)}/preview`;
 const driveView=id=>`https://drive.google.com/file/d/${encodeURIComponent(id)}/view?usp=drivesdk`;
-const originalAudioSource=x=>localAudioSource(x)||driveStream(x.driveId);
+const originalAudioSource=x=>localAudioSource(x)||x.publicAudio||(x.driveId?driveStream(x.driveId):null);
 const AUDIO_PAGES='https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/';
 const hostedAudioFolders=new Set(['determinants-sante-20261105','offre-soins-20261106','prevention-infectieux-20261102','v8410']);
 function localAudioSource(vocal){
@@ -203,11 +203,11 @@ function injectUI(){
         <audio id="vocalAudio" controls preload="metadata" playsinline></audio>
         <div id="vocalFallback" class="v73-drive-fallback hidden"><div class="small">Le flux audio direct n’est pas disponible pour ce fichier. Le lecteur Google Drive de secours est utilisé.</div><iframe id="vocalFrame" title="Lecteur audio Google Drive de secours" loading="lazy" allow="autoplay"></iframe></div>
         <div class="v73-player-actions"><button id="vocalPlayerListened" class="btn outline" type="button">✅ Marquer écouté</button><button id="vocalPlayerFavorite" class="btn outline" type="button">♡ Ajouter aux favoris</button><button id="vocalFallbackBtn" class="btn outline" type="button">Lecteur Drive de secours</button><a id="vocalDrive" class="btn outline" target="_blank" rel="noopener">Ouvrir dans Drive ↗</a></div>
-        <div class="small" style="margin-top:8px">Le lecteur natif permet pause, reprise et déplacement dans le vocal. Si Drive refuse le flux direct, utilise le lecteur de secours ou ouvre le fichier dans Drive.</div>
+        <div id="vocalHelp" class="small" role="status" style="margin-top:8px"></div>
       </div>
       <div id="vocalList" class="v73-list"></div>`;
     const quiz=$v('quiz');if(quiz)quiz.insertAdjacentElement('beforebegin',sec);else document.querySelector('.app')?.appendChild(sec);
-    $v('vocalSearch').oninput=renderVocals;$v('vocalCourse').onchange=renderVocals;$v('vocalStateFilter').onchange=renderVocals;$v('vocalClose').onclick=closePlayer;$v('vocalFallbackBtn').onclick=()=>currentId&&useDriveFallback(currentId);const audio=$v('vocalAudio');if(audio){audio.addEventListener('error',()=>{if(currentId)useDriveFallback(currentId)});audio.addEventListener('loadedmetadata',restorePosition);audio.addEventListener('timeupdate',rememberPosition);audio.addEventListener('pause',rememberPosition);audio.addEventListener('ended',handleVocalEnded);audio.addEventListener('playing',()=>window.IFSI_V77?.vocal?.(currentId,'play'))}
+    $v('vocalSearch').oninput=renderVocals;$v('vocalCourse').onchange=renderVocals;$v('vocalStateFilter').onchange=renderVocals;$v('vocalClose').onclick=closePlayer;$v('vocalFallbackBtn').onclick=()=>{if(!currentId)return;if(V.find(v=>v.id===currentId)?.driveId)useDriveFallback(currentId);else playVocal(currentId,{playlist:playlistActive})};const audio=$v('vocalAudio');if(audio){audio.addEventListener('error',()=>{if(currentId)useDriveFallback(currentId)});audio.addEventListener('loadedmetadata',restorePosition);audio.addEventListener('timeupdate',rememberPosition);audio.addEventListener('pause',rememberPosition);audio.addEventListener('ended',handleVocalEnded);audio.addEventListener('playing',()=>window.IFSI_V77?.vocal?.(currentId,'play'))}
     $v('vocalResumeBtn').onclick=()=>VS.lastId&&playVocal(VS.lastId);
     $v('vocalPlayerListened').onclick=()=>currentId&&toggleListened(currentId);$v('vocalPlayerFavorite').onclick=()=>currentId&&toggleFavorite(currentId);
   }
@@ -284,21 +284,50 @@ function renderPlayerActions(){
   if(!currentId)return;const done=has('listened',currentId),fav=has('favorites',currentId);const d=$v('vocalPlayerListened'),f=$v('vocalPlayerFavorite');if(d)d.textContent=done?'↩ Marquer à réécouter':'✅ Marquer écouté';if(f)f.textContent=fav?'♥ Retirer des favoris':'♡ Ajouter aux favoris';
 }
 function useDriveFallback(id){
-  const x=V.find(v=>v.id===id);if(!x)return;const fallback=$v('vocalFallback');if(fallback&&!fallback.classList.contains('hidden'))return;savePlaybackPosition(true);positionReady=false;const a=$v('vocalAudio');if(a){a.pause();a.removeAttribute('src');a.load();a.classList.add('hidden')}const f=$v('vocalFrame');if(f)f.src=x.driveId?drivePreview(x.driveId):(localAudioSource(x)||'about:blank');fallback?.classList.remove('hidden');window.IFSI_V77?.vocal?.(id,'fallback');if(playlistActive)playlistMessage('Lecteur Drive : utilise Suivant pour passer au prochain audio.');
+  const x=V.find(v=>v.id===id);if(!x)return;
+  if(!x.driveId){
+    savePlaybackPosition(true);positionReady=false;
+    $v('vocalHelp').textContent='Lecture interrompue. Vérifie ta connexion puis réessaie.';
+    $v('vocalFallbackBtn').classList.remove('hidden');
+    return;
+  }
+  const fallback=$v('vocalFallback');if(fallback&&!fallback.classList.contains('hidden'))return;savePlaybackPosition(true);positionReady=false;const a=$v('vocalAudio');if(a){a.pause();a.removeAttribute('src');a.load();a.classList.add('hidden')}const f=$v('vocalFrame');if(f)f.src=x.driveId?drivePreview(x.driveId):(localAudioSource(x)||'about:blank');fallback?.classList.remove('hidden');window.IFSI_V77?.vocal?.(id,'fallback');if(playlistActive)playlistMessage('Lecteur Drive : utilise Suivant pour passer au prochain audio.');
 }
 function playVocal(id,options={}){
   const x=V.find(v=>v.id===id);if(!x)return;playlistMessage('');playlistActive=options.playlist===true;const previous=$v('vocalAudio');if(previous){savePlaybackPosition(true);positionReady=false;previous.pause();currentId=null;previous.removeAttribute('src');previous.load()}const frame=$v('vocalFrame');if(frame)frame.src='about:blank';$v('vocalFallback')?.classList.add('hidden');currentId=id;window.IFSI_V77?.vocalSelected?.();lastSavedSecond=-1;rememberLast(id);$v('vocalPlayerCourse').textContent=`${x.course} • Vocal ${String(x.number).padStart(2,'0')}`;$v('vocalPlayerTitle').textContent=x.title;const note=$v('vocalProvisionalNote');if(note){const limitation=episodeReview73(x)&&['roles_missions_ide','psychologie_sociale'].includes(x.courseId);
-  note.textContent=limitation?'Épisode issu de la transcription. Comparaison au support officiel à confirmer. Voix de synthèse.':!episodeReview73(x)&&x.provisional?'Provisoire — '+(x.provisionalReason||'Source officielle incomplète')+'. Voix de synthèse.':'';note.classList.toggle('hidden',!note.textContent);}const open=$v('vocalDrive');if(open){open.href=x.driveId?driveView(x.driveId):(localAudioSource(x)||'#');open.onclick=()=>window.IFSI_V77?.vocal?.(id,'open');open.textContent=x.driveId?'Ouvrir dans Drive ↗':'Ouvrir le MP3 ↗';}const fb=$v('vocalFallbackBtn');if(fb)fb.classList.toggle('hidden',!x.driveId);renderPlayerActions();$v('vocalPlayer').classList.remove('hidden');const a=$v('vocalAudio');if(a){a.classList.remove('hidden');a.src=localAudioSource(x)||window.IFSI_AUDIO_MIRRORS?.sourceFor(x)||originalAudioSource(x);a.load();const p=a.play();if(p?.catch)p.catch(()=>{if(currentId===id&&$v('vocalFallback').classList.contains('hidden'))playlistMessage('Appuie sur Lecture dans le lecteur pour continuer.');})}renderPlaylist();if(!options.quiet){openPlaylist();$v('vocalPlayer').scrollIntoView({behavior:'smooth',block:'nearest'});}
+  note.textContent=limitation?'Épisode issu de la transcription. Comparaison au support officiel à confirmer. Voix de synthèse.':!episodeReview73(x)&&x.provisional?'Provisoire — '+(x.provisionalReason||'Source officielle incomplète')+'. Voix de synthèse.':'';note.classList.toggle('hidden',!note.textContent);}const open=$v('vocalDrive');if(open){open.href=x.driveId?driveView(x.driveId):(localAudioSource(x)||x.publicAudio||'#');open.onclick=()=>window.IFSI_V77?.vocal?.(id,'open');open.textContent=x.driveId?'Ouvrir dans Drive ↗':'Ouvrir le MP3 ↗';}const fb=$v('vocalFallbackBtn');if(fb){
+    fb.textContent=x.driveId?'Lecteur Drive de secours':'Réessayer la lecture';
+    fb.classList.toggle('hidden',!x.driveId);
+  }
+  $v('vocalHelp').textContent=x.driveId?'Si la lecture ne démarre pas, utilise le lecteur Drive de secours.':'Tu peux aussi ouvrir le MP3 dans un nouvel onglet.';
+  renderPlayerActions();$v('vocalPlayer').classList.remove('hidden');const a=$v('vocalAudio');if(a){a.classList.remove('hidden');a.src=localAudioSource(x)||window.IFSI_AUDIO_MIRRORS?.sourceFor(x)||originalAudioSource(x);a.load();const p=a.play();if(p?.catch)p.catch(()=>{if(currentId===id&&$v('vocalFallback').classList.contains('hidden'))playlistMessage('Appuie sur Lecture dans le lecteur pour continuer.');})}renderPlaylist();if(!options.quiet){openPlaylist();$v('vocalPlayer').scrollIntoView({behavior:'smooth',block:'nearest'});}
 }
 function closePlayer(){playlistMessage('');savePlaybackPosition(true);positionReady=false;const a=$v('vocalAudio');if(a){a.pause();a.removeAttribute('src');a.load();a.classList.remove('hidden')}const f=$v('vocalFrame');if(f)f.src='about:blank';$v('vocalFallback')?.classList.add('hidden');$v('vocalPlayer')?.classList.add('hidden');currentId=null;playlistActive=false;lastSavedSecond=-1;renderPlaylist()}
 function showVocals(){window.show?.('vocals')}
 window.showVocals=showVocals;
 
+// Les catalogues de livraison conservent leurs identifiants historiques.
+// Seuls ces épisodes ont une copie vérifiée et un original Drive privé.
+const directEpisodes=new Set([
+  'd1_communication_td1_p01_vocal_01','d1_communication_td1_p01_vocal_02',
+  'd1_bientraitance_p01_vocal_01','d1_relation_soignant_soigne_ecoute_active_p01_vocal_01'
+]);
+function publicEpisode(v){
+  if(directEpisodes.has(v.id)){
+    const mirror=window.IFSI_AUDIO_MIRRORS;
+    return {...v,driveId:null,durationSeconds:mirror?.durationFor?.(v)??v.durationSeconds,
+      publicAudio:mirror?.sourceFor?.(v)||'https://quentinlemaire92220-alt.github.io/ifsi-abc-audio/audio/'+v.id+'.mp3'};
+  }
+  if(/^(?:calculs_doses_mathematiques_p01_vocal_0[1-8]|hepatites_virales_0[12])$/.test(v.id)&&localAudioSource(v)){
+    return {...v,driveId:null};
+  }
+  return v;
+}
 function studentVocals(rows){
   const catalogue=window.IFSI_COURSE_CLASSIFICATION;
   return rows.filter(v=>catalogue?.isActive?.(v.courseId)!==false).map(v=>{
     const course=catalogue?.courseTitle?.(v.courseId);
-    return course?{...v,course}:v;
+    return publicEpisode(course?{...v,course}:v);
   });
 }
 async function loadVocals(){
@@ -310,7 +339,7 @@ async function loadVocals(){
     $v('vocalRetry').onclick=async function(){this.disabled=true;await loadVocals()};
   }return false}
 }
-function setVersion(){const u=$v('update');if(u&&V.length)u.textContent=`Application prête • V${VERSION} locale : ${V.length} vocaux Drive, favoris, écoutés et reprise locale.`;const b=u?.parentElement?.querySelector('b');if(b)b.textContent=`V${VERSION} local`}
+function setVersion(){const u=$v('update');if(u&&V.length)u.textContent=`Application prête • V${VERSION} locale : ${V.length} vocaux, favoris, écoutés et reprise locale.`;const b=u?.parentElement?.querySelector('b');if(b)b.textContent=`V${VERSION} local`}
 function lockVersion(){let ticks=0;const t=setInterval(()=>{setVersion();if(++ticks>=40)clearInterval(t)},250)}
 
 window.addEventListener('pagehide',()=>savePlaybackPosition(true));
