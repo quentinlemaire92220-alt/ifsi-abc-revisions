@@ -65,7 +65,10 @@ const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 const driveStream=id=>`https://drive.usercontent.google.com/download?export=download&id=${encodeURIComponent(id)}&confirm=t`;
 const drivePreview=id=>`https://drive.google.com/file/d/${encodeURIComponent(id)}/preview`;
 const driveView=id=>`https://drive.google.com/file/d/${encodeURIComponent(id)}/view?usp=drivesdk`;
-const originalAudioSource=x=>localAudioSource(x)||x.publicAudio||(x.driveId?driveStream(x.driveId):null);
+function originalAudioSource(x){
+  if(!x.driveId)return localAudioSource(x)||x.publicAudio||null;
+  return localAudioSource(x)||driveStream(x.driveId);
+}
 const AUDIO_PAGES='https://quentinlemaire92220-alt.github.io/ifsi-abc-audio-2/';
 const hostedAudioFolders=new Set(['determinants-sante-20261105','offre-soins-20261106','prevention-infectieux-20261102','v8410']);
 function localAudioSource(vocal){
