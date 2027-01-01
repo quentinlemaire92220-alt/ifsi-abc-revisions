@@ -13,7 +13,17 @@ def check_restart(browser,directory,site):
             p.wait_for_function("window.IFSI_QCM_LOAD?.status==='ready' && window.IFSI_V73?.getVocals().length")
             return p
         p=start()
-        p.evaluate("""()=>{localStorage.ifsiabc_v7_mode='train';begin(Q.filter(q=>q.answers.length>1).slice(0,3))}""")
+        p.locator('#v813Search').fill('Psychométrie')
+        p.wait_for_function("document.querySelector('#v813Results [data-v813course=psychometrie]')")
+        assert p.evaluate('''()=>{
+            const button=document.querySelector('#v813Results [data-v813course=psychometrie]');
+            window.dispatchEvent(new Event('ifsi:course-resources'));
+            const box=button.getBoundingClientRect();
+            return button.isConnected && box.height>0 && box.bottom<=document.getElementById('v87Nav').getBoundingClientRect().top;
+        }''')
+        p.evaluate("""()=>{localStorage.ifsiabc_v7_mode='train';startProgressive()}""")
+        assert p.evaluate('JSON.stringify(session.map(q=>q.id))===JSON.stringify(JSON.parse(localStorage.ifsiabc_resume_v1).ids)')
+        p.evaluate('begin(Q.filter(q=>q.answers.length>1).slice(0,3))')
         first=p.evaluate("session[i].id")
         p.evaluate("""()=>{
           if(!localStorage.getItem('ifsi-abc:progress:reserve'))throw Error('reserve missing');

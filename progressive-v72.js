@@ -22,9 +22,13 @@ function orderedProgressive(){
   begin(out);
   // begin() mélange les séries standards. Pour ce mode uniquement, on restaure l’ordre pédagogique.
   session=[...out];i=0;res=[];done=false;show('quiz');draw();
-  if(progressStorage.getItem('ifsiabc_v7_mode')==='exam'){
+  const mode=progressStorage.getItem('ifsiabc_v7_mode');
+  if(mode==='exam'){
     const started=Number(progressStorage.getItem('ifsiabc_v72_timer_start')||Date.now());
     progressStorage.setItem('ifsiabc_resume_v1',JSON.stringify({ids:session.map(q=>q.id),index:0,results:[],savedAt:Date.now(),mode:'exam',examAnswers:{},examStartedAt:started}));
+  }else{
+    // Replace the temporary shuffled order saved by begin(), before the first tap.
+    progressStorage.setItem('ifsiabc_resume_v1',JSON.stringify({ids:session.map(q=>q.id),index:0,results:[],savedAt:Date.now(),mode:mode==='one'?'one':'train'}));
   }
 }
 window.startProgressive=orderedProgressive;
